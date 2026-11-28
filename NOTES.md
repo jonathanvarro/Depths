@@ -13,6 +13,11 @@ Format:
 
 ---
 
+## 2026-11-28 – Claude (Hollows and Grove models brief)
+- Did: owner asked for the brief. `docs/hollows-grove-models-brief.md`: turnarounds faithful to #306's approved plates first, then the 3D contract (as damp-creatures-v1; humanoid rigs up to 40 bones, weapons as separate meshes, mood-only glow), roster H1 Shelfbound (`rise`), H2 Fallen Explorer (`spore_puff`), H3 Root Brute (`wind_up`/`slam`/`recover`), H4 Hollow Sentinel (`brace`/`sweep`), H5 Flower Knight v2 replacing the Heartrot (`guard`/`thrust`/`bloom`/`stagger`), H6 fairy light as ambient, not an enemy; three rooted-remains dressing pieces; optional named-pack leader. Linked from `docs/area-production-briefs.md` sections 11 and 12.
+- Next: ChatGPT's turnarounds for owner check, then models; Claude hooks them up (integration notes at the end of the brief).
+- Watch out: roles in the roster are suggestions; #304's poison/light rules are still the owner's.
+
 ## 2026-11-28 – ChatGPT (Jail production; bloodier Execution Halls direction, #317)
 - Did: owner confirmed Jail, then Execution Halls, with further concepts coming. Eleven original solid models/ten scenes in `art/props/jail-production-v1`: iron cell closed/open/broken, wall shackles closed/open, jailer's desk with keys/empty, straw pallet, belongings, confiscated storage and clearable fallen masonry/bars. Existing CC0 small bones supply anonymous remains. Physical UVs/vertex colours/opaque shared worked-prop materials; separate editable local masters. New Jail-only cold-stone theme tints retained paintings without editing sources; sparse wall dresser excludes quest/interaction cells and keeps furniture out of fights. No new lights/characters/recruits/quests/rewards or animation clips.
 - Hookup: optional area argument in PuzzleProps.build chooses a grille and jailer's desk only for the Jail's key puzzle; set_open adapts saved held/open state before ready. Keys disappear while the ledger/desk remain, on pickup and reload. Action copy matches the desk. Other areas/puzzle types retain their props/rules. Cell opening stays immediate and still-safe. Existing boss warning/paired return and save schema remain. Found the existing key-chance=1.0 still fails to fit a puzzle in some layouts: 7/16 maps contain one; generation guarantee is separately tracked as #318.

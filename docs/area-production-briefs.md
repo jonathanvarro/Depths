@@ -212,6 +212,10 @@ an armoured fungal elite and rooted-remains floor dressing. Regional green/branc
 armour is a reward idea only. Seven selected plates, owner approval and the
 numbered reference mapping: `docs/fungal-hollows-grove-concepts.md`. The generic
 creature suggestions below are earlier proposals, not extra approved production.
+**Models brief (2026-11-28): `docs/hollows-grove-models-brief.md`** (turnarounds,
+then the Shelfbound, Fallen Explorer, Root Brute, Hollow Sentinel, Flower Knight,
+fairy light and the rooted-remains dressing). The 2D moss curtain and fungus
+pulse are already replaced (Claude, from the Damp Caves kit).
 
 The working rename of the Fungal Caverns. **Dense fungal growth**,
 distinct from the wet bare rock of the Damp Caves (#300). The existing
@@ -240,7 +244,7 @@ the `cave-growth-3d-v1` fungi) is the starting point. It leads to the Grove.
 an elegant spear-and-leaf-shield secret boss with an intact purple bloom. Owner
 explicitly accepted corrected v2. See `docs/fungal-hollows-grove-concepts.md`.
 Heartrot below is the earlier placeholder proposal; existing resources remain
-untouched. Its moves/clip suggestions are not automatically assigned to the
+untouched. The Flower Knight's model is H5 in `docs/hollows-grove-models-brief.md`. Its moves/clip suggestions are not automatically assigned to the
 Flower Knight. No model or gameplay replacement is delivered in this concept task.
 
 - **P1:**
