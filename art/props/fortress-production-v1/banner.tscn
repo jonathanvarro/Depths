@@ -1,0 +1,18 @@
+[gd_scene load_steps=4 format=3]
+[ext_resource type="Script" path="res://art/props/fortress-production-v1/presentation.gd" id="script"]
+[ext_resource type="PackedScene" path="res://art/props/fortress-production-v1/banner.glb" id="m0"]
+[ext_resource type="PackedScene" path="res://art/props/fortress-production-v1/banner-torn.glb" id="m1"]
+[node name="FortressAsset" type="Node3D"]
+script=ExtResource("script")
+states=PackedStringArray("fresh","torn")
+state="fresh"
+metadata/asset_id="banner"
+metadata/forward="-Z passage / +Z wall front"
+[node name="fresh" type="Node3D" parent="."]
+metadata/appearance_state="fresh"
+visible=true
+[node name="Model" parent="fresh" instance=ExtResource("m0")]
+[node name="torn" type="Node3D" parent="."]
+metadata/appearance_state="torn"
+visible=false
+[node name="Model" parent="torn" instance=ExtResource("m1")]

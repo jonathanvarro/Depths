@@ -54,6 +54,10 @@ const AWAY_FROM_START := 4  # steps: not where the party arrives
 ## Returns the cells they use, which the dressing then leaves alone.
 static func place(level: Node3D, map, depth: int, seed: int, cell_size: float, wall_height: float, area := "") -> Dictionary:
 	var seen_before: Array = map.landmarks.filter(func(l): return l["seen"]).map(func(l): return l["id"])
+	if area=="fortress":
+		var retained: Dictionary=map.marks.get_or_add("fortress_seen_landmarks",{})
+		for id: String in seen_before:
+			if id.begins_with("fortress_"):retained[id]=true
 	map.landmarks = []
 	var used := {}
 	if depth < 1:

@@ -631,6 +631,16 @@ func _ready() -> void:
 	if "--verify-cavern" in OS.get_cmdline_user_args():
 		var refuge: Node3D = _props.get(_map.marks.get("refuge",Vector2i(-1,-1))) if _map else null
 		print("AREA_CHECK "+JSON.stringify({"area":_area,"terrain_version":_map.terrain_version,"height_cells":_map.elevations.size(),"party_y":_party.position.y,"floor_y":_map.floor_y(_party.cell),"refuge_asset":refuge.get_meta("asset_id","") if refuge else "","refuge_state":refuge.state if refuge and "state" in refuge else ""}))
+	if "--verify-fortress" in OS.get_cmdline_user_args():
+		var gates: Array=[]
+		for c: Vector2i in _map.marks.get("gates",[]):
+			var node: Node3D=_level._door_nodes.get(c)
+			if node:gates.append({"asset":node.get_meta("asset_id",""),"state":node.state})
+		var hall: Array=[]
+		var occupied:=_level.get_node_or_null("HallOccupation")
+		if occupied:
+			for node in occupied.get_children():hall.append({"asset":node.get_meta("asset_id",""),"state":node.state})
+		print("FORTRESS_CHECK "+JSON.stringify({"area":_area,"gate_broken":_camp_state.gate_broken,"king_defeated":_camp_state.queen_defeated,"gates":gates,"hall":hall,"routes":_map.marks.get("descent_art",{}).values()}))
 
 
 func _unhandled_input(event: InputEvent) -> void:
@@ -703,6 +713,7 @@ func _missing_quest_site(map, depth: int) -> bool:
 ## in the owner's game, 2026-11-24): the note is rebuilt from where the
 ## events lie, so the site is kept, marked and protected.
 func _repair_site_records(map, depth: int) -> void:
+	if _area == "fortress": _record_lower_gate_stair(map)
 	for package: QuestPackage in Packages.active(_camp_state, depth):
 		if package.id in map.packages or package.events.is_empty():
 			continue
@@ -3566,6 +3577,9 @@ func _apply_theme() -> void:
 		match Areas.theme(_area):
 			"fortress":
 				theme = FORTRESS_THEME
+				if _area == "fortress":
+					theme = FORTRESS_THEME.duplicate()
+					theme.dressing_script = preload("res://scripts/fortress_occupation.gd")
 			"galleries":
 				if not _deep_themes.has(_depth):
 					_deep_themes[_depth] = Galleries.theme_from(_cave_theme, _depth)
@@ -3810,6 +3824,7 @@ func _step_back() -> void:
 ## The site is cleared (#44): a story beat, a bounty waiting at camp.
 func _queen_defeated() -> void:
 	_camp_state.queen_defeated = true
+	preload("res://scripts/fortress_occupation.gd").set_victory(_level,true)
 	Quests.set_stage(_camp_state, "queen_claim", Quests.Stage.RESOLVED)  # a side quest now (#122)
 	_camp_state.contract = {}
 	_save_now()
@@ -3863,6 +3878,7 @@ func _add_outskirts_dressing() -> void:
 ## brackets, walkway and cages, placed clear of the gates (fortress_dressing.gd).
 func _add_fortress_dressing() -> void:
 	FortressDressing.dress(_level, _map, _site_seed, CELL_SIZE, WALL_HEIGHT, _camp_state.gate_broken)
+	preload("res://scripts/fortress_occupation.gd").hall(_level,_map,CELL_SIZE,_camp_state.queen_defeated)
 
 
 ## A foe that joins mid-fight (the queen's guards) appears beside the others.
@@ -3918,9 +3934,25 @@ func _open_gate_stair(cell: Vector2i) -> void:
 	_map.events.erase(cell)
 	_map.solid.erase(cell)
 	_map.triggered.erase(cell)
+	if _area == "fortress":
+		_record_lower_gate_stair(_map)
+		_map.marks.get_or_add("exit_names",{})[cell] = Areas.area_name("galleries")
 	_build_level()
 	_minimap.queue_redraw()
 	_full_map_view.queue_redraw()
+
+
+## The water gate's same-day stair is the completed site's replacement,
+## not a missing new quest site. Also repairs old saves with that stair.
+func _record_lower_gate_stair(map) -> void:
+	if not Quests.has_flag(_camp_state,"lower_gate","seen") or "lower_gate" not in map.packages or "gate_stair" in map.packages: return
+	var sides: Dictionary=map.marks.get("exits",{})
+	for c: Vector2i in map.contents:
+		if map.content_at(c)!=DungeonMap.Content.STAIRS_DOWN or sides.has(c):continue
+		map.packages.append("gate_stair")
+		var sites: Dictionary=map.marks.get_or_add("sites",{})
+		sites["gate_stair"]=sites.get("lower_gate",Rect2i(c-Vector2i.ONE,Vector2i(3,3)))
+		return
 
 
 # --- The Drowned Galleries (floor 5, slice 2; galleries.gd) ---------------
