@@ -187,6 +187,13 @@ Templates > Download and Install; already installed on the owner's PC).
   handoff is `docs/damp-caves-hookup-for-claude.md` (PR #303); current core/city
   edits remain untouched. Physical iPhone/live/exported placement remain.
 
+- #306's selected Fungal Hollows/Grove concepts are in
+  `art/concepts/fungal-hollows-grove-v1/inspector.html`; exact prompts/hashes and
+  approvals are retained. Owner accepted the set and masculine Flower Knight v2.
+  Read `docs/fungal-hollows-grove-concepts.md` for roles; regional reward armour
+  is an idea only. Rejected optional unlockable-character study is excluded.
+  No models, live rules or Heartrot resource replacements in this concept task.
+
 - #297 fixes refined-creature translucency: normal v2/v3 coat, skin, details
   and membrane shaders are fully opaque; only `set_opacity` below 1.0 selects
   cached/preloaded `*-fade.gdshader` siblings. Full opacity restores the original
@@ -915,6 +922,12 @@ Templates > Download and Install; already installed on the owner's PC).
   `tools/damp_sites_check.gd`. Three Knocks uses the 3D fall; `_empty_prop`
   shows it dug away only once the `three_knocks` flag `miner_at_camp` is set
   (dug out by the party, or by the crew after a return), never just resolved.
+  Fungal Hollows all 3D (2026-11-28): `Dressing.MODELS_BY_PATH` maps the
+  fungal dresser's last flat pieces (moss curtain plain/lit, cracks-rubble,
+  puddle, gravel) to damp-dressing-v1; `fungal_dressing.gd` puts a 3D
+  `drip.tscn` (fall_distance = wall height - 0.04) by flowstone instead of the
+  flat drip. `tools/hollows_art_check.gd`. The Hollows/Grove production art
+  (creatures, fairy light, Flower Knight) is concept-only in PR #307.
 - Quest sites (2026-11-24): `marks["sites"]` (every package's Rect2i),
   `DungeonMap.in_story_site()` keeps other placements out; `_missing_quest_site`
   checks the package events too and `_restore` rebuilds a floor missing one;

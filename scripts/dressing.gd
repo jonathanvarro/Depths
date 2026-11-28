@@ -56,6 +56,10 @@ const MODELS_BY_PATH := {
 	"cave-v1/stalactite-single": GROWTH + "stalactite-single.tscn", "cave-v2/floor-fungus": GROWTH + "mushroom-clump.tscn",
 	"cave-v2/floor-fungus-lit": GROWTH + "mushroom-clump.tscn",
 	"cave-v1/stalagmite-stub": GROWTH + "stalagmite-stub.tscn", "cave-v1/stalagmite-broken": GROWTH + "stalagmite-broken.tscn",
+	# The Hollows' last flat pieces, from the Damp Caves kit (#302 D, 2026-11-28).
+	"cave-v2/moss-curtain": MINE_DRY + "moss-curtain.tscn", "cave-v2/moss-curtain-lit": MINE_DRY + "moss-curtain-lit.tscn",
+	"cave-v1/cracks-rubble": MINE_DRY + "cracks-rubble.tscn", "cave-v1/puddle-small": MINE_DRY + "puddle-small.tscn",
+	"cave-v1/floor-gravel": MINE_DRY + "wet-gravel.tscn",
 }
 ## One in this many room corners (floors 2+) holds a skeleton.
 const SKELETON_ODDS := 45
