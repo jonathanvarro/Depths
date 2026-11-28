@@ -44,6 +44,8 @@ func _initialize() -> void:
 				floors_with += 1
 			var wrong := []
 			for landmark in landmarks:
+				if not Landmarks.KINDS.has(landmark["id"]):
+					continue  # the Fortress's furnished rooms (#315) have their own check
 				kinds_seen[landmark["id"]] = true
 				var floors: Array = Landmarks.KINDS[landmark["id"]]["floors"]
 				if depth < floors[0] or depth > floors[1]:
@@ -53,7 +55,7 @@ func _initialize() -> void:
 						continue  # the king's lost cache holds its own buried cache (2026-11-23)
 					if not Dressing._clear(map, cell):
 						wrong.append("%s on %s" % [landmark["id"], cell])
-			check("seed %d floor %d: landmarks fit the depth, on clear cells" % [seed, depth], wrong.is_empty() and landmarks.size() <= Landmarks.PER_FLOOR, "%s %s" % [landmarks.map(func(l): return l["id"]), wrong])
+			check("seed %d floor %d: landmarks fit the depth, on clear cells" % [seed, depth], wrong.is_empty() and landmarks.filter(func(l): return Landmarks.KINDS.has(l["id"])).size() <= Landmarks.PER_FLOOR, "%s %s" % [landmarks.map(func(l): return l["id"]), wrong])
 			# The dressing leaves landmark cells alone.
 			var taken := {}
 			for landmark in landmarks:

@@ -16,13 +16,19 @@ func check(label: String, ok: bool, detail = "") -> void:
 
 func _pieces(main) -> Array:
 	var root: Node3D = main._level.get_node_or_null("Dressing")
-	return root.get_children() if root else []
+	if root == null:
+		return []
+	var out: Array = []
+	for child in root.get_children():
+		# The Fortress groups its pieces by furnished room (#315).
+		out.append_array(child.get_children() if child.has_meta("landmark") else [child])
+	return out
 
 
 func _ids(pieces: Array) -> Dictionary:
 	var ids := {}
 	for piece: Node3D in pieces:
-		var id: String = piece.get_meta("dressing_id", piece.get_meta("asset_id", piece.name))  # the Cavern's pieces carry asset_id (#313)
+		var id: String = piece.get_meta("dressing_id", piece.get_meta("fortress_occupation", piece.get_meta("asset_id", piece.name)))  # the Cavern's (#313) and Fortress's (#315) own
 		ids[id] = ids.get(id, 0) + 1
 	return ids
 
@@ -42,7 +48,7 @@ func _initialize() -> void:
 		var pieces := _pieces(main)
 		var ids := _ids(pieces)
 		var floor_cells: int = main._map.floor_cell_count()
-		check("floor %d is dressed, sparsely" % depth, pieces.size() >= 12 and pieces.size() <= floor_cells, "%d pieces on %d cells: %s" % [pieces.size(), floor_cells, ids])
+		check("floor %d is dressed, sparsely" % depth, pieces.size() >= (5 if depth == 4 else 12) and pieces.size() <= floor_cells, "%d pieces on %d cells: %s" % [pieces.size(), floor_cells, ids])
 		var bad := []
 		for piece: Node3D in pieces:
 			var cell := Vector2i(roundi(piece.position.x / main.CELL_SIZE), roundi(piece.position.z / main.CELL_SIZE))
@@ -58,7 +64,7 @@ func _initialize() -> void:
 		if depth == 1:
 			check("floor 1 has pit props", ids.has("mine-support"))
 		if depth >= 3:
-			check("floor %d has goblin torches or marks" % depth, ids.has("goblin-torch-lit") or ids.has("goblin-daubs") or ids.has("goblin-litter") or ids.has("goblin-daub"))
+			check("floor %d has goblin torches or marks" % depth, ids.has("goblin-torch-lit") or ids.has("goblin-daubs") or ids.has("goblin-litter") or ids.has("goblin-daub") or ids.has("banner"))
 		# A second visit looks the same.
 		var before: Array = pieces.map(func(p): return p.position)
 		main._go_to_floor(depth, main.Arrival.FROM_ABOVE)
