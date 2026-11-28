@@ -200,6 +200,7 @@ const FORTRESS_DEPTH := 4
 const Fortress := preload("res://scripts/fortress.gd")
 const FortressDressing := preload("res://scripts/fortress_dressing.gd")
 const FORTRESS_THEME := preload("res://themes/fortress.tres")
+const JAIL_THEME := preload("res://themes/jail.tres")
 const FUNGAL_THEME := preload("res://themes/fungal-caverns.tres")
 const KayKitPilot := preload("res://scripts/kaykit_pilot.gd")
 const GATE_FIGHT: Array = [GUARD, GUARD, ARCHER]
@@ -641,6 +642,14 @@ func _ready() -> void:
 		if occupied:
 			for node in occupied.get_children():hall.append({"asset":node.get_meta("asset_id",""),"state":node.state})
 		print("FORTRESS_CHECK "+JSON.stringify({"area":_area,"gate_broken":_camp_state.gate_broken,"king_defeated":_camp_state.queen_defeated,"gates":gates,"hall":hall,"routes":_map.marks.get("descent_art",{}).values()}))
+	if "--verify-jail" in OS.get_cmdline_user_args():
+		var cells: Array=[]
+		for p: Dictionary in _map.marks.get("puzzles",[]):
+			if p.kind!="key":continue
+			var door: Node3D=_level.get_node_or_null("Puzzle_%d_%d"%[p.door.x,p.door.y])
+			var desk: Node3D=_level.get_node_or_null("Puzzle_%d_%d"%[p.key.x,p.key.y])
+			cells.append({"held":p.held,"open":p.open,"door":door.state if door and "state" in door else "","desk":desk.state if desk and "state" in desk else ""})
+		print("JAIL_CHECK "+JSON.stringify({"area":_area,"theme":environment_theme.resource_path,"cells":cells}))
 
 
 func _unhandled_input(event: InputEvent) -> void:
@@ -3102,7 +3111,7 @@ func _refresh_puzzle_prop(p: Dictionary, part: String, animate: bool) -> void:
 	if old:
 		old.queue_free()
 		old.name = name + "_old"
-	var node: Node3D = PuzzleProps.build(p, part, _map, CELL_SIZE, WALL_HEIGHT)
+	var node: Node3D = PuzzleProps.build(p, part, _map, CELL_SIZE, WALL_HEIGHT,_area)
 	if node:
 		node.name = name
 		_level.add_child(node)
@@ -3151,11 +3160,11 @@ func _work_puzzle(cell: Vector2i) -> bool:
 			return true
 		if p.get("key", Vector2i(-1, -1)) == cell:
 			if p["held"]:
-				_show_message("Only bones now.")
+				_show_message("The ledger lies open. You already took the jailer's keys." if _area=="jail" else "Only bones now.")
 			else:
 				p["held"] = true
 				_refresh_puzzle_prop(p, "key", true)
-				_show_message("A dead jailer, his ring of keys still on his belt. You take it: one of these must open a cell." if _area == "jail" else "A dead explorer, still clutching an iron key. You take it: it must open something on this floor.")
+				_show_message("The jailer's ring of keys lies beside an open ledger. You take it: one of these must open a cell." if _area == "jail" else "A dead explorer, still clutching an iron key. You take it: it must open something on this floor.")
 				Sounds.play(self, "coins", -8.0)
 				_save_now()
 			return true
@@ -3577,6 +3586,7 @@ func _apply_theme() -> void:
 		match Areas.theme(_area):
 			"fortress":
 				theme = FORTRESS_THEME
+				if _area == "jail":theme = JAIL_THEME
 				if _area == "fortress":
 					theme = FORTRESS_THEME.duplicate()
 					theme.dressing_script = preload("res://scripts/fortress_occupation.gd")

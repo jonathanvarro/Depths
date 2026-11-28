@@ -169,6 +169,11 @@ Execution Halls. Its rewards should be worth the detour but not essential
 
 ## 8. Execution Halls — small, exceptionally hard boss lair (off the Jail)
 
+**Owner update, 2026-11-28 (#317):** substantial visible blood, with the intensity
+of Diablo 1's Butcher's hall as reference. This supersedes the earlier restrained
+blood-gutter wording below. Additional owner concepts are forthcoming; hold the
+final arena and boss composition for them. See `docs/jail-and-execution-direction.md`.
+
 - **P1:**
   - A boss concept (owner approval first), for example **the Headsman**: a huge goblin executioner with a cleaver-axe and a hooded mask, who drags victims to the block.
   - A 3D model in the creature contract, with extra clips (`drag`, `execute`, `taunt`).

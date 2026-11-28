@@ -1,0 +1,6 @@
+[gd_scene load_steps=2 format=3]
+[ext_resource type="PackedScene" path="res://art/dressing/bone-decor-v1/small-remains.tscn" id="bones"]
+[node name="AnonymousRemains" type="Node3D"]
+metadata/asset_id="jail-anonymous-remains"
+[node name="Bones" parent="." instance=ExtResource("bones")]
+scale=Vector3(0.45,0.45,0.45)
