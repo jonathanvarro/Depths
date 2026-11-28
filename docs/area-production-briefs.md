@@ -122,6 +122,13 @@ screen".
 
 ## 5. Goblin Fortress (today's floor 4) — the second junction
 
+**2026-11-28 production update (#315):** solid door/barred/broken features,
+paired Jail/Galleries routes, occupied room kit and persistent hall aftermath
+are implemented in `docs/fortress-production-pass.md`. Existing throne and
+structures remain; furnished room names are discoverable and saved. The
+Throne Room stays the existing in-floor gated hall and isolated King battle,
+not a newly introduced area. The earlier list below records the brief.
+
 A goblin-held stronghold built into the rock. It has **three exits**: the
 Throne Room (quest boss), the Jail (side route) and the Drowned Galleries.
 The Galleries must not need the Throne Room victory (#300).

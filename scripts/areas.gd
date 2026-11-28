@@ -35,12 +35,16 @@ const AREAS := {
 ## Ways between areas with art of their own (#302): the way down from an
 ## area to a child, and the way back up into a child from its parent.
 const EXIT_ART := {
+	"fortress": {"jail": "res://art/props/fortress-production-v1/jail-onward.tscn",
+		"galleries": "res://art/props/fortress-production-v1/galleries-onward.tscn"},
 	"cavern": {"rest":"res://art/props/cavern-rest-v1/on-to-rest.tscn"},
 	"rest": {"fortress":"res://art/props/cavern-rest-v1/rest-to-fortress.tscn"},
 	"damp": {"cavern": "res://art/features/damp-passages-v1/cavern-onward.tscn",
 		"hollows": "res://art/features/damp-passages-v1/hollows-onward.tscn"},
 }
 const RETURN_ART := {
+	"jail": "res://art/props/fortress-production-v1/jail-return.tscn",
+	"galleries": "res://art/props/fortress-production-v1/galleries-return.tscn",
 	"rest": "res://art/props/cavern-rest-v1/rest-return.tscn",
 	"cavern": "res://art/features/damp-passages-v1/cavern-return.tscn",
 	"hollows": "res://art/features/damp-passages-v1/hollows-return.tscn",

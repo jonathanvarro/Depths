@@ -59,6 +59,20 @@ Templates > Download and Install; already installed on the owner's PC).
 
 ## Project structure
 
+- #315's Fortress pass adds fifteen solid physical-UV models and registered
+  scenes in `art/props/fortress-production-v1`: fitted door/gate states,
+  paired Jail/Galleries frames over retained CC0 stairs, and occupied room
+  furniture. `fortress_occupation.gd` places shallow banners in fights and
+  wall furniture in clear cells; furnished room names use existing discovery
+  with saved seen state. King hall banners/braziers use the existing victory
+  flag; fight stage/guards/hoard rules remain. The lower gate records its
+  same-day `gate_stair` replacement (also repairs old converted saves), so
+  returning does not regenerate the Fortress. No save schema change.
+  See `docs/fortress-production-pass.md`; local review/private play and
+  separate Blender masters: `build/local-fortress-production-v1`.
+  Native assets/Main: 322 checks / 25 captures; seeded placement: 2,521 checks
+  / 20 maps. Physical iPhone and owner style/play review remain.
+
 - #313 integrates approved Cavern elevation into real Main: `cavern_terrain.gd`
   preserves seeded topology/quest progress while assigning level room/site/
   door/stair groups and 0.2m ramps (up to 2.4m down). DungeonMap's optional

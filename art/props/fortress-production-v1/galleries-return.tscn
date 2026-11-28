@@ -1,0 +1,15 @@
+[gd_scene load_steps=4 format=3]
+[ext_resource type="Script" path="res://art/props/fortress-production-v1/presentation.gd" id="script"]
+[ext_resource type="PackedScene" path="res://art/props/fortress-production-v1/galleries-frame.glb" id="m0"]
+[ext_resource type="PackedScene" path="res://art/features/transitions-3d-v1/stone-up.tscn" id="stairs"]
+[node name="FortressAsset" type="Node3D"]
+script=ExtResource("script")
+states=PackedStringArray("static")
+state="static"
+metadata/asset_id="galleries-return"
+metadata/forward="-Z passage / +Z wall front"
+[node name="static" type="Node3D" parent="."]
+metadata/appearance_state="static"
+visible=true
+[node name="Model" parent="static" instance=ExtResource("m0")]
+[node name="Stairs" parent="." instance=ExtResource("stairs")]
