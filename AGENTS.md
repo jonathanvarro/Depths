@@ -70,7 +70,7 @@ Templates > Download and Install; already installed on the owner's PC).
   returning does not regenerate the Fortress. No save schema change.
   See `docs/fortress-production-pass.md`; local review/private play and
   separate Blender masters: `build/local-fortress-production-v1`.
-  Native assets/Main: 323 checks / 29 captures; seeded placement: 2,521 checks
+  Native assets/Main: 323 checks / 29 captures; seeded placement: 2,691 checks
   / 20 maps; all 220 quest-site floors and area-network checks pass. Actual
   Windows export restores barred/victory saves with asserted bindings and
   clean logs. Physical iPhone and owner style/play review remain.

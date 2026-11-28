@@ -53,7 +53,10 @@ func run() -> void:
 			signature.append([id,node.position,node.rotation.y])
 		var names: Array=[]
 		for landmark: Dictionary in map.landmarks:
-			if landmark.id.begins_with("fortress_"):landmark.seen=true;names.append(landmark.id)
+			if landmark.id.begins_with("fortress_"):
+				check(landmark.cells.all(func(c):return not map.in_story_site(c,0)),"room discovery excludes quest sites")
+				check(landmark.centre in landmark.cells,"room marker matches furnished space")
+				landmark.seen=true;names.append(landmark.id)
 		main._build_level();await process_frame
 		var second: Array=main._level.find_children("*","Node3D",true,false).filter(func(n):return n.has_meta("fortress_occupation")).map(func(n):return [n.get_meta("fortress_occupation"),n.position,n.rotation.y])
 		check(signature==second,"restored dressing stable seed "+str(seed))

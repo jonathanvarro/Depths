@@ -55,7 +55,7 @@ build checks; it does not select an area or alter progress.
 
 ## Review and verification
 
-Delivery evidence: 323 native checks / 29 captures, 2,521 placement checks across
+Delivery evidence: 323 native checks / 29 captures, 2,691 placement checks across
 20 generated maps, all 220 quest-site floors and area-network checks pass. The
 actual Windows release restores both barred and victory saves with asserted
 gate/hall/route bindings and clean logs. These are desktop/phone-shaped captures,

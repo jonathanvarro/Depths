@@ -53,7 +53,8 @@ static func dress(level: Node3D,map,_depth: int,seed: int,size: float,_height: f
 			var names:={"drum-hall":"The drum hall","barracks":"The goblin bunks","mess":"The goblins' mess","armoury":"The armoury","gate-yard":"The gate yard"}
 			var ident:="fortress_"+str(theme[0])+"_"+str(rooms[i][0])
 			# Existing discovery/map authority; rebuild retains seen records.
-			map.landmarks.append({"id":ident,"name":names[theme[0]],"cells":rooms[i],"centre":rooms[i][rooms[i].size()/2],"seen":map.marks.get("fortress_seen_landmarks",{}).has(ident)})
+			var cells: Array=rooms[i].filter(func(c):return not map.in_story_site(c,0) and not avoid.has(c))
+			map.landmarks.append({"id":ident,"name":names[theme[0]],"cells":cells,"centre":used.keys()[0],"seen":map.marks.get("fortress_seen_landmarks",{}).has(ident)})
 	return count
 
 static func put(parent: Node3D,id: String,at: Vector3,yaw: float) -> Node3D:
