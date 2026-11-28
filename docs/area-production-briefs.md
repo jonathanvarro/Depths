@@ -224,7 +224,16 @@ the `cave-growth-3d-v1` fungi) is the starting point. It leads to the Grove.
 
 **Owner identity direction/proposal (2026-11-26, #304):** this side region should put less pressure on the cost of light and strain, using faintly glowing growth and offering strain relief with a cost such as poison. Poison traps are a prominent hazard. Monsters, useful tools and the feel of the region should reinforce that different resource tradeoff. Exact illumination, relief, poison, trap and encounter rules remain to be designed; this is not a live balance change.
 
-**Transition room:** grow mushrooms and mold in the **Damp Caves room containing the Hollows exit**, with a gradual approach cue. The already delivered crawl has local fungi; room-scale beds, mold patches and nearby dressing are pending C work. Keep other Damp Caves rooms primarily wet bare rock so the branch remains identifiable.
+**Concrete gameplay draft (2026-11-28, #304):**
+`docs/fungal-hollows-gameplay.md` proposes Steady-lit pockets with automatic
+fuel saving, removal of the blanket Hollows strain penalty, two finite
+single-hero calming doses (20 relief / 4 poison health over 8 time, or one
+antidote to prepare safely), and three readable poison-hazard families.
+It covers persistent toxin/cures, no-item safe clearing, saved states, legacy
+floors and creature roles. These are first-playtest proposals awaiting owner
+review; current rules remain live until agreed implementation.
+
+**Transition room:** mushrooms and mold now grow in the **Damp Caves room containing the Hollows exit** (Damp dressing hookup). Other Damp Caves rooms remain primarily wet bare rock so the branch stays identifiable. This existing growth is mood-only, not automatically useful gameplay light.
 
 **Candidate gameplay treatment, for review:** usable light around selected fungal beds with darker connecting passages; limited calming/toxic harvests; visible poison-hazard families with different responses; existing venom/antidotes as the starting point. Fire can remain useful for deliberately clearing dangerous growth even when glow reduces the need for continuous light. Do not infer gameplay illumination from emissive art alone, make all glow poisonous, or add hidden unavoidable poison costs. Preserve clear warnings and make available counterplay visible. Existing mood-only glow and all live fuel/visibility rules stay unchanged until Claude implements agreed rules.
 

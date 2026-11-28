@@ -59,6 +59,17 @@ Templates > Download and Install; already installed on the owner's PC).
 
 ## Project structure
 
+- #304 now has a source-reviewed gameplay proposal in
+  `docs/fungal-hollows-gameplay.md`: Steady fungal light pockets pause fuel,
+  normal strain replaces the blanket 1.35 Hollows penalty, two finite local
+  doses trade 20 single-hero relief for 4 toxin health over 8 time (or one
+  antidote), and three poison hazards have readable cues/no-item safe methods.
+  Covers persistent toxin/cures, effective light across consumers, finite
+  states/legacy saves, creature roles and release checks. All numbers/rules
+  are draft recommendations awaiting owner review; no live code/balance
+  changed and #304 remains open. The earlier 1.35/1.5 class-family rules remain
+  live until explicit integration; creature emissions/fairy light stay mood-only.
+
 - #317 gives the Jail its own cold stone/dirty-straw finish in `themes/jail.tres`
   and `jail_dressing.gd`. Eleven original solid physical-UV models and ten
   scenes in `art/props/jail-production-v1` supply cell closed/open/broken,

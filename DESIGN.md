@@ -372,7 +372,8 @@ for the area they're aiming at:
 - Damp Caves: water, dead ends, route-finding (Scout).
 - Cavern: open fights and patrols (Soldier).
 - Jail: locks, cells, keys (Sapper); Execution Halls: a brute fight (Soldier).
-- Fungal Hollows: spores, strain, darkness (Acolyte support).
+- Fungal Hollows: spores, strain, darkness (current first-pass Acolyte support;
+  owner-directed replacement proposed in #304, see below).
 - Drowned Galleries and Black Reservoir: sluices and floods (Sapper and Scout).
 
 Arrival cards and threshold warnings hint at an area's character so players learn to
@@ -390,6 +391,15 @@ preparation screen list the reached areas the party suits. **Build order:** star
 water, puzzles, darkness) weighted by area; add class- and formation-specific
 challenges later, once the formations feel right. Overcoming those should feel like an
 accomplishment.
+
+**Owner-directed Hollows replacement, draft 2026-11-28 (#304):**
+[Fungal Hollows gameplay](docs/fungal-hollows-gameplay.md) proposes useful
+Steady-lit pockets with automatic fuel saving, removal of the Hollows' blanket
+strain multiplier, finite single-companion relief at a clearly warned poison
+cost, and three readable poison hazards with no-item safe clearing. It includes
+antidote support outside combat and saved toxin/bed/hazard state. This replaces
+the direction of the old strain/darkness family if accepted; it is a concrete
+proposal for owner review, with no live balance change in this design delivery.
 
 ### Formation gates
 

@@ -18,6 +18,12 @@ Broodmother's model and rules). These models replace those stand-ins.
 #304 light/strain/poison identity (still the owner's decision), the regional
 reward armour (an idea only), and the rejected unlockable-character study.
 
+The owner's requested #304 gameplay design pass now has a concrete proposal in
+`docs/fungal-hollows-gameplay.md` (2026-11-28). It is awaiting review, not an
+implemented change or permission to assign gameplay light to every emissive
+mesh. Production creature glow remains mood-only; useful light belongs to
+explicit floor/bed coverage controlled by the gameplay caller.
+
 ## Style
 
 Follow the plates and their shared material language: damp brown, old ivory,
