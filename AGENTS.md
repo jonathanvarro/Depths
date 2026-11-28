@@ -59,6 +59,21 @@ Templates > Download and Install; already installed on the owner's PC).
 
 ## Project structure
 
+- #317 gives the Jail its own cold stone/dirty-straw finish in `themes/jail.tres`
+  and `jail_dressing.gd`. Eleven original solid physical-UV models and ten
+  scenes in `art/props/jail-production-v1` supply cell closed/open/broken,
+  shackles, key-present/empty desk, straw, belongings and confiscated storage;
+  anonymous remains reuse retained CC0 bones. Existing key puzzle/held/open
+  flags select the desk/cell before ready, preserving pickup and save state.
+  Native: 183 checks / 24 captures; 1,988 placement checks over 16 Jails;
+  area-network checks and actual Windows export restore pass. Private review,
+  play save and separate masters: `build/local-jail-production-v1`.
+  Existing generation fits keys in 7/16 sampled maps; guarantee follow-up #318.
+  Execution Halls: owner now wants substantial visible blood, referencing
+  Diablo 1's Butcher's hall, superseding earlier restrained gutters. Hold
+  final arena/boss composition for upcoming owner concepts. Contracts and
+  status: `docs/jail-and-execution-direction.md`. Physical iPhone review remains.
+
 - #315's Fortress pass adds fifteen solid physical-UV models and registered
   scenes in `art/props/fortress-production-v1`: fitted door/gate states,
   paired Jail/Galleries frames over retained CC0 stairs, and occupied room

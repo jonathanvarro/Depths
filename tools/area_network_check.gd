@@ -66,7 +66,7 @@ func _initialize() -> void:
 	var jail_exit: Vector2i = main._exit_to("jail")
 	check("the fortress has a way down to the Jail", main._exit_destination(jail_exit) == "jail", jail_exit)
 	main._go_to_area("jail", main.Arrival.FROM_ABOVE)
-	check("the Jail borrows the fortress's look for now", main._area == "jail" and main.environment_theme == main.FORTRESS_THEME)
+	check("the Jail has its own cold-stone look", main._area == "jail" and main.environment_theme == main.JAIL_THEME)
 	var lair_exit: Vector2i = main._exit_to("execution")
 	check("the Jail has a way down to the Execution Halls", main._exit_destination(lair_exit) == "execution", lair_exit)
 	main._party.place(main._map, lair_exit)

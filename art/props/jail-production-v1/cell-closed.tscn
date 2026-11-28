@@ -1,0 +1,23 @@
+[gd_scene load_steps=5 format=3]
+[ext_resource type="Script" path="res://art/props/jail-production-v1/presentation.gd" id="script"]
+[ext_resource type="PackedScene" path="res://art/props/jail-production-v1/cell-closed.glb" id="m0"]
+[ext_resource type="PackedScene" path="res://art/props/jail-production-v1/cell-open.glb" id="m1"]
+[ext_resource type="PackedScene" path="res://art/props/jail-production-v1/cell-broken.glb" id="m2"]
+[node name="JailAsset" type="Node3D"]
+script=ExtResource("script")
+kind="cell"
+states=PackedStringArray("closed","open","broken")
+state="closed"
+metadata/asset_id="cell-closed"
+[node name="closed" type="Node3D" parent="."]
+metadata/appearance_state="closed"
+visible=true
+[node name="Model" parent="closed" instance=ExtResource("m0")]
+[node name="open" type="Node3D" parent="."]
+metadata/appearance_state="open"
+visible=false
+[node name="Model" parent="open" instance=ExtResource("m1")]
+[node name="broken" type="Node3D" parent="."]
+metadata/appearance_state="broken"
+visible=false
+[node name="Model" parent="broken" instance=ExtResource("m2")]

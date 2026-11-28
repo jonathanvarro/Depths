@@ -1,0 +1,8 @@
+[gd_resource type="StandardMaterial3D" load_steps=2 format=3]
+[ext_resource type="Texture2D" path="res://art/textures/stone-v1/wall_worn.png" id="texture"]
+[resource]
+resource_name="Jail cold wall-worn"
+texture_filter=0
+albedo_color=Color(0.66, 0.76, 0.77, 1)
+albedo_texture=ExtResource("texture")
+roughness=1.0

@@ -1,0 +1,61 @@
+# Jail and Execution Halls direction (#317)
+
+Owner direction, 2026-11-28: Jail next, followed by Execution Halls. The Jail
+continues the fitted solid Fortress style, with cold dressed stone, iron cells,
+dirty straw, wall shackles, jailer's desk/keys, and anonymous abandoned belongings.
+Reuse existing verified CC0/production pieces and retain puzzle/loot/save authority.
+
+The owner wants **a fair amount of blood in the Execution Halls**, referencing
+the intensity of the Butcher's hall in Diablo 1. Blood-heavy stained masonry,
+pools and signs of repeated use are the direction. This replaces the earlier
+brief's restrained "dark and implied" blood gutters.
+
+The owner will supply concepts and additional direction shortly. Do not finalize
+the Execution Halls' arena composition or Headsman design before those arrive.
+Jail environment/prop work can proceed independently. New living-prisoner quests,
+recruits, torture mechanics and boss identity remain separate design decisions.
+
+## Jail implementation
+
+`themes/jail.tres` has a cold stone/dirty-floor finish using unchanged retained
+paintings, solid iron passage grilles and a clearable masonry/bent-bar blockage.
+Eleven original GLBs and ten scenes in `art/props/jail-production-v1` supply
+closed/open/broken cells, closed/open shackles, key-present/empty desk, straw
+pallet, belongings and confiscated storage. Anonymous remains reuse the CC0 bones.
+Physical UVs, vertex colours and opaque worked-prop materials follow the Fortress.
+
+`jail_dressing.gd` places pieces at real wall faces, keeping floor furniture out
+of fights/quest sites/interactions and preserving .32m centre travel clearance.
+Main selects this theme only for the Jail; the Execution Halls retain their
+existing placeholder while the owner's concepts are pending. Existing area IDs,
+layout, encounters, music/sound gains and save schema are preserved.
+
+The puzzle adapter gains an optional area argument. In the Jail, the existing
+key puzzle uses a cell grille and the jailer's desk. Saved `held` and `open`
+flags choose the correct appearances before ready; pickup leaves the desk and
+ledger in place. The action text matches that visible source. Other areas and
+other puzzle kinds keep their existing art/logic. No new key/reward rule.
+
+The existing generator did not fit a key puzzle in nine of sixteen checked
+Jails, despite its key chance being 1.0. This is a separate generation issue
+in #318; the art pass preserves its layout/solvability behavior.
+
+## Verification and private review
+
+`tools/jail_production/check.gd`: actual imports/hashes/physical UVs/colours/
+budgets, exclusive states before ready, invalid requests, exact still/material
+assignment, real closed/open/broken ray clearance in four orientations, actual
+Main pickup/locked-cell/opening, saved held/open reload, paired returns and the
+existing Execution Halls warning. Desktop and three phone-shaped native captures.
+
+`placement_check.gd`: sixteen actual Jail maps, all five dressing families,
+actual rendered floor/roof/walking bounds, interaction/fight exclusions,
+deterministic rebuilds and unchanged puzzle solvability. Existing area-network
+checks pass. The Windows release continues a separate private Jail save and
+asserts the actual theme, held keys, empty desk and open grille at runtime.
+`--verify-jail` emits read-only metadata for that export check.
+
+Reports, unchanged native captures, separate editable masters and private-save
+play launcher: `build/local-jail-production-v1/inspector.html` and START_JAIL.cmd.
+Godot 4.7.2 Mobile, isolated desktop/profile/cache; owner saves/settings and active
+screen are untouched. Physical iPhone performance and owner style review remain.
