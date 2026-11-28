@@ -13,6 +13,11 @@ Format:
 
 ---
 
+## 2026-11-28 – Claude (Fungal Hollows all 3D; checks after PR #316)
+- Did: merged main (ChatGPT's Fortress pass, PR #316; NOTES conflict only). dressing_check now looks inside the Fortress's furnished rooms and counts banners as goblin marks; landmarks_check skips the Fortress's room landmarks. Owner asked to hook up the Hollows art: no production art exists yet (PR #307 is concepts only), so the Hollows' remaining flat pieces now use the Damp Caves kit's 3D versions (`Dressing.MODELS_BY_PATH`: moss-curtain, moss-curtain-lit with its slow pulse, cracks-rubble, puddle-small, floor-gravel -> wet-gravel) and the flat drip effect by flowstone is a 3D `drip.tscn` falling to this floor (phase from the cell, not the dressing dice). `tools/hollows_art_check.gd` (0 of 335 pieces flat over four floors).
+- Next: the Hollows/Grove production models from #307's approved concepts (ChatGPT); the #304 light/strain/poison identity rules await the owner.
+- Watch out: wall fungus and floor mushrooms are still the #243 3D pieces; the fungal surfaces are unchanged.
+
 ## 2026-11-27 – Claude (the Buried City's look; checks after PR #314)
 - Did: merged main (ChatGPT's live Cavern elevation and Rest Area, PR #314; NOTES conflict only, both kept). Three older checks still expected the old floor 3: dressing_check (columns sit inside rock; goblin-daub counts as a goblin mark), environment_3d_check (no KayKit on the Cavern's slopes) and models_3d_check (fungus now checked in the Hollows). KayKit's floor-2 skin is now waterlogged (floor 2 is the Damp Caves). Then the owner asked for the city's look: `themes/buried-city.tres` from #139's buried-city wall (`descent-walls-v1/buried-city`), floor and ceiling (`descent-surfaces-v1/buried-city-*`), with the stone theme's doors, steps and sounds (Stone door / Fallen stone wording); `scripts/city_dressing.gd` places the city-family carvings (relief-fragment, empty-lamp-niche, inscription-band from `art/dressing/cave-v2`, catalogue heights) more often along streets than in houses, and 3D rubble and bones at the edges. main CITY_THEME (STONE_THEME const removed, it was only the city's stand-in). city_check covers it and captures two street views.
 - Next: owner look in game; 3D carvings, house doors and fallen stone (brief section 13) from ChatGPT; the city's lore.

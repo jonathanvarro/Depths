@@ -12,6 +12,7 @@ const PULSE:=preload("res://art/effects/ambient-v1/fungus-pulse.tres")
 const DRIP:=preload("res://art/effects/ambient-v1/drip.tres")
 var _motion:=true
 var _animations:Array[AnimatedSprite3D]=[]
+var _drips:Array[Node3D]=[]
 
 static func clear_cell(map,cell:Vector2i,avoid:Dictionary) -> bool:
 	return BaseDressing._clear(map,cell) and not avoid.has(cell) and not map.encounter_zones.has(cell)
@@ -51,20 +52,31 @@ static func dress(level:Node3D,map,depth:int,seed:int,cell_size:float,wall_heigh
 				id=FLOOR[rng.randi()%FLOOR.size()]
 				at=centre+Vector3(side.x,0,side.y)*cell_size*0.24
 				yaw=rng.randi_range(0,3)*PI/2.0
-			var model:String=BaseDressing.MODELS_BY_PATH.get(id,"")  # a 3D piece where there is one (#243)
+			var model:String=BaseDressing.MODELS_BY_PATH.get(id,"")  # a 3D piece where there is one (#243; the rest from #302's kit)
 			var piece:Node3D=load(model if model!="" else ART+id+".tscn").instantiate()
 			if model!="" and "glow_enabled" in piece and (id.ends_with("-lit") or id.ends_with("wall-fungus")):
 				piece.glow_enabled=true  # the caverns' fungus glows (mood only)
 				piece.set_motion(Settings.get_value("flashes"))
+			elif model!="" and piece.has_method("set_motion"):
+				piece.set_motion(Settings.get_value("flashes"))  # the lit moss curtain's slow pulse (#302)
 			piece.position=at;piece.rotation.y=yaw
 			piece.set_meta("dressing_id",id.get_file());piece.set_meta("cell",cell)
 			piece.set_meta("mount","wall" if roll<5 else ("ceiling" if roll<7 else ("edge" if roll<9 else "floor")))
 			root.add_child(piece)
-			if id.ends_with("puddle-small"):piece.get_node("Sprite").modulate*=Color(0.7,0.76,0.6,1)
+			if id.ends_with("puddle-small") and model=="":piece.get_node("Sprite").modulate*=Color(0.7,0.76,0.6,1)
 			if id.ends_with("wall-fungus") and model=="":
 				root._effect(piece,PULSE,Vector3(0,0,0.03),0.0045,0.5)
 			elif id.ends_with("flowstone") and rng.randi()%2==0:
-				root._effect(piece,DRIP,Vector3(0,-0.7,0.035),0.006,0.6)
+				# A solid drip from the roof in front of the flowstone (#302's
+				# drip, falling to this floor; still when effects are off).
+				var drip:Node3D=load(BaseDressing.MINE_DRY+"drip.tscn").instantiate()
+				drip.fall_distance=wall_height-0.04
+				drip.phase_offset=posmod(hash(cell),28)/10.0  # not from the dressing dice, so the other pieces stay put
+				drip.position=Vector3(at.x,wall_height,at.z)-Vector3(side.x,0,side.y)*0.12
+				drip.set_meta("dressing_id","drip");drip.set_meta("cell",cell);drip.set_meta("mount","ceiling")
+				root.add_child(drip)
+				root._drips.append(drip)
+				drip.set_motion(Settings.get_value("flashes"))
 			for sprite:AnimatedSprite3D in piece.find_children("*","AnimatedSprite3D",true,false):
 				sprite.frame=rng.randi()%sprite.sprite_frames.get_frame_count(&"loop")
 				root._animations.append(sprite)
@@ -86,6 +98,8 @@ func _sync_motion() -> void:
 	var motion:bool=Settings.get_value("flashes")
 	if motion==_motion:return
 	_motion=motion
+	for drip in _drips:
+		drip.set_motion(motion)
 	for sprite:AnimatedSprite3D in _animations:
 		if motion:sprite.visible=true;sprite.play(&"loop")
 		else:

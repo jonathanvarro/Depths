@@ -900,6 +900,12 @@ Templates > Download and Install; already installed on the owner's PC).
   `tools/damp_sites_check.gd`. Three Knocks uses the 3D fall; `_empty_prop`
   shows it dug away only once the `three_knocks` flag `miner_at_camp` is set
   (dug out by the party, or by the crew after a return), never just resolved.
+  Fungal Hollows all 3D (2026-11-28): `Dressing.MODELS_BY_PATH` maps the
+  fungal dresser's last flat pieces (moss curtain plain/lit, cracks-rubble,
+  puddle, gravel) to damp-dressing-v1; `fungal_dressing.gd` puts a 3D
+  `drip.tscn` (fall_distance = wall height - 0.04) by flowstone instead of the
+  flat drip. `tools/hollows_art_check.gd`. The Hollows/Grove production art
+  (creatures, fairy light, Flower Knight) is concept-only in PR #307.
 - Quest sites (2026-11-24): `marks["sites"]` (every package's Rect2i),
   `DungeonMap.in_story_site()` keeps other placements out; `_missing_quest_site`
   checks the package events too and `_restore` rebuilds a floor missing one;
