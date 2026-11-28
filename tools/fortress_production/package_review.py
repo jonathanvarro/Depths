@@ -34,7 +34,7 @@ for logfile in ['stdout.log','stderr.log']:
     assert 'ERROR:' not in (OUT/'native-launch'/logfile).read_text(errors='replace')
 for kind in ['barred','victory']:
     profile=OUT/'play-profile';save=profile/f'fortress-{kind}.dat';fixture=OUT/f'native/export-{kind}.dat'
-    lines=['@echo off',f'set "APPDATA={profile}"',f'if not exist "{profile}" mkdir "{profile}"',
+    lines=['@echo off',f'set "APPDATA={profile}"',f'set "LOCALAPPDATA={profile/"local"}"',f'if not exist "{profile}" mkdir "{profile}"',
         f'if not exist "{save}" copy /b "{fixture}" "{save}" >nul',
         f'start "" "{exe}" --resolution 1278x590 -- --save="{save}" --continue']
     (OUT/f'START_{kind.upper()}.cmd').write_text('\n'.join(lines)+'\n')

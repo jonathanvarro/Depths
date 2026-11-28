@@ -55,6 +55,12 @@ build checks; it does not select an area or alter progress.
 
 ## Review and verification
 
+Delivery evidence: 323 native checks / 29 captures, 2,521 placement checks across
+20 generated maps, all 220 quest-site floors and area-network checks pass. The
+actual Windows release restores both barred and victory saves with asserted
+gate/hall/route bindings and clean logs. These are desktop/phone-shaped captures,
+not a claim of physical iPhone performance.
+
 - `tools/fortress_production/check.gd`: imported file hashes, physical UV/colour
   presence and triangle budgets; opaque materials; states before ready, invalid
   requests, exclusive visibility and exact still mode; real ray clearance through

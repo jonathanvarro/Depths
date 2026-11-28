@@ -11,6 +11,7 @@ var output: String
 var main
 var stage: Node3D
 var camera: Camera3D
+var live_complete:=false
 
 func _initialize() -> void:
 	output=OS.get_cmdline_user_args()[0]
@@ -128,6 +129,17 @@ func live() -> void:
 	Q.set_flag(main._camp_state,"lower_gate","seen");main._open_gate_stair(lower);await settle()
 	check(not main._camp_state.queen_defeated and not main._camp_state.gate_broken,"Galleries opening independent of King")
 	check(main._map.marks["descent_art"][jail].ends_with("jail-onward.tscn") and main._map.marks["descent_art"][lower].ends_with("galleries-onward.tscn"),"distinct actual route bindings")
+	for pair in [[jail,"live-jail-route"],[lower,"live-galleries-route"]]:
+		for d in [Vector2i.UP,Vector2i.DOWN,Vector2i.LEFT,Vector2i.RIGHT]:
+			if main._map.is_passable(pair[0]-d):
+				view(pair[0]-d,d);await shot(pair[1]);break
+	for id in ["drum-stand","bunk"]:
+		for node: Node3D in main._level.find_children("*","Node3D",true,false):
+			if not node.has_meta("fortress_occupation"):continue
+			if node.get_meta("fortress_occupation")!=id:continue
+			var c: Vector2i=node.get_meta("cell");var side: Vector2i=node.get_meta("wall_side")
+			if main._map.is_passable(c-side):view(c-side,side);await shot("live-"+id)
+			break
 	# Permit ordinary puzzle obstructions for this topology audit, keeping every King's gate barred.
 	var doors: Dictionary=main._map.doors.duplicate()
 	for c: Vector2i in main._map.doors:
@@ -194,10 +206,12 @@ func live() -> void:
 		await shot("hall-used-%dx%d"%[dimensions.x,dimensions.y])
 	main.SaveGame.set_path(output.path_join("export-victory.dat"));main._save_now()
 	main.queue_free();await settle()
+	live_complete=true
 
 func run() -> void:
 	AudioServer.set_bus_mute(0,true)
 	await solid_assets();await live()
+	check(live_complete,"all live save/travel/victory phases completed")
 	var report:={"checks":checks,"failures":failures,"captures":captures}
 	FileAccess.open(output.path_join("validation.json"),FileAccess.WRITE).store_string(JSON.stringify(report,"  "))
 	print("FORTRESS_VALIDATION "+JSON.stringify(report));quit(0 if failures.is_empty() else 1)
