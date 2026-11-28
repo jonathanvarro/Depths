@@ -13,10 +13,10 @@
 [ext_resource type="AudioStream" path="res://audio/field-v1/wall-bump.wav" id="10"]
 [ext_resource type="AudioStream" path="res://audio/field-v1/passage-stone-door.wav" id="11"]
 
-[ext_resource type="PackedScene" path="res://art/features/fortress-v1/hall-closed.tscn" id="closed_scene"]
-[ext_resource type="PackedScene" path="res://art/features/fortress-v1/hall-open.tscn" id="opened_scene"]
-[ext_resource type="PackedScene" path="res://art/features/fortress-v1/gate-barred.tscn" id="blocked_scene"]
-[ext_resource type="PackedScene" path="res://art/features/fortress-v1/gate-broken.tscn" id="gate_opened_scene"]
+[ext_resource type="PackedScene" path="res://art/props/fortress-production-v1/hall-closed.tscn" id="closed_scene"]
+[ext_resource type="PackedScene" path="res://art/props/fortress-production-v1/hall-open.tscn" id="opened_scene"]
+[ext_resource type="PackedScene" path="res://art/props/fortress-production-v1/gate-barred.tscn" id="blocked_scene"]
+[ext_resource type="PackedScene" path="res://art/props/fortress-production-v1/gate-broken.tscn" id="gate_opened_scene"]
 
 [ext_resource type="PackedScene" path="res://art/features/transitions-3d-v1/fortress-up.tscn" id="stairs_up"]
 [ext_resource type="PackedScene" path="res://art/features/transitions-3d-v1/fortress-down.tscn" id="stairs_down"]
