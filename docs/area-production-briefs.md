@@ -255,10 +255,11 @@ public places, repeated symbols, explained slowly if at all).
   - The **Marrow Shepherd** now tends its young in the city's streets (its
     approved 2D family is live); a 3D model joins the Black Reservoir list
     above.
-- **P1, surfaces:** worked city stone (walls, street floor, carved ceiling)
-  distinct from the fortress and the reservoir's ancient stonework, with
-  repeated unreadable symbols; doors for houses (closed/opened) and fallen
-  stone across a street (blocked).
+- **P1, surfaces:** live since 2026-11-27 with #139's buried-city family
+  (`descent-walls-v1/buried-city`, `descent-surfaces-v1/buried-city-*`) and its
+  2D carvings (relief fragment, empty lamp niche, inscription band). Still
+  needed: those carvings in 3D, doors for houses (closed/opened) and fallen
+  stone across a street (blocked); the theme uses plain slabs today.
 - **P2, dressing and landmarks:** doorsteps, lintels, niches, a dry fountain,
   a boundary stone, rooftops vanishing into the rock above; landmarks such as
   *the threshold plaza*, *the house with one lamp*, *the street of doors*.

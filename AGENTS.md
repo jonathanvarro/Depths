@@ -852,7 +852,10 @@ Templates > Download and Install; already installed on the owner's PC).
   CampState `gates_seen`/`gates_open`; fire "Can open:". `tools/gates_check.gd`.
   Buried City (2026-11-26): Areas "city" (depth 7, parent reservoir,
   `gate: bridge`), `scripts/city_generator.gd` (streets/houses, via
-  `_make_layout`), STONE_THEME, ENCOUNTER_GROUPS["city"], Wanderers 7;
+  `_make_layout`), CITY_THEME (`themes/buried-city.tres`: #139's
+  buried-city walls/floor/ceiling, stone doors/steps/sounds;
+  `scripts/city_dressing.gd`: cave-v2 reliefs/lamp niches/inscription bands,
+  denser along streets, plus 3D rubble/bones), ENCOUNTER_GROUPS["city"], Wanderers 7;
   `Gates.leads`/`landing` (cross from `_work_gate`; `_exit_to` lands beside
   the bridge). `tools/city_check.gd`. Its creatures (2026-11-27):
   `data/enemies/choir_of_one.tres` (new Tactic CHOIR, Intent KEEN:

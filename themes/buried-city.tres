@@ -1,0 +1,48 @@
+[gd_resource type="Resource" script_class="EnvironmentTheme" format=3]
+
+[ext_resource type="Script" path="res://scripts/environment_theme.gd" id="1"]
+[ext_resource type="Material" path="res://art/textures/descent-walls-v1/buried-city.tres" id="2"]
+[ext_resource type="Material" path="res://art/textures/descent-walls-v1/buried-city.tres" id="3"]
+[ext_resource type="Material" path="res://art/textures/descent-surfaces-v1/buried-city-floor.tres" id="4"]
+[ext_resource type="Material" path="res://art/textures/descent-surfaces-v1/buried-city-ceiling.tres" id="5"]
+[ext_resource type="AudioStream" path="res://audio/field-v1/ambience-stone.wav" id="6"]
+[ext_resource type="AudioStream" path="res://audio/field-v1/step-stone-1.wav" id="7"]
+[ext_resource type="AudioStream" path="res://audio/field-v1/step-stone-2.wav" id="8"]
+[ext_resource type="AudioStream" path="res://audio/field-v1/step-stone-3.wav" id="9"]
+[ext_resource type="AudioStream" path="res://audio/field-v1/step-stone-4.wav" id="step4"]
+[ext_resource type="AudioStream" path="res://audio/field-v1/wall-bump.wav" id="10"]
+[ext_resource type="AudioStream" path="res://audio/field-v1/passage-stone-door.wav" id="11"]
+
+[ext_resource type="PackedScene" path="res://art/features/transitions-3d-v1/stone-up.tscn" id="stairs_up"]
+[ext_resource type="PackedScene" path="res://art/features/transitions-3d-v1/stone-down.tscn" id="stairs_down"]
+[ext_resource type="Script" path="res://scripts/city_dressing.gd" id="dressing"]
+
+[resource]
+script = ExtResource("1")
+display_name = "Buried city"
+dressing_script = ExtResource("dressing")
+wall_face_uv = true
+wall_material = ExtResource("2")
+wall_variant_material = ExtResource("3")
+floor_material = ExtResource("4")
+ceiling_material = ExtResource("5")
+closed_name = "Stone door"
+closed_open_message = "The old door grinds aside on its stone pivot."
+closed_color = Color(0.42, 0.29, 0.18, 1)
+blocked_name = "Fallen stone"
+blocked_message = "Fallen masonry chokes the street."
+blocked_color = Color(0.25, 0.25, 0.27, 1)
+descent_name = "Steps down"
+descent_prompt = "Descend the stairs?"
+descent_color = Color(0.02, 0.02, 0.02, 1)
+ascent_name = "Steps up"
+ascent_prompt = "Climb the steps back toward the bridge?"
+exit_message = "The way out."
+ascent_color = Color(0.54, 0.48, 0.36, 1)
+ambience = ExtResource("6")
+footstep_sounds = Array[AudioStream]([ExtResource("7"), ExtResource("8"), ExtResource("9"), ExtResource("step4")])
+bump_sound = ExtResource("10")
+open_sound = ExtResource("11")
+
+ascent_scene = ExtResource("stairs_up")
+descent_scene = ExtResource("stairs_down")

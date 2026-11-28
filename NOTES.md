@@ -13,6 +13,11 @@ Format:
 
 ---
 
+## 2026-11-27 – Claude (the Buried City's look; checks after PR #314)
+- Did: merged main (ChatGPT's live Cavern elevation and Rest Area, PR #314; NOTES conflict only, both kept). Three older checks still expected the old floor 3: dressing_check (columns sit inside rock; goblin-daub counts as a goblin mark), environment_3d_check (no KayKit on the Cavern's slopes) and models_3d_check (fungus now checked in the Hollows). KayKit's floor-2 skin is now waterlogged (floor 2 is the Damp Caves). Then the owner asked for the city's look: `themes/buried-city.tres` from #139's buried-city wall (`descent-walls-v1/buried-city`), floor and ceiling (`descent-surfaces-v1/buried-city-*`), with the stone theme's doors, steps and sounds (Stone door / Fallen stone wording); `scripts/city_dressing.gd` places the city-family carvings (relief-fragment, empty-lamp-niche, inscription-band from `art/dressing/cave-v2`, catalogue heights) more often along streets than in houses, and 3D rubble and bones at the edges. main CITY_THEME (STONE_THEME const removed, it was only the city's stand-in). city_check covers it and captures two street views.
+- Next: owner look in game; 3D carvings, house doors and fallen stone (brief section 13) from ChatGPT; the city's lore.
+- Watch out: the carvings are the library's 2D pieces (fixed, not billboards) until 3D ones exist; no meaning is assigned to them.
+
 ## 2026-11-27 – Claude (Three Knocks prop follows the outcome)
 - Did: owner asked. `quest_three_knocks.tres` uses `art/dressing/damp-dressing-v1/three-knocks.tscn`; `_empty_prop` overrides its state: "empty" (dug away) only when `Quests` flag `miner_at_camp` is set (the dig-out outcomes set it at once; "Mark it for a camp crew" sets it after the next return via Story), otherwise "closed" (the fall stays, even after the event resolved). damp_sites_check covers both.
 - Next: owner playtest.

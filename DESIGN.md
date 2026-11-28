@@ -425,6 +425,9 @@ house per block with a doorway (often shut), fallen lanes and choked streets (ne
 only way round), a threshold plaza with the stair up, and no way further down yet. It
 leans on Scouts (streets that all look alike), keeps few wall lights, borrows the worked
 stone look, and draws its fights from the breach's deep creatures until its own exist.
+Its look (2026-11-27): limestone ashlar streets, worn paving and plastered ceilings (#139's
+buried-city family), carved reliefs, empty lamp niches and bands of unreadable incisions
+lining the streets; no meaning is given to the carvings.
 Its creatures (2026-11-27): the Choir of One (keens, everyone's nerves fray, then cuts at
 the back row), the Unfolding (curls against blows, then reaches the back row), the Hollow
 Interval (drinks the light), and the Marrow Shepherd tending its young, all from the approved

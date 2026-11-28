@@ -29,8 +29,8 @@ const FloorGenerator := preload("res://scripts/floor_generator.gd")
 const Challenges := preload("res://scripts/challenges.gd")
 const Gates := preload("res://scripts/gates.gd")
 const CityGenerator := preload("res://scripts/city_generator.gd")
-const STONE_THEME := preload("res://themes/stone.tres")
 const DAMP_THEME := preload("res://themes/damp-caves.tres")
+const CITY_THEME := preload("res://themes/buried-city.tres")
 const LevelBuilder := preload("res://scripts/level_builder.gd")
 const PartyState := preload("res://scripts/party_state.gd")
 const PartyCard := preload("res://scripts/party_card.gd")
@@ -3581,7 +3581,7 @@ func _apply_theme() -> void:
 				theme.display_name = Areas.area_name(_area)
 				if _area == "cavern": theme.dressing_script = preload("res://scripts/cavern_dressing.gd")
 			"city":
-				theme = STONE_THEME  # worked stone streets until the city's own look is made
+				theme = CITY_THEME  # limestone ashlar, paving and plaster (#139's buried-city family)
 	environment_theme = theme
 	_apply_area_atmosphere()
 	_refresh_place_ambience()

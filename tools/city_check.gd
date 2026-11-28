@@ -92,7 +92,10 @@ func _initialize() -> void:
 	await process_frame
 	check("crossing arrives in the Buried City", main._area == "city" and main._depth == 7, main._area)
 	check("...in its threshold plaza, by the stair up", main._party.cell == main._map.find_content(DungeonMap.Content.STAIRS_UP))
-	check("...on worked stone", main.environment_theme == main.STONE_THEME)
+	check("...in its own limestone streets", main.environment_theme == main.CITY_THEME and main.environment_theme.wall_material.resource_path.ends_with("buried-city.tres") and main.environment_theme.floor_material.resource_path.ends_with("buried-city-floor.tres"))
+	var carvings: Array = main._level.get_node("Dressing").get_children().filter(func(p): return String(p.get_meta("dressing_id", "")) in ["relief-fragment", "empty-lamp-niche", "inscription-band"])
+	check("...its walls carved with reliefs, niches and unreadable bands", carvings.size() >= 8, carvings.size())
+	check("...more of them along the streets than in the houses", carvings.filter(func(p): return not main._map._is_room_cell(p.get_meta("cell"))).size() > carvings.size() / 2)
 	check("...and the card says it's Scout ground", main._message_label.text.contains("Buried City") and main._message_label.text.contains("Scout"), main._message_label.text)
 	check("its fights are its own", main.encounter_pool(main._groups_depth(), 3).all(func(g): return g.all(func(t): return t in [main.CHOIR, main.UNFOLDING, main.HOLLOW, main.SHEPHERD, main.UNDERHOUND])))
 	check("things wander its streets", main._wanderers.roams(7))
@@ -105,6 +108,24 @@ func _initialize() -> void:
 		main._party.facing = 0
 		main._party.rotation.y = 0.0
 		await _snap(args[1] + "/city_plaza.png")
+		# Along a carved street: two cells back from a carving, looking at it.
+		var shots := 0
+		for piece in carvings:
+			var c: Vector2i = piece.get_meta("cell")
+			if main._map._is_room_cell(c):
+				continue
+			for f in 4:
+				var d: Vector2i = main._party.DIRECTIONS[f]
+				var from: Vector2i = c - d * 2
+				if main._map.is_passable(from) and main._map.is_passable(c - d) and main._map.content_at(from) == 0:
+					main._party.place(main._map, from)
+					main._party.facing = f
+					main._party.rotation.y = -f * PI / 2.0
+					await _snap(args[1] + "/city_street_%d.png" % shots)
+					shots += 1
+					break
+			if shots >= 2:
+				break
 		main._set_full_map(true)
 		for c in main._map.walking_distances(main._party.cell):
 			main._map.explored[c] = true
