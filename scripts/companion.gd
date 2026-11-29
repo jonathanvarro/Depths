@@ -131,6 +131,10 @@ var strain_locked := false
 var appearance: Array[String] = []
 ## Losing health as they walk (the opening, #69): shown on their card.
 var bleeding := false
+## Spore sickness (#304, hollows.gd): time units left, and the clock to the
+## next point of health it costs.
+var spore_sick := 0
+var sick_clock := 0
 ## Dismissed at camp: waiting by the fire until the party heads down or
 ## rests, then gone (2026-11-24).
 var dismissed := false

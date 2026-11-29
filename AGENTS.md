@@ -68,7 +68,8 @@ Templates > Download and Install; already installed on the owner's PC).
   Native: 183 checks / 24 captures; 1,988 placement checks over 16 Jails;
   area-network checks and actual Windows export restore pass. Private review,
   play save and separate masters: `build/local-jail-production-v1`.
-  Existing generation fits keys in 7/16 sampled maps; guarantee follow-up #318.
+  Every new Jail now has its key puzzle (#318, 2026-11-28): `Puzzles.place`
+  `ensure` carves a small dead-end cell into rock when none fits.
   Execution Halls: owner now wants substantial visible blood, referencing
   Diablo 1's Butcher's hall, superseding earlier restrained gutters. Hold
   final arena/boss composition for upcoming owner concepts. Contracts and
@@ -850,6 +851,8 @@ Templates > Download and Install; already installed on the owner's PC).
   one-way doors, lever gates with nests from floor 3, keys; floors 1-4),
   `scripts/puzzle_props.gd` (looks), main `_work_puzzle`, `map.marks["puzzles"]`.
   Every floor is proved solvable from both staircases; `tools/puzzles_check.gd`.
+  `ensure` kinds (the Jail's key) get a 3x2 cell cut from solid rock
+  (`_carved_room`) when no dead end fits; `tools/jail_key_check.gd`.
 - Named elite packs (#277, 2026-11-22): `scripts/elites.gd` (PACKS, pick,
   empower, glow), main `_choose_elite`/`_spawn_elite`/`_patrol`/`_elite_won`,
   `map.marks["elite"]`, `_fight_kind == "elite"`; random elites are off
@@ -926,7 +929,14 @@ Templates > Download and Install; already installed on the owner's PC).
   fungal dresser's last flat pieces (moss curtain plain/lit, cracks-rubble,
   puddle, gravel) to damp-dressing-v1; `fungal_dressing.gd` puts a 3D
   `drip.tscn` (fall_distance = wall height - 0.04) by flowstone instead of the
-  flat drip. `tools/hollows_art_check.gd`. The Hollows/Grove production art
+  flat drip. `tools/hollows_art_check.gd`. #304 "Glow and toll" (2026-11-28):
+  `scripts/hollows.gd` (glowing rooms `marks["glow_pockets"]`, Main
+  `_update_lantern` -> borrowed light + `PartyState.in_glow` burns no oil;
+  `fungal_dressing._dress_glow` light + caps; spore sickness `Companion.spore_sick`
+  ticked in PartyState, cured by antidote/rest/Mend; `EventOutcome.sickness`;
+  `hollows_calming_caps.tres`, `trap_puffball.tres`, props `art/props/hollows-v1`;
+  Challenges `calm` replaces `spores`). `tools/hollows_check.gd`.
+  The Hollows/Grove production art
   (creatures, fairy light, Flower Knight) is concept-only in PR #307.
 - Quest sites (2026-11-24): `marks["sites"]` (every package's Rect2i),
   `DungeonMap.in_story_site()` keeps other placements out; `_missing_quest_site`

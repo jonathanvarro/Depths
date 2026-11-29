@@ -36,8 +36,10 @@ const REQUIRED := ["<", ">", "S", "R"]
 ## their events, the refuge, the fortress hall and gates). Returns
 ## {"layout": rows, "puzzles": [ {kind, door, ...}, ... ]}.
 ## `chances`: each kind's chance (CHANCE by default; the Jail always has a
-## locked cell and its key, 2026-11-26).
-static func place(layout: PackedStringArray, depth: int, seed_value: int, avoid: Array = [], chances: Dictionary = CHANCE) -> Dictionary:
+## locked cell and its key, 2026-11-26). `ensure`: kinds that must be there;
+## a side-room kind the floor has no room for gets a small cell carved out of
+## solid rock for it (#318).
+static func place(layout: PackedStringArray, depth: int, seed_value: int, avoid: Array = [], chances: Dictionary = CHANCE, ensure: Array = []) -> Dictionary:
 	var out := {"layout": layout, "puzzles": []}
 	if depth < 1 or depth > MAX_DEPTH:
 		return out
@@ -61,6 +63,19 @@ static func place(layout: PackedStringArray, depth: int, seed_value: int, avoid:
 			puzzles.pop_back()  # never keep one that leaves the floor unsolvable
 			rows = before
 			continue
+		for key in ["door", "lever", "key", "bolt"]:
+			if puzzle.has(key):
+				for n in NEIGHBOURS + [Vector2i.ZERO]:
+					used[puzzle[key] + n] = true
+	# Kinds that must be there (after the dice above, so floors without
+	# `ensure` come out exactly as before): carve a cell for each one missing.
+	for kind in ensure:
+		if kind == "oneway" or puzzles.any(func(p): return p["kind"] == kind):
+			continue
+		var puzzle := _carved_room(rows, rng, used, kind, depth, puzzles)
+		if puzzle.is_empty():
+			continue
+		puzzles.append(puzzle)
 		for key in ["door", "lever", "key", "bolt"]:
 			if puzzle.has(key):
 				for n in NEIGHBOURS + [Vector2i.ZERO]:
@@ -172,14 +187,86 @@ static func _oneway(rows: PackedStringArray, rng: RandomNumberGenerator, used: D
 	return picked
 
 
+## Room cells of a carved cell: two deep and three wide beyond its door.
+const CELL_DEPTH := 2
+const CELL_WIDTH := 1  # cells either side of the door's line
+## How many carving spots to try before giving up.
+const CARVE_TRIES := 24
+
+
+## A small dead-end cell cut into solid rock beside an open cell, with a
+## lever gate or locked door on its doorway (#318: floors full of loops have
+## no dead-end room of their own). Only rock is cut, and nothing else is
+## joined, so the floor around it is unchanged. Each try is checked with
+## solve(); `rows` is only changed by the one kept.
+static func _carved_room(rows: PackedStringArray, rng: RandomNumberGenerator, used: Dictionary, kind: String, depth: int, puzzles: Array) -> Dictionary:
+	var spots := []
+	for y in rows.size():
+		for x in rows[y].length():
+			var o := Vector2i(x, y)
+			if _at(rows, o) not in [",", "."] or used.has(o):
+				continue
+			for d in NEIGHBOURS:
+				var cut := _cut_cells(o, d)
+				if cut.all(func(c): return _solid_rock(rows, c, cut, o) and not used.has(c)):
+					spots.append([o, d])
+	for i in CARVE_TRIES:
+		if spots.is_empty():
+			break
+		var spot: Array = spots.pop_at(rng.randi_range(0, spots.size() - 1))
+		var cut := _cut_cells(spot[0], spot[1])
+		var door: Vector2i = cut[0]
+		var trial := PackedStringArray(rows)
+		_put(trial, door, ".")
+		for c in cut.slice(1):
+			_put(trial, c, ",")
+		var puzzle := _side_room(trial, rng, used, kind, depth, door)
+		if puzzle.is_empty() or not solve(trial, puzzles + [puzzle])["ok"]:
+			continue
+		for y in rows.size():
+			rows[y] = trial[y]
+		return puzzle
+	return {}
+
+
+## The doorway (first) and room cells of a cell carved from open cell `o`
+## going `d`.
+static func _cut_cells(o: Vector2i, d: Vector2i) -> Array:
+	var side := Vector2i(d.y, d.x)
+	var cells := [o + d]
+	for k in range(2, CELL_DEPTH + 2):
+		for j in range(-CELL_WIDTH, CELL_WIDTH + 1):
+			cells.append(o + d * k + side * j)
+	return cells
+
+
+## Rock that can be cut without opening onto anything but `o` (the cell the
+## doorway leads from): itself rock, inside the floor's edge, and every
+## neighbour rock, another cut cell, or `o`.
+static func _solid_rock(rows: PackedStringArray, c: Vector2i, cut: Array, o: Vector2i) -> bool:
+	if c.y < 1 or c.y >= rows.size() - 1 or c.x < 1 or c.x >= rows[c.y].length() - 1 or _at(rows, c) != "#":
+		return false
+	for n in [Vector2i(-1, -1), Vector2i(0, -1), Vector2i(1, -1), Vector2i(-1, 0), Vector2i(1, 0), Vector2i(-1, 1), Vector2i(0, 1), Vector2i(1, 1)]:
+		var next: Vector2i = c + n
+		if next == o or next in cut:
+			continue
+		var off: Vector2i = next - o
+		if c == cut[0] and absi(off.x) + absi(off.y) == 1:
+			continue  # the doorway's corners on `o`'s side: the room or passage it opens from
+		if _open(rows, next):
+			return false
+	return true
+
+
 ## A gate or locked door on the one way into a dead-end side room, with the
 ## lever or key out in the rest of the floor, as far from it as can be.
-static func _side_room(rows: PackedStringArray, rng: RandomNumberGenerator, used: Dictionary, kind: String, depth: int) -> Dictionary:
+## `only_door`: use the side room behind this doorway alone.
+static func _side_room(rows: PackedStringArray, rng: RandomNumberGenerator, used: Dictionary, kind: String, depth: int, only_door := Vector2i(-1, -1)) -> Dictionary:
 	var start: Vector2i = starts(rows)[0]
 	var all := _distances(rows, start, {})
 	var options := []
 	for cell: Vector2i in all:
-		if not _is_passage(rows, cell) or not _clear(used, cell):
+		if not _is_passage(rows, cell) or not _clear(used, cell) or (only_door != Vector2i(-1, -1) and cell != only_door):
 			continue
 		var outside := _distances(rows, start, {cell: true})
 		var inside: Array = all.keys().filter(func(c): return c != cell and not outside.has(c))

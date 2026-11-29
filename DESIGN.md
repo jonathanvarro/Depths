@@ -372,7 +372,7 @@ for the area they're aiming at:
 - Damp Caves: water, dead ends, route-finding (Scout).
 - Cavern: open fights and patrols (Soldier).
 - Jail: locks, cells, keys (Sapper); Execution Halls: a brute fight (Soldier).
-- Fungal Hollows: spores, strain, darkness (Acolyte support).
+- Fungal Hollows: glowing rooms and calm air, paid for in spore sickness (Acolyte support; #304 "Glow and toll").
 - Drowned Galleries and Black Reservoir: sluices and floods (Sapper and Scout).
 
 Arrival cards and threshold warnings hint at an area's character so players learn to
@@ -382,7 +382,7 @@ read it.
 Sapper clears it free); Damp Caves add traps and shut passages,
 and a Scout finds the shallows (wading costs no time and half the nerves); Cavern has
 more fights, fewer traps, little rubble and packs that come sooner; the Jail more shut
-doors; Fungal Hollows and Grove keep few wall lights and their spores fray nerves faster
+doors; Fungal Hollows and Grove keep few wall lights and (first pass) their spores frayed nerves faster
 (×1.35/×1.5) unless an Acolyte stands with the party; Galleries and Reservoir add traps
 and lever gates. The arrival card names what the area leans on and warns a party with
 none of its classes ("You have no Scout with you: it will cost you."); the fire and
@@ -390,6 +390,27 @@ preparation screen list the reached areas the party suits. **Build order:** star
 water, puzzles, darkness) weighted by area; add class- and formation-specific
 challenges later, once the formations feel right. Overcoming those should feel like an
 accomplishment.
+
+### Fungal Hollows: Glow and toll (#304, owner's choice 2026-11-28)
+
+Easier on light and nerves than other areas; spores are the price. Built in
+`scripts/hollows.gd` (numbers are first guesses):
+
+- **Glowing rooms:** about a third of the Hollows' and Grove's rooms glow
+  with caps (and a soft light). Standing in one counts as the party's light
+  and the lantern burns nothing; the passages between stay dark. Other
+  fungus stays decoration.
+- **Calmer air:** strain builds at 0.85x (Grove 0.9x). This replaces the first
+  pass's faster-fraying spores.
+- **Spore sickness:** a hero loses a point of health every 10 time for a while
+  (never below 1). An antidote (now usable outside fights for this), a rest or
+  Mend clears it.
+- **Calming caps** (strange object): everyone's strain falls by 30, and everyone
+  is spore sick for 60. The choice says so before you pick it.
+- **Puffballs** (the commonest trap there): a burst sickens the lead for 50; a
+  Scout spots them; a torch burns them away safely.
+- **Acolyte:** knows the safer caps: sickness from caps and puffballs lasts half
+  as long with one along.
 
 ### Formation gates
 

@@ -10,6 +10,12 @@ const FLOOR:=["cave-v1/puddle-small","cave-v1/floor-gravel"]
 const HEIGHTS:={"wall-fungus":0.85,"wall-roots":1.15,"flowstone":1.25,"cracks-rubble":0.45}
 const PULSE:=preload("res://art/effects/ambient-v1/fungus-pulse.tres")
 const DRIP:=preload("res://art/effects/ambient-v1/drip.tres")
+const Hollows:=preload("res://scripts/hollows.gd")
+const GLOW_CAPS:="res://art/dressing/cave-growth-3d-v1/mushroom-clump.tscn"
+const GLOW_SHELF:="res://art/dressing/cave-growth-3d-v1/shelf-fungus.tscn"
+## The glowing rooms' light (#304): a soft cold green from the caps.
+const GLOW_COLOUR:=Color("#9fbf86")
+const GLOW_ENERGY:=0.85
 var _motion:=true
 var _animations:Array[AnimatedSprite3D]=[]
 var _drips:Array[Node3D]=[]
@@ -80,8 +86,44 @@ static func dress(level:Node3D,map,depth:int,seed:int,cell_size:float,wall_heigh
 			for sprite:AnimatedSprite3D in piece.find_children("*","AnimatedSprite3D",true,false):
 				sprite.frame=rng.randi()%sprite.sprite_frames.get_frame_count(&"loop")
 				root._animations.append(sprite)
+	root._dress_glow(map,cell_size,wall_height,avoid,rng)
 	root._motion=not Settings.get_value("flashes");root._sync_motion()
 	return root.get_child_count()
+
+## The Hollows' glowing rooms (#304, hollows.gd): glowing caps along the
+## walls and one soft light that really lights the room (the rule that
+## counts it as the party's light is Hollows.in_glow, not this).
+func _dress_glow(map,cell_size:float,wall_height:float,avoid:Dictionary,rng:RandomNumberGenerator) -> void:
+	for room:Array in Hollows.pockets(map):
+		var centre:=Vector3.ZERO
+		for c:Vector2i in room:centre+=Vector3(c.x*cell_size,0,c.y*cell_size)
+		centre/=room.size()
+		var light:=OmniLight3D.new()
+		light.name="GlowPocket"
+		light.light_color=GLOW_COLOUR;light.light_energy=GLOW_ENERGY
+		light.omni_range=cell_size*(1.6+sqrt(room.size())*0.55)
+		light.omni_attenuation=1.4
+		light.shadow_enabled=false
+		light.position=centre+Vector3(0,wall_height*0.55,0)
+		light.set_meta("dressing_id","glow-pocket");light.set_meta("cell",room[0]);light.set_meta("mount","light")
+		add_child(light)
+		var edges:Array=room.filter(func(c):return BaseDressing._clear(map,c) and not avoid.has(c) and not BaseDressing._wall_sides(map,c).is_empty())
+		var placed:=0
+		for c:Vector2i in edges:
+			if placed>=clampi(room.size()/3,2,5) or rng.randi()%2==0:continue
+			var sides:=BaseDressing._wall_sides(map,c)
+			var side:Vector2i=sides[rng.randi()%sides.size()]
+			var on_wall:=placed%2==1
+			var piece:Node3D=load(GLOW_SHELF if on_wall else GLOW_CAPS).instantiate()
+			var at:=Vector3(c.x*cell_size,0,c.y*cell_size)+Vector3(side.x,0,side.y)*(cell_size/2.0-0.03 if on_wall else cell_size*0.36)
+			if on_wall:at.y=0.9
+			piece.position=at
+			piece.rotation.y=BaseDressing._yaw_facing(-side) if on_wall else rng.randf()*TAU
+			piece.glow_enabled=true
+			piece.set_motion(Settings.get_value("flashes"))
+			piece.set_meta("dressing_id","glow-"+("shelf" if on_wall else "caps"));piece.set_meta("cell",c);piece.set_meta("mount","wall" if on_wall else "edge")
+			add_child(piece)
+			placed+=1
 
 func _effect(parent:Node3D,frames:SpriteFrames,at:Vector3,pixel:float,alpha:float) -> void:
 	var sprite:=AnimatedSprite3D.new()

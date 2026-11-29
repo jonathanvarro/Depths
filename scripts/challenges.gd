@@ -13,8 +13,10 @@ extends RefCounted
 ##   finds the shallows: wading costs half the nerves and no time).
 ## - Cavern / Goblin Fortress / Execution Halls: fights and patrols (Soldier).
 ## - Jail: locks and cells (Sapper).
-## - Fungal Hollows / Grove: spores fray nerves faster and few wall lights
-##   (an Acolyte with the party keeps the spores off).
+## - Fungal Hollows / Grove (#304, "Glow and toll"): few wall lights but
+##   glowing rooms that light the way, calmer air, and spores that sicken
+##   (puffball traps, calming caps); an Acolyte knows the safer caps
+##   (hollows.gd).
 ## - Drowned Galleries / Black Reservoir: water, traps, gates (Sapper and Scout).
 ##
 ## Static helpers only (no static variables: see #100). Numbers are first
@@ -29,8 +31,7 @@ extends RefCounted
 ##   generator's defaults when absent).
 ## - puzzles: Puzzles.place chances (its defaults when absent).
 ## - lights: how many of the usual wall lights the area keeps.
-## - spores: strain gains are scaled by this unless an Acolyte stands with
-##   the party.
+## - calm: strain gains are scaled by this (below 1: the air is easier).
 ## - wander: wandering packs' quiet spell on arrival is scaled by this.
 const AREAS := {
 	"mines": {"leans": ["Fixer"], "hint": "Rubble and old workings: Sapper ground.",
@@ -44,10 +45,10 @@ const AREAS := {
 	"jail": {"leans": ["Fixer"], "hint": "Locks, cells and keys: Sapper ground.",
 		"closed": 0.45},
 	"execution": {"leans": ["Melee"], "hint": "One brute and its guards: Soldier ground."},
-	"hollows": {"leans": ["Mage"], "hint": "Spores fray the nerves and few lights burn: an Acolyte steadies the party.",
-		"spores": 1.35, "lights": 0.4},
-	"grove": {"leans": ["Mage"], "hint": "Thick spores and rot: an Acolyte steadies the party.",
-		"spores": 1.5, "lights": 0.0},
+	"hollows": {"leans": ["Mage"], "hint": "Glowing caps light some rooms and the air is calm, but spores sicken: an Acolyte knows the safer caps.",
+		"calm": 0.85, "lights": 0.4, "content": {"T": 2}},
+	"grove": {"leans": ["Mage"], "hint": "Glowing rot and thick spores: an Acolyte knows the safer caps.",
+		"calm": 0.9, "lights": 0.0},
 	"city": {"leans": ["Scout"], "hint": "Streets that all look alike, fallen lanes and shut houses: Scout ground.",
 		"blocked": 0.14, "lights": 0.3},
 	"galleries": {"leans": ["Fixer", "Scout"], "hint": "Floods, sluices and gates: Sapper and Scout ground.",
@@ -106,15 +107,9 @@ static func wander_pace(area: String) -> float:
 	return info(area).get("wander", 1.0)
 
 
-## Strain is scaled by this in `area` for `party`: spores, unless an
-## Acolyte stands with them.
-static func strain_factor(area: String, party) -> float:
-	var spores: float = info(area).get("spores", 1.0)
-	if spores == 1.0 or party == null:
-		return 1.0
-	if party.living_members().any(func(h: Companion): return h.role == "Mage"):
-		return 1.0
-	return spores
+## Strain is scaled by this in `area`: calmer air (the Hollows, #304).
+static func strain_factor(area: String, _party = null) -> float:
+	return info(area).get("calm", 1.0)
 
 
 ## Wading costs this share of the usual time and nerves for `party`.

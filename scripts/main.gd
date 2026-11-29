@@ -9,6 +9,7 @@ const Dressing := preload("res://scripts/dressing.gd")
 const Landmarks := preload("res://scripts/landmarks.gd")
 const Areas := preload("res://scripts/areas.gd")
 const WallLights := preload("res://scripts/wall_lights.gd")
+const Hollows := preload("res://scripts/hollows.gd")
 const Ambience := preload("res://scripts/ambience.gd")
 const Recruits := preload("res://scripts/recruits.gd")
 const Trinkets := preload("res://scripts/trinkets.gd")
@@ -881,7 +882,7 @@ func _go_to_area(id: String, arrival: Arrival, from_area := "") -> void:
 						keep_clear.append(Vector2i(x, y))
 			# The Jail: a locked cell, always, with the jailer's keys somewhere.
 			var chances: Dictionary = {"oneway": 0.3, "key": 1.0, "lever": 0.0} if id == "jail" else Challenges.puzzle_chances(id, Puzzles.CHANCE)
-			var laid: Dictionary = Puzzles.place(stamped["layout"], depth, _site_seed + depth * 7919 + 43 + (posmod(hash(id), 997) if not Areas.on_main_path(id) else 0), keep_clear, chances)
+			var laid: Dictionary = Puzzles.place(stamped["layout"], depth, _site_seed + depth * 7919 + 43 + (posmod(hash(id), 997) if not Areas.on_main_path(id) else 0), keep_clear, chances, ["key"] if id == "jail" else [])
 			stamped["layout"] = laid["layout"]
 			if not laid["puzzles"].is_empty():
 				marks["puzzles"] = laid["puzzles"]
@@ -948,6 +949,8 @@ func _go_to_area(id: String, arrival: Arrival, from_area := "") -> void:
 		if not _in_opening and not use_debug_layout:
 			Gates.place(_floors[key], id, _site_seed)  # formation gates (#305), before the wall lights
 			if id != "rest": WallLights.place(_floors[key], depth, _site_seed, Challenges.light_share(id))  # spare torches, old lanterns; few in the spores (#305)
+			if Hollows.glows(id):
+				Hollows.place_glow(_floors[key], _site_seed + depth * 7919 + posmod(hash(id), 997))  # glowing rooms (#304)
 	_map = _floors[key]
 	if _missing_quest_site(_map, depth):
 		_note_site_trouble(depth, "the floor was built without a site the story needs: %s" % _quest_site_report())
@@ -5627,6 +5630,11 @@ func _update_lantern() -> void:
 	_apply_area_atmosphere()
 	# A lit wall lantern's light counts as the party's own (2026-11-23).
 	var borrowed: bool = _map != null and not _in_opening and WallLights.lights_cell(_map, _party.cell, _party_state.time_elapsed)
+	var glowing: bool = _map != null and not _in_opening and Hollows.in_glow(_map, _party.cell)  # the Hollows' glowing rooms (#304)
+	if glowing and not borrowed:
+		_tip("glow_pocket", "The caps here glow enough to see by: in this room your lantern burns nothing and nerves ease. The passages between stay dark.")
+	borrowed = borrowed or glowing
+	_party_state.in_glow = glowing
 	_party.borrowed_light = borrowed
 	_party_state.near_light = borrowed
 	_party.set_light(_party_state.supplies.light_fraction())

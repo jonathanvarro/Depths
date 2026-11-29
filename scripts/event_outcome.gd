@@ -23,6 +23,9 @@ enum Target {
 @export var health := 0
 ## Healing that arrives over 20 time, or at the next rest (#10).
 @export var heal_over_time := 0
+## Spore sickness for this many time units (#304, hollows.gd); halved with
+## an Acolyte along.
+@export var sickness := 0
 @export var strain := 0.0
 @export var injury: Injury
 ## Oil poured straight into the lantern (negative spills it).

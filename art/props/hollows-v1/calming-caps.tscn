@@ -1,0 +1,8 @@
+[gd_scene format=3]
+
+[ext_resource type="PackedScene" path="res://art/dressing/cave-growth-3d-v1/mushroom-clump.tscn" id="1_caps"]
+
+[node name="CalmingCaps" instance=ExtResource("1_caps")]
+transform = Transform3D(1.35, 0, 0, 0, 1.35, 0, 0, 0, 1.35, 0, 0, 0)
+glow_enabled = true
+metadata/asset_id = "calming-caps"

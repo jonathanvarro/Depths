@@ -120,6 +120,8 @@ static func mend(party, who: Companion = null, caster: Companion = null) -> Stri
 		return "No one is hurt."
 	var before := target.health
 	target.change_health(mend_amount(caster))
+	if load("res://scripts/hollows.gd").cure(target):  # the prayer clears spore sickness too (#304)
+		return "%s is mended (+%d), and the spore sickness lifts." % [target.display_name, target.health - before]
 	return "%s is mended (+%d)." % [target.display_name, target.health - before]
 
 

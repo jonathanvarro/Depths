@@ -17,6 +17,7 @@ const Challenges := preload("res://scripts/challenges.gd")
 const Trinkets := preload("res://scripts/trinkets.gd")
 const StrainRules := preload("res://scripts/strain.gd")
 const Spells := preload("res://scripts/spells.gd")
+const Hollows := preload("res://scripts/hollows.gd")
 const MAX_MEMBERS := 3
 ## Pack space (owner, 2026-10-21, #133): slots per hero, and never fewer
 ## than PACK_MINIMUM so a lone hero can carry a kit and still find things.
@@ -97,7 +98,7 @@ var area := ""
 func steady_members() -> void:
 	var calm := WARDEN_CALM if has_role("Warden") else 1.0  # an unconverted Warden only: classes (#179) have no such perk
 	calm *= Formations.CALM.get(formation().get("id", ""), 1.0)  # a Vigil, Chantry or Survey Party (#305)
-	calm *= Challenges.strain_factor(area, self)  # spores, unless an Acolyte is with them (#305)
+	calm *= Challenges.strain_factor(area)  # calmer air in the Hollows (#304)
 	for member in members:
 		member.party_calm = calm
 
@@ -237,6 +238,9 @@ func free_slots() -> int:
 
 ## In a lit wall lantern's light (main.gd keeps it current, 2026-11-23).
 var near_light := false
+## In one of the Hollows' glowing rooms (#304; main.gd keeps it current):
+## the lantern is turned down and burns nothing.
+var in_glow := false
 
 
 func advance_time(units := 1) -> void:
@@ -244,7 +248,8 @@ func advance_time(units := 1) -> void:
 	update_capacity()  # injuries come and go (#104)
 	steady_members()  # a fall can step the formation down (#305)
 	for i in units:
-		supplies.burn(1, oil_rate())
+		if not in_glow:
+			supplies.burn(1, oil_rate())
 		var light: Supplies.Light = supplies.light_band()
 		if near_light:
 			light = Supplies.Light.BRIGHT  # a wall lantern's warm light eases nerves a little
@@ -253,6 +258,8 @@ func advance_time(units := 1) -> void:
 			member.change_strain(StrainRules.per_time_unit(member, light))
 	for member in members:
 		member.advance_time(units)
+		for i in units:
+			Hollows.tick(member)  # spore sickness (#304)
 	watch_left = maxi(0, watch_left - units)
 	changed.emit()
 
@@ -406,6 +413,7 @@ func rest() -> void:
 			member.change_health(maxi(1, member.effective_max_health() / 4))
 	for member in living_members():
 		member.change_strain(StrainRules.RESTING, true)
+		Hollows.cure(member)  # a rest clears spore sickness (#304)
 
 
 func living_members() -> Array[Companion]:
@@ -453,7 +461,7 @@ func cannot_use_reason(item: SupplyItem, in_combat := false, recipient: Companio
 		if living_members().is_empty():
 			return "No one to drink it"
 		return ""
-	if recipient != null and item.effect in [SupplyItem.Effect.HEAL_ONE, SupplyItem.Effect.DRESS_INJURY, SupplyItem.Effect.LIFT_BANE]:
+	if recipient != null and item.effect in [SupplyItem.Effect.HEAL_ONE, SupplyItem.Effect.DRESS_INJURY, SupplyItem.Effect.LIFT_BANE] + ([SupplyItem.Effect.CURE_VENOM] if not in_combat else []):
 		if recipient not in members:
 			return "That hero is not in the party"
 		if not recipient.is_alive() and not (item.effect == SupplyItem.Effect.HEAL_ONE and recipient.is_unconscious()):
@@ -468,14 +476,17 @@ func cannot_use_reason(item: SupplyItem, in_combat := false, recipient: Companio
 			SupplyItem.Effect.LIFT_BANE:
 				if not recipient.has_bane():
 					return recipient.display_name + " is not cursed"
+			SupplyItem.Effect.CURE_VENOM:
+				if recipient.spore_sick <= 0:
+					return recipient.display_name + " is not sick"
 	match item.effect:
 		SupplyItem.Effect.TREASURE:
 			return "Sell it at camp"
 		SupplyItem.Effect.TOOL:
 			return "A tool: kept for the right place"
 		SupplyItem.Effect.CURE_VENOM:
-			if not in_combat:
-				return "For venom, in a fight"
+			if not in_combat and not living_members().any(func(m: Companion): return m.spore_sick > 0):
+				return "For venom in a fight, or spore sickness"
 		SupplyItem.Effect.LIFT_BANE:
 			if not living_members().any(func(m: Companion): return m.has_bane()):
 				return "No one is cursed"
@@ -566,6 +577,12 @@ func use_item(item: SupplyItem, in_combat := false, recipient: Companion = null)
 				if not in_combat:
 					advance_time(item.use_time)
 				return "You light a fresh torch and drop the old stub."  # #230
+		SupplyItem.Effect.CURE_VENOM when not in_combat:  # spore sickness (#304)
+			var sick := recipient if recipient != null else _sickest()
+			supplies.take(item)
+			Hollows.cure(sick)
+			advance_time(item.use_time)
+			return "%s drinks it down. The spore sickness passes." % sick.display_name
 		SupplyItem.Effect.LIFT_BANE:
 			supplies.take(item)
 			var patients: Array = [recipient] if recipient != null else living_members()
@@ -578,6 +595,15 @@ func use_item(item: SupplyItem, in_combat := false, recipient: Companion = null)
 	if not in_combat:  # in a fight, the round's time covers it
 		advance_time(item.use_time)
 	return item.use_message
+
+
+## The hero with the longest spore sickness still to run (#304), or null.
+func _sickest() -> Companion:
+	var worst: Companion = null
+	for member in living_members():
+		if member.spore_sick > 0 and (worst == null or member.spore_sick > worst.spore_sick):
+			worst = member
+	return worst
 
 
 ## Unidentified pieces, worn or carried (owner, 2026-11-03).

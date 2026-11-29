@@ -1,0 +1,10 @@
+[gd_scene format=3]
+
+[ext_resource type="PackedScene" path="res://art/dressing/cave-growth-3d-v1/fungal-mat.tscn" id="1_mat"]
+[ext_resource type="PackedScene" path="res://art/dressing/cave-growth-3d-v1/mushroom-clump.tscn" id="2_caps"]
+
+[node name="PuffballGrowth" instance=ExtResource("1_mat")]
+metadata/asset_id = "puffball-growth"
+
+[node name="Puffballs" parent="." instance=ExtResource("2_caps")]
+transform = Transform3D(0.7, 0, 0, 0, 0.55, 0, 0, 0, 0.7, 0.12, 0, -0.08)

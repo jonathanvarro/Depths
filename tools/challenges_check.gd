@@ -60,21 +60,14 @@ func _initialize() -> void:
 	check("the Cavern has more fights, fewer traps and little rubble", cavern.get("E", 0) > base.get("E", 0) * 1.2 and cavern.get("T", 0) < base.get("T", 0) and cavern.get("B", 0) < base.get("B", 0) / 2, [cavern, base])
 	check("every area leans on a class", Challenges.AREAS.keys().all(func(a): return not Challenges.leans(a).is_empty() and Challenges.hint(a) != ""))
 
-	# Spores: nerves fray faster without an Acolyte.
+	# The Hollows' air is calmer (#304; spores sicken instead, hollows_check).
 	var soldiers = party_of(["Melee", "Melee"])
 	soldiers.area = "hollows"
 	soldiers.steady_members()
-	check("in the Hollows, spores fray nerves faster", soldiers.members[0].party_calm > 1.2, soldiers.members[0].party_calm)
-	var with_acolyte = party_of(["Melee", "Mage"])
-	with_acolyte.area = "hollows"
-	with_acolyte.steady_members()
-	check("...unless an Acolyte stands with the party", is_equal_approx(with_acolyte.members[0].party_calm, 1.0), with_acolyte.members[0].party_calm)
-	with_acolyte.members[1].health = 0
-	with_acolyte.steady_members()
-	check("...and a fallen Acolyte doesn't count", with_acolyte.members[0].party_calm > 1.2)
+	check("in the Hollows, nerves fray more slowly", soldiers.members[0].party_calm < 1.0, soldiers.members[0].party_calm)
 	soldiers.area = "mines"
 	soldiers.steady_members()
-	check("elsewhere no spores", is_equal_approx(soldiers.members[0].party_calm, 1.0))
+	check("elsewhere as usual", is_equal_approx(soldiers.members[0].party_calm, 1.0))
 
 	# Water: a Scout finds the shallows.
 	check("a Scout halves wading's cost", Challenges.wade_share(party_of(["Scout", "Melee"])) < 1.0 and Challenges.wade_share(party_of(["Melee", "Melee"])) == 1.0)

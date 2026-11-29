@@ -5,6 +5,9 @@ extends RefCounted
 const EVENTS_DIR := "res://data/events"
 const Glyphs := preload("res://art/ui/backlog96-v1/glyphs.gd")
 const Quests := preload("res://scripts/quests.gd")
+const Hollows := preload("res://scripts/hollows.gd")
+## Spore sickness (#304): the venom drop.
+const SICK_ICON := preload("res://art/ui/visual105-v1/venom.png")
 ## Result chips (#105): what changed, as an icon and a number.
 const CHIP_ICONS := {
 	"health": preload("res://art/ui/visual105-v1/heart.png"),
@@ -170,6 +173,12 @@ func resolve(party, choice: EventChoice, forced := -1, flags: Array = []) -> Dic
 			hero.add_effect_over_time("health", outcome.heal_over_time, 20)
 			notes.append("%s will recover %d" % [hero.display_name, outcome.heal_over_time])
 			chip.call(Glyphs.STATUS["healing"], "+%d" % outcome.heal_over_time, true, hero)
+		if outcome.sickness > 0:
+			var units: int = Hollows.sickness_for(party, outcome.sickness)
+			Hollows.sicken(hero, units)
+			notes.append("%s is spore sick" % hero.display_name)
+			chip.call(SICK_ICON, "sick", false, hero)
+			changes[-1]["tip"] = "Spore sick: loses a point of health every %d time for %d time (never below 1). An antidote, a rest or Mend clears it." % [Hollows.SICK_EVERY, units]
 		if outcome.strain != 0.0:
 			hero.change_strain(outcome.strain, outcome.strain < 0.0)  # a shrine's calm ends panic
 			notes.append("%s %s" % [hero.display_name, "steadies" if outcome.strain < 0 else "is shaken"])

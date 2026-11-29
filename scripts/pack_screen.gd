@@ -393,6 +393,7 @@ func _refresh_status() -> void:
 		_status_content.add_child(_wrapped("Hit chance and damage reduced to %d%%. Light, food and rest ease strain." % roundi(h.effectiveness()*100),17))
 	if h.is_hungry():_status_content.add_child(_label("Hungry",18,Color("e7ad83")))
 	if h.bleeding:_status_content.add_child(_label("Bleeding",18,Color("e7ad83")))
+	if h.spore_sick>0:_status_content.add_child(_label("Spore sick (%d time left): an antidote, a rest or Mend clears it"%h.spore_sick,18,Color("c9b6e0")))
 	for effect in h.pending_effects:
 		_status_content.add_child(_wrapped("Healing: %d time remaining" % effect.units_left,17))
 	for injury in h.injuries:

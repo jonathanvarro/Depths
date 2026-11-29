@@ -6,6 +6,8 @@ const UiTheme := preload("res://scripts/ui_theme.gd")
 
 const PortraitView := preload("res://scripts/portrait_view.gd")
 const Glyphs := preload("res://art/ui/backlog96-v1/glyphs.gd")
+## Spore sickness (#304): the venom drop.
+const SICK_ICON := preload("res://art/ui/visual105-v1/venom.png")
 const StrainRules := preload("res://scripts/strain.gd")
 ## Exploration conditions (#64): nerves for strain, a ration for hunger.
 const NERVES_ICON := preload("res://art/ui/visual105-v1/nerves.png")
@@ -37,7 +39,7 @@ const STRAIN_BORDERS := {
 }
 
 ## Condition identities; registered 32px glyphs display at 14px.
-enum Icon { HEALING, WOUNDED, DOWN, INJURY_WOUND, INJURY_LIMP, BLEEDING }
+enum Icon { HEALING, WOUNDED, DOWN, INJURY_WOUND, INJURY_LIMP, BLEEDING, SICK }
 
 ## Tapped or clicked (#64): the hero's conditions, in words, for touch.
 signal tapped(card)
@@ -259,6 +261,8 @@ func refresh() -> void:
 	explanations.clear()
 	if companion.is_alive() and companion.bleeding:
 		_add_icon(Icon.BLEEDING, false, "Bleeding: loses health while walking")
+	if companion.is_alive() and companion.spore_sick > 0:
+		_add_icon(Icon.SICK, false, "Spore sick: loses health while walking (never below 1). An antidote, a rest or Mend clears it")
 	if companion.is_unconscious():
 		_add_icon(Icon.DOWN, false, "Unconscious: a draught or a rest revives them")
 	elif not companion.is_alive():
@@ -480,9 +484,9 @@ func _clear_icons() -> void:
 
 func _add_icon(kind: Icon, dressed := false, tooltip := "") -> void:
 	var icon := TextureRect.new()
-	var id: String = ["healing","wounded","down","deep-wound","limp","bleeding"][kind]
+	var id: String = ["healing","wounded","down","deep-wound","limp","bleeding","sick"][kind]
 	if kind==Icon.DOWN and companion and companion.is_unconscious():id="unconscious"
-	icon.texture=Glyphs.STATUS[id]
+	icon.texture=SICK_ICON if id=="sick" else Glyphs.STATUS[id]
 	icon.expand_mode=TextureRect.EXPAND_IGNORE_SIZE
 	icon.stretch_mode=TextureRect.STRETCH_KEEP_ASPECT_CENTERED
 	icon.texture_filter=CanvasItem.TEXTURE_FILTER_NEAREST

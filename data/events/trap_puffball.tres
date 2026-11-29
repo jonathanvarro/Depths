@@ -1,0 +1,52 @@
+[gd_resource type="Resource" script_class="RoomEvent" format=3]
+
+[ext_resource type="Script" path="res://scripts/event_choice.gd" id="1_choice"]
+[ext_resource type="Script" path="res://scripts/event_outcome.gd" id="2_outcome"]
+[ext_resource type="Script" path="res://scripts/room_event.gd" id="3_event"]
+[ext_resource type="Script" path="res://scripts/supply_item.gd" id="4_item"]
+[ext_resource type="Resource" path="res://data/items/torch.tres" id="5_torch"]
+[ext_resource type="PackedScene" path="res://art/props/hollows-v1/puffball-growth.tscn" id="6_prop"]
+
+[sub_resource type="Resource" id="Resource_clear"]
+script = ExtResource("2_outcome")
+weight = 3
+text = "You pick a way through without touching a cap."
+
+[sub_resource type="Resource" id="Resource_burst"]
+script = ExtResource("2_outcome")
+text = "A cap bursts under your heel. A cloud of yellow dust - you breathe it before you can turn away."
+sickness = 50
+
+[sub_resource type="Resource" id="Resource_step"]
+script = ExtResource("1_choice")
+label = "Step through carefully"
+bypass = true
+outcomes = Array[ExtResource("2_outcome")]([SubResource("Resource_clear"), SubResource("Resource_burst")])
+
+[sub_resource type="Resource" id="Resource_burnt"]
+script = ExtResource("2_outcome")
+text = "The puffballs pop and blacken in the flame. The dust burns off harmlessly."
+
+[sub_resource type="Resource" id="Resource_burn"]
+script = ExtResource("1_choice")
+label = "Burn them with a torch"
+outcomes = Array[ExtResource("2_outcome")]([SubResource("Resource_burnt")])
+requires = ExtResource("5_torch")
+
+[sub_resource type="Resource" id="Resource_sprung"]
+script = ExtResource("2_outcome")
+text = "The floor is soft with growth - then it bursts. Yellow spore dust fills your mouth and eyes."
+sickness = 50
+
+[resource]
+script = ExtResource("3_event")
+kind = 3
+title = "Puffballs"
+clue = "Squat grey puffballs crowd the floor, swollen fit to burst."
+choices = Array[ExtResource("1_choice")]([SubResource("Resource_step"), SubResource("Resource_burn")])
+min_depth = 3
+max_depth = 3
+weight = 10
+prop = ExtResource("6_prop")
+sprung = SubResource("Resource_sprung")
+areas = Array[String](["hollows", "grove"])
