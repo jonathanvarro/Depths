@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1140 405" role="img" aria-labelledby="title desc">
+<title id="title">Proposed modelling heights</title>
+<desc id="desc">Shared metric scale beside a 1.7 metre adult. These are proposals, not approved dimensions or measured mesh bounds.</desc>
+<rect width="1140" height="405" fill="#171a18"/>
+<g font-family="system-ui,sans-serif" fill="#e7dfcc" font-size="15">
+<text x="25" y="27">Proposed modelling heights — same scale in every column</text>
+<path d="M55 265.0 H1120" stroke="#40453d"/><text x="8" y="270.0">0.5m</text>
+<path d="M55 210 H1120" stroke="#40453d"/><text x="8" y="215">1m</text>
+<path d="M55 155.0 H1120" stroke="#40453d"/><text x="8" y="160.0">1.5m</text>
+<path d="M55 100 H1120" stroke="#40453d"/><text x="8" y="105">2m</text>
+<path d="M55 45.0 H1120" stroke="#40453d"/><text x="8" y="50.0">2.5m</text>
+<path d="M55 320 H1120" stroke="#bba77b"/>
+<g transform="translate(110 133)" fill="#92968d"><circle cx="0" cy="14" r="14"/><path d="M-19 35 L19 35 L32 94 L21 99 L12 66 L15 112 L14 187 L2 187 L0 122 L-2 187 L-14 187 L-15 112 L-12 66 L-21 99 L-32 94 Z"/></g>
+<text x="110" y="350" text-anchor="middle">Adult</text><text x="110" y="375" text-anchor="middle">1.70 m</text>
+<rect x="235" y="105.5" width="50" height="214.5" rx="3" fill="#b4a079"/>
+<text x="260" y="350" text-anchor="middle">Shelfbound</text>
+<text x="260" y="375" text-anchor="middle">1.95 m</text>
+<rect x="390" y="138.5" width="50" height="181.5" rx="3" fill="#b4a079"/>
+<text x="415" y="350" text-anchor="middle">Fallen Explorer</text>
+<text x="415" y="375" text-anchor="middle">1.65 m</text>
+<rect x="545" y="149.5" width="50" height="170.5" rx="3" fill="#b4a079"/>
+<text x="570" y="350" text-anchor="middle">Root Brute</text>
+<text x="570" y="375" text-anchor="middle">1.55 m</text>
+<rect x="700" y="94.50000000000003" width="50" height="225.49999999999997" rx="3" fill="#b4a079"/>
+<text x="725" y="350" text-anchor="middle">Hollow Sentinel</text>
+<text x="725" y="375" text-anchor="middle">2.05 m</text>
+<rect x="855" y="72.5" width="50" height="247.5" rx="3" fill="#b4a079"/>
+<text x="880" y="350" text-anchor="middle">Flower Knight</text>
+<text x="880" y="375" text-anchor="middle">2.25 m</text>
+<rect x="1010" y="166.0" width="50" height="55.0" rx="3" fill="#9fbec0"/>
+<text x="1035" y="350" text-anchor="middle">Fairy Light</text>
+<text x="1035" y="375" text-anchor="middle">0.50 m total</text>
+</g></svg>

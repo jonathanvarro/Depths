@@ -59,6 +59,15 @@ Templates > Download and Install; already installed on the owner's PC).
 
 ## Project structure
 
+- #320 starts with six proportion-review sheets in
+  `art/concepts/hollows-grove-turnarounds-v1/inspector.html`, derived from
+  #306's approved plates, including masculine Flower Knight v2. Prompts,
+  reference/output hashes and proposed heights are retained. Painted scale
+  markers remain approximate; the separate metric diagram/table governs
+  proposed size. Owner turnaround check is pending before modelling, as
+  required by `docs/hollows-grove-models-brief.md`. No model, clip, live
+  binding or rule changes. See `docs/hollows-grove-turnarounds.md`.
+
 - #304 playable completion keeps the owner's confirmed **Glow and toll** rules
   (2026-11-29), including hidden health while sick; the alternative 20-relief /
   4-damage draft PR #321 is superseded. `PartyState.effective_light_band/fraction`

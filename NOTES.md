@@ -13,6 +13,12 @@ Format:
 
 ---
 
+## 2026-11-29 – ChatGPT (Hollows/Grove turnarounds, #320 first stage)
+- Did: six four-view sheets derived from the approved #306 plates, including masculine Flower Knight v2; generic adult comparisons, source comparisons and a separate shared metric scale diagram. Built-in imagegen only, exact prompts and initial/selected hashes retained. Original approved plates unchanged. Gallery: art/concepts/hollows-grove-turnarounds-v1/inspector.html; handoff: docs/hollows-grove-turnarounds.md.
+- Validation: all six PNGs decoded; approved source hashes checked against their manifest; selected copies byte-identical to generated output; SVG parses and gallery links resolve. All six inspected, H1-H5 scale-marker revisions inspected. No runtime assets, clips, gameplay or save edits; concept directory excluded from Godot imports.
+- Next: owner checks turnaround proportions as explicitly required by the models brief, then H1-H6 modelling/rigging and three rooted-remains props, icons and native phone/desktop validation. #320 remains open. The brief now acknowledges the owner's already-selected and built #304 Glow and toll rules; creature glow still mood-only.
+- Watch out: painted guides remain approximate (especially Brute/Knight adult comparison) and some views retain perspective; the separate metric diagram/table defines proposed height. Resolve unseen attachments coherently in 3D, not by reproducing inconsistent strands. Work is isolated in build/hollows-turnarounds-checkout on codex/hollows-grove-turnarounds-320; shared main's quartermaster merge found at task start was left to its owner (main advanced independently).
+
 ## 2026-11-29 – Claude (tidying: last Damp Caves sounds; issue status)
 - Did: the four unused #302 sounds are live (#310): `step-splash` on a Damp Caves puddle step (`marks["shallow"]`, in place of the usual footstep) and the three drips as an occasional distant drip on about 12% of Damp Caves steps (`Sounds.now_and_then`, presentation dice only; `DRIP_CHANCE` in main). damp_art_check now fails if any file in `audio/damp-caves-v1` goes unused. Closed #310 and #304 (decided and built); #305's first slice ticked, its open items (bonus sizes, Scout/Soldier gates, gate placement, the portal) stay open there.
 - Next: owner decisions on PRs #299 and #301.

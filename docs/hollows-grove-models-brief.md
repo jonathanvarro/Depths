@@ -15,7 +15,7 @@ its boss is the placeholder **Heartrot** (`data/enemies/heartrot.tres`, the
 Broodmother's model and rules). These models replace those stand-ins.
 
 **Not in this brief:** gameplay numbers and rules (Claude sets them), the
-#304 light/strain/poison identity (still the owner's decision), the regional
+#304 light/strain/poison identity (owner chose Claude's Glow and toll; built), the regional
 reward armour (an idea only), and the rejected unlockable-character study.
 
 ## Style
@@ -35,6 +35,12 @@ per creature (front, side, three-quarter, with a party figure for scale) that
 stays faithful to its plate. The owner checks these quickly; they are not a
 new design round. Keep the plates unchanged and record prompts and hashes as
 before.
+
+Turnaround candidates are now in
+`art/concepts/hollows-grove-turnarounds-v1/inspector.html` (#320);
+`docs/hollows-grove-turnarounds.md` records proposed metric proportions and
+the remaining painted-view/scale limitations. Owner proportion review is
+pending. These sheets do not approve or deliver the production models.
 
 ## Step 2: the 3D contract (as `damp-creatures-v1`)
 
@@ -110,7 +116,7 @@ EnemyType, encounter, event or rule changes: Claude hooks them up.
 ## Integration notes for Claude (afterwards)
 
 - New EnemyTypes for H1–H4 (rules: Shelfbound's one-time rise, the Explorer's
-  spores once the #304 poison rules are agreed, the Brute on the BRUTE rhythm,
+  spores using the agreed #304 sickness rules, the Brute on the BRUTE rhythm,
   the Sentinel on brace/reach), and `ENCOUNTER_GROUPS["hollows"]` drawing on
   them instead of borrowed cave creatures.
 - The Grove: the Flower Knight replaces the Heartrot in `Areas.LAIRS["heartrot"]`
