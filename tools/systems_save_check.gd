@@ -34,7 +34,7 @@ func _drop(main) -> void:
 
 
 func _initialize() -> void:
-	SaveGame.set_path("user://test_systems_save.dat")
+	SaveGame.set_save_path("user://test_systems_save.dat")
 	SaveGame.delete()
 	var rng := RandomNumberGenerator.new()
 	rng.seed = 7

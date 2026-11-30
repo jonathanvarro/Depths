@@ -56,7 +56,7 @@ func _initialize() -> void:
 	check("the stash's rewards still come", gold > 150, "%d/200" % gold)
 
 	# The room remembers through a save and Continue.
-	SaveGame.set_path("user://test_save.dat")
+	SaveGame.set_save_path("user://test_save.dat")
 	SaveGame.delete()
 	SaveGame.set_continue_requested(false)
 	var main = load("res://scenes/main.tscn").instantiate()

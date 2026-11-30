@@ -17,7 +17,7 @@ func entry() -> void:
 	quit(0 if failures.is_empty() else 1)
 
 func run() -> void:
-	Save.set_path("user://fortress_layout_check.dat");Save.set_continue_requested(false)
+	Save.set_save_path("user://fortress_layout_check.dat");Save.set_continue_requested(false)
 	var main=load("res://scenes/main.tscn").instantiate();main.play_opening=false;main.wandering=false;main.floor_seed=31
 	root.add_child(main);await process_frame;await process_frame
 	Q.set_stage(main._camp_state,"left_behind",Q.Stage.RESOLVED);Q.set_stage(main._camp_state,"lower_gate",Q.Stage.ACTIVE)

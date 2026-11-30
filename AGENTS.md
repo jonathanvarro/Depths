@@ -59,6 +59,20 @@ Templates > Download and Install; already installed on the owner's PC).
 
 ## Project structure
 
+- #304 playable completion keeps the owner's confirmed **Glow and toll** rules
+  (2026-11-29), including hidden health while sick; the alternative 20-relief /
+  4-damage draft PR #321 is superseded. `PartyState.effective_light_band/fraction`
+  aligns map, combat, spotting, patrols and ambience with real borrowed light.
+  Spatial light updates before step costs and during field movement; fungal
+  fuel saving does not freeze Holy light. Unit-by-unit effects keep bulk time
+  and single steps consistent. Combat antidotes cure spore sickness as well
+  as venom. Pack says `Glow · no burn`, Status wraps on phones, area names
+  survive continue. Native/full-file/paired-travel and logic regressions:
+  `tools/hollows_live_slice_check.gd`, `tools/hollows_slice_check.gd`; actual
+  Windows export metadata is read-only `--verify-hollows`. Private gallery/
+  fresh and sick launchers: `build/local-hollows-playable-v1`. See
+  `docs/hollows-playable-slice.md`. No creature model or encounter/drop changes.
+
 - #317 gives the Jail its own cold stone/dirty-straw finish in `themes/jail.tres`
   and `jail_dressing.gd`. Eleven original solid physical-UV models and ten
   scenes in `art/props/jail-production-v1` supply cell closed/open/broken,

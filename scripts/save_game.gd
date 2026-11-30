@@ -40,7 +40,9 @@ static func path() -> String:
 	return _state()["path"]
 
 
-static func set_path(value: String) -> void:
+## Avoid Resource.set_path: a preloaded Script is itself a Resource, so a
+## static call with that native name changes the script's resource path.
+static func set_save_path(value: String) -> void:
 	_state()["path"] = value
 
 

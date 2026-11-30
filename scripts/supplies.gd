@@ -138,10 +138,12 @@ func kindle(time: float) -> void:
 
 
 ## `rate`: boons and banes can make the lantern burn slower or faster (#133).
-func burn(units: int, rate := 1.0) -> void:
+func burn(units: int, rate := 1.0, conserve_fuel := false) -> void:
 	var band_before := light_band()
 	if glow_left > 0.0:
 		glow_left = maxf(0.0, glow_left - units)
+	elif conserve_fuel:
+		pass  # borrowed fungal light saves fuel, never the duration of a prayer
 	elif source == Source.TORCH:
 		if not torch_burns:
 			return

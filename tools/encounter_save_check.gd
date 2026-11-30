@@ -26,7 +26,7 @@ func _game(continue_save: bool):
 
 
 func _initialize() -> void:
-	SaveGame.set_path("user://test_save.dat")
+	SaveGame.set_save_path("user://test_save.dat")
 	SaveGame.delete()
 	var main = await _game(false)
 	var ps = main._party_state

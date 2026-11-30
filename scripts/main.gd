@@ -574,7 +574,9 @@ func _ready() -> void:
 	_party.stepped.connect(func(cell):
 		if _map == null or not _map.is_water(cell) or _in_opening:
 			_footstep_player.play())
-	_party.stepped.connect(func(_cell): _party_state.advance_time(_party_state.step_time()))
+	_party.stepped.connect(func(_cell):
+		_update_lantern()  # the destination is already current, before its time cost
+		_party_state.advance_time(_party_state.step_time()))
 	_party.stepped.connect(_on_opening_step)
 	_party.bumped.connect(func(_cell): _update_hints("bumped"))
 	_party.opened_door.connect(func(_cell): _update_hints("web_torn"))
@@ -651,6 +653,8 @@ func _ready() -> void:
 			var desk: Node3D=_level.get_node_or_null("Puzzle_%d_%d"%[p.key.x,p.key.y])
 			cells.append({"held":p.held,"open":p.open,"door":door.state if door and "state" in door else "","desk":desk.state if desk and "state" in desk else ""})
 		print("JAIL_CHECK "+JSON.stringify({"area":_area,"theme":environment_theme.resource_path,"cells":cells}))
+	if "--verify-hollows" in OS.get_cmdline_user_args():
+		print("HOLLOWS_CHECK "+JSON.stringify({"area":_area,"glowing":_party_state.in_glow,"lit":_party.lit,"band":_party_state.effective_light_band(),"pockets":Hollows.pockets(_map).size(),"sickness":_party_state.members.map(func(h): return h.spore_sick),"health_hidden":_party_state.members.map(func(h): return h.health_hidden())}))
 
 
 func _unhandled_input(event: InputEvent) -> void:
@@ -980,7 +984,7 @@ func _go_to_area(id: String, arrival: Arrival, from_area := "") -> void:
 	_fortress_signs(depth)
 	var lost: Array = _camp_state.bodies_on(key).map(func(h): return h.display_name)
 	if not lost.is_empty() and not _in_opening:  # #180
-		_show_message("%s · depth %d · somewhere here lie %s" % [environment_theme.display_name, depth, " and ".join(lost)])
+		_show_message("%s · depth %d · somewhere here lie %s" % [Areas.area_name(_area), depth, " and ".join(lost)])
 	# A quest's site on this floor: say how the map shows the way (owner,
 	# 2026-11-23: the survey party was still too hard to find).
 	if not _in_opening and _map.marks.get("quests", {}).keys().any(_quest_site_open):
@@ -1315,7 +1319,7 @@ func _threshold(warning: String) -> String:
 		if hero.strain_state() >= StrainRules.State.SHAKEN:
 			state += ", " + StrainRules.NAMES[hero.strain_state()].to_lower()
 		lines.append("%s %s" % [hero.display_name, state])
-	var light: String = Supplies.LIGHT_NAMES[_party_state.supplies.light_band()].to_lower()
+	var light: String = Supplies.LIGHT_NAMES[_party_state.effective_light_band()].to_lower()
 	return "%s\n\nYour party: %s. Light: %s, %d torches spare." % [warning, ", ".join(lines), light, _party_state.supplies.count(TORCH)]
 
 
@@ -2330,7 +2334,7 @@ func _map_beat(party_cell: Vector2i) -> bool:
 			_show_message("They haven't seen you - you strike first!")
 			_engage(group)
 			return true
-	var band: int = _party_state.supplies.light_band()
+	var band: int = _party_state.effective_light_band()
 	var newly := false
 	var named_seen := ""
 	for group in _groups:
@@ -2645,7 +2649,7 @@ func _field_moved(cell: Vector2i) -> void:
 func _field_lost(foe) -> bool:
 	if _fight_kind == "queen":
 		return false  # the King's hall: no turning back
-	var band: int = _party_state.supplies.light_band()
+	var band: int = _party_state.effective_light_band()
 	var reach: int = Roamers.SIGHT.get(band, 3) + 1
 	if Roamers.adjacent(foe.cell, _party.cell, _map) or Roamers.sees(_map, foe.cell, _party.cell, reach):
 		_unseen.erase(foe)
@@ -3392,7 +3396,7 @@ func _restore(data: Dictionary) -> void:
 	if _missing_quest_site(_floors[Areas.key(_area)], _depth):
 		_floors.erase(Areas.key(_area))
 		_go_to_area(_area, Arrival.FROM_ABOVE)
-		_show_message("%s · depth %d · continued from the way in" % [environment_theme.display_name, _depth])
+		_show_message("%s · depth %d · continued from the way in" % [Areas.area_name(_area) if not _in_opening else environment_theme.display_name, _depth])
 		return
 	_map = _floors[Areas.key(_area)]
 	_apply_theme()
@@ -3404,7 +3408,7 @@ func _restore(data: Dictionary) -> void:
 	_party.facing = data["facing"]
 	_party.rotation.y = -_party.facing * PI / 2.0
 	_party.moved.emit(_party.cell, _party.facing)
-	_show_message("%s · depth %d · continued" % [environment_theme.display_name, _depth])
+	_show_message("%s · depth %d · continued" % [Areas.area_name(_area) if not _in_opening else environment_theme.display_name, _depth])
 	_wanderers.arrive_on(_depth, _party_state.time_elapsed, Challenges.wander_pace(_area))
 	if data.has("wanderers"):  # saves from before 2026-10-27 start the quiet spell again
 		SaveGame.unpack_into(_wanderers, data["wanderers"])
@@ -3618,7 +3622,7 @@ func _apply_area_atmosphere() -> void:
 	if _in_combat or _tactical and _tactical.active: return
 	var env: Environment = get_world_3d().environment
 	if env == null: return
-	var lit: bool = _party_state != null and _party_state.supplies.light_band() > Supplies.Light.OUT
+	var lit: bool = _party_state != null and _party_state.effective_light_band() > Supplies.Light.OUT
 	var rift: bool = _area == "cavern" and not use_debug_layout and lit
 	var shelter: bool = _map != null and _map.marks.has("rest_approach")
 	env.ambient_light_color = Color("8dabb8") if rift else (Color("6d776d") if shelter else Color("1a2424"))
@@ -3759,7 +3763,7 @@ func _slip_leader() -> Companion:
 
 func _slip_chance() -> float:
 	var chance: float = SLIP_CHANCE - SLIP_PER_EXTRA_HERO * (_party_state.living_members().size() - 1)
-	if _party_state.supplies.light_band() <= Supplies.Light.DIM:
+	if _party_state.effective_light_band() <= Supplies.Light.DIM:
 		chance += SLIP_LOW_LIGHT
 	return clampf(chance, 0.2, 0.95)
 
@@ -4227,7 +4231,7 @@ func _wanderers_arrive(cell: Vector2i) -> void:
 func _wander_fight(cell: Vector2i, group: Array, how: String) -> void:
 	if how == "strike":
 		_strike_first()
-	elif _party_state.supplies.light_band() == Supplies.Light.OUT:
+	elif _party_state.effective_light_band() == Supplies.Light.OUT:
 		_next_opening = "foes"
 		_show_message("In the dark, they find you first.")
 	var types: Array[EnemyType] = []
@@ -4895,7 +4899,7 @@ func _look_for_traps(cell: Vector2i) -> void:
 		var event: RoomEvent = _map.events.get(near)
 		if event == null or event.kind != DungeonMap.Content.TRAP or _map.triggered.has(near) or _map.spotted.has(near) or _party_state.sees_traps():
 			continue
-		_map.spotted[near] = _rng.randf() < SPOT_CHANCE[_party_state.supplies.light_band()]
+		_map.spotted[near] = _rng.randf() < SPOT_CHANCE[_party_state.effective_light_band()]
 		if _map.spotted[near]:
 			_create_room_prop(near, event)
 			var lead: Companion = _party_state.living_members()[0]
@@ -5501,7 +5505,7 @@ func _pressing_need() -> Array:
 	var living: Array[Companion] = _party_state.living_members()
 	if living.is_empty():
 		return []
-	if _party_state.supplies.light_band() <= Supplies.Light.DIM:
+	if _party_state.effective_light_band() <= Supplies.Light.DIM:
 		return ["need_light", living.pick_random()]
 	for hero in living:
 		if hero.is_hungry():
@@ -5637,7 +5641,7 @@ func _update_lantern() -> void:
 	_party_state.in_glow = glowing
 	_party.borrowed_light = borrowed
 	_party_state.near_light = borrowed
-	_party.set_light(_party_state.supplies.light_fraction())
+	_party.set_light(_party_state.effective_light_fraction())
 	if borrowed:
 		_map.reveal_around(_party.cell, true)
 	_minimap.dark = not _party.lit
@@ -5661,6 +5665,8 @@ func _on_light_band_changed(band: Supplies.Light) -> void:
 		if not _panic_started and supplies.count(TORCH) == 0 and _hints_done.has("light"):
 			_start_opening_panic()
 		return
+	if _party_state.effective_light_band() > band:
+		return  # carried fuel can fade while environmental light still sees us through
 	match band:
 		Supplies.Light.DIM:
 			_show_message("The lantern burns low.")
@@ -5803,9 +5809,8 @@ func _on_party_moved(cell: Vector2i, facing: int) -> void:
 		_cell_now = cell
 		_notice_quest_sites(cell)
 		_note_quest_site(cell)
-		if not _in_combat:
-			_refresh_wall_lights()
-			_update_lantern()  # walking into or out of a wall lantern's light
+		_refresh_wall_lights()
+		_update_lantern()  # field combat also crosses borrowed-light boundaries
 	var content: int = _map.content_at(cell)
 	var state := ""
 	if content != DungeonMap.Content.NONE:
@@ -5815,7 +5820,7 @@ func _on_party_moved(cell: Vector2i, facing: int) -> void:
 		seed_text, _depth, _deepest_open(), cell, ["N", "E", "S", "W"][facing],
 		DungeonMap.content_name(content), state, _map.contents.size(), _map.doors.size(),
 		_party_state.summary(), _party_state.time_elapsed, _party_state.supplies.oil,
-		Supplies.LIGHT_NAMES[_party_state.supplies.light_band()], _quest_site_report()]
+		Supplies.LIGHT_NAMES[_party_state.effective_light_band()], _quest_site_report()]
 
 
 ## Shows a yes/no question; `on_yes` runs if the player agrees, `on_no` if not.

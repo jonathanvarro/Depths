@@ -124,7 +124,7 @@ func enter(main, state) -> void:
 
 ## The party's light band now (Supplies.Light).
 func light_band() -> int:
-	return _main._party_state.supplies.light_band()
+	return _main._party_state.effective_light_band()
 
 
 ## The tiles the party's light reaches: within the band's range all round,

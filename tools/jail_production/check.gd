@@ -77,7 +77,7 @@ func game(continued:=false) -> void:
 func piece(cell: Vector2i) -> Node3D:return main._level.get_node("Puzzle_%d_%d"%[cell.x,cell.y])
 
 func live() -> void:
-	Save.set_path("user://jail_production_check.dat");await game()
+	Save.set_save_path("user://jail_production_check.dat");await game()
 	var puzzle: Dictionary={}
 	for seed in range(31,63):
 		main._site_seed=seed;main._floors.erase("jail")
@@ -116,7 +116,7 @@ func live() -> void:
 				if main._map.is_passable(target-direction):
 					main._party.place(main._map,target-direction);main._face_toward(target);break
 			await settle(8);await shot(("cell" if target==door else "desk")+"-%dx%d"%[dimensions.x,dimensions.y])
-	main.SaveGame.set_path(output.path_join("export-save.dat"));main._save_now()
+	main.SaveGame.set_save_path(output.path_join("export-save.dat"));main._save_now()
 	main.queue_free();await settle();complete=true
 
 func run() -> void:

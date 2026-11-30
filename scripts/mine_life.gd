@@ -63,7 +63,7 @@ func allowed() -> bool:
 		and not main._party.locked and not main._party.paused and not main._camp.visible \
 		and not main._pack.visible and not main._full_map.visible and not main._chest.visible \
 		and Settings.get_value("flashes") \
-		and main._party_state.supplies.light_band() >= Supplies.Light.STEADY
+		and main._party_state.effective_light_band() >= Supplies.Light.STEADY
 
 
 ## Choose a neighbouring empty cell reached without crossing a passage.

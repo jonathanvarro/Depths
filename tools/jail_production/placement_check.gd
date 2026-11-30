@@ -11,7 +11,7 @@ func check(ok: bool,label: String) -> void:
 func entry() -> void:
 	await run();await process_frame;await process_frame;quit(0 if failures.is_empty() else 1)
 func run() -> void:
-	Save.set_path("user://jail_placement_check.dat");Save.set_continue_requested(false)
+	Save.set_save_path("user://jail_placement_check.dat");Save.set_continue_requested(false)
 	var main=load("res://scenes/main.tscn").instantiate();main.play_opening=false;main.wandering=false;main.floor_seed=31;root.add_child(main);await process_frame;await process_frame
 	for seed in range(16):
 		main._site_seed=seed*103+31;main._floors.erase("jail");main._go_to_area("jail",main.Arrival.FROM_ABOVE);await process_frame
