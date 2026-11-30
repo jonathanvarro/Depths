@@ -86,5 +86,20 @@ func _initialize() -> void:
 	check("a fight shows them", main._in_combat)
 	if args.size() > 1:
 		await _snap(args[1] + "/damp_fight.png")
+	# All twenty of the kit's sounds are in use (#310): the last four are the
+	# puddle splash and the three drips.
+	var unused := []
+	for f in DirAccess.get_files_at("res://audio/damp-caves-v1"):
+		if not f.ends_with(".wav"):
+			continue
+		var used := false
+		for dir in ["res://scripts", "res://themes"]:
+			for g in DirAccess.get_files_at(dir):
+				if (g.ends_with(".gd") or g.ends_with(".tres")) and FileAccess.get_file_as_string(dir + "/" + g).contains("damp-caves-v1/" + f):
+					used = true
+		if not used:
+			unused.append(f)
+	check("every Damp Caves sound is used", unused.is_empty(), unused)
+	check("...puddles splash and drips vary", Sounds.EFFECTS.has("step_splash") and Sounds.VARIANTS["drip"].size() == 3)
 	print("fails=", fails)
 	quit()

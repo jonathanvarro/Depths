@@ -89,6 +89,8 @@ const LOST_REMARK_EVERY := 18
 ## the first and a stumble that kills her torch after the second. Once all
 ## three are over and she's weak enough, daylight appears just ahead.
 const OPENING_DEPTH := 0
+## The Damp Caves: a drip somewhere near on about this share of steps (#310).
+const DRIP_CHANCE := 0.12
 const BLEED_EVERY := 16  # time units per point of health lost to bleeding
 const OPENING_START_HEALTH := 10
 const EXIT_HEALTH := 3  # at or below this (after the fights), daylight appears
@@ -572,8 +574,12 @@ func _ready() -> void:
 	_party.opened_door.connect(_on_opening_web_torn)
 	_build_audio()
 	_party.stepped.connect(func(cell):
-		if _map == null or not _map.is_water(cell) or _in_opening:
-			_footstep_player.play())
+		if _map != null and not _in_opening and _map.marks.get("shallow", {}).has(cell):
+			Sounds.play(self, "step_splash", FOOTSTEP_VOLUME_DB, 0.04)  # a Damp Caves puddle (#310)
+		elif _map == null or not _map.is_water(cell) or _in_opening:
+			_footstep_player.play()
+		if _area == "damp" and not _in_opening:
+			Sounds.now_and_then(self, "drip", DRIP_CHANCE, FOOTSTEP_VOLUME_DB - 6.0))  # a drip somewhere near (#310)
 	_party.stepped.connect(func(_cell):
 		_update_lantern()  # the destination is already current, before its time cost
 		_party_state.advance_time(_party_state.step_time()))

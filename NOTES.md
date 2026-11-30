@@ -13,6 +13,10 @@ Format:
 
 ---
 
+## 2026-11-29 – Claude (tidying: last Damp Caves sounds; issue status)
+- Did: the four unused #302 sounds are live (#310): `step-splash` on a Damp Caves puddle step (`marks["shallow"]`, in place of the usual footstep) and the three drips as an occasional distant drip on about 12% of Damp Caves steps (`Sounds.now_and_then`, presentation dice only; `DRIP_CHANCE` in main). damp_art_check now fails if any file in `audio/damp-caves-v1` goes unused. Closed #310 and #304 (decided and built); #305's first slice ticked, its open items (bonus sizes, Scout/Soldier gates, gate placement, the portal) stay open there.
+- Next: owner decisions on PRs #299 and #301.
+
 ## 2026-11-29 – ChatGPT (Hollows playable completion, #304)
 - Decision: owner explicitly chose to keep Claude's Glow and toll rules, including hidden health, over this chat's 20-relief/4-damage alternative. Draft PR #321 is superseded. Preserve 30 party relief, 60/50 sickness, 1 nonlethal health per 10 time, Acolyte half-duration and 0.85/0.9 calm. Claude's uncommitted health-hiding change is retained unchanged in substance in the isolated branch; the shared working copy remains untouched.
 - Did: shared effective light now reaches combat accuracy, map/tactical view, trap spotting, patrols, ambience and warnings; real movement refreshes it before time charges and inside field combat. Borrowed light saves fuel without freezing Holy light. Time/effects/sickness interleave per unit, so bulk time matches single steps. Combat antidotes recognise sickness, clear both conditions on one patient and spend once. Pack visibly says Glow/no burn, health stays ?, Status text wraps, and continue uses area names. Existing caps/puffball resources, event allocation, finite flags, odds, torch costs, topology, model/audio and loot assignments remain.

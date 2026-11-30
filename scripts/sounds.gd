@@ -9,6 +9,8 @@ const EFFECTS := {
 	"wander_stones": preload("res://audio/galleries-v1/wander-stones.wav"),
 	"wander_chitter": preload("res://audio/galleries-v1/wander-chitter.wav"),
 	"wade": preload("res://audio/galleries-v1/wade-1.wav"),
+	"step_splash": preload("res://audio/damp-caves-v1/step-splash.wav"),  # a Damp Caves puddle (#310)
+	"drip": preload("res://audio/damp-caves-v1/drip-1.wav"),
 	"sluice": preload("res://audio/galleries-v1/sluice-wheel.wav"),
 	"drain": preload("res://audio/galleries-v1/water-drain.wav"),
 	"hit": preload("res://audio/dark-v1/hit-1.wav"),
@@ -77,6 +79,7 @@ const EFFECTS := {
 }
 const VARIANTS := {
 	"wade": [preload("res://audio/galleries-v1/wade-1.wav"), preload("res://audio/galleries-v1/wade-2.wav"), preload("res://audio/galleries-v1/wade-3.wav")],
+	"drip": [preload("res://audio/damp-caves-v1/drip-1.wav"), preload("res://audio/damp-caves-v1/drip-2.wav"), preload("res://audio/damp-caves-v1/drip-3.wav")],
 	"hit": [preload("res://audio/dark-v1/hit-1.wav"),preload("res://audio/dark-v1/hit-2.wav"),preload("res://audio/dark-v1/hit-3.wav")],
 	"miss": [preload("res://audio/dark-v1/miss-1.wav"),preload("res://audio/dark-v1/miss-2.wav")],
 	"coins": [preload("res://audio/dark-v1/coins-1.wav"),preload("res://audio/dark-v1/coins-2.wav")],
@@ -171,6 +174,15 @@ static func play(from: Node, key: String, volume_db := -4.0, pitch_spread := 0.0
 	player.finished.connect(player.queue_free)
 	from.add_child(player)
 	player.play()
+
+
+## Plays `key` now and then: `chance` per call, on the presentation dice
+## (never the game's). Returns whether it played.
+static func now_and_then(from: Node, key: String, chance: float, volume_db := -4.0) -> bool:
+	if _random().randf() >= chance:
+		return false
+	play(from, key, volume_db, 0.08)
+	return true
 
 
 ## The caller starts/stops this with its own visibility/lifetime.
