@@ -403,7 +403,9 @@ Easier on light and nerves than other areas; spores are the price. Built in
 - **Calmer air:** strain builds at 0.85x (Grove 0.9x). This replaces the first
   pass's faster-fraying spores.
 - **Spore sickness:** a hero loses a point of health every 10 time for a while
-  (never below 1). An antidote (now usable outside fights for this), a rest or
+  (never below 1), and while sick no one can tell how much health they have
+  left: their card shows a murky bar and "?" (owner, 2026-11-29), so the
+  party has to guess and hesitate. An antidote (now usable outside fights for this), a rest or
   Mend clears it.
 - **Calming caps** (strange object): everyone's strain falls by 30, and everyone
   is spore sick for 60. The choice says so before you pick it.

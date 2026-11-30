@@ -1307,7 +1307,7 @@ func _threshold(warning: String) -> String:
 	for hero: Companion in _party_state.members:
 		if not hero.is_alive():
 			continue
-		var state := "%d/%d" % [hero.health, hero.effective_max_health()]
+		var state := hero.health_shown()
 		if hero.is_unconscious():
 			state = "down"
 		elif not hero.injuries.is_empty():

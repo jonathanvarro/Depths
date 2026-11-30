@@ -13,6 +13,10 @@ Format:
 
 ---
 
+## 2026-11-29 – Claude (spore sickness hides health, #304)
+- Did: owner asked that spore sickness also hide how much health a hero has, for ambiguity and hesitation. `Companion.health_hidden()` (sick and alive) and `health_shown()` ("?" or "12/20"); the party card shows "?" and a full-length murky bar (`COLOR_HEALTH_CLOUDED`, no low-health colour or wounded mark), and the Pack summary, boss threshold warning and camp tiles use `health_shown()`. Fight damage numbers still float (they show a change, not what's left). hollows_check covers it and captures `hollows_sick_card.png`.
+- Watch out: anything new that prints a hero's health should use `health_shown()`.
+
 ## 2026-11-28 – Claude (Fungal Hollows "Glow and toll", #304)
 - Did: owner chose option A of three (Glow and toll / lighter / spore debt). `scripts/hollows.gd`: about a third of the Hollows' and Grove's rooms are glowing rooms (`marks["glow_pockets"]`, placed on new maps only); in one, Main `_update_lantern` counts it as borrowed light and `PartyState.in_glow` stops the lantern/torch burning; `fungal_dressing._dress_glow` adds one soft OmniLight and glowing caps/shelf fungus per room (appended after the old dressing dice). Calmer air: Challenges `calm` 0.85/0.9 replaces the first pass's `spores` (which made nerves fray faster, against the owner's #304 direction). Spore sickness: `Companion.spore_sick`/`sick_clock`, ticked in PartyState.advance_time (1 health per 10 time, never below 1); cured by antidote (now usable outside fights when someone is sick), rest, Mend. `EventOutcome.sickness` (halved with a living Mage). Events: `hollows_calming_caps.tres` (strange object: everyone -30 strain, 60 sickness, label warns) and `trap_puffball.tres` (weight 10, the commonest trap there; step through may burst; torch burns safely; sprung sickens the lead 50). Props are wrappers over #243 fungal pieces in `art/props/hollows-v1`. Card icon (venom drop) and Status line. `tools/hollows_check.gd` (33 checks); challenges_check updated. DESIGN.md section added.
 - Next: owner playtest and tuning; the Explorer's spore puff (#320 models) can reuse `Hollows.sicken`.

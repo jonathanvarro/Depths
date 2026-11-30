@@ -933,7 +933,9 @@ Templates > Download and Install; already installed on the owner's PC).
   `scripts/hollows.gd` (glowing rooms `marks["glow_pockets"]`, Main
   `_update_lantern` -> borrowed light + `PartyState.in_glow` burns no oil;
   `fungal_dressing._dress_glow` light + caps; spore sickness `Companion.spore_sick`
-  ticked in PartyState, cured by antidote/rest/Mend; `EventOutcome.sickness`;
+  ticked in PartyState, cured by antidote/rest/Mend, hides health while it lasts
+  (`Companion.health_hidden`/`health_shown`: card "?" and murky bar, Pack,
+  threshold, camp); `EventOutcome.sickness`;
   `hollows_calming_caps.tres`, `trap_puffball.tres`, props `art/props/hollows-v1`;
   Challenges `calm` replaces `spores`). `tools/hollows_check.gd`.
   The Hollows/Grove production art
