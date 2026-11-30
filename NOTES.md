@@ -13,6 +13,11 @@ Format:
 
 ---
 
+## 2026-11-29 – Claude (equipment after the area network: proposal, #193)
+- Did: the #193 model and the owner's decisions were already built; what it predates is the area network. `docs/equipment-areas-proposal.md` proposes gear regions by area (the Hollows get their own pool and spider silk; the City becomes region 4), a few signature pieces per area, armour for four newer creatures, and tunings for two bosses. New `tools/balance/area_probe.py` (reuses equipment_probe's formulas; fights in `data/equipment/area_bosses.json`, which the game doesn't read) found: the Drowned Mother 98–100% even with a knife (proposed x4 health and a second leech: weak gear 49%), the Heartrot healthy (fresh 39%, several 75–94% routes), the Headsman nearly impossible (0–50%; proposed 55 health and 5–8: three counters at 85–95% once mastered). Report: `docs/equipment-model/area-probe-report.md`.
+- Next: owner decisions (five, listed in the doc); then `GearModel.region_of` by area, the approved bases, enemy numbers, probes and suite.
+- Watch out: running equipment_probe.py rewrites its own report/examples (left unchanged here).
+
 ## 2026-11-29 – Claude (merged PRs #299 Garran and #301 junctions)
 - Did: owner asked to merge both. #299: camp screen takes Garran's desk; main keeps the preparation screen's suited areas and pays scouts only on Enter; carried into the desk: route titles and the departure button by area name, "the priest" (was nurse), and nights left for those staying behind. `quartermaster_ui_check` used the old `SAVE.set_path` (renamed `set_save_path` by #323): fixed; 205 checks pass. #301: docs only, with a DESIGN.md status line that the network has since been built. Suite fixes: batch/recruit/story checks now read Garran's desk; condition_check really lowers the oil (#323 holds the tip back when other light covers you); chest_tiers_check fixes the dice (an old pack can loose a rat 1 in 8, so it was flaky before this).
 - Also renamed `SAVE.set_path` to `set_save_path` in twelve native review fixtures outside the suite (tools/art, combat_roster, creature_refinement, field_kit_v3, tent_brass).
