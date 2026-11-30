@@ -27,6 +27,8 @@ const PORTRAIT_SIZE := Vector2(96, 96)
 const ICON_SIZE := 14.0
 const COLOR_HEALTH := Color("a8322a")
 const COLOR_HEALTH_LOW := Color("e0542f")
+## Spore sick (#304): a murky bar that says nothing about how much is left.
+const COLOR_HEALTH_CLOUDED := Color("564a5e")
 const COLOR_HEALTH_BACK := Color(0.12, 0.08, 0.07)
 const EMPTY_ALPHA := 0.35
 const COLOR_STRAIN := Color("8e6bb8")
@@ -232,12 +234,14 @@ func refresh() -> void:
 	_row_label.tooltip_text = ("Tap to move to the %s row" % ("front" if companion.row == "back" else "back")) if show_row else ""
 	_row_label.mouse_default_cursor_shape = Control.CURSOR_POINTING_HAND if show_row else Control.CURSOR_ARROW
 	var cap := companion.effective_max_health()  # lowered by untreated injuries
+	var hidden := companion.health_hidden()  # spore sick: no telling (#304)
 	_bar.max_value = cap
-	_bar.value = companion.health
-	_health_text.text = "%d/%d" % [companion.health, cap]
+	_bar.value = cap if hidden else companion.health
+	_health_text.text = companion.health_shown()
+	_bar.tooltip_text = "Spore sick: no telling how much health is left" if hidden else ""
 	var fill := StyleBoxFlat.new()
-	var low := companion.health * 2 <= cap
-	fill.bg_color = COLOR_HEALTH_LOW if low else COLOR_HEALTH
+	var low := companion.health * 2 <= cap and not hidden
+	fill.bg_color = COLOR_HEALTH_CLOUDED if hidden else (COLOR_HEALTH_LOW if low else COLOR_HEALTH)
 	_bar.add_theme_stylebox_override("fill", fill)
 	if _last_health >= 0 and companion.health < _last_health:
 		_portrait.hurt()
@@ -262,7 +266,7 @@ func refresh() -> void:
 	if companion.is_alive() and companion.bleeding:
 		_add_icon(Icon.BLEEDING, false, "Bleeding: loses health while walking")
 	if companion.is_alive() and companion.spore_sick > 0:
-		_add_icon(Icon.SICK, false, "Spore sick: loses health while walking (never below 1). An antidote, a rest or Mend clears it")
+		_add_icon(Icon.SICK, false, "Spore sick: loses health while walking (never below 1), and no one can tell how much is left. An antidote, a rest or Mend clears it")
 	if companion.is_unconscious():
 		_add_icon(Icon.DOWN, false, "Unconscious: a draught or a rest revives them")
 	elif not companion.is_alive():

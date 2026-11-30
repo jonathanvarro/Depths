@@ -263,6 +263,12 @@ func _refresh_light() -> void:
 			_lantern_bar.value=s.oil
 			_lantern_label.text="%d/%d oil" % [roundi(s.oil),int(Supplies.LANTERN_CAPACITY)]
 			_light_note.text="Burns %.1f oil per step. Part-used flask: %d oil." % [s.burn_rate(),roundi(s.open_flask)]
+	if _party.in_glow:
+		_light_title.text="Fungal light"
+		var reserves := _lantern_label.text
+		_lantern_label.text="Glow · no burn"
+		_light_note.text="%s light. Carried fuel is saved here." % Supplies.LIGHT_NAMES[_party.effective_light_band()]
+		_light_note.text+=" Reserves: "+reserves+"."
 	_light_icon.tooltip_text=_light_title.text+" · "+_lantern_label.text+" "+_light_note.text
 	_lantern_label.tooltip_text=_light_note.text
 
@@ -294,7 +300,7 @@ func _refresh_heroes() -> void:
 	if _selected_hero:
 		var h:=_selected_hero
 		var state: String=StrainRules.NAMES[h.strain_state()] if h.is_alive() else ("Unconscious" if h.is_unconscious() else "Fallen")
-		_hero_summary.text="%s · %s · %d/%d · %s" % [h.display_name,Classes.label(h.role),h.health,h.effective_max_health(),state]
+		_hero_summary.text="%s · %s · %s · %s" % [h.display_name,Classes.label(h.role),h.health_shown(),state]
 	else:
 		_hero_summary.text=""
 	set_status(_status)
@@ -393,7 +399,7 @@ func _refresh_status() -> void:
 		_status_content.add_child(_wrapped("Hit chance and damage reduced to %d%%. Light, food and rest ease strain." % roundi(h.effectiveness()*100),17))
 	if h.is_hungry():_status_content.add_child(_label("Hungry",18,Color("e7ad83")))
 	if h.bleeding:_status_content.add_child(_label("Bleeding",18,Color("e7ad83")))
-	if h.spore_sick>0:_status_content.add_child(_label("Spore sick (%d time left): an antidote, a rest or Mend clears it"%h.spore_sick,18,Color("c9b6e0")))
+	if h.spore_sick>0:_status_content.add_child(_wrapped("Spore sick: health unclear. An antidote, a rest or Mend clears it",18,Color("c9b6e0")))
 	for effect in h.pending_effects:
 		_status_content.add_child(_wrapped("Healing: %d time remaining" % effect.units_left,17))
 	for injury in h.injuries:

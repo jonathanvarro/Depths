@@ -367,8 +367,19 @@ func is_alive() -> bool:
 	return health > 0
 
 
-## Fallen but not dead (#83). The one place the "can't die" rule lives, so a
-## permanent-loss rule can replace it later.
+## Spore sickness clouds the senses (#304, owner 2026-11-29): no one can
+## tell how much health a sick hero has left, so their numbers and bar are
+## hidden everywhere until it passes.
+func health_hidden() -> bool:
+	return spore_sick > 0 and is_alive()
+
+
+## Their health as shown to the player: "12/20", or "?" while it's hidden.
+func health_shown() -> String:
+	return "?" if health_hidden() else "%d/%d" % [health, effective_max_health()]
+
+
+## Fallen but not dead (#83). The one place the "can't die" rule lives.
 func is_unconscious() -> bool:
 	return main_hero and health <= 0
 

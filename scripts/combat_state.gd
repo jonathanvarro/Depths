@@ -718,9 +718,9 @@ func hero_move(hero: Companion) -> String:
 
 
 func hero_hit_chance(hero: Companion) -> float:
-	var chance: float = hero.hit_accuracy() * hero.effectiveness() + LIGHT_ACCURACY[party.supplies.light_band()]
+	var chance: float = hero.hit_accuracy() * hero.effectiveness() + LIGHT_ACCURACY[party.effective_light_band()]
 	# A trinket or boon that favours bright light, and pays for the dark (#135).
-	match party.supplies.light_band():
+	match party.effective_light_band():
 		Supplies.Light.BRIGHT:
 			chance += hero.boon_total("light_accuracy")
 		Supplies.Light.DIM, Supplies.Light.OUT:
@@ -818,17 +818,26 @@ func any_venom() -> bool:
 	return _venom.values().any(func(turns): return turns > 0)
 
 
+func any_poison() -> bool:
+	return any_venom() or party.living_members().any(func(h: Companion): return h.spore_sick > 0)
+
+
 ## An antidote (#133): the acting hero first if poisoned, else whoever is.
 func _cure_venom(item: SupplyItem) -> String:
-	var patient = current_actor() if venom_turns(current_actor()) > 0 else null
+	var actor = current_actor()
+	var patient = actor if actor is Companion and (venom_turns(actor) > 0 or actor.spore_sick > 0) else null
 	if patient == null:
 		for hero in _venom:
 			if _venom[hero] > 0:
 				patient = hero
 				break
+	if patient == null:
+		patient = party._sickest()
 	if patient == null or not party.supplies.take(item):
 		return ""
 	_venom.erase(patient)
+	_venom_damage.erase(patient)
+	load("res://scripts/hollows.gd").cure(patient)
 	return "%s: %s" % [patient.display_name, item.use_message]
 
 

@@ -86,7 +86,7 @@ func _process(delta: float) -> void:
 	if main == null or main._party == null:
 		return
 	var quiet := _quiet()
-	var light: int = main._party_state.supplies.light_band()
+	var light: int = main._party_state.effective_light_band()
 	var flashes: bool = Settings.get_value("flashes")
 	# The darkness at the edges.
 	var target := 0.0 if quiet else maxf(LIGHT_DARKNESS.get(light, 0.0), _nerve_darkness())

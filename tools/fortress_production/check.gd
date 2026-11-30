@@ -108,7 +108,7 @@ func lower_gate() -> Vector2i:
 	return main._exit_to("galleries")
 
 func live() -> void:
-	Save.set_path("user://fortress_production_check.dat");await game()
+	Save.set_save_path("user://fortress_production_check.dat");await game()
 	Q.set_stage(main._camp_state,"left_behind",Q.Stage.RESOLVED)
 	Q.set_stage(main._camp_state,"lower_gate",Q.Stage.ACTIVE)
 	main._go_to_area("fortress",main.Arrival.FROM_ABOVE);await settle(8)
@@ -160,7 +160,7 @@ func live() -> void:
 			var dx:=maxf(bounds.position.x-centre.x,maxf(0,centre.x-bounds.end.x))
 			var dz:=maxf(bounds.position.z-centre.z,maxf(0,centre.z-bounds.end.z))
 			check(Vector2(dx,dz).length()>=.32,"rendered furniture clears walking cylinder "+node.get_meta("fortress_occupation"))
-	main.SaveGame.set_path(output.path_join("export-barred.dat"));main._save_now();main.SaveGame.set_path("user://fortress_production_check.dat")
+	main.SaveGame.set_save_path(output.path_join("export-barred.dat"));main._save_now();main.SaveGame.set_save_path("user://fortress_production_check.dat")
 	main._go_to_area("jail",main.Arrival.FROM_ABOVE);await settle()
 	check(main._map.marks["ascent_art"].ends_with("jail-return.tscn"),"Jail paired return model")
 	main._go_to_area("fortress",main.Arrival.FROM_BELOW,"jail");await settle()
@@ -204,7 +204,7 @@ func live() -> void:
 	for dimensions in [Vector2i(1278,590),Vector2i(844,390),Vector2i(667,375)]:
 		root.size=dimensions;main.simulate_phone_safe_area=true;view(position,-toward);await settle(8)
 		await shot("hall-used-%dx%d"%[dimensions.x,dimensions.y])
-	main.SaveGame.set_path(output.path_join("export-victory.dat"));main._save_now()
+	main.SaveGame.set_save_path(output.path_join("export-victory.dat"));main._save_now()
 	main.queue_free();await settle()
 	live_complete=true
 

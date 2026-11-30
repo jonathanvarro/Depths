@@ -1064,7 +1064,7 @@ func _place(hero: Companion, row: String) -> Control:
 		var who := _clipped(hero.display_name, 9, TEXT)
 		who.horizontal_alignment = HORIZONTAL_ALIGNMENT_CENTER
 		box.add_child(who)
-		var hp := _clipped("%d/%d" % [hero.health, hero.effective_max_health()], 8, MUTED)
+		var hp := _clipped(hero.health_shown(), 8, MUTED)
 		hp.horizontal_alignment = HORIZONTAL_ALIGNMENT_CENTER
 		box.add_child(hp)
 		tile.tooltip_text = "%s, %s, %s row%s" % [hero.display_name, Classes.label(hero.role), row, "" if hero.founder else ". Pick to move or dismiss"]

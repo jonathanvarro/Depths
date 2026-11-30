@@ -67,7 +67,7 @@ func shot(name: String) -> void:
 
 func run() -> void:
 	AudioServer.set_bus_mute(0,true)
-	Save.set_path("user://cavern_live_test.dat")
+	Save.set_save_path("user://cavern_live_test.dat")
 	Settings.set_value("flashes",false)
 	await game()
 	Q.set_stage(main._camp_state,"left_behind",Q.Stage.RESOLVED)
@@ -206,8 +206,8 @@ func run() -> void:
 	check(main._party.cell==main._exit_to("fortress"),"paired fortress return")
 	main._go_to_area("cavern",main.Arrival.FROM_BELOW,"rest"); await settle()
 	check(main._party.cell==main._exit_to("rest") and main._map.elevations==heights,"paired elevated Cavern return keeps terrain")
-	main.SaveGame.set_path(output.path_join("export-cavern-save.dat")); main._save_now()
-	main.SaveGame.set_path("user://cavern_live_test.dat")  # later travel must not overwrite the Cavern fixture
+	main.SaveGame.set_save_path(output.path_join("export-cavern-save.dat")); main._save_now()
+	main.SaveGame.set_save_path("user://cavern_live_test.dat")  # later travel must not overwrite the Cavern fixture
 	for dimensions in [Vector2i(1278,590),Vector2i(844,390),Vector2i(667,375)]:
 		root.size=dimensions; main.simulate_phone_safe_area=true; await settle(8)
 		await shot("cavern-return-%dx%d" % [dimensions.x,dimensions.y])
@@ -215,7 +215,7 @@ func run() -> void:
 	main._party.place(main._map,Vector2i(7,8)); main._party.facing=0; main._party.rotation.y=0
 	await shot("rest-used-phone")
 	# Ready-to-use exported-build smoke input, always a separate private file.
-	main.SaveGame.set_path(output.path_join("export-save.dat")); main._save_now()
+	main.SaveGame.set_save_path(output.path_join("export-save.dat")); main._save_now()
 	var report := {"checks":checks,"failures":failures,"captures":shots,"motion_samples":motion_samples}
 	FileAccess.open(output.path_join("validation.json"),FileAccess.WRITE).store_string(JSON.stringify(report,"  "))
 	print(JSON.stringify(report)); main.queue_free(); await settle(2); quit(0 if failures.is_empty() else 1)

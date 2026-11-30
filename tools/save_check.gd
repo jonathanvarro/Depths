@@ -48,7 +48,7 @@ func _to_camp(main, ending: int) -> void:
 func _initialize() -> void:
 	var args := OS.get_cmdline_user_args()
 	S = args[1] if args.size() > 1 else ""
-	SaveGame.set_path("user://test_save.dat")
+	SaveGame.set_save_path("user://test_save.dat")
 	SaveGame.delete()
 
 	# 1. In the cave: a floor change autosaves; save again after walking.

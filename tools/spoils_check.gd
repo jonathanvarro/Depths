@@ -45,7 +45,7 @@ func _initialize() -> void:
 	hero.reach = true
 	check("a sling (reach, no weapon) pierces", CS.strike_of(hero) == "pierce")
 
-	SaveGame.set_path("user://test_save.dat")
+	SaveGame.set_save_path("user://test_save.dat")
 	SaveGame.delete()
 	SaveGame.set_continue_requested(false)
 	var main = load("res://scenes/main.tscn").instantiate()

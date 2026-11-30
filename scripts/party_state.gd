@@ -243,22 +243,28 @@ var near_light := false
 var in_glow := false
 
 
+## The light the party can actually use, including light borrowed from the
+## environment. Keep perception/combat separate from the carried fuel gauge.
+func effective_light_band() -> Supplies.Light:
+	return Supplies.Light.BRIGHT if near_light or in_glow else supplies.light_band()
+
+
+func effective_light_fraction() -> float:
+	return maxf(supplies.light_fraction(), 1.0 if near_light or in_glow else 0.0)
+
+
 func advance_time(units := 1) -> void:
-	time_elapsed += units
 	update_capacity()  # injuries come and go (#104)
 	steady_members()  # a fall can step the formation down (#305)
 	for i in units:
-		if not in_glow:
-			supplies.burn(1, oil_rate())
-		var light: Supplies.Light = supplies.light_band()
-		if near_light:
-			light = Supplies.Light.BRIGHT  # a wall lantern's warm light eases nerves a little
+		time_elapsed += 1
+		supplies.burn(1, oil_rate(), in_glow)
+		var light: Supplies.Light = effective_light_band()
 		for member in living_members():
 			member.hunger += 1
 			member.change_strain(StrainRules.per_time_unit(member, light))
-	for member in members:
-		member.advance_time(units)
-		for i in units:
+		for member in members:
+			member.advance_time(1)
 			Hollows.tick(member)  # spore sickness (#304)
 	watch_left = maxi(0, watch_left - units)
 	changed.emit()

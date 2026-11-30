@@ -178,6 +178,24 @@ func _initialize() -> void:
 	check("burning them costs a torch and nothing else", burn.requires == torch and burner.supplies.count(torch) == 0 and burner.members[0].spore_sick == 0)
 	check("a careful step can still burst one", puff.choices[0].outcomes.any(func(o): return o.sickness > 0) and puff.choices[0].bypass)
 
+	# Sick heroes' health can't be read (owner, 2026-11-29).
+	var clouded = party_of(["Melee"])
+	var hero: Companion = clouded.members[0]
+	var card = load("res://scripts/party_card.gd").new()
+	root.add_child(card)
+	hero.health -= 4
+	card.companion = hero
+	card.refresh()
+	var shown_well: String = card._health_text.text
+	Hollows.sicken(hero, 30)
+	card.refresh()
+	check("a sick hero's health can't be read on their card", shown_well.contains("/") and card._health_text.text == "?" and card._bar.value == card._bar.max_value, [shown_well, card._health_text.text, card._bar.value])
+	check("...nor at a threshold, the camp or in the Pack", hero.health_shown() == "?")
+	Hollows.cure(hero)
+	card.refresh()
+	check("...and shows again once cured", card._health_text.text == "%d/%d" % [hero.health, hero.effective_max_health()])
+	card.queue_free()
+
 	# Saves keep it.
 	var packed: Dictionary = SaveGame.pack_object(sick)
 	check("saves keep spore sickness", packed.has("spore_sick") and packed.has("sick_clock"))
@@ -195,5 +213,8 @@ func _initialize() -> void:
 		main._party.place(map, outside)
 		main._update_lantern()
 		await _snap("%s/hollows_dark_passage.png" % shots)
+		Hollows.sicken(main._party_state.members[0], 30)
+		main._refresh_cards()
+		await _snap("%s/hollows_sick_card.png" % shots)
 	print("fails=", fails)
 	quit()
