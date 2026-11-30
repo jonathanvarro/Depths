@@ -12,7 +12,7 @@ func _initialize() -> void:
 	DirAccess.make_dir_recursive_absolute(output)
 	Engine.set_meta("depths_settings",preload("res://scripts/settings.gd").DEFAULTS.duplicate())
 	Engine.set_meta("depths_settings_loaded",true)
-	preload("res://scripts/save_game.gd").set_path(output.path_join("private-test-save.dat"))
+	preload("res://scripts/save_game.gd").set_save_path(output.path_join("private-test-save.dat"))
 	call_deferred("run")
 
 func check(label: String,ok: bool) -> void:

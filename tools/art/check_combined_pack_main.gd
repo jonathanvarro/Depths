@@ -7,7 +7,7 @@ var failures:Array[String]=[]
 var captures:Array[String]=[]
 
 func _initialize() -> void:
-	SAVE.set_path("res://build/kit-review/main-save.dat")
+	SAVE.set_save_path("res://build/kit-review/main-save.dat")
 	SAVE.set_continue_requested(false)
 	Engine.set_meta("depths_settings",preload("res://scripts/settings.gd").DEFAULTS.duplicate())
 	Engine.set_meta("depths_settings_loaded",true)

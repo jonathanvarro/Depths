@@ -11,7 +11,7 @@ var captures: Array[String] = []
 
 func _initialize() -> void:
 	root.content_scale_mode = Window.CONTENT_SCALE_MODE_DISABLED
-	SG.set_path("res://build/traps-lamps-review/save.dat")
+	SG.set_save_path("res://build/traps-lamps-review/save.dat")
 	Engine.set_meta("depths_settings", SETTINGS.DEFAULTS.duplicate(true))
 	Engine.set_meta("depths_settings_loaded", true)
 	call_deferred("run")

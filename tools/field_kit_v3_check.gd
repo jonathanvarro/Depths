@@ -13,7 +13,7 @@ class Clock extends Node:
 func _initialize() -> void:
 	out=OS.get_cmdline_user_args()[0] if not OS.get_cmdline_user_args().is_empty() else "res://build/field-kit-v3-check"
 	DirAccess.make_dir_recursive_absolute(out)
-	SAVE.set_path(out.path_join("test-save.dat"))
+	SAVE.set_save_path(out.path_join("test-save.dat"))
 	PREFS.set_value("flashes",false)
 	call_deferred("run")
 

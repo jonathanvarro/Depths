@@ -1,0 +1,579 @@
+{
+ "_about": "Area boss slices for the equipment model after the area network (#193 follow-up, 2026-11-29). Read by tools/balance/area_probe.py, which reuses equipment_probe.py's formulas. Monster numbers come from data/enemies/*.tres scaled by the floor; marks follow combat_state (Hardened x1.5 health, Savage +1 damage) and the named pack's leader_health. 'armour' here is what the game has today unless marked proposed. Loadouts are the two front heroes' weapon and body armour; the back hero does not attack in this model.",
+ "strike_rules": {
+  "smash": {
+   "ignore_armour": 1
+  },
+  "slash": {
+   "bonus_vs_unarmoured": 1
+  },
+  "pierce": {}
+ },
+ "party_model": {
+  "_about": "As region_marches.json, at the level a party usually has on arrival. Level adds 2 health.",
+  "level": 3,
+  "front": [
+   {
+    "name": "melee",
+    "health": 26,
+    "accuracy": 0.69,
+    "strength_bonus": 1
+   },
+   {
+    "name": "scout",
+    "health": 20,
+    "accuracy": 0.8,
+    "strength_bonus": 0
+   }
+  ],
+  "draughts": 2
+ },
+ "fights": [
+  {
+   "id": "drowned_mother",
+   "name": "The Drowned Mother's brood (Damp Caves)",
+   "floor": 2,
+   "gear_region": 1,
+   "party_level": 2,
+   "venom_per_hit": 1,
+   "foes": [
+    {
+     "id": "pale_newt",
+     "name": "The Drowned Mother",
+     "leader": true,
+     "marks": [
+      "Venomous",
+      "Hardened",
+      "Savage"
+     ],
+     "leader_health": 3.0,
+     "row": "back",
+     "family": "beast"
+    },
+    {
+     "id": "pale_newt",
+     "marks": [
+      "Venomous"
+     ],
+     "row": "back",
+     "family": "beast"
+    },
+    {
+     "id": "pale_newt",
+     "marks": [
+      "Venomous"
+     ],
+     "row": "back",
+     "family": "beast"
+    },
+    {
+     "id": "leech_swarm",
+     "marks": [
+      "Venomous"
+     ],
+     "row": "front",
+     "family": "beast"
+    }
+   ],
+   "loadouts": [
+    {
+     "name": "Fresh ordinary short sword and quilted coat (M0)",
+     "weapon": {
+      "base": "companion_short_sword"
+     },
+     "body": {
+      "base": "quilted_coat"
+     }
+    },
+    {
+     "name": "Fresh ordinary sword and leather jerkin (M0)",
+     "weapon": {
+      "base": "companion_short_sword"
+     },
+     "body": {
+      "base": "leather_jerkin"
+     }
+    },
+    {
+     "name": "Ash spear (reach) and jerkin (M0)",
+     "weapon": {
+      "base": "ash_spear"
+     },
+     "body": {
+      "base": "leather_jerkin"
+     }
+    },
+    {
+     "name": "Sword and jerkin, mastered (M3)",
+     "weapon": {
+      "base": "companion_short_sword",
+      "mastery": 3
+     },
+     "body": {
+      "base": "leather_jerkin",
+      "mastery": 3
+     }
+    },
+    {
+     "name": "Woodcutter's axe, Heavy (M1)",
+     "weapon": {
+      "base": "woodcutters_axe",
+      "mods": [
+       "heavy"
+      ],
+      "mastery": 1
+     },
+     "body": {
+      "base": "leather_jerkin",
+      "mastery": 1
+     }
+    },
+    {
+     "name": "Riveted knife and quilted coat (M0): a weak find",
+     "weapon": {
+      "base": "riveted_knife"
+     },
+     "body": {
+      "base": "quilted_coat"
+     }
+    },
+    {
+     "name": "Deep start, level 1: fresh sword and jerkin",
+     "weapon": {
+      "base": "companion_short_sword"
+     },
+     "body": {
+      "base": "leather_jerkin"
+     },
+     "party_level": 1
+    }
+   ]
+  },
+  {
+   "id": "drowned_mother_tuned",
+   "name": "Proposed: the Drowned Mother with 4x health (not 3x) and a second leech swarm in front",
+   "floor": 2,
+   "gear_region": 1,
+   "party_level": 2,
+   "venom_per_hit": 1,
+   "foes": [
+    {
+     "id": "pale_newt",
+     "name": "The Drowned Mother",
+     "leader": true,
+     "marks": [
+      "Venomous",
+      "Hardened",
+      "Savage"
+     ],
+     "leader_health": 4.0,
+     "row": "back",
+     "family": "beast"
+    },
+    {
+     "id": "pale_newt",
+     "marks": [
+      "Venomous"
+     ],
+     "row": "back",
+     "family": "beast"
+    },
+    {
+     "id": "pale_newt",
+     "marks": [
+      "Venomous"
+     ],
+     "row": "back",
+     "family": "beast"
+    },
+    {
+     "id": "leech_swarm",
+     "marks": [
+      "Venomous"
+     ],
+     "row": "front",
+     "family": "beast"
+    },
+    {
+     "id": "leech_swarm",
+     "marks": [
+      "Venomous"
+     ],
+     "row": "front",
+     "family": "beast"
+    }
+   ],
+   "loadouts": [
+    {
+     "name": "Fresh ordinary short sword and quilted coat (M0)",
+     "weapon": {
+      "base": "companion_short_sword"
+     },
+     "body": {
+      "base": "quilted_coat"
+     }
+    },
+    {
+     "name": "Fresh ordinary sword and leather jerkin (M0)",
+     "weapon": {
+      "base": "companion_short_sword"
+     },
+     "body": {
+      "base": "leather_jerkin"
+     }
+    },
+    {
+     "name": "Ash spear (reach) and jerkin (M0)",
+     "weapon": {
+      "base": "ash_spear"
+     },
+     "body": {
+      "base": "leather_jerkin"
+     }
+    },
+    {
+     "name": "Sword and jerkin, mastered (M3)",
+     "weapon": {
+      "base": "companion_short_sword",
+      "mastery": 3
+     },
+     "body": {
+      "base": "leather_jerkin",
+      "mastery": 3
+     }
+    },
+    {
+     "name": "Riveted knife and quilted coat (M0): a weak find",
+     "weapon": {
+      "base": "riveted_knife"
+     },
+     "body": {
+      "base": "quilted_coat"
+     }
+    },
+    {
+     "name": "Deep start, level 1: fresh sword and jerkin",
+     "weapon": {
+      "base": "companion_short_sword"
+     },
+     "body": {
+      "base": "leather_jerkin"
+     },
+     "party_level": 1
+    }
+   ]
+  },
+  {
+   "id": "heartrot",
+   "name": "The Heartrot (the Grove, off the Fungal Hollows)",
+   "floor": 3,
+   "gear_region": 2,
+   "party_level": 3,
+   "summon": {
+    "id": "spider",
+    "every_rounds": 3,
+    "max": 3
+   },
+   "foes": [
+    {
+     "id": "heartrot",
+     "name": "The Heartrot",
+     "leader": true,
+     "row": "front",
+     "family": "beast"
+    },
+    {
+     "id": "spider",
+     "row": "front",
+     "family": "beast"
+    },
+    {
+     "id": "spider",
+     "row": "front",
+     "family": "beast"
+    }
+   ],
+   "loadouts": [
+    {
+     "name": "Fresh ordinary iron sword and studded jerkin (M0)",
+     "weapon": {
+      "base": "iron_sword"
+     },
+     "body": {
+      "base": "studded_jerkin"
+     }
+    },
+    {
+     "name": "Sword and jerkin, mastered (M3)",
+     "weapon": {
+      "base": "iron_sword",
+      "mastery": 3
+     },
+     "body": {
+      "base": "studded_jerkin",
+      "mastery": 3
+     }
+    },
+    {
+     "name": "Goblin cleaver, Heavy (M2)",
+     "weapon": {
+      "base": "goblin_cleaver",
+      "mods": [
+       "heavy"
+      ],
+      "mastery": 2
+     },
+     "body": {
+      "base": "studded_jerkin",
+      "mastery": 2
+     }
+    },
+    {
+     "name": "Boar spear and goblin scale (M2)",
+     "weapon": {
+      "base": "boar_spear",
+      "mastery": 2
+     },
+     "body": {
+      "base": "goblin_scale",
+      "mastery": 2
+     }
+    },
+    {
+     "name": "Exceptional sword, slow growth (M0)",
+     "weapon": {
+      "base": "iron_sword",
+      "quality": "exceptional",
+      "growth": "slow"
+     },
+     "body": {
+      "base": "studded_jerkin"
+     }
+    },
+    {
+     "name": "Mines leftovers: axe and leather jerkin (M3)",
+     "weapon": {
+      "base": "woodcutters_axe",
+      "mastery": 3
+     },
+     "body": {
+      "base": "leather_jerkin",
+      "mastery": 3
+     }
+    }
+   ]
+  },
+  {
+   "id": "headsman",
+   "name": "The Headsman (Execution Halls, off the Jail)",
+   "floor": 4,
+   "gear_region": 2,
+   "party_level": 3,
+   "coin": 0.2,
+   "foes": [
+    {
+     "id": "headsman",
+     "name": "The Headsman",
+     "leader": true,
+     "row": "front",
+     "family": "goblin"
+    },
+    {
+     "id": "goblin_guard",
+     "row": "front",
+     "family": "goblin"
+    },
+    {
+     "id": "goblin",
+     "row": "front",
+     "family": "goblin"
+    }
+   ],
+   "loadouts": [
+    {
+     "name": "Fresh ordinary iron sword and studded jerkin (M0)",
+     "weapon": {
+      "base": "iron_sword"
+     },
+     "body": {
+      "base": "studded_jerkin"
+     }
+    },
+    {
+     "name": "Sword and jerkin, mastered (M3)",
+     "weapon": {
+      "base": "iron_sword",
+      "mastery": 3
+     },
+     "body": {
+      "base": "studded_jerkin",
+      "mastery": 3
+     }
+    },
+    {
+     "name": "Light mace (smash) and goblin scale (M3)",
+     "weapon": {
+      "base": "light_mace",
+      "mastery": 3
+     },
+     "body": {
+      "base": "goblin_scale",
+      "mastery": 3
+     }
+    },
+    {
+     "name": "Goblin-bane sword and goblin scale (M3)",
+     "weapon": {
+      "base": "iron_sword",
+      "mods": [
+       "goblin_bane"
+      ],
+      "mastery": 3
+     },
+     "body": {
+      "base": "goblin_scale",
+      "mastery": 3
+     }
+    },
+    {
+     "name": "Biting cleaver and goblin scale (M3)",
+     "weapon": {
+      "base": "goblin_cleaver",
+      "mods": [
+       "biting"
+      ],
+      "mastery": 3
+     },
+     "body": {
+      "base": "goblin_scale",
+      "mastery": 3
+     }
+    },
+    {
+     "name": "Light mace and goblin scale, well mastered (M6)",
+     "weapon": {
+      "base": "light_mace",
+      "mastery": 6
+     },
+     "body": {
+      "base": "goblin_scale",
+      "mastery": 6
+     }
+    }
+   ]
+  },
+  {
+   "id": "headsman_tuned",
+   "name": "Proposed: the Headsman at 55 health (not 70), damage 5-8 (not 6-10)",
+   "floor": 4,
+   "gear_region": 2,
+   "party_level": 3,
+   "coin": 0.2,
+   "foes": [
+    {
+     "id": "headsman",
+     "name": "The Headsman",
+     "leader": true,
+     "row": "front",
+     "family": "goblin",
+     "health_override": 55,
+     "damage_override": [
+      5,
+      8
+     ]
+    },
+    {
+     "id": "goblin_guard",
+     "row": "front",
+     "family": "goblin"
+    },
+    {
+     "id": "goblin",
+     "row": "front",
+     "family": "goblin"
+    }
+   ],
+   "loadouts": [
+    {
+     "name": "Fresh ordinary iron sword and studded jerkin (M0)",
+     "weapon": {
+      "base": "iron_sword"
+     },
+     "body": {
+      "base": "studded_jerkin"
+     }
+    },
+    {
+     "name": "Drowned pick and keeper's mail (region 3, M0)",
+     "weapon": {
+      "base": "drowned_pick"
+     },
+     "body": {
+      "base": "keeper_mail"
+     }
+    },
+    {
+     "name": "Sword and jerkin, mastered (M3)",
+     "weapon": {
+      "base": "iron_sword",
+      "mastery": 3
+     },
+     "body": {
+      "base": "studded_jerkin",
+      "mastery": 3
+     }
+    },
+    {
+     "name": "Light mace (smash) and goblin scale (M3)",
+     "weapon": {
+      "base": "light_mace",
+      "mastery": 3
+     },
+     "body": {
+      "base": "goblin_scale",
+      "mastery": 3
+     }
+    },
+    {
+     "name": "Goblin-bane sword and goblin scale (M3)",
+     "weapon": {
+      "base": "iron_sword",
+      "mods": [
+       "goblin_bane"
+      ],
+      "mastery": 3
+     },
+     "body": {
+      "base": "goblin_scale",
+      "mastery": 3
+     }
+    },
+    {
+     "name": "Biting cleaver and goblin scale (M3)",
+     "weapon": {
+      "base": "goblin_cleaver",
+      "mods": [
+       "biting"
+      ],
+      "mastery": 3
+     },
+     "body": {
+      "base": "goblin_scale",
+      "mastery": 3
+     }
+    },
+    {
+     "name": "Light mace and goblin scale, well mastered (M6)",
+     "weapon": {
+      "base": "light_mace",
+      "mastery": 6
+     },
+     "body": {
+      "base": "goblin_scale",
+      "mastery": 6
+     }
+    }
+   ]
+  }
+ ]
+}

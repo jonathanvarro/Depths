@@ -156,6 +156,7 @@ func _initialize() -> void:
 	main._map.events[box] = load("res://data/events/chest_abandoned_pack.tres")
 	main._map.triggered.erase(box)
 	var before_items: int = main._party_state.supplies.slots_used()
+	main._room_events.rng.seed = 4242  # fixed dice: searching can also loose a rat (1 in 8), which is not this test
 	main._run_event(box)
 	await process_frame
 	for tries in 6:

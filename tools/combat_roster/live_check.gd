@@ -158,7 +158,7 @@ func run() -> void:
 	settings["flashes"] = false
 	Engine.set_meta(Settings.STATE,settings)
 	Engine.set_meta(Settings.STATE+"_loaded",true)
-	load("res://scripts/save_game.gd").set_path(out+"/isolated-save.dat")
+	load("res://scripts/save_game.gd").set_save_path(out+"/isolated-save.dat")
 	root.size = DIMENSIONS[0]
 	var main = load("res://scenes/main.tscn").instantiate()
 	main.play_opening = false

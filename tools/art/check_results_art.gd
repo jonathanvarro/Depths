@@ -90,7 +90,7 @@ func run() -> void:
 	# Exercise a real victory too, with an isolated project-local save and no
 	# delete operation. Rewards must pass through the art screen exactly once.
 	var save = load("res://scripts/save_game.gd")
-	save.set_path("res://build/art130-review-save.dat")
+	save.set_save_path("res://build/art130-review-save.dat")
 	save.set_continue_requested(false)
 	var main = load("res://scenes/main.tscn").instantiate()
 	main.play_opening = false

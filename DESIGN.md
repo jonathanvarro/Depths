@@ -505,6 +505,35 @@ Allow moments of recovery within the overall decline. A defensible room or usefu
 
 Returning safely with useful gains should matter even when the bottom is not reached. Exact return-travel hazards, stair rules, and expedition persistence are unresolved.
 
+## Floor junctions — owner layout direction, 2026-11-25 (#300)
+
+**Status (2026-11-29):** built since this was written: the area network in `scripts/areas.gd` (2026-11-26) follows this map, with the Buried City added beyond the Black Reservoir. Lines below that call it "not implemented" are the original record.
+
+Floors may have **two or more exits leading to distinct areas/floors**. Optional lairs and quest packages remain authored areas within a floor; floor junctions additionally branch the wider cave's travel network. This remains one connected cave with the surface camp as home.
+
+The owner specified the following area connections, correcting the first junction to the **Damp Caves**, not the Abandoned Mines. **Cavern** replaces Goblin Outskirts and is retained to match the transition to the approved rest-area art. **Fungal Hollows** is Codex's working replacement for Fungal Caverns, chosen under the owner's request to distinguish that side area from Cavern.
+
+```text
+Abandoned Mines
+  `-- Damp Caves
+        |-- Cavern (formerly Goblin Outskirts)
+        |     `-- Rest Area
+        |           `-- Goblin Fortress
+        |                 |-- Throne Room [quest boss lair]
+        |                 |-- Jail [side route]
+        |                 |     `-- Execution Halls [small, exceptionally difficult boss lair]
+        |                 `-- Drowned Galleries
+        |                       `-- Black Reservoir
+        `-- Fungal Hollows [side route; formerly Fungal Caverns]
+              `-- Grove [small, exceptionally difficult boss lair]
+```
+
+The **Rest Area** is the destination for a route the player and quartermaster establish from the surface camp. Reaching and securing it first makes that connection an earned expedition milestone. Exact travel costs, recovery and unlock tasks remain open; preserve underground-rest expedition continuity rather than assuming surface-camp rules.
+
+Keep the following clear as the layout is developed: exceptional boss lairs have readable danger warnings and a chance to withdraw before commitment; side routes have distinct worthwhile rewards while essential progression supplies remain available elsewhere; the Throne Room quest boss does not gate the independent Drowned Galleries exit. Distinguish wet eroded rock in Damp Caves from dense fungal life in Fungal Hollows. Use area names as the primary map labels; depth/difficulty need not uniquely identify an area.
+
+The connections above are design direction, **not implemented travel**. Exact branch length, return/rejoin behavior, exit placement, difficulty/rewards and floor numbering remain to be designed. Current gameplay still travels by depth +1/-1. Implementation needs distinct area identities and paired exit/arrival points, with saved exploration/state, procedural seeds, quests, map discovery and quartermaster/scout destinations. Areas at equal depth must remain distinct. Existing numeric theme bindings and asset paths have not been renamed.
+
 ## Story direction — decided 2026-10-19 (#122, #123)
 
 **Scope:** the cave is the main setting. The next "site" is **deeper within the same cave**, and the story centres here rather than across many places. Other settings aren't ruled out for later. The aim is compelling gameplay, with room for characters to talk and explain the story and setting. This replaces the multi-site route in the next section for now.
@@ -823,7 +852,7 @@ Each companion has a distinct role, personality, vulnerability, and reason to en
 
 **Camp screens without scrolling (owner, 2026-10-25):**
 - **Your tent:** one short training line per hero (level-up choices when one is ready), then **Rest** with a single line about what it does. There's no day count, because the day shows on the main screen. A **Store** button opens the stash: the stash on the left, the pack on the right, on the same Field kit view as the merchant. One tap moves one item, or all the gold.
-- **Mine path:** a reminder card for the current quest, showing the giver in silhouette, the quest's title, a very short brief and the floor. Beside it: who's going (and who stays with the nurse), **Head back down**, any scouts' routes, and the next route to earn.
+- **Quartermaster at the mine path (#296):** Garran's Supplies / Routes / Talk desk shows the current quest brief, who can go and who stays with the nurse, the standing allowance and its permanent upgrades, and scout-route progress/prices. Choosing a route opens preparation without spending; the fee is paid once on Enter, with Back returning free. Existing costs, allowance rules and scout unlocks remain.
 - **The campfire** now holds the quest list (briefs and floors), the king's contract, and every "Talk to…" prompt. The news marker shows there, for the moment.
   - It fits without scrolling too. The quest lines are in small print, and the camp's chatter shows only when nothing else is waiting. The recruits are compact cards side by side (four fit, with a Fixer in the party): face, name, role, health and damage, the role's perk, strength and weakness in a word each, and **Invite**. Their personality and full details are on hover. The party sits on one line, with **Dismiss** beside each recruit.
 

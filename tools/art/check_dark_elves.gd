@@ -77,7 +77,7 @@ func run() -> void:
 	await process_frame
 	# Never touch the owner's slot or existing test saves. Leave this ignored
 	# fixture output in place; there is deliberately no delete operation.
-	SAVE.set_path("res://build/art131-review-save.dat")
+	SAVE.set_save_path("res://build/art131-review-save.dat")
 	SAVE.set_continue_requested(false)
 	for phone in [false,true]:
 		root.size = Vector2i(1278,590) if phone else Vector2i(1280,720)

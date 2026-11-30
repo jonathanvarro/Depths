@@ -72,7 +72,8 @@ func _initialize() -> void:
 	check("a first injury explains itself", main._hint == "tip_injury" and main._hint_text.contains("2 fewer slots"), main._hint_text)
 	_clear(main)
 
-	# The light failing.
+	# The light failing (really low: other light now holds the tip back, #323).
+	main._party_state.supplies.oil = Supplies.LANTERN_CAPACITY * 0.2
 	main._on_light_band_changed(Supplies.Light.DIM)
 	check("failing light says what it does and what helps", main._hint == "tip_dark" and main._hint_text.contains("oil"), main._hint)
 	_clear(main)
