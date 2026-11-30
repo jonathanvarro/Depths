@@ -8,7 +8,7 @@ func named(root_node: Node, title: String) -> Button:
 	return null
 
 func run() -> void:
-	SG.set_path("res://build/menu-polish-review/main-save.dat")
+	SG.set_save_path("res://build/menu-polish-review/main-save.dat")
 	SG.set_continue_requested(false)
 	for factor in [1.0, 1.3]:
 		Engine.get_meta("depths_settings")["text_size"] = "Larger" if factor > 1 else "Normal"

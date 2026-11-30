@@ -33,6 +33,10 @@ func _snap(name: String) -> void:
 	root.get_texture().get_image().save_png(dir + "/batch_" + tag + "_" + name + ".png")
 
 
+func _desk_text() -> String:
+	return " | ".join(main._camp._quartermaster_view.find_children("*", "Label", true, false).map(func(l): return l.text))
+
+
 func _body_text() -> String:
 	return " | ".join(main._camp._body.find_children("*", "Label", true, false).map(func(l): return l.text))
 
@@ -44,11 +48,16 @@ func _to_camp() -> void:
 	await create_timer(0.3).timeout
 
 
-func _head_down(label := "Head back down") -> void:
+## Down the mine from Garran's desk (#296): pick a route (1 = on foot),
+## head down, then Enter at the preparation screen (where the scouts are paid).
+func _head_down(depth := 1) -> void:
 	main._camp._close_activity()
 	main._camp._buttons["cave"].pressed.emit()
 	await process_frame
-	_press(main._camp, label)
+	var desk = main._camp._quartermaster_view
+	desk._route_buttons[depth].pressed.emit()
+	await process_frame
+	desk._departure.pressed.emit()
 	await create_timer(0.2).timeout
 	_press(main._preparation, "Enter the mine")
 	await create_timer(0.3).timeout
@@ -139,7 +148,8 @@ func _initialize() -> void:
 	check("one trip to floor 2 counted", camp.times_reached(2) == 1)
 	main._camp._buttons["cave"].pressed.emit()
 	await process_frame
-	check("the route isn't offered yet", not main._camp._body.find_children("*", "Button", true, false).any(func(b): return b.text.begins_with("Route to the")) and _body_text().contains("(1/2)"))
+	var desk = main._camp._quartermaster_view
+	check("the route isn't offered yet", desk._route_buttons[2].disabled and _desk_text().contains("Surveyed 1/2"), _desk_text())
 	await _head_down()
 	main._go_to_floor(2, main.Arrival.FROM_ABOVE)
 	await _to_camp()
@@ -148,8 +158,8 @@ func _initialize() -> void:
 	main._camp._buttons["cave"].pressed.emit()
 	await process_frame
 	await _snap("route")
-	check("after two trips the route is offered", main._camp._body.find_children("*", "Button", true, false).any(func(b): return b.text.begins_with("Route to the Damp Caves")))
-	await _head_down("Route to the Damp Caves")
+	check("after two trips the route is offered", not desk._route_buttons[2].disabled and _desk_text().contains("Damp Caves · Scouts' route"))
+	await _head_down(2)
 	check("it costs 20g and starts on floor 2", ps.supplies.gold == 25 and main._depth == 2, "gold %d depth %d" % [ps.supplies.gold, main._depth])
 	# Deeper routes (owner 2026-10-20): each floor its own, dearer the deeper.
 	var scouts = camp.get_script().new()

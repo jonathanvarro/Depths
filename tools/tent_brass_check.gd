@@ -8,7 +8,7 @@ var failures: Array[String] = []
 var output := ""
 
 func _initialize() -> void:
-	SAVE.set_path("res://build/tent-brass-check/save.dat")
+	SAVE.set_save_path("res://build/tent-brass-check/save.dat")
 	Engine.set_meta("depths_settings",SETTINGS.DEFAULTS.duplicate())
 	Engine.set_meta("depths_settings_loaded",true)
 	UI.install()

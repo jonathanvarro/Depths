@@ -13,6 +13,10 @@ Format:
 
 ---
 
+## 2026-11-29 – Claude (merged PRs #299 Garran and #301 junctions)
+- Did: owner asked to merge both. #299: camp screen takes Garran's desk; main keeps the preparation screen's suited areas and pays scouts only on Enter; carried into the desk: route titles and the departure button by area name, "the priest" (was nurse), and nights left for those staying behind. `quartermaster_ui_check` used the old `SAVE.set_path` (renamed `set_save_path` by #323): fixed; 205 checks pass. #301: docs only, with a DESIGN.md status line that the network has since been built. Suite fixes: batch/recruit/story checks now read Garran's desk; condition_check really lowers the oil (#323 holds the tip back when other light covers you); chest_tiers_check fixes the dice (an old pack can loose a rat 1 in 8, so it was flaky before this).
+- Also renamed `SAVE.set_path` to `set_save_path` in twelve native review fixtures outside the suite (tools/art, combat_roster, creature_refinement, field_kit_v3, tent_brass).
+
 ## 2026-11-29 – Claude (tidying: last Damp Caves sounds; issue status)
 - Did: the four unused #302 sounds are live (#310): `step-splash` on a Damp Caves puddle step (`marks["shallow"]`, in place of the usual footstep) and the three drips as an occasional distant drip on about 12% of Damp Caves steps (`Sounds.now_and_then`, presentation dice only; `DRIP_CHANCE` in main). damp_art_check now fails if any file in `audio/damp-caves-v1` goes unused. Closed #310 and #304 (decided and built); #305's first slice ticked, its open items (bonus sizes, Scout/Soldier gates, gate placement, the portal) stay open there.
 - Next: owner decisions on PRs #299 and #301.

@@ -11,7 +11,7 @@ func _initialize() -> void:
 	if OS.get_cmdline_user_args().size()>1:
 		for id in CASES:CASES[id]=CASES[id].replace("creatures-refined-v2",OS.get_cmdline_user_args()[1])
 	DirAccess.make_dir_recursive_absolute(OUT+"/captures")
-	preload("res://scripts/save_game.gd").set_path(OUT+"/private-save.dat")
+	preload("res://scripts/save_game.gd").set_save_path(OUT+"/private-save.dat")
 	Engine.set_meta("depths_settings",preload("res://scripts/settings.gd").DEFAULTS.duplicate())
 	Engine.set_meta("depths_settings_loaded",true)
 	call_deferred("run")

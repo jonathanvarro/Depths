@@ -127,8 +127,8 @@ func _initialize() -> void:
 	check("the campfire is marked: someone has something to say", cs._buttons["fire"].icon != null and cs._buttons["fire"].accessibility_name.contains("new conversation") and cs._buttons["cave"].icon == null)
 	cs.open_activity("cave")
 	await process_frame
-	var body := " | ".join(cs._body.find_children("*", "Label", true, false).map(func(l): return l.text))
-	check("the cave path's card reminds of the current quest", body.contains("Those Left Behind") and body.contains("Floor 1"))
+	var body := " | ".join(cs._quartermaster_view.find_children("*", "Label", true, false).map(func(l): return l.text))  # Garran's desk (#296)
+	check("the cave path's card reminds of the current quest", body.contains("Those Left Behind") and body.contains("Floor 1"), body)
 	check("...and has no talk on it", not cs._body.find_children("*", "Button", true, false).any(func(b): return b.text.begins_with("Talk to")))
 	if dir != "":
 		await _snap("camp_cave")

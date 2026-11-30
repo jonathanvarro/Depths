@@ -139,7 +139,7 @@ func _routes() -> void:
 	var ready: Array=camp.available(party)
 	_rows.add_child(text_label("Going: "+", ".join(PackedStringArray(ready.map(func(hero):return hero.display_name))) if not ready.is_empty() else "No one is fit to go. Rest or find companions at the fire.",18,Kit.AMBER))
 	var recovering: Array=party.living_members().filter(func(hero):return hero not in ready)
-	if not recovering.is_empty():_rows.add_child(text_label("Staying with the priest: "+", ".join(PackedStringArray(recovering.map(func(hero):return hero.display_name))),17,Kit.MUTED))
+	if not recovering.is_empty():_rows.add_child(text_label("Staying with the priest: "+", ".join(PackedStringArray(recovering.map(func(hero):return "%s (%s)"%[hero.display_name,_nights(camp.ready_on(hero)-camp.day)]))),17,Kit.MUTED))  # how long, as before (#296 merge)
 	var quest: String=QUESTS.current(camp)
 	if quest!="":_rows.add_child(text_label(QUESTS.INFO[quest]["title"]+" · "+QUESTS.brief(camp,quest),17,Kit.MUTED))
 	var standard:=_route_button(1,"Floor 1 · Mine entrance","Free. Descend through the workings yourself.",true)
@@ -151,11 +151,14 @@ func _routes() -> void:
 	var price: int=0 if selected_depth==1 else camp.route_price(selected_depth)
 	var can_pay: bool=price==0 or camp.can_afford(party,price)
 	_departure.disabled=ready.is_empty() or not can_pay or (selected_depth>1 and not camp.route_open(selected_depth))
-	_departure.text="Head back down" if selected_depth==1 else "Prepare for floor %d · %d gold"%[selected_depth,price]
+	_departure.text="Head back down" if selected_depth==1 else "Prepare for the %s · %d gold"%[Areas.area_name(Areas.route_area(selected_depth)),price]
 	_fee.text="Next: check the party and equipment. Back to camp costs nothing." if price==0 else "Scouts are paid only when you choose Enter the mine."
 	if not can_pay:
 		var shortage: int=maxi(0,price-party.supplies.gold-camp.stash.gold)
 		_fee.text="Need %d more gold for the scouts."%shortage
+
+func _nights(count: int) -> String:
+	return "a night" if count <= 1 else "%d nights"%count
 
 func _route_button(depth: int,title: String,detail: String,earned: bool) -> Button:
 	var box:=_card(title)
