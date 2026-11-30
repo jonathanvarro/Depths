@@ -98,7 +98,7 @@ def main():
     data["validation"] = {"pngs_decoded": 6, "approved_reference_hashes_match": 6,
         "visual_review": "All six inspected; scale-marker revision inspected for H1-H5. Painted scale and rotations remain approximate; metric diagram is the proposed height reference.",
         "runtime_tests": "Not applicable: concept art is excluded from Godot import; no models or runtime edits.",
-        "owner_review": "pending"}
+        "owner_review": "approved proportions in chat 2026-11-29" if data.get("owner_approval") else "pending"}
     MANIFEST.write_text(json.dumps(data, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
     (OUT / "proposed-scale.svg").write_text(scale_svg(data["assets"]), encoding="utf-8")
     ET.parse(OUT / "proposed-scale.svg")
@@ -112,6 +112,9 @@ def main():
 <nav>''' + nav + '''</nav><figure><img class="scale" src="proposed-scale.svg" alt="Shared proposed metric scale beside a 1.7 metre adult"><figcaption class="note">Height includes growth/bloom, excludes weapons. Fairy: about 0.3 m husk / 0.5 m with threads. Sizes are proposals for review, not measured mesh bounds or gameplay changes.</figcaption></figure>
 ''' + "\n".join(sections) + '''<section><h2>Production handoff</h2><p>Next after the owner proportion check: rigged opaque models, requested clips, rooted remains, map and bestiary art, native phone/desktop validation. No runtime assets or encounter assignments are changed by these sheets.</p>
 <p><a href="generation.json">Exact built-in imagegen prompts, references and hashes</a> · <a href="../../../docs/hollows-grove-turnarounds.md">Handoff and review notes</a></p></section></main></html>'''
+    if data.get("owner_approval"):
+        gallery=gallery.replace("owner approval of these turnarounds is pending", "the owner approved these proportions for modelling on 2026-11-29")
+        gallery=gallery.replace("Next after the owner proportion check:", "The proportion check is approved. Production scope:")
     (OUT / "inspector.html").write_text(gallery, encoding="utf-8")
     (OUT / ".gdignore").write_text("", encoding="utf-8")
     # Check gallery resource links without opening a foreground browser.

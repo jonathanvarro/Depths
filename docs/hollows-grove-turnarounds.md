@@ -8,7 +8,8 @@ The selected Flower Knight is the accepted **masculine v2**.
 
 These are the first stage of `docs/hollows-grove-models-brief.md`, not model
 delivery. Its instruction is: "The owner checks these quickly; they are not
-a new design round." Owner approval of the new turnarounds is **pending**.
+a new design round." The owner approved the six proportions on 2026-11-29:
+**"Yes, these proportions are great."**
 The earlier concept approval remains recorded separately and unchanged.
 
 ## Proposed proportions
@@ -59,13 +60,12 @@ has `.gdignore`; no Godot scenes, animation clips, import settings, encounter
 bindings, saves, rules or sounds change. Runtime and physical phone checks
 belong to production models, not this raster review.
 
-## Next after the proportion check
+## Production after the approved proportion check
 
-Build H1-H6 with the existing wrapper API and named clips in the brief,
-then the three static rooted remains. Follow the agreed opacity, metric
-registration, animation-envelope and draw budgets. Supply map silhouettes,
-bestiary thumbnails, optional original/CC0 cries and native private-desktop
-desktop/phone captures. Claude owns later live EnemyType, encounter, ambient
+H1-H6 and the three static rooted remains are now built with the wrapper API,
+named clips, opaque/fade split, map/bestiary contours and original sound
+candidates. Native captures and contracts: `docs/hollows-grove-models.md`.
+Claude owns later live EnemyType, encounter, ambient
 and dressing assignment. The selected #304 Glow and toll rules are already
 built; creature glow remains mood-only and does not add gameplay lights.
 

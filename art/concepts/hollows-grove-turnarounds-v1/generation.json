@@ -2,7 +2,7 @@
   "issue": 320,
   "date": "2026-11-29",
   "tool": "built-in image_gen",
-  "stage": "Turnaround candidates; owner proportion review pending. No models or gameplay changes.",
+  "stage": "Six turnaround proportions approved for modelling; production geometry has separate validation.",
   "scale_note": "The painted figures and view labels are illustrative, not orthographic measurements. The separate metric scale diagram records proposed modelling heights. Camera perspective and unseen construction must be resolved in 3D.",
   "assets": [
     {
@@ -14,7 +14,7 @@
       "generated_source": "C:/Users/jonat/.codex/generated_images/01a14858-bf41-7241-a1a3-335ffc204971/exec-664a50d7-dcd9-4b19-810f-3b25b402d86b.png",
       "initial_generated_source": "C:/Users/jonat/.codex/generated_images/01a14858-bf41-7241-a1a3-335ffc204971/exec-102f9016-348f-41bd-b1a7-e7d47591bb5e.png",
       "scale_correction_prompt": "Use case: precise-object-edit.\nInput image 1 is the EDIT TARGET, a finished four-view character turnaround. Correct ONLY the grey 1.7 m comparison silhouette and its adjacent scale annotation. Keep all FOUR creature paintings, poses, face, handed equipment, materials, cropping, title, view labels, canvas dimensions, background and layout unchanged. Do not redesign or repaint the creatures. Keep grey figure within its left column and enlarge/reposition its existing annotation as needed without overlap. Shelfbound's top-to-ground height is 1.95 m, so the 1.7 m grey human must be 87% of that height, sharing the exact same baseline. Currently it is too small. On this 1774x887 sheet, ground is about y=756 and the creature top is y=84: the human should extend from about y=170 to y=756, not y=210 to y=756.\nThe pixel coordinates describe the existing input; retain the same composition and aspect ratio. This is a strict scale-marker correction, not a new concept. If metric guides cannot be made accurate, remove those extra height guides rather than inventing measurements; the labelled grey comparison must be correctly proportional.",
-      "approval": "pending owner review",
+      "approval": "proportions approved for modelling",
       "width": 1774,
       "height": 887,
       "mode": "RGB",
@@ -35,7 +35,7 @@
       "generated_source": "C:/Users/jonat/.codex/generated_images/01a14858-bf41-7241-a1a3-335ffc204971/exec-f3b9f9ed-0e5e-46ca-bc2a-1fdbe1eec32a.png",
       "initial_generated_source": "C:/Users/jonat/.codex/generated_images/01a14858-bf41-7241-a1a3-335ffc204971/exec-a28add6a-eb53-4941-aa9a-94eb191a8cc7.png",
       "scale_correction_prompt": "Use case: precise-object-edit.\nInput image 1 is the EDIT TARGET, a finished four-view character turnaround. Correct ONLY the grey 1.7 m comparison silhouette and its adjacent scale annotation. Keep all FOUR creature paintings, poses, face, handed equipment, materials, cropping, title, view labels, canvas dimensions, background and layout unchanged. Do not redesign or repaint the creatures. Keep grey figure within its left column and enlarge/reposition its existing annotation as needed without overlap. The Fallen Explorer's hunched top-to-ground height is 1.65 m, so the 1.7 m grey human must be 103% of that height, sharing the same baseline. The human's head should be SLIGHTLY ABOVE the hood top; currently it is below. On this sheet ground is around y=740 and hood y=112: grey human should go from about y=93 to y=740. Use a neutral generic adult silhouette.\nThe pixel coordinates describe the existing input; retain the same composition and aspect ratio. This is a strict scale-marker correction, not a new concept. If metric guides cannot be made accurate, remove those extra height guides rather than inventing measurements; the labelled grey comparison must be correctly proportional.",
-      "approval": "pending owner review",
+      "approval": "proportions approved for modelling",
       "width": 1774,
       "height": 887,
       "mode": "RGB",
@@ -56,7 +56,7 @@
       "generated_source": "C:/Users/jonat/.codex/generated_images/01a14858-bf41-7241-a1a3-335ffc204971/exec-7de35f8a-d981-4b95-8ee6-baeb34304424.png",
       "initial_generated_source": "C:/Users/jonat/.codex/generated_images/01a14858-bf41-7241-a1a3-335ffc204971/exec-7bed33ac-d349-4cc8-ba85-fb6194b115c7.png",
       "scale_correction_prompt": "Use case: precise-object-edit.\nInput image 1 is the EDIT TARGET, a finished four-view character turnaround. Correct ONLY the grey 1.7 m comparison silhouette and its adjacent scale annotation. Keep all FOUR creature paintings, poses, face, handed equipment, materials, cropping, title, view labels, canvas dimensions, background and layout unchanged. Do not redesign or repaint the creatures. Keep grey figure within its left column and enlarge/reposition its existing annotation as needed without overlap. The Root Brute's low posture is 1.55 m tall and the grey human is 1.7 m. Therefore the human must be 110% of the Brute's complete top-to-ground height and stand with head ABOVE its highest hooked bark ridge. Currently the human is wrongly much shorter. Ground y=591, Brute top about y=208: human should extend from about y=171 to y=591. Keep the Brute low and broad. Do not change the Brute.\nThe pixel coordinates describe the existing input; retain the same composition and aspect ratio. This is a strict scale-marker correction, not a new concept. If metric guides cannot be made accurate, remove those extra height guides rather than inventing measurements; the labelled grey comparison must be correctly proportional.",
-      "approval": "pending owner review",
+      "approval": "proportions approved for modelling",
       "width": 1920,
       "height": 819,
       "mode": "RGB",
@@ -77,7 +77,7 @@
       "generated_source": "C:/Users/jonat/.codex/generated_images/01a14858-bf41-7241-a1a3-335ffc204971/exec-c4cabf08-193b-4414-8c31-a28fd880366c.png",
       "initial_generated_source": "C:/Users/jonat/.codex/generated_images/01a14858-bf41-7241-a1a3-335ffc204971/exec-afa8450a-54d2-4b96-a564-2faa1f4ebd87.png",
       "scale_correction_prompt": "Use case: precise-object-edit.\nInput image 1 is the EDIT TARGET, a finished four-view character turnaround. Correct ONLY the grey 1.7 m comparison silhouette and its adjacent scale annotation. Keep all FOUR creature paintings, poses, face, handed equipment, materials, cropping, title, view labels, canvas dimensions, background and layout unchanged. Do not redesign or repaint the creatures. Keep grey figure within its left column and enlarge/reposition its existing annotation as needed without overlap. The Sentinel's helmet fungi top-to-ground height is 2.05 m and poleaxe tip 2.2 m. The 1.7 m grey human must therefore be 83% of the fungi-top height and 77% of the poleaxe height, sharing the baseline. Currently the human is too small. On this sheet floor y=770, fungi top y=110 and poleaxe y=101: human should extend from y=223 to y=770. Remove misleading horizontal metric guide lines/labels; retain only '1.7 m reference' next to the correctly scaled human.\nThe pixel coordinates describe the existing input; retain the same composition and aspect ratio. This is a strict scale-marker correction, not a new concept. If metric guides cannot be made accurate, remove those extra height guides rather than inventing measurements; the labelled grey comparison must be correctly proportional.",
-      "approval": "pending owner review",
+      "approval": "proportions approved for modelling",
       "width": 1774,
       "height": 887,
       "mode": "RGB",
@@ -98,7 +98,7 @@
       "generated_source": "C:/Users/jonat/.codex/generated_images/01a14858-bf41-7241-a1a3-335ffc204971/exec-35d07349-bd03-4fed-a01d-ad2225a513cc.png",
       "initial_generated_source": "C:/Users/jonat/.codex/generated_images/01a14858-bf41-7241-a1a3-335ffc204971/exec-025f7bf9-59a4-4122-8df5-8132f71d3454.png",
       "scale_correction_prompt": "Use case: precise-object-edit.\nInput image 1 is the EDIT TARGET, a finished four-view character turnaround. Correct ONLY the grey 1.7 m comparison silhouette and its adjacent scale annotation. Keep all FOUR creature paintings, poses, face, handed equipment, materials, cropping, title, view labels, canvas dimensions, background and layout unchanged. Do not redesign or repaint the creatures. Keep grey figure within its left column and enlarge/reposition its existing annotation as needed without overlap. The Flower Knight's height INCLUDING flower is 2.25 m. The 1.7 m grey human must therefore be 76% of flower-top to ground height. Currently it is only 55%, making the knight look like a 3-metre giant. On this sheet ground is about y=795 and flower top y=82: make human extend from about y=256 to y=795, not y=400 to y=795. Keep the knight, flower and spear unchanged; the spear is only slightly taller than the bloom and will be measured during modelling.\nThe pixel coordinates describe the existing input; retain the same composition and aspect ratio. This is a strict scale-marker correction, not a new concept. If metric guides cannot be made accurate, remove those extra height guides rather than inventing measurements; the labelled grey comparison must be correctly proportional.",
-      "approval": "pending owner review",
+      "approval": "proportions approved for modelling",
       "width": 1672,
       "height": 941,
       "mode": "RGB",
@@ -119,7 +119,7 @@
       "generated_source": "C:/Users/jonat/.codex/generated_images/01a14858-bf41-7241-a1a3-335ffc204971/exec-5a7ed480-2033-469d-8eb1-c38bc6d8f6d2.png",
       "initial_generated_source": null,
       "scale_correction_prompt": null,
-      "approval": "pending owner review",
+      "approval": "proportions approved for modelling",
       "width": 1920,
       "height": 819,
       "mode": "RGB",
@@ -137,6 +137,11 @@
     "approved_reference_hashes_match": 6,
     "visual_review": "All six inspected; scale-marker revision inspected for H1-H5. Painted scale and rotations remain approximate; metric diagram is the proposed height reference.",
     "runtime_tests": "Not applicable: concept art is excluded from Godot import; no models or runtime edits.",
-    "owner_review": "pending"
+    "owner_review": "approved proportions in chat 2026-11-29"
+  },
+  "owner_approval": {
+    "date": "2026-11-29",
+    "quote": "Yes, these proportions are great",
+    "scope": "Six turnaround proportions and shared metric scale proposal, not automatic final model/style approval."
   }
 }

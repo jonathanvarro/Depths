@@ -39,8 +39,10 @@ before.
 Turnaround candidates are now in
 `art/concepts/hollows-grove-turnarounds-v1/inspector.html` (#320);
 `docs/hollows-grove-turnarounds.md` records proposed metric proportions and
-the remaining painted-view/scale limitations. Owner proportion review is
-pending. These sheets do not approve or deliver the production models.
+the remaining painted-view/scale limitations. The owner approved the six
+proportions on 2026-11-29: "Yes, these proportions are great."
+Production assets, validation and integration handoff are recorded in
+`docs/hollows-grove-models.md`; this brief remains their contract.
 
 ## Step 2: the 3D contract (as `damp-creatures-v1`)
 

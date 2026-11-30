@@ -1,0 +1,11 @@
+[gd_scene load_steps=3 format=3]
+[ext_resource type="Script" path="res://art/enemies/hollows-grove-v1/actor.gd" id="script"]
+[ext_resource type="PackedScene" path="res://art/enemies/hollows-grove-v1/fairy-light.glb" id="model"]
+[node name="HollowsCreature" type="Node3D"]
+script=ExtResource("script")
+pose_bounds={"drift": AABB(-0.220017, 0.015528, -0.089555, 0.339255, 0.524207, 0.201001), "flee": AABB(-0.195553, 0.015661, -0.166671, 0.365925, 0.590000, 0.247646), "idle": AABB(-0.222291, 0.015600, -0.080976, 0.344615, 0.524060, 0.161951), "vanish": AABB(-0.188962, 0.015661, -0.080976, 0.299286, 0.500000, 0.161951)}
+ambient=true
+metadata/asset_id="fairy-light"
+metadata/visual_height=0.539661
+held_poses=PackedStringArray("drift")
+[node name="Model" parent="." instance=ExtResource("model")]
