@@ -1,0 +1,30 @@
+[gd_resource type="Resource" script_class="EnemyType" format=3]
+
+[ext_resource type="Script" path="res://scripts/injury.gd" id="1_inj"]
+[ext_resource type="Resource" path="res://data/injuries/deep_wound.tres" id="2_deep"]
+[ext_resource type="Resource" path="res://data/injuries/limp.tres" id="3_limp"]
+[ext_resource type="PackedScene" path="res://art/enemies/monsters-v1/hollow-miner/scene.tscn" id="4_sprite"]
+[ext_resource type="PackedScene" path="res://art/enemies/hollows-grove-v1/fallen-explorer.tscn" id="model"]
+[ext_resource type="Script" path="res://scripts/enemy_type.gd" id="5_type"]
+
+[resource]
+script = ExtResource("5_type")
+display_name = "Fallen explorer"
+scene = ExtResource("4_sprite")
+model = ExtResource("model")
+max_health = 10
+damage_min = 2
+damage_max = 4
+accuracy = 0.75
+initiative = 10
+injury_chance = 0.08
+injuries = Array[ExtResource("1_inj")]([ExtResource("2_deep"), ExtResource("3_limp")])
+attack_verb = "cuts at"
+armour = 0
+tactic = 24
+intro = "A fallen explorer, still in a worn coat, the growth through it. Strike it up close and its growth may burst in your face: spore sickness. Reach weapons keep you clear."
+loot_line = "Still in the explorer's coat pocket: %s."
+threat = 3
+slow = false
+fears_fire = true
+family = ""

@@ -7,6 +7,7 @@ extends RefCounted
 ## spot at a cost of time and light. All numbers are first guesses to tune.
 
 const GearModel := preload("res://scripts/gear_model.gd")
+const Hollows := preload("res://scripts/hollows.gd")
 const Supplies := preload("res://scripts/supplies.gd")
 
 enum Result { ONGOING, VICTORY, DEFEAT, RETREAT }
@@ -35,7 +36,7 @@ const GOBLIN_SHIELD_CHANCE := 0.4
 ## Enemy intentions (#60): every enemy shows what it will do on its next
 ## turn - the action, never the target - so Defend, targeting and items are
 ## real choices. Each is planned after the enemy acts (and at the start).
-enum Intent { ATTACK, LUNGE, DART, WEB, BITE, SWING, HEAVY, SHIELD, KILLING_BLOW, SHOOT, BASH, BRACE, CALL, SCREECH, CLEAVER, RUSH, RECOVER, BEAT, SWOOP, SWELL, GRAB, CURL, SNARE, DRAIN, RALLY, BROOD, REACH, BITES, BIRTH, KEEN }
+enum Intent { ATTACK, LUNGE, DART, WEB, BITE, SWING, HEAVY, SHIELD, KILLING_BLOW, SHOOT, BASH, BRACE, CALL, SCREECH, CLEAVER, RUSH, RECOVER, BEAT, SWOOP, SWELL, GRAB, CURL, SNARE, DRAIN, RALLY, BROOD, REACH, BITES, BIRTH, KEEN, RISE, SWEEP, THRUST, BLOOM }
 const INTENT_TEXT := {
 	Intent.ATTACK: "attacking",
 	Intent.LUNGE: "lunging",
@@ -67,10 +68,29 @@ const INTENT_TEXT := {
 	Intent.BITES: "every head snapping",
 	Intent.BIRTH: "its belly opening",
 	Intent.KEEN: "drawing a long, rising note",
+	Intent.RISE: "its cords tightening",
+	Intent.SWEEP: "drawing back for a sweep",
+	Intent.THRUST: "levelling its spear",
+	Intent.BLOOM: "its flower opening",
 }
 ## The Choir of One's keening (the Buried City, 2026-11-27): every standing
 ## hero's nerves fray this much.
 const KEEN_STRAIN := 5.0
+## The Fungal Hollows' own (#320, owner 2026-11-30). A fallen Shelfbound
+## rises once with this share of its health, unless a blunt blow or fire
+## felled it. A Fallen Explorer struck up close bursts spores this often,
+## sickening the striker this long (hollows.gd rules: an Acolyte or the
+## spore veil halves it). A Sentinel braces every this many turns, and its
+## sweep hits each front-row hero this much lighter. The Flower Knight's
+## leaf shield halves every blow after the first until its next turn; its
+## thrust reaches the back row; once, at half health, it blooms and the
+## pollen sickens every hero.
+const RISE_SHARE := 0.4
+const SPORE_CHANCE := 0.34
+const SPORE_SICKNESS := 30
+const SENTINEL_BRACE_EVERY := 3
+const SWEEP_LIGHTER := 1
+const BLOOM_SICKNESS := 40
 ## The rest of #140's monsters. A curled beetle takes at most this much
 ## from a blow. A snared hero acts last next round. A lamp-eater drinks
 ## this much oil, or this much of a torch's life. Hounds hit harder while
@@ -177,6 +197,10 @@ class Foe:
 	var rested := false  # a slow foe: rested its last turn, acts the next
 	var acted_once := false  # a slow foe has had its first turn
 	var staggered := false  # Borrowed Pack: lost a head this turn (its pose)
+	var downed := false  # Shelfbound: collapsed, and its cords will drag it up next turn
+	var risen := false  # Shelfbound: it has risen once already
+	var turns := 0  # Hollow Sentinel: its turns so far (it braces every third)
+	var bloomed := false  # the Flower Knight: its one bloom
 
 	func in_back() -> bool:
 		return (row_override if row_override != "" else type.row) == "back"
@@ -220,9 +244,9 @@ const FIELD_REACH := 2
 ## A blow from behind lands this much harder.
 const REAR_DAMAGE := 1.5
 ## Moves that mark the tile they'll hit (so stepping off it avoids them).
-const MARKED_INTENTS: Array[Intent] = [Intent.HEAVY, Intent.REACH, Intent.KILLING_BLOW, Intent.CLEAVER]
+const MARKED_INTENTS: Array[Intent] = [Intent.HEAVY, Intent.REACH, Intent.KILLING_BLOW, Intent.CLEAVER, Intent.THRUST]
 ## Moves that don't need to reach the party: summons, drums, shields...
-const FAR_INTENTS: Array[Intent] = [Intent.CALL, Intent.BROOD, Intent.BIRTH, Intent.BEAT, Intent.SHIELD, Intent.BRACE, Intent.RALLY, Intent.CURL, Intent.SCREECH, Intent.RECOVER, Intent.SWELL, Intent.DRAIN, Intent.KEEN]
+const FAR_INTENTS: Array[Intent] = [Intent.CALL, Intent.BROOD, Intent.BIRTH, Intent.BEAT, Intent.SHIELD, Intent.BRACE, Intent.RALLY, Intent.CURL, Intent.SCREECH, Intent.RECOVER, Intent.SWELL, Intent.DRAIN, Intent.KEEN, Intent.RISE, Intent.BLOOM]
 ## Whether a cell can be stood in or seen through (set by main.gd).
 var open_cell := Callable()
 ## Optional legal terrain edge. Height differences are not walls to shoot
@@ -373,6 +397,9 @@ func plan(foe: Foe) -> void:
 
 func _plan(foe: Foe) -> void:
 	var hurt := foe.health * 2 < foe.type.max_health
+	if foe.downed:
+		foe.intent = Intent.RISE  # a fallen Shelfbound's cords drag it up (#320)
+		return
 	match foe.type.tactic:
 		EnemyType.Tactic.DARTING:
 			foe.intent = Intent.DART if hurt and not foe.glancing and rng.randf() < RAT_FLEE_CHANCE else Intent.LUNGE
@@ -448,6 +475,16 @@ func _plan(foe: Foe) -> void:
 			foe.intent = Intent.BITES
 		EnemyType.Tactic.CHOIR:
 			foe.intent = Intent.ATTACK if foe.intent == Intent.KEEN else Intent.KEEN
+		# The Fungal Hollows' own (#320).
+		EnemyType.Tactic.RISER, EnemyType.Tactic.SPORER:
+			foe.intent = Intent.SWING
+		EnemyType.Tactic.SENTINEL:
+			foe.intent = Intent.BRACE if (foe.turns + 1) % SENTINEL_BRACE_EVERY == 0 else Intent.SWEEP
+		EnemyType.Tactic.KNIGHT:
+			if not foe.bloomed and foe.health * 2 <= foe.type.max_health:
+				foe.intent = Intent.BLOOM
+			else:
+				foe.intent = Intent.SWING if foe.intent == Intent.THRUST else Intent.THRUST
 		EnemyType.Tactic.SHEPHERD:
 			var room := living_foes().size() < 4
 			foe.intent = Intent.BIRTH if foe.calls < SHEPHERD_BIRTHS and foe.intent != Intent.BIRTH and room else Intent.SWING
@@ -647,7 +684,7 @@ func foe_in_range(foe: Foe) -> bool:
 	# The Goblin King's long reach is the dark stage's back row; on the board
 	# he walks up to swing his staff (#257), his guards meeting you first.
 	var long_reach: bool = foe.type.reach_back and foe.type.tactic != EnemyType.Tactic.QUEEN
-	var reaches: bool = long_reach or foe.type.tactic == EnemyType.Tactic.ARCHER or foe.intent in [Intent.REACH, Intent.SWOOP, Intent.SHOOT]
+	var reaches: bool = long_reach or foe.type.tactic == EnemyType.Tactic.ARCHER or foe.intent in [Intent.REACH, Intent.SWOOP, Intent.SHOOT, Intent.THRUST]
 	return reaches and line_to(foe) != Vector2i.ZERO
 
 
@@ -686,7 +723,7 @@ func foe_can_reach(foe: Foe, hero: Companion) -> bool:
 			return hero_in_front(hero)
 		var back: Array = party.living_members().filter(func(h: Companion): return h.row == "back")
 		return back.is_empty() or hero.row == "back"
-	return foe.type.reach_back or foe.intent in [Intent.SWOOP, Intent.REACH] or hero_in_front(hero)
+	return foe.type.reach_back or foe.intent in [Intent.SWOOP, Intent.REACH, Intent.THRUST] or hero_in_front(hero)
 
 
 ## Held by a hollow miner (#140): loses their next turn struggling free,
@@ -781,8 +818,19 @@ func hero_attack(hero: Companion, target: Foe) -> Dictionary:
 			damage = maxi(1, floori(damage * GUARD_WALL_FACTOR))
 		target.health = maxi(0, target.health - damage)
 		_release(target, hero)
-		outcome = {"hit": true, "damage": damage, "killed": not target.is_alive()}
+		var collapsed := _collapse(target, hero)
+		outcome = {"hit": true, "damage": damage, "killed": not target.is_alive(), "downed": collapsed}
 		outcome["text"] = "%s strikes the %s for %d.%s" % [hero.display_name, target.name.to_lower(), damage, " It falls." if outcome["killed"] else ""]
+		if collapsed:
+			outcome["text"] += " It collapses - but the cords in its bones are still twitching."
+		if target.is_alive() and target.type.tactic == EnemyType.Tactic.KNIGHT and not target.shielded:
+			target.shielded = true  # the leaf shield comes up after the first blow (#320)
+			outcome["text"] += " The knight turns its leaf shield to meet the next blow."
+		if target.type.tactic == EnemyType.Tactic.SPORER and hero_in_front(hero) and not hero.has_reach() and rng.randf() < SPORE_CHANCE:
+			var units: int = Hollows.sickness_for(party, SPORE_SICKNESS)
+			Hollows.sicken(hero, units)
+			outcome["spores"] = true
+			outcome["text"] += " Its growth bursts - spores in %s's face." % hero.display_name
 		_credit(hero.weapon, "hit", target)
 		if outcome["killed"]:
 			Progression.note_deed(hero, "felled")
@@ -792,6 +840,84 @@ func hero_attack(hero: Companion, target: Foe) -> Dictionary:
 		outcome["text"] = "%s misses the %s." % [hero.display_name, target.name.to_lower()]
 	_check_end()
 	return outcome
+
+
+## A Shelfbound brought to 0 (#320): the first time, unless a blunt blow
+## felled it, it collapses at 1 health and its cords drag it up on its next
+## turn. Any blow while it lies there finishes it. Fire (a thrown torch)
+## goes round this, so it burns for good.
+func _collapse(target: Foe, hero: Companion) -> bool:
+	if target.type.tactic != EnemyType.Tactic.RISER or target.health > 0 or target.risen or target.downed:
+		return false
+	if hero and strike_of(hero) == "smash":
+		return false
+	target.health = 1
+	target.downed = true
+	target.risen = true
+	target.shielded = false
+	plan(target)
+	return true
+
+
+## The Shelfbound's rise: the cords drag it upright with some of its health.
+func _rise(foe: Foe) -> Dictionary:
+	foe.downed = false
+	foe.health = maxi(foe.health, ceili(foe.type.max_health * RISE_SHARE))
+	return {"target": null, "hit": false, "damage": 0, "injury": null, "rose": true,
+			"text": "Cords of mycelium tighten, and drag the %s back upright." % foe.name.to_lower()}
+
+
+## How a hero's blows land: their weapon's kind; bare hands smash, and a
+## sling (reach without a weapon) pierces (as CombatScreen.strike_of).
+static func strike_of(hero: Companion) -> String:
+	if hero.weapon:
+		return hero.weapon.strike
+	return "pierce" if hero.has_reach() else "smash"
+
+
+## The Hollow Sentinel's sweep: every front-row hero it can reach, a little
+## lighter than a single blow. The first hit is the outcome's target;
+## the rest are in "also".
+func _sweep(foe: Foe) -> Dictionary:
+	var caught: Array = party.living_members().filter(func(h: Companion): return hero_in_front(h) and foe_can_reach(foe, h))
+	var outcome := {"target": null, "hit": false, "damage": 0, "injury": null, "also": []}
+	var parts := PackedStringArray()
+	for hero: Companion in caught:
+		if rng.randf() >= _foe_accuracy(foe):
+			parts.append("%s ducks" % hero.display_name)
+			continue
+		var damage := maxi(1, rng.randi_range(foe.type.damage_min, foe.type.damage_max) - SWEEP_LIGHTER)
+		if is_defending(hero):
+			damage = maxi(1, floori(damage * hero.guard_factor))
+		damage = maxi(1, damage - hero.damage_reduction() - _gear_guard(foe, hero))
+		hero.change_health(-damage)
+		hero.change_strain(StrainRules.STRUCK)
+		Progression.note_deed(hero, "struck")
+		_credit_blow(hero, foe)
+		if outcome["target"] == null:
+			outcome["target"] = hero
+			outcome["hit"] = true
+			outcome["damage"] = damage
+		else:
+			outcome["also"].append(hero)
+		parts.append("%s for %d%s" % [hero.display_name, damage, "" if hero.is_alive() else ", down"])
+	if caught.is_empty():
+		outcome["text"] = "The %s's poleaxe sweeps through empty air." % foe.name.to_lower()
+	else:
+		outcome["text"] = "The %s sweeps its poleaxe across the front: %s." % [foe.name.to_lower(), ", ".join(parts)]
+		if outcome["target"] == null:
+			outcome["target"] = caught[0]
+	_check_end()
+	return outcome
+
+
+## The Flower Knight's bloom, once: the pollen sickens every hero.
+func _bloom(foe: Foe) -> Dictionary:
+	foe.bloomed = true
+	for hero: Companion in party.living_members():
+		Hollows.sicken(hero, Hollows.sickness_for(party, BLOOM_SICKNESS))
+	return {"target": null, "hit": false, "damage": 0, "injury": null, "bloomed": true,
+			"text": "The %s's flower opens. Pale pollen drifts over everyone - and suddenly no one can tell how badly they're hurt." % foe.name.to_lower()}
 
 
 ## Halves damage until the hero's next turn and draws enemy attacks.
@@ -937,6 +1063,7 @@ func enemy_act(foe: Foe) -> Dictionary:
 		seen_moves[foe].append(acted)
 	var standing: Array = party.members.filter(func(h): return h.is_alive())
 	var outcome := _carry_out(foe)
+	foe.turns += 1
 	if foe.is_alive() and foe.elite == "" and floor_depth >= taste_from and standing.any(func(h): return not h.is_alive()):
 		var was_name := foe.name.to_lower()
 		_taste_blood(foe)
@@ -995,6 +1122,14 @@ func _carry_out(foe: Foe) -> Dictionary:
 					"text": "The %s pounds its drum - the others snarl and surge." % foe.name.to_lower()}
 		Intent.SCREECH:
 			return _screech(foe)
+		Intent.RISE:
+			return _rise(foe)
+		Intent.SWEEP:
+			if field and side_of(foe) == "far":
+				return {"target": null, "hit": false, "damage": 0, "injury": null, "text": "The %s's poleaxe sweeps at nothing." % foe.name.to_lower()}
+			return _sweep(foe)
+		Intent.BLOOM:
+			return _bloom(foe)
 		Intent.KEEN:
 			for hero: Companion in party.living_members():
 				hero.change_strain(KEEN_STRAIN)
@@ -1044,6 +1179,7 @@ func _carry_out(foe: Foe) -> Dictionary:
 					"text": "The %s seizes %s! Hit it to break the hold, or they lose their next turn struggling free." % [foe.name.to_lower(), held.display_name]}
 	var heavy := foe.intent == Intent.HEAVY
 	var reaching := foe.intent == Intent.REACH
+	var thrusting := foe.intent == Intent.THRUST
 	if field and foe.marked_cell != Vector2i(-1, -1) and foe.marked_cell != party_cell:
 		var missed := "The %s's %s smashes into the empty stone where you stood." % [foe.name.to_lower(), "lunge" if reaching else "blow"]
 		foe.marked_cell = Vector2i(-1, -1)
@@ -1086,7 +1222,7 @@ func _carry_out(foe: Foe) -> Dictionary:
 		_credit_blow(target, foe)  # armour and shield learn from blows (#192, #219)
 		outcome["hit"] = true
 		outcome["damage"] = damage
-		var verb: String = "brings down a heavy blow on" if heavy else ("lunges, jaw stretching, at" if reaching else foe.type.attack_verb)
+		var verb: String = "brings down a heavy blow on" if heavy else ("lunges, jaw stretching, at" if reaching else ("thrusts its spear past the front at" if thrusting else foe.type.attack_verb))
 		outcome["text"] = "The %s %s %s for %d%s." % [foe.name.to_lower(), verb, target.display_name, damage, " - from behind" if behind else ""]
 		outcome["behind"] = behind
 		if ((foe.type.tactic in [EnemyType.Tactic.WEB_AND_VENOM, EnemyType.Tactic.BROOD] and foe.type.venomous) or foe.elite == "Venomous") and target.is_alive():
@@ -1482,10 +1618,10 @@ func _choose_target(foe: Foe = null) -> Companion:
 			pool = guards if not guards.is_empty() else [_weakest(living)]
 		EnemyType.Tactic.PACK:
 			pool = [_weakest(living)]  # hounds go for the weakest, braced or not
-		EnemyType.Tactic.LUNGER:
-			# The long lunge is for the back row; its bite, for whoever's near.
+		EnemyType.Tactic.LUNGER, EnemyType.Tactic.KNIGHT:
+			# The long lunge (or thrust) is for the back row; its bite, for whoever's near.
 			var back := living.filter(func(h: Companion): return not hero_in_front(h))
-			pool = back if foe.intent == Intent.REACH and not back.is_empty() else living
+			pool = back if foe.intent in [Intent.REACH, Intent.THRUST] and not back.is_empty() else living
 		EnemyType.Tactic.HYDRA:
 			pool = living  # each head picks its own
 		EnemyType.Tactic.GRABBER:

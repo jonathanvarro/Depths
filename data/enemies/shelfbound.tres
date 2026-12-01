@@ -1,0 +1,30 @@
+[gd_resource type="Resource" script_class="EnemyType" format=3]
+
+[ext_resource type="Script" path="res://scripts/injury.gd" id="1_inj"]
+[ext_resource type="Resource" path="res://data/injuries/deep_wound.tres" id="2_deep"]
+[ext_resource type="Resource" path="res://data/injuries/limp.tres" id="3_limp"]
+[ext_resource type="PackedScene" path="res://art/enemies/monsters-v1/hollow-miner/scene.tscn" id="4_sprite"]
+[ext_resource type="PackedScene" path="res://art/enemies/hollows-grove-v1/shelfbound.tscn" id="model"]
+[ext_resource type="Script" path="res://scripts/enemy_type.gd" id="5_type"]
+
+[resource]
+script = ExtResource("5_type")
+display_name = "Shelfbound"
+scene = ExtResource("4_sprite")
+model = ExtResource("model")
+max_health = 13
+damage_min = 2
+damage_max = 4
+accuracy = 0.65
+initiative = 5
+injury_chance = 0.08
+injuries = Array[ExtResource("1_inj")]([ExtResource("2_deep"), ExtResource("3_limp")])
+attack_verb = "swings its staff at"
+armour = 0
+tactic = 23
+intro = "A Shelfbound: an old skeleton the fungus walks. The first time it falls, its cords drag it back up - finish it while it's down, or smash it with something blunt. Fire burns it for good."
+loot_line = "Grown into the Shelfbound's ribs: %s."
+threat = 3
+slow = true
+fears_fire = false
+family = ""

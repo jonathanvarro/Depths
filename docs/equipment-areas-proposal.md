@@ -154,3 +154,4 @@ stored base and region.
 - **Creature armour and boss numbers** as proposed.
 - **Checks:** `tools/area_gear_check.gd`. `tools/balance/area_probe.py` now
   reads the live numbers; its report is the as-built result.
+- **The Flower Knight (2026-11-30, #320):** it replaced the Heartrot; tuned with the probe to 44 health, 4–6, armour 1 (fresh 32%, mastered sword 84%, other routes 92–98%).

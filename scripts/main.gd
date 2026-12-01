@@ -192,6 +192,11 @@ const BORROWED := preload("res://data/enemies/borrowed_pack.tres")
 # The Buried City's own (2026-11-27); the Marrow Shepherd's first home.
 const SHEPHERD := preload("res://data/enemies/marrow_shepherd.tres")
 const CHOIR := preload("res://data/enemies/choir_of_one.tres")
+# The Fungal Hollows' own (#320, owner 2026-11-30).
+const SHELFBOUND := preload("res://data/enemies/shelfbound.tres")
+const EXPLORER := preload("res://data/enemies/fallen_explorer.tres")
+const ROOT_BRUTE := preload("res://data/enemies/root_brute.tres")
+const SENTINEL := preload("res://data/enemies/hollow_sentinel.tres")
 const UNFOLDING := preload("res://data/enemies/unfolding.tres")
 const HOLLOW := preload("res://data/enemies/hollow_interval.tres")
 const BROODMOTHER := preload("res://data/enemies/broodmother.tres")
@@ -231,9 +236,11 @@ const ENCOUNTER_GROUPS := {
 			[BEETLE], [BEETLE, RAT], [BEETLE, SPIDER, RAT], [TRAPPER, GOBLIN],
 			[NEWT, NEWT], [NEWT, NEWT, RAT], [CRAWLER], [CRAWLER, RAT], [CRAWLER, NEWT],
 			[LEECHES], [LEECHES, NEWT], [CRAWLER, LEECHES, SPIDER]],
-	# The Fungal Hollows: spiders, beetles, bats and rats among the growth.
-	"hollows": [[SPIDER, SPIDER], [RAT, RAT, SPIDER], [BEETLE], [BEETLE, SPIDER], [BAT, BAT],
-			[GREAT_RAT, SPIDER], [WEBSPINNER, SPIDER], [VENOM_SPIDER], [BEETLE, RAT, RAT], [VENOM_SPIDER, SPIDER, RAT]],
+	# The Fungal Hollows (and the Grove): their own walking dead (#320, owner
+	# 2026-11-30), with a few spiders, beetles and bats among the growth.
+	"hollows": [[SHELFBOUND, SHELFBOUND], [EXPLORER, EXPLORER], [SHELFBOUND, EXPLORER], [EXPLORER, SPIDER],
+			[SHELFBOUND, SPIDER, SPIDER], [SHELFBOUND, SHELFBOUND, EXPLORER], [ROOT_BRUTE], [ROOT_BRUTE, EXPLORER],
+			[SENTINEL, SHELFBOUND], [SENTINEL, EXPLORER], [BEETLE, EXPLORER], [VENOM_SPIDER, SHELFBOUND], [BAT, BAT]],
 	3: [[GOBLIN], [GOBLIN, ARCHER], [GOBLIN, DRUMMER], [WEBSPINNER, GOBLIN], [VENOM_SPIDER, GOBLIN],
 			[GOBLIN, GOBLIN, ARCHER], [GOBLIN, WEBSPINNER, GOBLIN], [GOBLIN, GOBLIN, DRUMMER], [GUARD, GOBLIN, ARCHER],
 			[GOBLIN, ARCHER, DRUMMER], [GUARD, GOBLIN, GOBLIN],
@@ -1080,7 +1087,7 @@ func _build_level() -> void:
 		visual_theme=environment_theme.duplicate()
 		visual_theme.ascent_scene=preload("res://art/features/transitions-3d-v1/daylight-mouth.tscn")  # 3D (#250)
 	_mark_way_art()
-	_level.build(_map, visual_theme, CELL_SIZE, 5.6 if _map.marks.has("rest_approach") else WALL_HEIGHT)
+	_level.build(_map, visual_theme, CELL_SIZE, 5.6 if _map.marks.has("rest_approach") else _wall_height())
 	if _map.marks.has("rest_approach"): RestApproach.geometry(_level,CELL_SIZE,visual_theme.floor_material)
 	_play_place_music()
 	add_child(_level)
@@ -1095,12 +1102,12 @@ func _build_level() -> void:
 		surface.position.y += _map.floor_y(cell); _level.add_child(surface)
 	if _depth == OPENING_DEPTH and _in_opening:
 		_add_opening_dressing()
-		Dressing.dress_opening(_level, _map, _site_seed, CELL_SIZE, WALL_HEIGHT)  # the new 3D pieces (2026-11-09)
+		Dressing.dress_opening(_level, _map, _site_seed, CELL_SIZE, _wall_height())  # the new 3D pieces (2026-11-09)
 	elif _area == "cavern" and not use_debug_layout and _map.elevations.is_empty():
 		_add_outskirts_dressing()
 	var landmarks := {}
 	if not _in_opening and not use_debug_layout and not _map.marks.has("rest_approach"):
-		landmarks = Landmarks.place(_level, _map, _depth, _site_seed, CELL_SIZE, WALL_HEIGHT, Areas.theme(_area))  # #117; the Damp Caves' own (#302)
+		landmarks = Landmarks.place(_level, _map, _depth, _site_seed, CELL_SIZE, _wall_height(), Areas.theme(_area))  # #117; the Damp Caves' own (#302)
 		_stock_lost_cache()
 		_stock_dripping_hall()
 	if not _in_opening:
@@ -1111,7 +1118,7 @@ func _build_level() -> void:
 		_add_fortress_dressing()  # after the landmarks, so its cages keep out of theirs (#117)
 	if not _in_opening and not use_debug_layout and not _map.marks.has("rest_approach"):
 		var dresser: Script = environment_theme.dressing_script if environment_theme.dressing_script else Dressing
-		dresser.dress(_level, _map, _depth, _site_seed, CELL_SIZE, WALL_HEIGHT, landmarks)  # #128
+		dresser.dress(_level, _map, _depth, _site_seed, CELL_SIZE, _wall_height(), landmarks)  # #128
 		if kaykit_pilot and not "--no-kaykit" in OS.get_cmdline_user_args():  # #224, adopted 2026-11-03
 			if _map.elevations.is_empty(): KayKitPilot.dress(_level, _map, _depth, _site_seed, CELL_SIZE, landmarks)
 		if _area == "galleries":  # the galleries' waterworks (#166)
@@ -1306,6 +1313,12 @@ func _stock_lost_cache() -> void:
 
 ## The depth an area's fights are drawn for: its own if it sets one (the
 ## Fungal Hollows), else the current depth.
+## How tall this area's rooms are: the Grove's roof is higher, so the
+## Flower Knight (2.5 m with its bloom and spear, #320) stands clear of it.
+func _wall_height() -> float:
+	return Areas.info(_area).get("wall_height", WALL_HEIGHT)
+
+
 func _groups_depth():
 	return Areas.info(_area).get("groups", _depth)
 
@@ -3134,7 +3147,7 @@ func _refresh_puzzle_prop(p: Dictionary, part: String, animate: bool) -> void:
 	if old:
 		old.queue_free()
 		old.name = name + "_old"
-	var node: Node3D = PuzzleProps.build(p, part, _map, CELL_SIZE, WALL_HEIGHT,_area)
+	var node: Node3D = PuzzleProps.build(p, part, _map, CELL_SIZE, _wall_height(),_area)
 	if node:
 		node.name = name
 		_level.add_child(node)

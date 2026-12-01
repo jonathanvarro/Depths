@@ -20,6 +20,10 @@ const MODEL_POSES := {
 }
 
 
+## A model's own clip for a pose, tried before the fallbacks above.
+const MODEL_ALIASES := {"heavy": "slam", "windup": "wind_up"}
+
+
 static func sprite_of(node: Node) -> AnimatedSprite3D:
 	return node.get_node_or_null("Sprite") as AnimatedSprite3D if node else null
 
@@ -33,6 +37,11 @@ static func model_pose(node: Node, pose: String) -> String:
 	var player: AnimationPlayer = node.get("player")
 	if player and player.has_animation(pose):
 		return pose
+	# Newer models (#320) spell poses with an underscore ("wind_up"), and
+	# the Root Brute's heavy blow is its slam.
+	for other in [pose.replace("-", "_"), MODEL_ALIASES.get(pose, "")]:
+		if player and other != "" and player.has_animation(other):
+			return other
 	return MODEL_POSES.get(pose, pose)
 
 

@@ -59,6 +59,11 @@ enum Tactic {
 	SHEPHERD,  ## births an unfinished hound every other turn until its cage is empty (Marrow Shepherd)
 	# The Buried City's own (2026-11-27).
 	CHOIR,  ## keens (everyone's nerves fray), then strikes from the back row, in turn (Choir of One)
+	# The Fungal Hollows' own (#320, owner 2026-11-30).
+	RISER,  ## slow staff swings; the first time it falls the cords drag it up again, unless it was smashed or burned (Shelfbound)
+	SPORER,  ## quick cuts; struck up close, its growth may burst spores in the striker's face (Fallen Explorer)
+	SENTINEL,  ## sweeps the whole front row, braces behind its plate every third turn (Hollow Sentinel)
+	KNIGHT,  ## guards with its leaf shield once struck, thrusts at the back row, blooms once (the Flower Knight)
 }
 @export var tactic := Tactic.BASIC
 ## Shown when the fight starts: a hint at how it fights.

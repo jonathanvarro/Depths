@@ -13,6 +13,11 @@ const DRIP:=preload("res://art/effects/ambient-v1/drip.tres")
 const Hollows:=preload("res://scripts/hollows.gd")
 const GLOW_CAPS:="res://art/dressing/cave-growth-3d-v1/mushroom-clump.tscn"
 const GLOW_SHELF:="res://art/dressing/cave-growth-3d-v1/shelf-fungus.tscn"
+## The rooted remains (#320): anonymous, never searchable. Against a wall at
+## a room's edge, the walking centre clear; about one clear wall cell in
+## this many, from its own dice so the other pieces stay put.
+const REMAINS:=["res://art/dressing/hollows-remains-v1/seated-husk.tscn","res://art/dressing/hollows-remains-v1/cloak-helmet-mound.tscn","res://art/dressing/hollows-remains-v1/buried-ribs.tscn"]
+const REMAINS_EVERY:=28
 ## The glowing rooms' light (#304): a soft cold green from the caps.
 const GLOW_COLOUR:=Color("#9fbf86")
 const GLOW_ENERGY:=0.85
@@ -87,6 +92,7 @@ static func dress(level:Node3D,map,depth:int,seed:int,cell_size:float,wall_heigh
 				sprite.frame=rng.randi()%sprite.sprite_frames.get_frame_count(&"loop")
 				root._animations.append(sprite)
 	root._dress_glow(map,cell_size,wall_height,avoid,rng)
+	root._dress_remains(map,seed,depth,cell_size,avoid)
 	root._motion=not Settings.get_value("flashes");root._sync_motion()
 	return root.get_child_count()
 
@@ -124,6 +130,26 @@ func _dress_glow(map,cell_size:float,wall_height:float,avoid:Dictionary,rng:Rand
 			piece.set_meta("dressing_id","glow-"+("shelf" if on_wall else "caps"));piece.set_meta("cell",c);piece.set_meta("mount","wall" if on_wall else "edge")
 			add_child(piece)
 			placed+=1
+
+func _dress_remains(map,seed:int,depth:int,cell_size:float,avoid:Dictionary) -> void:
+	var rng:=RandomNumberGenerator.new();rng.seed=hash([seed,depth,"rooted-remains"])
+	var taken:={}
+	for child in get_children():
+		if child.has_meta("cell"):taken[child.get_meta("cell")]=true
+	for y in map.height:
+		for x in map.width:
+			var cell:=Vector2i(x,y)
+			if rng.randi()%REMAINS_EVERY!=0 or taken.has(cell) or not clear_cell(map,cell,avoid) or not map._is_room_cell(cell):continue
+			var sides:=BaseDressing._wall_sides(map,cell)
+			if sides.is_empty():continue
+			var side:Vector2i=sides[rng.randi()%sides.size()]
+			var path:String=REMAINS[rng.randi()%REMAINS.size()]
+			var piece:Node3D=load(path).instantiate()
+			piece.position=Vector3(x*cell_size,0,y*cell_size)+Vector3(side.x,0,side.y)*cell_size*(0.39 if path.ends_with("seated-husk.tscn") else 0.26)
+			piece.rotation.y=BaseDressing._yaw_facing(-side)  # +Z out from the wall
+			piece.set_meta("dressing_id",path.get_file().get_basename());piece.set_meta("cell",cell);piece.set_meta("mount","floor")
+			add_child(piece)
+			taken[cell]=true
 
 func _effect(parent:Node3D,frames:SpriteFrames,at:Vector3,pixel:float,alpha:float) -> void:
 	var sprite:=AnimatedSprite3D.new()

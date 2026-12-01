@@ -124,3 +124,34 @@ Rebuild: Blender background `tools/hollows_grove/build.py`, then Python
 `tools/testing/background_godot.py`, then `package.py`. Pass the workspace root
 to build/package when using the isolated checkout. Asset and audio catalogues
 record hashes, exact bounds, sources and selected output paths.
+
+## Live hookup (Claude, 2026-11-30)
+
+The owner approved these rules on 2026-11-30 ("Build these rules"):
+
+- **Shelfbound** (`data/enemies/shelfbound.tres`, tactic RISER): slow staff
+  swings. The first time a non-blunt blow fells it, it collapses at 1 health
+  and rises on its next turn with 40%. A blunt weapon or fire kills it for
+  good; any blow while it lies there finishes it. Clips: fall, rise.
+- **Fallen explorer** (SPORER): quick cuts. A close blow (front row, no reach)
+  bursts its spores a third of the time: the striker is spore sick (30 units,
+  halved by an Acolyte or the spore veil). Clip: spore_puff.
+- **Root brute** (BRUTE): swing, wind_up, slam, recover (wide open).
+- **Hollow sentinel** (SENTINEL, armour 2): sweeps the whole front row for one
+  less damage, braces behind its plate every third turn. Clips: sweep, brace.
+- **The Flower Knight** (KNIGHT, 44 health, 4–6, armour 1): the Grove's boss
+  with two Shelfbound. Its leaf shield halves every blow after the first until
+  its next turn; its thrust finds the back row; once, at half health, it
+  blooms and every hero is spore sick (health hidden). Clips: guard, thrust,
+  bloom. The lair keeps its id "heartrot" and `heartrot.tres` stays for old
+  saves. The Grove's roof is 3.2 m (Areas "wall_height") for the Knight's
+  2.5 m top.
+- **Fairy light**: drifts across ahead and vanishes in the Hollows and Grove
+  (`scripts/mine_life.gd`), with mood glow only.
+- **Rooted remains**: about one clear room-edge cell in 28 in fungal rooms
+  (`fungal_dressing._dress_remains`), never searchable.
+- Cries are on `Sounds.creature`; the bestiary uses the `-bestiary.svg`
+  contours. The `-map.svg` contours are unused (the map draws no creatures).
+
+Check: `tools/hollows_creatures_check.gd`. Boss probe:
+`docs/equipment-model/area-probe-report.md`.

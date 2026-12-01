@@ -1,0 +1,30 @@
+[gd_resource type="Resource" script_class="EnemyType" format=3]
+
+[ext_resource type="Script" path="res://scripts/injury.gd" id="1_inj"]
+[ext_resource type="Resource" path="res://data/injuries/deep_wound.tres" id="2_deep"]
+[ext_resource type="Resource" path="res://data/injuries/limp.tres" id="3_limp"]
+[ext_resource type="PackedScene" path="res://art/enemies/campaign-v1/guard/scene.tscn" id="4_sprite"]
+[ext_resource type="PackedScene" path="res://art/enemies/hollows-grove-v1/flower-knight.tscn" id="model"]
+[ext_resource type="Script" path="res://scripts/enemy_type.gd" id="5_type"]
+
+[resource]
+script = ExtResource("5_type")
+display_name = "The Flower Knight"
+scene = ExtResource("4_sprite")
+model = ExtResource("model")
+max_health = 44
+damage_min = 4
+damage_max = 6
+accuracy = 0.85
+initiative = 11
+injury_chance = 0.15
+injuries = Array[ExtResource("1_inj")]([ExtResource("2_deep"), ExtResource("3_limp")])
+attack_verb = "strikes"
+armour = 1
+tactic = 26
+intro = "The Flower Knight: a grown-plate duelist with a perfect purple bloom. Once struck, its leaf shield turns every further blow until its next move. Its spear reaches the back row. Hurt it badly enough and the flower opens."
+loot_line = "At the Flower Knight's feet, among the petals: %s."
+threat = 12
+slow = false
+fears_fire = false
+family = ""

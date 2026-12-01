@@ -13,6 +13,11 @@ Format:
 
 ---
 
+## 2026-11-30 – Claude (Hollows creatures live, #320 hookup)
+- Did: merged PR #327 (area equipment icons) and PR #324 (Hollows/Grove models). Wired the creatures in with the owner's approved rules: Shelfbound rises once at 40% unless a blunt blow or fire felled it; Fallen Explorer bursts spores (30 units) on a third of close blows (not reach); Root Brute on the brute rhythm (its wind_up/slam clips); Hollow Sentinel sweeps the whole front row (1 lighter) and braces every third turn; the Flower Knight replaces the Heartrot (shield halves blows after the first each round, spear thrust at the back row, one bloom at half health that makes everyone spore sick). Knight tuned by the probe to 44 health, 4-6, armour 1 (fresh 32%, mastered sword 84%, maul/cleaver/spear/mace 92-98%). The Hollows/Grove pool is now mostly their own creatures; the Grove's roof is 3.2 m so the 2.5 m Knight fits. Fairy lights drift and vanish in the Hollows (mine_life.gd); rooted remains in Hollows rooms; new cries; bestiary uses the SVG contours.
+- Next: owner playtest of the Hollows and the Knight. Map contours (the `-map.svg`s) aren't used yet: the map shows no creature icons today.
+- Watch out: heartrot.tres stays for old saves (lair id is still "heartrot"). Old saves keep their Grove/Hollows maps until a new day. The probe doesn't model the Knight's back-row thrust or bloom.
+
 ## 2026-11-30 – Claude (Pale Newt: gills removed, cleaned)
 - Did: new `tools/triposg/blender/remove_thin.py` (deletes faces thinner than a threshold inside a box, untangles and closes the holes, relaxes the seam); `smooth_patch.py` gained `facing=all` and `iters`. Newt: gills removed, closed mesh, 1.8 m, 1,999 tris in `build/local-pale-newt-v1` (review only). Steps and lessons in `docs/local-3d-generation.md`.
 - Next: owner review; if used, it's a sculpt to rig/model from (the live newt has 24 bones and separate gills).

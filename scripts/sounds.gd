@@ -50,6 +50,17 @@ const EFFECTS := {
 	"bat_hurt": preload("res://audio/field-v1/bat-hurt.wav"),
 	"bat_death": preload("res://audio/field-v1/bat-death.wav"),
 	"deep_hurt": preload("res://audio/field-v1/deep-hurt.wav"),
+	# The Fungal Hollows' own (#320, audio/hollows-grove-v1).
+	"shelfbound_hurt": preload("res://audio/hollows-grove-v1/shelfbound-hurt.wav"),
+	"shelfbound_death": preload("res://audio/hollows-grove-v1/shelfbound-death.wav"),
+	"explorer_hurt": preload("res://audio/hollows-grove-v1/fallen-explorer-hurt.wav"),
+	"explorer_death": preload("res://audio/hollows-grove-v1/fallen-explorer-death.wav"),
+	"brute_hurt": preload("res://audio/hollows-grove-v1/root-brute-hurt.wav"),
+	"brute_death": preload("res://audio/hollows-grove-v1/root-brute-death.wav"),
+	"sentinel_hurt": preload("res://audio/hollows-grove-v1/hollow-sentinel-hurt.wav"),
+	"sentinel_death": preload("res://audio/hollows-grove-v1/hollow-sentinel-death.wav"),
+	"knight_hurt": preload("res://audio/hollows-grove-v1/flower-knight-hurt.wav"),
+	"knight_death": preload("res://audio/hollows-grove-v1/flower-knight-death.wav"),
 	# The Damp Caves' creatures (#302, audio/damp-caves-v1).
 	"newt_hurt": preload("res://audio/damp-caves-v1/pale-newt-hurt.wav"),
 	"newt_death": preload("res://audio/damp-caves-v1/pale-newt-death.wav"),
@@ -105,7 +116,9 @@ static func creature(type) -> String:
 	var shown: String = type.display_name if type else ""
 	if shown == "The Drowned Mother" or type and type.model and type.model.resource_path.ends_with("drowned-mother.tscn"):
 		return "mother"
-	for pair in [["pale_newt", "Pale newt", "newt"], ["blind_crawler", "Blind crawler", "crawler"], ["leech_swarm", "Leech swarm", "leeches"]]:
+	for pair in [["pale_newt", "Pale newt", "newt"], ["blind_crawler", "Blind crawler", "crawler"], ["leech_swarm", "Leech swarm", "leeches"],
+			["shelfbound", "Shelfbound", "shelfbound"], ["fallen_explorer", "Fallen explorer", "explorer"], ["root_brute", "Root brute", "brute"],
+			["hollow_sentinel", "Hollow sentinel", "sentinel"], ["flower_knight", "The Flower Knight", "knight"]]:
 		if id == pair[0] or shown == pair[1]:
 			return pair[2]
 	for family in ["rat", "spider", "goblin", "beetle", "bat"]:

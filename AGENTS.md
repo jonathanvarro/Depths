@@ -1017,8 +1017,18 @@ Templates > Download and Install; already installed on the owner's PC).
   threshold, camp); `EventOutcome.sickness`;
   `hollows_calming_caps.tres`, `trap_puffball.tres`, props `art/props/hollows-v1`;
   Challenges `calm` replaces `spores`). `tools/hollows_check.gd`.
-  The Hollows/Grove production art
-  (creatures, fairy light, Flower Knight) is concept-only in PR #307.
+  Hollows creatures live (#320, 2026-11-30): `data/enemies/shelfbound`,
+  `fallen_explorer`, `root_brute`, `hollow_sentinel`, `flower_knight` with
+  `art/enemies/hollows-grove-v1` models and cries. Tactics RISER (downed at 1
+  health once, `Intent.RISE` next turn to 40%; blunt/fire kill for good),
+  SPORER (struck up close, 34%: `SPORE_SICKNESS`), BRUTE, SENTINEL (SWEEP the
+  front row, BRACE every third turn), KNIGHT (shield after the first blow,
+  THRUST at the back row, BLOOM once at half: everyone spore sick). Enum
+  values appended (saves store numbers). Grove: `LAIRS["heartrot"]` keeps its
+  id, boss is the Knight; `"groups": "hollows"`, `"wall_height": 3.2`
+  (Main `_wall_height()`). Fairy lights in `mine_life.gd`; rooted remains in
+  `fungal_dressing._dress_remains`; `FoeView.model_pose` tries "wind_up"
+  spellings and `MODEL_ALIASES`. `tools/hollows_creatures_check.gd`.
 - Quest sites (2026-11-24): `marks["sites"]` (every package's Rect2i),
   `DungeonMap.in_story_site()` keeps other placements out; `_missing_quest_site`
   checks the package events too and `_restore` rebuilds a floor missing one;
