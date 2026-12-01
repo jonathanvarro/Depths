@@ -58,10 +58,10 @@ def has_alpha(path):
     return im.mode in ("RGBA", "LA") and im.getchannel("A").getextrema()[0] < 255
 
 
-def workflow(image_name, prefix, seed, steps, octree_depth, use_alpha):
+def workflow(image_name, prefix, seed, steps, octree_depth, use_alpha, precision="fp16"):
     wf = {
         "1": {"class_type": "LoadImage", "inputs": {"image": image_name}},
-        "2": {"class_type": "TripoSGLoaderROCm", "inputs": {"precision": "fp16"}},
+        "2": {"class_type": "TripoSGLoaderROCm", "inputs": {"precision": precision}},
         "3": {"class_type": "TripoSGImageToMeshROCm", "inputs": {
             "model": ["2", 0], "image": ["1", 0], "steps": steps, "guidance": 7.0, "seed": seed,
             "octree_depth": octree_depth, "attention": "auto", "keep_loaded": False}},
@@ -95,6 +95,8 @@ def main():
     ap.add_argument("--octree-depth", type=int, default=8, help="8 = ~300K faces, 9 = ~1.2M")
     ap.add_argument("--faces", type=int, default=3000, help="face target for the simplified copy (0 = none)")
     ap.add_argument("--remove-background", action="store_true", help="use BiRefNet even if the image has alpha")
+    ap.add_argument("--precision", default="fp16", choices=["fp16", "bf16", "fp32"])
+    ap.add_argument("--suffix", default="", help="added to output names, e.g. _fp32, to keep trials apart")
     args = ap.parse_args()
 
     try:
@@ -104,11 +106,12 @@ def main():
     os.makedirs(args.out, exist_ok=True)
 
     for path in args.images:
-        stem = os.path.splitext(os.path.basename(path))[0]
+        stem = os.path.splitext(os.path.basename(path))[0] + args.suffix
         use_alpha = has_alpha(path) and not args.remove_background
         name = upload(args.server, path)
         prompt_id = post_json(args.server, "/prompt", {
-            "prompt": workflow(name, f"3d/depths_{stem}", args.seed, args.steps, args.octree_depth, use_alpha),
+            "prompt": workflow(name, f"3d/depths_{stem}", args.seed, args.steps, args.octree_depth, use_alpha,
+                               args.precision),
             "client_id": uuid.uuid4().hex})["prompt_id"]
         print(f"{stem}: queued ({'own alpha' if use_alpha else 'BiRefNet mask'})", flush=True)
         t0 = time.time()

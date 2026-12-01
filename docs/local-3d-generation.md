@@ -186,6 +186,42 @@ chin first, so mark the candidates on a render before smoothing. The general rec
 cut or replace the noisy parts, simplify to budget, split materials, then render
 to check.
 
+### Fourth example: the old workings (rock failed)
+
+`art/source/backlog96-v1/old-workings.png` (faceted dark rock with ore veins,
+pickaxe, broken basket): 13 s. **The pickaxe and basket came out well, but the
+rock's whole surface became a maze of thin ridges and grooves** that falls into
+confetti when simplified. The following all gave the same maze, so it comes
+from the picture, not from the AMD setup's precision:
+- full precision (`--precision fp32`, 249 s instead of 13 s) and `bf16`;
+- another seed, and 50 steps;
+- a coarser surface grid (`--octree-depth 7`);
+- a smoothed copy of the picture.
+
+A coarse remesh (1.5 and 2.5 cm) didn't rescue it either: the rock isn't solid
+inside, so it became a shell full of holes. The firepit's "ember" stripes were
+probably the same thing. Large, dark, sharply faceted rock faces seem to be the
+trigger; the rounder boulders in the stash, firepit ring and idol niche were
+fine. For pictures like this, ask for rounder rock forms, or generate the tools
+on their own and use existing rock models. Trial renders are in
+`build/local-triposg/old-workings_*`.
+
+## Concept sheets with several views (e.g. enemies)
+
+TripoSG takes **one picture of one object**. A sheet with front, side,
+three-quarter and scale views (like `art/concepts/damp-creatures-v1/pale-newt.png`)
+would be read as a single scene, with every view and the scale figure fused
+together. So:
+- **Crop one view into its own image.** The three-quarter view is best. Leave
+  out the labels and the scale figure. BiRefNet removes the dark background.
+- **Thin parts will struggle:** feathery gills, fingers and claws, antennae,
+  wing membranes, tails tapering to a point.
+- **Prefer a calm, neutral pose** (standing, mouth closed, limbs apart) if the
+  model will be rigged and animated. An action pose is baked into the mesh.
+- **The result is a static sculpt.** Depths creatures need a clean low-poly
+  mesh, a rig and animation clips, so it's a starting point for that work, not
+  a replacement.
+
 ## Test result (2026-11-30)
 
 `art/source/backlog96-v1/goblin-stash.png` (own alpha, seed 42, 25 steps,

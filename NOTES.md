@@ -13,6 +13,10 @@ Format:
 
 ---
 
+## 2026-11-30 – Claude (old workings: rock failed; concept-sheet guidance)
+- Did: TripoSG on `art/source/backlog96-v1/old-workings.png`: pickaxe and basket good, the faceted rock a maze of thin ridges. Same with fp32/bf16, another seed, 50 steps, depth 7, a smoothed picture, and coarse remeshing, so it's the picture, not AMD precision. `generate.py` gained `--precision` and `--suffix`. Docs: fourth example and how to use multi-view concept sheets (crop one view; thin parts and poses).
+- Next: if wanted, crop single views from enemy sheets (three-quarter) to test creatures.
+
 ## 2026-11-30 – Claude (idol niche: generated, idol split out)
 - Did: TripoSG on `art/source/backlog96-v1/idol-niche.png` (best result yet: deep alcove, clean seated idol). `clean.py` gained `split=box split_tris split_name`: moves the largest connected chunk inside a box to its own object with its own budget and fills the seam holes on both sides. Niche 1,900 + idol 1,000 tris in `build/local-idol-niche-v1` (review only). Firepit default run re-checked unchanged. Docs: third example in `docs/local-3d-generation.md`.
 - Watch out: niche edges a bit jagged at 1,900 tris. The idol's chest bump (painting highlight) was removed with the new `tools/triposg/blender/smooth_patch.py` (8 vertices).
