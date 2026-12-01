@@ -305,6 +305,22 @@ At 3,000 faces the silhouette holds, with chunkier antennae. Renders:
 `build/local-triposg/blind-crawler-3q_renders.png` and `_closeup.png`. Armoured,
 hard-shelled creatures suit TripoSG better than ones with frills or membranes.
 
+**Tried on the Drowned Mother (2026-11-30):** three-quarter view cropped from
+`art/concepts/damp-creatures-v1/drowned-mother.png` (867 × 407), 17 s, 244,816
+faces.
+- **Good:** the heavy body with its sagging belly, the four legs with toes, the
+  curled tail, and the raised head with open mouth.
+- **Gills:** they mostly didn't form. All that's left is a cloud of loose crumbs
+  and a dark crater at the neck where they attach. `strip.py` would drop the
+  crumbs; the crater needs closing by hand or with `smooth_patch.py`.
+- **Leeches:** the leeches clinging to her back merged into the skin as low
+  blisters, not separate creatures.
+
+**Small parts lying on a bigger body** (leeches, barnacles, buckles) tend to
+melt into it. Generate them separately and place them by hand, or ask for them
+to stand out clearly in the picture. Renders:
+`build/local-triposg/drowned-mother-3q_renders.png` and `_closeup.png`.
+
 ## Test result (2026-11-30)
 
 `art/source/backlog96-v1/goblin-stash.png` (own alpha, seed 42, 25 steps,
