@@ -222,6 +222,16 @@ together. So:
   mesh, a rig and animation clips, so it's a starting point for that work, not
   a replacement.
 
+**Tried on the Pale Newt (2026-11-30):** the three-quarter view was cropped from
+the sheet (870 × 380, no labels; input kept in `build/local-triposg/inputs/`) and
+BiRefNet cut it out. 15 s, 101,616 faces. The body, raised head with open mouth
+and teeth, four legs with splayed toes, and the long tapering tail all came out
+clean, with a plausible underside and far side. At 3,000 faces the silhouette
+holds. **The feathery gills shredded** into spiky strips with floating crumbs, as
+expected for thin detail. For a game model, delete the gills and rebuild them
+as simple fins or cards; they would also need to sway in animation anyway.
+Renders: `build/local-triposg/pale-newt-3q_renders.png` and `_closeup.png`.
+
 ## Test result (2026-11-30)
 
 `art/source/backlog96-v1/goblin-stash.png` (own alpha, seed 42, 25 steps,
