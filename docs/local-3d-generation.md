@@ -354,6 +354,22 @@ original size. For a single leech, paint a new picture to the source standard
 (one leech, whole, transparent background, three-quarter view). Renders:
 `build/local-triposg/leech-single_renders.png` and `_closeup.png`.
 
+**The Pale Newt's front view vs its three-quarter view (2026-11-30):** the front
+view crop (445 × 257, original size) took 15 s and made 256,786 faces.
+- **Different animal:** head-on, the body and tail are hidden behind the head,
+  so TripoSG invented a short, barrel-shaped body ending in a rounded rump,
+  with no tail.
+- **Better gills:** seen face-on, they came out as distinct, chunky stalks on
+  each side instead of shreds.
+- **Same:** the legs with toes and the head with its open mouth are as good as
+  in the three-quarter version.
+
+**Lesson:** TripoSG can only guess what the picture hides, and it guesses
+short. Use a view that shows the full length (three-quarter), and take hard
+details from a view that shows them best. For example, model the gills from the
+front view and attach them to the three-quarter body by hand. Comparison:
+`build/local-triposg/pale-newt-front_vs_3q.png` (top: front, bottom: three-quarter).
+
 ## Test result (2026-11-30)
 
 `art/source/backlog96-v1/goblin-stash.png` (own alpha, seed 42, 25 steps,
