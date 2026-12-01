@@ -352,7 +352,7 @@
     },
     {
       "id": "grove.flower-knight",
-      "name": "Flower Knight · masculine v2",
+      "name": "Flower Knight Â· masculine v2",
       "category": "enemies",
       "regions": [
         "Grove"
@@ -370,7 +370,7 @@
     },
     {
       "id": "hollows.rooted-remains",
-      "name": "Rooted Remains · three props",
+      "name": "Rooted Remains Â· three props",
       "category": "props",
       "regions": [
         "Fungal Hollows",
@@ -475,6 +475,207 @@
       "priority": 30,
       "notes": "Finished 128px/direct 64px inventory art with base-icon bindings in PR #327. No 3D conversion requested for this icon. Local review: build/local-area-equipment-v1/inspector.html.",
       "delivery": "https://github.com/jonathanvarro/Depths/pull/327"
+    },
+    {
+      "id": "regional.dressing.jail-folded-blanket",
+      "name": "Coarse folded blanket",
+      "category": "dressing",
+      "regions": [
+        "Jail"
+      ],
+      "status": "source",
+      "format": "Source painting",
+      "scene": null,
+      "models": [],
+      "aliases": [],
+      "thumbnail": "art/source/regional-dressing-v1/jail-folded-blanket-master.png",
+      "thumbnail_role": "New source proposal, not a model render",
+      "source": "art/source/regional-dressing-v1/jail-folded-blanket-master.png",
+      "review": "art/concepts/regional-dressing-v1/inspector.html",
+      "manifest": "art/source/regional-dressing-v1/generation.json",
+      "approval": "New source proposal; owner model/style review remains.",
+      "action": "model_from_source",
+      "priority": 40,
+      "notes": "#334 source ready for local 3D conversion. Proposed floor mount; envelope [0.48, 0.14, 0.34] m, 1400 triangle ceiling. Read docs/regional-dressing-sources.md. No runtime asset or live placement yet."
+    },
+    {
+      "id": "regional.dressing.jail-ration-bowl",
+      "name": "Dented ration bowl",
+      "category": "dressing",
+      "regions": [
+        "Jail"
+      ],
+      "status": "source",
+      "format": "Source painting",
+      "scene": null,
+      "models": [],
+      "aliases": [],
+      "thumbnail": "art/source/regional-dressing-v1/jail-ration-bowl-master.png",
+      "thumbnail_role": "New source proposal, not a model render",
+      "source": "art/source/regional-dressing-v1/jail-ration-bowl-master.png",
+      "review": "art/concepts/regional-dressing-v1/inspector.html",
+      "manifest": "art/source/regional-dressing-v1/generation.json",
+      "approval": "New source proposal; owner model/style review remains.",
+      "action": "model_from_source",
+      "priority": 40,
+      "notes": "#334 source ready for local 3D conversion. Proposed floor mount; envelope [0.28, 0.09, 0.25] m, 1100 triangle ceiling. Read docs/regional-dressing-sources.md. No runtime asset or live placement yet."
+    },
+    {
+      "id": "regional.dressing.hollows-split-bole",
+      "name": "Hollow fungal bole",
+      "category": "dressing",
+      "regions": [
+        "Fungal Hollows"
+      ],
+      "status": "source",
+      "format": "Source painting",
+      "scene": null,
+      "models": [],
+      "aliases": [],
+      "thumbnail": "art/source/regional-dressing-v1/hollows-split-bole-master.png",
+      "thumbnail_role": "New source proposal, not a model render",
+      "source": "art/source/regional-dressing-v1/hollows-split-bole-master.png",
+      "review": "art/concepts/regional-dressing-v1/inspector.html",
+      "manifest": "art/source/regional-dressing-v1/generation.json",
+      "approval": "New source proposal; owner model/style review remains.",
+      "action": "model_from_source",
+      "priority": 40,
+      "notes": "#334 source ready for local 3D conversion. Proposed floor mount; envelope [0.42, 0.75, 0.4] m, 1800 triangle ceiling. Read docs/regional-dressing-sources.md. No runtime asset or live placement yet."
+    },
+    {
+      "id": "regional.dressing.hollows-hanging-lobe",
+      "name": "Pendant fungal lobe",
+      "category": "dressing",
+      "regions": [
+        "Fungal Hollows"
+      ],
+      "status": "source",
+      "format": "Source painting",
+      "scene": null,
+      "models": [],
+      "aliases": [],
+      "thumbnail": "art/source/regional-dressing-v1/hollows-hanging-lobe-master.png",
+      "thumbnail_role": "New source proposal, not a model render",
+      "source": "art/source/regional-dressing-v1/hollows-hanging-lobe-master.png",
+      "review": "art/concepts/regional-dressing-v1/inspector.html",
+      "manifest": "art/source/regional-dressing-v1/generation.json",
+      "approval": "New source proposal; owner model/style review remains.",
+      "action": "model_from_source",
+      "priority": 40,
+      "notes": "#334 source ready for local 3D conversion. Proposed ceiling mount; envelope [0.38, 0.66, 0.32] m, 1600 triangle ceiling. Read docs/regional-dressing-sources.md. No runtime asset or live placement yet."
+    },
+    {
+      "id": "regional.dressing.waterworks-drain-elbow",
+      "name": "Silted ceramic drain elbow",
+      "category": "dressing",
+      "regions": [
+        "Drowned Galleries",
+        "Black Reservoir"
+      ],
+      "status": "source",
+      "format": "Source painting",
+      "scene": null,
+      "models": [],
+      "aliases": [],
+      "thumbnail": "art/source/regional-dressing-v1/waterworks-drain-elbow-master.png",
+      "thumbnail_role": "New source proposal, not a model render",
+      "source": "art/source/regional-dressing-v1/waterworks-drain-elbow-master.png",
+      "review": "art/concepts/regional-dressing-v1/inspector.html",
+      "manifest": "art/source/regional-dressing-v1/generation.json",
+      "approval": "New source proposal; owner model/style review remains.",
+      "action": "model_from_source",
+      "priority": 40,
+      "notes": "#334 source ready for local 3D conversion. Proposed floor mount; envelope [0.52, 0.35, 0.37] m, 1600 triangle ceiling. Read docs/regional-dressing-sources.md. No runtime asset or live placement yet."
+    },
+    {
+      "id": "regional.dressing.hollows-cup-fungus",
+      "name": "Veined cup fungus",
+      "category": "dressing",
+      "regions": [
+        "Fungal Hollows"
+      ],
+      "status": "source",
+      "format": "Source painting",
+      "scene": null,
+      "models": [],
+      "aliases": [],
+      "thumbnail": "art/source/regional-dressing-v1/hollows-cup-fungus-master.png",
+      "thumbnail_role": "New source proposal, not a model render",
+      "source": "art/source/regional-dressing-v1/hollows-cup-fungus-master.png",
+      "review": "art/concepts/regional-dressing-v1/inspector.html",
+      "manifest": "art/source/regional-dressing-v1/generation.json",
+      "approval": "New source proposal; owner model/style review remains.",
+      "action": "model_from_source",
+      "priority": 40,
+      "notes": "#334 source ready for local 3D conversion. Proposed floor mount; envelope [0.58, 0.38, 0.46] m, 1400 triangle ceiling. Read docs/regional-dressing-sources.md. No runtime asset or live placement yet."
+    },
+    {
+      "id": "regional.dressing.waterworks-mooring-post",
+      "name": "Waterlogged mooring post",
+      "category": "dressing",
+      "regions": [
+        "Drowned Galleries",
+        "Black Reservoir"
+      ],
+      "status": "source",
+      "format": "Source painting",
+      "scene": null,
+      "models": [],
+      "aliases": [],
+      "thumbnail": "art/source/regional-dressing-v1/waterworks-mooring-post-master.png",
+      "thumbnail_role": "New source proposal, not a model render",
+      "source": "art/source/regional-dressing-v1/waterworks-mooring-post-master.png",
+      "review": "art/concepts/regional-dressing-v1/inspector.html",
+      "manifest": "art/source/regional-dressing-v1/generation.json",
+      "approval": "New source proposal; owner model/style review remains.",
+      "action": "model_from_source",
+      "priority": 40,
+      "notes": "#334 source ready for local 3D conversion. Proposed floor mount; envelope [0.26, 0.62, 0.24] m, 1200 triangle ceiling. Read docs/regional-dressing-sources.md. No runtime asset or live placement yet."
+    },
+    {
+      "id": "regional.dressing.waterworks-fish-trap",
+      "name": "Worn wicker fish trap",
+      "category": "dressing",
+      "regions": [
+        "Drowned Galleries",
+        "Black Reservoir"
+      ],
+      "status": "source",
+      "format": "Source painting",
+      "scene": null,
+      "models": [],
+      "aliases": [],
+      "thumbnail": "art/source/regional-dressing-v1/waterworks-fish-trap-master.png",
+      "thumbnail_role": "New source proposal, not a model render",
+      "source": "art/source/regional-dressing-v1/waterworks-fish-trap-master.png",
+      "review": "art/concepts/regional-dressing-v1/inspector.html",
+      "manifest": "art/source/regional-dressing-v1/generation.json",
+      "approval": "New source proposal; owner model/style review remains.",
+      "action": "model_from_source",
+      "priority": 40,
+      "notes": "#334 source ready for local 3D conversion. Proposed floor mount; envelope [0.64, 0.33, 0.36] m, 1800 triangle ceiling. Read docs/regional-dressing-sources.md. No runtime asset or live placement yet."
+    },
+    {
+      "id": "regional.dressing.jail-wooden-headrest",
+      "name": "Worn wooden headrest",
+      "category": "dressing",
+      "regions": [
+        "Jail"
+      ],
+      "status": "source",
+      "format": "Source painting",
+      "scene": null,
+      "models": [],
+      "aliases": [],
+      "thumbnail": "art/source/regional-dressing-v1/jail-wooden-headrest-master.png",
+      "thumbnail_role": "New source proposal, not a model render",
+      "source": "art/source/regional-dressing-v1/jail-wooden-headrest-master.png",
+      "review": "art/concepts/regional-dressing-v1/inspector.html",
+      "manifest": "art/source/regional-dressing-v1/generation.json",
+      "approval": "New source proposal; owner model/style review remains.",
+      "action": "model_from_source",
+      "priority": 40,
+      "notes": "#334 source ready for local 3D conversion. Proposed floor mount; envelope [0.42, 0.16, 0.21] m, 1200 triangle ceiling. Read docs/regional-dressing-sources.md. No runtime asset or live placement yet."
     },
     {
       "id": "props/cave-events-v1/abandoned-pack",
@@ -1335,6 +1536,40 @@
       "active_paths": [],
       "binding_state": "unresolved",
       "dynamic_evidence": [],
+      "retention": "Keep source, state variants and build inputs; alias does not authorize deletion."
+    },
+    {
+      "id": "dressing/hollows-remains-v1/buried-ribs",
+      "name": "Buried ribs",
+      "category": "dressing",
+      "regions": [
+        "Fungal Hollows"
+      ],
+      "status": "current_3d",
+      "format": "3D",
+      "scene": "art/dressing/hollows-remains-v1/buried-ribs.tscn",
+      "models": [
+        "art/dressing/hollows-remains-v1/buried-ribs.glb"
+      ],
+      "aliases": [],
+      "manifest": "art/dressing/hollows-remains-v1/catalog.json",
+      "thumbnail": null,
+      "thumbnail_role": "",
+      "source": null,
+      "approval": "Current binding is not a separate concept approval",
+      "action": "none",
+      "priority": 90,
+      "notes": "",
+      "evidence": [
+        "scripts/fungal_dressing.gd"
+      ],
+      "active_paths": [
+        "art/dressing/hollows-remains-v1/buried-ribs.tscn"
+      ],
+      "binding_state": "canonical_referenced",
+      "dynamic_evidence": [
+        "scripts/fungal_dressing.gd"
+      ],
       "retention": "Keep source, state variants and build inputs; alias does not authorize deletion."
     },
     {
@@ -2353,6 +2588,40 @@
       "binding_state": "unresolved",
       "dynamic_evidence": [
         "scripts/cavern_dressing.gd"
+      ],
+      "retention": "Keep source, state variants and build inputs; alias does not authorize deletion."
+    },
+    {
+      "id": "dressing/hollows-remains-v1/cloak-helmet-mound",
+      "name": "Cloak helmet mound",
+      "category": "dressing",
+      "regions": [
+        "Fungal Hollows"
+      ],
+      "status": "current_3d",
+      "format": "3D",
+      "scene": "art/dressing/hollows-remains-v1/cloak-helmet-mound.tscn",
+      "models": [
+        "art/dressing/hollows-remains-v1/cloak-helmet-mound.glb"
+      ],
+      "aliases": [],
+      "manifest": "art/dressing/hollows-remains-v1/catalog.json",
+      "thumbnail": null,
+      "thumbnail_role": "",
+      "source": null,
+      "approval": "Current binding is not a separate concept approval",
+      "action": "none",
+      "priority": 90,
+      "notes": "",
+      "evidence": [
+        "scripts/fungal_dressing.gd"
+      ],
+      "active_paths": [
+        "art/dressing/hollows-remains-v1/cloak-helmet-mound.tscn"
+      ],
+      "binding_state": "canonical_referenced",
+      "dynamic_evidence": [
+        "scripts/fungal_dressing.gd"
       ],
       "retention": "Keep source, state variants and build inputs; alias does not authorize deletion."
     },
@@ -3826,6 +4095,38 @@
       "retention": "Keep source, state variants and build inputs; alias does not authorize deletion."
     },
     {
+      "id": "enemies/hollows-grove-v1/fairy-light",
+      "name": "Fairy light",
+      "category": "enemies",
+      "regions": [
+        "Fungal Hollows"
+      ],
+      "status": "current_3d",
+      "format": "3D",
+      "scene": "art/enemies/hollows-grove-v1/fairy-light.tscn",
+      "models": [
+        "art/enemies/hollows-grove-v1/fairy-light.glb"
+      ],
+      "aliases": [],
+      "manifest": "art/enemies/hollows-grove-v1/catalog.json",
+      "thumbnail": null,
+      "thumbnail_role": "",
+      "source": null,
+      "approval": "Current binding is not a separate concept approval",
+      "action": "none",
+      "priority": 90,
+      "notes": "",
+      "evidence": [
+        "scripts/mine_life.gd"
+      ],
+      "active_paths": [
+        "art/enemies/hollows-grove-v1/fairy-light.tscn"
+      ],
+      "binding_state": "canonical_referenced",
+      "dynamic_evidence": [],
+      "retention": "Keep source, state variants and build inputs; alias does not authorize deletion."
+    },
+    {
       "id": "dressing/damp-dressing-v1/fallen-banner",
       "name": "Fallen banner",
       "category": "dressing",
@@ -3893,6 +4194,44 @@
         "scripts/landmarks.gd"
       ],
       "retention": "Keep source, state variants and build inputs; alias does not authorize deletion."
+    },
+    {
+      "id": "enemies/hollows-grove-v1/fallen-explorer",
+      "name": "Fallen explorer",
+      "category": "enemies",
+      "regions": [
+        "Fungal Hollows"
+      ],
+      "status": "current_3d",
+      "format": "3D",
+      "scene": "art/enemies/hollows-grove-v1/fallen-explorer.tscn",
+      "models": [
+        "art/enemies/hollows-grove-v1/fallen-explorer.glb"
+      ],
+      "aliases": [
+        "art/enemies/hollows-grove-v1/sprites/fallen-explorer/scene.tscn"
+      ],
+      "manifest": "art/enemies/hollows-grove-v1/catalog.json",
+      "thumbnail": null,
+      "thumbnail_role": "",
+      "source": null,
+      "approval": "Current binding is not a separate concept approval",
+      "action": "none",
+      "priority": 90,
+      "notes": "Already has a model binding. The retained sprite is required when enemy_models is off; it is not a missing conversion or obsolete artwork.",
+      "evidence": [
+        "data/enemies/fallen_explorer.tres"
+      ],
+      "active_paths": [
+        "art/enemies/hollows-grove-v1/fallen-explorer.tscn",
+        "art/enemies/hollows-grove-v1/sprites/fallen-explorer/scene.tscn"
+      ],
+      "binding_state": "canonical_referenced",
+      "dynamic_evidence": [],
+      "retention": "Keep source, state variants and build inputs; alias does not authorize deletion.",
+      "fallback_models": [
+        "art/enemies/hollows-grove-v1/fallen-explorer.tscn"
+      ]
     },
     {
       "id": "dressing/bone-decor-v1/fallen-skeleton",
@@ -4215,6 +4554,44 @@
         "scripts/fungal_dressing.gd"
       ],
       "retention": "Keep source, state variants and build inputs; alias does not authorize deletion."
+    },
+    {
+      "id": "enemies/hollows-grove-v1/flower-knight",
+      "name": "Flower knight",
+      "category": "enemies",
+      "regions": [
+        "Fungal Hollows"
+      ],
+      "status": "current_3d",
+      "format": "3D",
+      "scene": "art/enemies/hollows-grove-v1/flower-knight.tscn",
+      "models": [
+        "art/enemies/hollows-grove-v1/flower-knight.glb"
+      ],
+      "aliases": [
+        "art/enemies/hollows-grove-v1/sprites/flower-knight/scene.tscn"
+      ],
+      "manifest": "art/enemies/hollows-grove-v1/catalog.json",
+      "thumbnail": null,
+      "thumbnail_role": "",
+      "source": null,
+      "approval": "Current binding is not a separate concept approval",
+      "action": "none",
+      "priority": 90,
+      "notes": "Already has a model binding. The retained sprite is required when enemy_models is off; it is not a missing conversion or obsolete artwork.",
+      "evidence": [
+        "data/enemies/flower_knight.tres"
+      ],
+      "active_paths": [
+        "art/enemies/hollows-grove-v1/flower-knight.tscn",
+        "art/enemies/hollows-grove-v1/sprites/flower-knight/scene.tscn"
+      ],
+      "binding_state": "canonical_referenced",
+      "dynamic_evidence": [],
+      "retention": "Keep source, state variants and build inputs; alias does not authorize deletion.",
+      "fallback_models": [
+        "art/enemies/hollows-grove-v1/flower-knight.tscn"
+      ]
     },
     {
       "id": "dressing/cave-growth-3d-v1/flowstone-wall",
@@ -6312,6 +6689,44 @@
       "retention": "Keep source, state variants and build inputs; alias does not authorize deletion.",
       "fallback_models": [
         "art/enemies/early-creatures-3d-v1/hollow-miner.tscn"
+      ]
+    },
+    {
+      "id": "enemies/hollows-grove-v1/hollow-sentinel",
+      "name": "Hollow sentinel",
+      "category": "enemies",
+      "regions": [
+        "Fungal Hollows"
+      ],
+      "status": "current_3d",
+      "format": "3D",
+      "scene": "art/enemies/hollows-grove-v1/hollow-sentinel.tscn",
+      "models": [
+        "art/enemies/hollows-grove-v1/hollow-sentinel.glb"
+      ],
+      "aliases": [
+        "art/enemies/hollows-grove-v1/sprites/hollow-sentinel/scene.tscn"
+      ],
+      "manifest": "art/enemies/hollows-grove-v1/catalog.json",
+      "thumbnail": null,
+      "thumbnail_role": "",
+      "source": null,
+      "approval": "Current binding is not a separate concept approval",
+      "action": "none",
+      "priority": 90,
+      "notes": "Already has a model binding. The retained sprite is required when enemy_models is off; it is not a missing conversion or obsolete artwork.",
+      "evidence": [
+        "data/enemies/hollow_sentinel.tres"
+      ],
+      "active_paths": [
+        "art/enemies/hollows-grove-v1/hollow-sentinel.tscn",
+        "art/enemies/hollows-grove-v1/sprites/hollow-sentinel/scene.tscn"
+      ],
+      "binding_state": "canonical_referenced",
+      "dynamic_evidence": [],
+      "retention": "Keep source, state variants and build inputs; alias does not authorize deletion.",
+      "fallback_models": [
+        "art/enemies/hollows-grove-v1/hollow-sentinel.tscn"
       ]
     },
     {
@@ -10373,6 +10788,44 @@
       "retention": "Keep source, state variants and build inputs; alias does not authorize deletion."
     },
     {
+      "id": "enemies/hollows-grove-v1/root-brute",
+      "name": "Root brute",
+      "category": "enemies",
+      "regions": [
+        "Fungal Hollows"
+      ],
+      "status": "current_3d",
+      "format": "3D",
+      "scene": "art/enemies/hollows-grove-v1/root-brute.tscn",
+      "models": [
+        "art/enemies/hollows-grove-v1/root-brute.glb"
+      ],
+      "aliases": [
+        "art/enemies/hollows-grove-v1/sprites/root-brute/scene.tscn"
+      ],
+      "manifest": "art/enemies/hollows-grove-v1/catalog.json",
+      "thumbnail": null,
+      "thumbnail_role": "",
+      "source": null,
+      "approval": "Current binding is not a separate concept approval",
+      "action": "none",
+      "priority": 90,
+      "notes": "Already has a model binding. The retained sprite is required when enemy_models is off; it is not a missing conversion or obsolete artwork.",
+      "evidence": [
+        "data/enemies/root_brute.tres"
+      ],
+      "active_paths": [
+        "art/enemies/hollows-grove-v1/root-brute.tscn",
+        "art/enemies/hollows-grove-v1/sprites/root-brute/scene.tscn"
+      ],
+      "binding_state": "canonical_referenced",
+      "dynamic_evidence": [],
+      "retention": "Keep source, state variants and build inputs; alias does not authorize deletion.",
+      "fallback_models": [
+        "art/enemies/hollows-grove-v1/root-brute.tscn"
+      ]
+    },
+    {
       "id": "features/transitions-3d-v1/root-climb-up",
       "name": "Root climb up",
       "category": "features",
@@ -10713,6 +11166,40 @@
       "retention": "Keep source, state variants and build inputs; alias does not authorize deletion."
     },
     {
+      "id": "dressing/hollows-remains-v1/seated-husk",
+      "name": "Seated husk",
+      "category": "dressing",
+      "regions": [
+        "Fungal Hollows"
+      ],
+      "status": "current_3d",
+      "format": "3D",
+      "scene": "art/dressing/hollows-remains-v1/seated-husk.tscn",
+      "models": [
+        "art/dressing/hollows-remains-v1/seated-husk.glb"
+      ],
+      "aliases": [],
+      "manifest": "art/dressing/hollows-remains-v1/catalog.json",
+      "thumbnail": null,
+      "thumbnail_role": "",
+      "source": null,
+      "approval": "Current binding is not a separate concept approval",
+      "action": "none",
+      "priority": 90,
+      "notes": "",
+      "evidence": [
+        "scripts/fungal_dressing.gd"
+      ],
+      "active_paths": [
+        "art/dressing/hollows-remains-v1/seated-husk.tscn"
+      ],
+      "binding_state": "canonical_referenced",
+      "dynamic_evidence": [
+        "scripts/fungal_dressing.gd"
+      ],
+      "retention": "Keep source, state variants and build inputs; alias does not authorize deletion."
+    },
+    {
       "id": "dressing/bone-decor-v1/seated-skeleton",
       "name": "Seated skeleton",
       "category": "dressing",
@@ -10855,6 +11342,44 @@
         "scripts/fungal_dressing.gd"
       ],
       "retention": "Keep source, state variants and build inputs; alias does not authorize deletion."
+    },
+    {
+      "id": "enemies/hollows-grove-v1/shelfbound",
+      "name": "Shelfbound",
+      "category": "enemies",
+      "regions": [
+        "Fungal Hollows"
+      ],
+      "status": "current_3d",
+      "format": "3D",
+      "scene": "art/enemies/hollows-grove-v1/shelfbound.tscn",
+      "models": [
+        "art/enemies/hollows-grove-v1/shelfbound.glb"
+      ],
+      "aliases": [
+        "art/enemies/hollows-grove-v1/sprites/shelfbound/scene.tscn"
+      ],
+      "manifest": "art/enemies/hollows-grove-v1/catalog.json",
+      "thumbnail": null,
+      "thumbnail_role": "",
+      "source": null,
+      "approval": "Current binding is not a separate concept approval",
+      "action": "none",
+      "priority": 90,
+      "notes": "Already has a model binding. The retained sprite is required when enemy_models is off; it is not a missing conversion or obsolete artwork.",
+      "evidence": [
+        "data/enemies/shelfbound.tres"
+      ],
+      "active_paths": [
+        "art/enemies/hollows-grove-v1/shelfbound.tscn",
+        "art/enemies/hollows-grove-v1/sprites/shelfbound/scene.tscn"
+      ],
+      "binding_state": "canonical_referenced",
+      "dynamic_evidence": [],
+      "retention": "Keep source, state variants and build inputs; alias does not authorize deletion.",
+      "fallback_models": [
+        "art/enemies/hollows-grove-v1/shelfbound.tscn"
+      ]
     },
     {
       "id": "camp/overlook-v1/sites/shelter",
@@ -14203,6 +14728,86 @@
       "retention": "Keep until curated reconciliation."
     },
     {
+      "id": "concepts/area-equipment-v1",
+      "name": "Area equipment",
+      "category": "concepts",
+      "regions": [
+        "Shared / review"
+      ],
+      "status": "review",
+      "format": "Library",
+      "scene": null,
+      "models": [],
+      "aliases": [],
+      "thumbnail": null,
+      "thumbnail_role": "Library sample",
+      "source": null,
+      "review": "art/concepts/area-equipment-v1/inspector.html",
+      "manifest": null,
+      "files": 2,
+      "bytes": 5326,
+      "action": "none",
+      "priority": 100,
+      "notes": "Browse the existing kit; a reference scan does not establish approval or obsolescence.",
+      "evidence": [],
+      "approval": "See selected concepts and provenance in the linked kit.",
+      "retention": "Keep until curated reconciliation."
+    },
+    {
+      "id": "items/area-equipment-v1",
+      "name": "Area equipment",
+      "category": "items",
+      "regions": [
+        "Shared / review"
+      ],
+      "status": "current_art",
+      "format": "Library",
+      "scene": null,
+      "models": [],
+      "aliases": [],
+      "thumbnail": "art/items/area-equipment-v1/compact64/headsmans_axe.png",
+      "thumbnail_role": "Library sample",
+      "source": null,
+      "review": null,
+      "manifest": "art/items/area-equipment-v1/catalog.json",
+      "files": 23,
+      "bytes": 69252,
+      "action": "none",
+      "priority": 100,
+      "notes": "Browse the existing kit; a reference scan does not establish approval or obsolescence.",
+      "evidence": [
+        "data/equipment/bases.json"
+      ],
+      "approval": "See selected concepts and provenance in the linked kit.",
+      "retention": "Keep until curated reconciliation."
+    },
+    {
+      "id": "source/area-equipment-v1",
+      "name": "Area equipment",
+      "category": "source",
+      "regions": [
+        "Shared / review"
+      ],
+      "status": "source",
+      "format": "Library",
+      "scene": null,
+      "models": [],
+      "aliases": [],
+      "thumbnail": "art/source/area-equipment-v1/headsmans_axe-master.png",
+      "thumbnail_role": "Library sample",
+      "source": "art/source/area-equipment-v1",
+      "review": null,
+      "manifest": "art/source/area-equipment-v1/generation.json",
+      "files": 7,
+      "bytes": 4740104,
+      "action": "none",
+      "priority": 100,
+      "notes": "Retained production inputs.",
+      "evidence": [],
+      "approval": "See selected concepts and provenance in the linked kit.",
+      "retention": "Keep until curated reconciliation."
+    },
+    {
       "id": "ui/area-routes-v1",
       "name": "Area routes",
       "category": "ui",
@@ -16789,7 +17394,7 @@
     },
     {
       "id": "archive.flower-knight-v1",
-      "name": "Flower Knight · superseded v1",
+      "name": "Flower Knight Â· superseded v1",
       "category": "concepts",
       "regions": [
         "Grove"
@@ -17070,6 +17675,58 @@
       "action": "none",
       "priority": 100,
       "notes": "Retained production inputs.",
+      "evidence": [],
+      "approval": "See selected concepts and provenance in the linked kit.",
+      "retention": "Keep until curated reconciliation."
+    },
+    {
+      "id": "ui/hollows-grove-v1",
+      "name": "Hollows grove",
+      "category": "ui",
+      "regions": [
+        "Fungal Hollows"
+      ],
+      "status": "review",
+      "format": "Library",
+      "scene": null,
+      "models": [],
+      "aliases": [],
+      "thumbnail": "art/ui/hollows-grove-v1/fairy-light-bestiary.svg",
+      "thumbnail_role": "Library sample",
+      "source": null,
+      "review": null,
+      "manifest": null,
+      "files": 24,
+      "bytes": 16654,
+      "action": "none",
+      "priority": 100,
+      "notes": "Browse the existing kit; a reference scan does not establish approval or obsolescence.",
+      "evidence": [],
+      "approval": "See selected concepts and provenance in the linked kit.",
+      "retention": "Keep until curated reconciliation."
+    },
+    {
+      "id": "concepts/hollows-grove-turnarounds-v1",
+      "name": "Hollows grove turnarounds",
+      "category": "concepts",
+      "regions": [
+        "Fungal Hollows"
+      ],
+      "status": "review",
+      "format": "Library",
+      "scene": null,
+      "models": [],
+      "aliases": [],
+      "thumbnail": "art/concepts/hollows-grove-turnarounds-v1/h1-shelfbound.png",
+      "thumbnail_role": "Library sample",
+      "source": null,
+      "review": "art/concepts/hollows-grove-turnarounds-v1/inspector.html",
+      "manifest": "art/concepts/hollows-grove-turnarounds-v1/generation.json",
+      "files": 10,
+      "bytes": 12571158,
+      "action": "none",
+      "priority": 100,
+      "notes": "Browse the existing kit; a reference scan does not establish approval or obsolescence.",
       "evidence": [],
       "approval": "See selected concepts and provenance in the linked kit.",
       "retention": "Keep until curated reconciliation."
@@ -19154,6 +19811,58 @@
       "retention": "Keep until curated reconciliation."
     },
     {
+      "id": "concepts/regional-dressing-v1",
+      "name": "Regional dressing",
+      "category": "concepts",
+      "regions": [
+        "Shared / review"
+      ],
+      "status": "review",
+      "format": "Library",
+      "scene": null,
+      "models": [],
+      "aliases": [],
+      "thumbnail": null,
+      "thumbnail_role": "Library sample",
+      "source": null,
+      "review": "art/concepts/regional-dressing-v1/inspector.html",
+      "manifest": null,
+      "files": 2,
+      "bytes": 19568,
+      "action": "none",
+      "priority": 100,
+      "notes": "Browse the existing kit; a reference scan does not establish approval or obsolescence.",
+      "evidence": [],
+      "approval": "See selected concepts and provenance in the linked kit.",
+      "retention": "Keep until curated reconciliation."
+    },
+    {
+      "id": "source/regional-dressing-v1",
+      "name": "Regional dressing",
+      "category": "source",
+      "regions": [
+        "Shared / review"
+      ],
+      "status": "source",
+      "format": "Library",
+      "scene": null,
+      "models": [],
+      "aliases": [],
+      "thumbnail": "art/source/regional-dressing-v1/hollows-cup-fungus-master.png",
+      "thumbnail_role": "Library sample",
+      "source": "art/source/regional-dressing-v1",
+      "review": null,
+      "manifest": "art/source/regional-dressing-v1/generation.json",
+      "files": 12,
+      "bytes": 19387425,
+      "action": "none",
+      "priority": 100,
+      "notes": "Retained production inputs.",
+      "evidence": [],
+      "approval": "See selected concepts and provenance in the linked kit.",
+      "retention": "Keep until curated reconciliation."
+    },
+    {
       "id": "concepts/regional-equipment-v1",
       "name": "Regional equipment",
       "category": "concepts",
@@ -20718,21 +21427,21 @@
     }
   ],
   "summary": {
-    "tracked_art_files": 8336,
-    "tracked_art_bytes": 1392873807,
-    "world_scene_files": 489,
-    "scene_objects_after_aliases": 427,
+    "tracked_art_files": 8516,
+    "tracked_art_bytes": 1432105248,
+    "world_scene_files": 503,
+    "scene_objects_after_aliases": 436,
     "status_counts": {
       "archive": 1,
       "current_2d": 37,
-      "current_3d": 220,
-      "current_art": 62,
+      "current_3d": 229,
+      "current_art": 63,
       "ready": 13,
-      "review": 271,
-      "source": 72
+      "review": 275,
+      "source": 83
     },
-    "conversion_queue": 44,
-    "tracked_3d_exports": 325
+    "conversion_queue": 53,
+    "tracked_3d_exports": 334
   },
   "deliveries": [
     {

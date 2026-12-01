@@ -59,6 +59,17 @@ Templates > Download and Install; already installed on the owner's PC).
 
 ## Project structure
 
+- #334 supplies nine original single-object source paintings for regional
+  dressing in `art/source/regional-dressing-v1`: Hollows cup/bole/pendant lobe,
+  Jail ration bowl/headrest/blanket, waterworks ceramic elbow/fish trap/mooring
+  post. Exact prompts, unchanged PNG hashes and proposed mount/envelope/budget
+  fields are in `generation.json`; proposed sizes are not image measurements.
+  Offline gallery: `art/concepts/regional-dressing-v1/inspector.html`.
+  Read `docs/regional-dressing-sources.md` for the library audit and local 3D
+  handoff. Source proposals only: no GLBs, live rules or placements supplied.
+  No owner style/model approval implied. Preserve source alpha; use #333's
+  explicit object-mask correction for local reconstruction before cleanup.
+
 - #325 supplies five original painted regional equipment pictures in
   `art/items/area-equipment-v1`: rootwood_maul, spore_veil, jailers_cudgel,
   sluice_hammer and headsmans_axe. Exact built-in imagegen prompts/immutable
