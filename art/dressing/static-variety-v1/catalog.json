@@ -1,0 +1,343 @@
+{
+  "issue": 332,
+  "assets": [
+    {
+      "id": "fallen-log-long",
+      "family": "timber",
+      "scene": "res://art/dressing/static-variety-v1/fallen-log-long.tscn",
+      "model": "res://art/dressing/static-variety-v1/fallen-log-long.glb",
+      "source": "art/source/static-dressing-v1/fallen-log-long-master.png",
+      "source_sha256": "84b6afe7c8b1c46b75e338f11bf6dec530ec95aa4e00579b5c9d9156d1d17940",
+      "raw_file": "fallen-log-long-master_static332_raw.glb",
+      "raw_sha256": "a6b64d7d90add43a2cd4966cf26e4a463d3f11490e5e80d6a165a70dc10662c3",
+      "raw_triangles": 105736,
+      "triangles": 1800,
+      "budget": 1800,
+      "surfaces": [
+        "Bark",
+        "Wood"
+      ],
+      "draws": 2,
+      "min": [
+        -0.6253638863563538,
+        0,
+        -0.15824829041957855
+      ],
+      "max": [
+        0.6244190335273743,
+        0.32610729336738586,
+        0.15857666730880737
+      ],
+      "sha256": "372bc95a7df0833f9f206b84005c8122de4b75a1ab0866551f300f0880490398",
+      "cleanup": {
+        "components": 1,
+        "removed_vertices": 0,
+        "floor_cut_metres": 0.0075,
+        "smooth_iterations": 2,
+        "decimation": "Blender collapse",
+        "uv": "physical metres + explicit endgrain/phase UV2",
+        "normals": "smooth opaque closed mass"
+      }
+    },
+    {
+      "id": "fallen-log-knotted",
+      "family": "timber",
+      "scene": "res://art/dressing/static-variety-v1/fallen-log-knotted.tscn",
+      "model": "res://art/dressing/static-variety-v1/fallen-log-knotted.glb",
+      "source": "art/source/static-dressing-v1/fallen-log-knotted-master.png",
+      "source_sha256": "1e655e4462efaebd04116b5375c4aad1e57fe297b481969dae674007dbd62274",
+      "raw_file": "fallen-log-knotted-master_static332_raw.glb",
+      "raw_sha256": "316f860e2892ffe2c2f842cc04e73be39f688e0dfe51de5e1c71c2108bb1bdaf",
+      "raw_triangles": 267752,
+      "triangles": 1600,
+      "budget": 1600,
+      "surfaces": [
+        "Bark",
+        "Wood"
+      ],
+      "draws": 2,
+      "min": [
+        -0.4253505766391754,
+        0,
+        -0.30842679738998413
+      ],
+      "max": [
+        0.426981121301651,
+        0.40670350193977356,
+        0.30852216482162476
+      ],
+      "sha256": "ee7874869ca4b811c2357e1f96a7db507d7e020250cd2f10afb0041f0e989367",
+      "cleanup": {
+        "components": 2,
+        "removed_vertices": 6,
+        "floor_cut_metres": 0.0051,
+        "smooth_iterations": 2,
+        "decimation": "Blender collapse",
+        "uv": "physical metres + explicit endgrain/phase UV2",
+        "normals": "smooth opaque closed mass"
+      }
+    },
+    {
+      "id": "sawn-stump",
+      "family": "timber",
+      "scene": "res://art/dressing/static-variety-v1/sawn-stump.tscn",
+      "model": "res://art/dressing/static-variety-v1/sawn-stump.glb",
+      "source": "art/source/static-dressing-v1/sawn-stump-master.png",
+      "source_sha256": "c01de86eb794615d2edd3017d085c8e9f813946857bf0679e3caea9c02fd6b69",
+      "raw_file": "sawn-stump-master_static332_raw.glb",
+      "raw_sha256": "4bfbc565f71ad23ab551b71410b9933016ccc3c9a4c134a52f5d1475e528650a",
+      "raw_triangles": 337064,
+      "triangles": 1600,
+      "budget": 1600,
+      "surfaces": [
+        "Bark",
+        "Wood"
+      ],
+      "draws": 2,
+      "min": [
+        -0.3258003890514374,
+        0,
+        -0.2852674126625061
+      ],
+      "max": [
+        0.32496151328086853,
+        0.3814317286014557,
+        0.2860178053379059
+      ],
+      "sha256": "0e55dfcb39a6857b64fdf66e853d9e3d79b9c333bb28ca6489ba106e36039945",
+      "cleanup": {
+        "components": 1,
+        "removed_vertices": 0,
+        "floor_cut_metres": 0.0039000000000000003,
+        "smooth_iterations": 2,
+        "decimation": "Blender collapse",
+        "uv": "physical metres + explicit endgrain/phase UV2",
+        "normals": "smooth opaque closed mass"
+      }
+    },
+    {
+      "id": "boulder-rounded",
+      "family": "rock",
+      "scene": "res://art/dressing/static-variety-v1/boulder-rounded.tscn",
+      "model": "res://art/dressing/static-variety-v1/boulder-rounded.glb",
+      "source": "art/source/static-dressing-v1/boulder-rounded-master.png",
+      "source_sha256": "166285fed79b5675d7d46b696e7937114107a957a8237e44fcf08d922c7cecd5",
+      "raw_file": "boulder-rounded-master_static332_raw.glb",
+      "raw_sha256": "d15600ba108c19d95eb2c006e58a0e1991d3cd57ad0815237bd59fe38c69bcbd",
+      "raw_triangles": 326272,
+      "triangles": 1400,
+      "budget": 1400,
+      "surfaces": [
+        "Stone"
+      ],
+      "draws": 1,
+      "min": [
+        -0.42551496624946594,
+        0,
+        -0.31258365511894226
+      ],
+      "max": [
+        0.4251583516597748,
+        0.534221887588501,
+        0.3128325641155243
+      ],
+      "sha256": "3253bf3374b79cae37af31f88b90ccacbb53d343733ba6e472cc3fc020fe518b",
+      "cleanup": {
+        "components": 1,
+        "removed_vertices": 0,
+        "floor_cut_metres": 0.0051,
+        "smooth_iterations": 2,
+        "decimation": "Blender collapse",
+        "uv": "physical metres + explicit endgrain/phase UV2",
+        "normals": "smooth opaque closed mass"
+      }
+    },
+    {
+      "id": "rock-upright",
+      "family": "rock",
+      "scene": "res://art/dressing/static-variety-v1/rock-upright.tscn",
+      "model": "res://art/dressing/static-variety-v1/rock-upright.glb",
+      "source": "art/source/static-dressing-v1/rock-upright-master.png",
+      "source_sha256": "e3a59efa622c15a1ac3dc16846a1d0c770ea4588de5916b47dac1aa62d0a6916",
+      "raw_file": "rock-upright-master_static332_raw.glb",
+      "raw_sha256": "e1b7bd4d9d77094033304900bf2ab83d7fd3ae1207a17d766fa2735ed891d1fe",
+      "raw_triangles": 227208,
+      "triangles": 1400,
+      "budget": 1400,
+      "surfaces": [
+        "Stone"
+      ],
+      "draws": 1,
+      "min": [
+        -0.27061501145362854,
+        0,
+        -0.27602455019950867
+      ],
+      "max": [
+        0.27182236313819885,
+        1.043020248413086,
+        0.2762819528579712
+      ],
+      "sha256": "2683f95ad69dc4f1bf1f01c976fdb1963df1dae6a61e311cef8543eb9aa3ee8d",
+      "cleanup": {
+        "components": 1,
+        "removed_vertices": 0,
+        "floor_cut_metres": 0.0033000000000000004,
+        "smooth_iterations": 2,
+        "decimation": "Blender collapse",
+        "uv": "physical metres + explicit endgrain/phase UV2",
+        "normals": "smooth opaque closed mass"
+      }
+    },
+    {
+      "id": "slab-low",
+      "family": "rock",
+      "scene": "res://art/dressing/static-variety-v1/slab-low.tscn",
+      "model": "res://art/dressing/static-variety-v1/slab-low.glb",
+      "source": "art/source/static-dressing-v1/slab-low-master.png",
+      "source_sha256": "1b104d3d6288afab832f71c49fdecc03cc89199b0fbe97bab1922654d807e91f",
+      "raw_file": "slab-low-master_static332_raw.glb",
+      "raw_sha256": "6b4e04a170514bf51294cd452b23b7f356bff0a9b10bb40d06df51b375101e0b",
+      "raw_triangles": 225188,
+      "triangles": 1300,
+      "budget": 1300,
+      "surfaces": [
+        "Stone"
+      ],
+      "draws": 1,
+      "min": [
+        -0.47513657808303833,
+        0,
+        -0.3453076183795929
+      ],
+      "max": [
+        0.47510790824890137,
+        0.1439797431230545,
+        0.3453659415245056
+      ],
+      "sha256": "0ca831813a851d315da179b2447d9e812f1fe5f0784616669b4559806b78bd5e",
+      "cleanup": {
+        "components": 1,
+        "removed_vertices": 0,
+        "floor_cut_metres": 0.0057,
+        "smooth_iterations": 2,
+        "decimation": "Blender collapse",
+        "uv": "physical metres + explicit endgrain/phase UV2",
+        "normals": "smooth opaque closed mass"
+      }
+    },
+    {
+      "id": "crate-collapsed",
+      "family": "debris",
+      "scene": "res://art/dressing/static-variety-v1/crate-collapsed.tscn",
+      "model": "res://art/dressing/static-variety-v1/crate-collapsed.glb",
+      "source": "art/source/static-dressing-v1/crate-collapsed-master.png",
+      "source_sha256": "dd16a7314a6b19f404f852550a84db13dbd811fab17d933acc4e4565cfdfee65",
+      "raw_file": "crate-collapsed-master_static332_raw.glb",
+      "raw_sha256": "c5f4868ee323947d85b0e65f5a7aa055b2fbd9417cef1022e615a4814cdbf044",
+      "raw_triangles": 841926,
+      "triangles": 1998,
+      "budget": 2000,
+      "surfaces": [
+        "Wood"
+      ],
+      "draws": 1,
+      "min": [
+        -0.32541388273239136,
+        0,
+        -0.30304598808288574
+      ],
+      "max": [
+        0.32482829689979553,
+        0.49626678228378296,
+        0.3032269775867462
+      ],
+      "sha256": "a742cd4a113915dfeea68e8c068abea6c5aeacd2b80466d3142b67994b278132",
+      "cleanup": {
+        "components": 8,
+        "removed_vertices": 673,
+        "floor_cut_metres": 0.0039000000000000003,
+        "smooth_iterations": 2,
+        "decimation": "Blender collapse",
+        "uv": "physical metres + explicit endgrain/phase UV2",
+        "normals": "smooth opaque closed mass"
+      }
+    },
+    {
+      "id": "barrel-split",
+      "family": "debris",
+      "scene": "res://art/dressing/static-variety-v1/barrel-split.tscn",
+      "model": "res://art/dressing/static-variety-v1/barrel-split.glb",
+      "source": "art/source/static-dressing-v1/barrel-split-master.png",
+      "source_sha256": "0bea73182baf23a3ed320382d2e99b469ca630ca18308401bfdd9590fdd38042",
+      "raw_file": "barrel-split-master_static332_raw.glb",
+      "raw_sha256": "69da97916db89bcdfbd65d6a47f0210f509cf633666f47206bf4bc7cac333741",
+      "raw_triangles": 908710,
+      "triangles": 2000,
+      "budget": 2000,
+      "surfaces": [
+        "Barrel"
+      ],
+      "draws": 1,
+      "min": [
+        -0.3099757730960846,
+        0,
+        -0.29895544052124023
+      ],
+      "max": [
+        0.3109981417655945,
+        0.5855074524879456,
+        0.2955990731716156
+      ],
+      "sha256": "bbbde838ce062d63d0cf3c14ef7acd008b5fc785ef4f0a59241a86aa175aa6f9",
+      "cleanup": {
+        "components": 14,
+        "removed_vertices": 158,
+        "floor_cut_metres": 0.00372,
+        "smooth_iterations": 2,
+        "decimation": "Blender collapse",
+        "uv": "physical metres + explicit endgrain/phase UV2",
+        "normals": "smooth opaque closed mass"
+      }
+    },
+    {
+      "id": "ore-bucket-dented",
+      "family": "debris",
+      "scene": "res://art/dressing/static-variety-v1/ore-bucket-dented.tscn",
+      "model": "res://art/dressing/static-variety-v1/ore-bucket-dented.glb",
+      "source": "art/source/static-dressing-v1/ore-bucket-dented-master.png",
+      "source_sha256": "72c9702ddf93bf1f8674c91f225465a4db6107029cfc435b89a0942d2f38455c",
+      "raw_file": "ore-bucket-dented-master_static332_raw.glb",
+      "raw_sha256": "dc685da0667bbce5ee43b963c3653742ff4fc5008f448093b92bee7ece36ce84",
+      "raw_triangles": 767242,
+      "triangles": 1600,
+      "budget": 1600,
+      "surfaces": [
+        "Iron"
+      ],
+      "draws": 1,
+      "min": [
+        -0.24017879366874695,
+        0,
+        -0.239388108253479
+      ],
+      "max": [
+        0.24100473523139954,
+        0.4103551208972931,
+        0.23917065560817719
+      ],
+      "sha256": "0727da329bbc07b857df1292df56a53132c79993b148300d60afd51cad1868fd",
+      "cleanup": {
+        "components": 10,
+        "removed_vertices": 102,
+        "floor_cut_metres": 0.0028799999999999997,
+        "smooth_iterations": 2,
+        "decimation": "Blender collapse",
+        "uv": "physical metres + explicit endgrain/phase UV2",
+        "normals": "smooth opaque closed mass"
+      }
+    }
+  ],
+  "source": "Original built-in ImageGen paintings -> local TripoSG shape-only -> Blender cleanup. No restricted texturing workflow.",
+  "runtime": "Opaque shared worked-props-v2 physical UV materials; metric floor origin; no lights/colliders/gameplay."
+}

@@ -68,7 +68,11 @@ def workflow(image_name, prefix, seed, steps, octree_depth, use_alpha, precision
         "4": {"class_type": "SaveGLB", "inputs": {"mesh": ["3", 0], "filename_prefix": prefix}},
     }
     if use_alpha:
-        wf["3"]["inputs"]["mask"] = ["1", 1]
+        # LoadImage emits 1 = transparent/background. TripoSG expects object
+        # alpha; its foreground heuristic cannot infer polarity reliably when
+        # the object covers more than half the canvas. Supply it explicitly.
+        wf["10"] = {"class_type": "InvertMask", "inputs": {"mask": ["1", 1]}}
+        wf["3"]["inputs"]["mask"] = ["10", 0]
     else:
         wf["8"] = {"class_type": "LoadBackgroundRemovalModel", "inputs": {"bg_removal_name": "birefnet.safetensors"}}
         wf["9"] = {"class_type": "RemoveBackground", "inputs": {"bg_removal_model": ["8", 0], "image": ["1", 0]}}

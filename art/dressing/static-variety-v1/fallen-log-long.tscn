@@ -1,0 +1,9 @@
+[gd_scene load_steps=3 format=3]
+[ext_resource type="Script" path="res://art/dressing/static-variety-v1/presentation.gd" id="script"]
+[ext_resource type="PackedScene" path="res://art/dressing/static-variety-v1/fallen-log-long.glb" id="model"]
+[node name="fallen_log_long" type="Node3D"]
+script=ExtResource("script")
+metadata/asset_id="fallen-log-long"
+metadata/family="timber"
+metadata/floor_origin=true
+[node name="Model" parent="." instance=ExtResource("model")]

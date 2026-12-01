@@ -1,0 +1,94 @@
+{
+  "issue": 332,
+  "source_manifest_sha256": "11f91f4e8c5c0ad6bcf368e0c12787810f272ee11ef4c2cc63b87b8f3a8968f5",
+  "tools": {
+    "image": "Built-in image_gen, one original transparent source per prop",
+    "shape": "TripoSG / ComfyUI 0.46.0, local shape-only workflow",
+    "cleanup": "Blender 5.2.3 LTS",
+    "runtime": "Godot 4.7.2 Mobile"
+  },
+  "shape_recipe": {
+    "seed": 42,
+    "steps": 25,
+    "guidance": 7.0,
+    "octree_depth": 8,
+    "precision": "fp16",
+    "mask": "LoadImage background mask -> InvertMask -> explicit object alpha",
+    "texturing": "No AI texturer used"
+  },
+  "recipe_hashes": {
+    "tools/triposg/generate.py": "515d53defbabc932665aaf047486c049efae7893915d41066828cb83994d46cf",
+    "tools/static_variety/finish_meshes.py": "47d1d27e334eb100e7474e04ffc13aec25d9dc249908ed570657529363b1265e",
+    "art/dressing/static-variety-v1/bark.gdshader": "547cd9d84738c7d6c51485d9cf9f90d033ee4679ca05bca5521a6837dea1aec4",
+    "art/dressing/static-variety-v1/barrel.gdshader": "4774a55ff9d9bb2bfe907d93ca657983f551041f13d93e1782d72cd0bb28fa3a"
+  },
+  "local_raw": "build/local-static-dressing-v1/raw-explicit-alpha",
+  "retained_initial_trials": "build/local-static-dressing-v1/raw",
+  "editable_masters": "build/local-static-dressing-v1/masters",
+  "materials": "Shared worked-props-v2 Wood/Stone/Iron plus shared Bark and Barrel shaders; physical UVs, opaque vertex colours, no texture atlases.",
+  "assets": [
+    {
+      "id": "fallen-log-long",
+      "source_sha256": "84b6afe7c8b1c46b75e338f11bf6dec530ec95aa4e00579b5c9d9156d1d17940",
+      "raw_file": "fallen-log-long-master_static332_raw.glb",
+      "raw_sha256": "a6b64d7d90add43a2cd4966cf26e4a463d3f11490e5e80d6a165a70dc10662c3",
+      "sha256": "372bc95a7df0833f9f206b84005c8122de4b75a1ab0866551f300f0880490398"
+    },
+    {
+      "id": "fallen-log-knotted",
+      "source_sha256": "1e655e4462efaebd04116b5375c4aad1e57fe297b481969dae674007dbd62274",
+      "raw_file": "fallen-log-knotted-master_static332_raw.glb",
+      "raw_sha256": "316f860e2892ffe2c2f842cc04e73be39f688e0dfe51de5e1c71c2108bb1bdaf",
+      "sha256": "ee7874869ca4b811c2357e1f96a7db507d7e020250cd2f10afb0041f0e989367"
+    },
+    {
+      "id": "sawn-stump",
+      "source_sha256": "c01de86eb794615d2edd3017d085c8e9f813946857bf0679e3caea9c02fd6b69",
+      "raw_file": "sawn-stump-master_static332_raw.glb",
+      "raw_sha256": "4bfbc565f71ad23ab551b71410b9933016ccc3c9a4c134a52f5d1475e528650a",
+      "sha256": "0e55dfcb39a6857b64fdf66e853d9e3d79b9c333bb28ca6489ba106e36039945"
+    },
+    {
+      "id": "boulder-rounded",
+      "source_sha256": "166285fed79b5675d7d46b696e7937114107a957a8237e44fcf08d922c7cecd5",
+      "raw_file": "boulder-rounded-master_static332_raw.glb",
+      "raw_sha256": "d15600ba108c19d95eb2c006e58a0e1991d3cd57ad0815237bd59fe38c69bcbd",
+      "sha256": "3253bf3374b79cae37af31f88b90ccacbb53d343733ba6e472cc3fc020fe518b"
+    },
+    {
+      "id": "rock-upright",
+      "source_sha256": "e3a59efa622c15a1ac3dc16846a1d0c770ea4588de5916b47dac1aa62d0a6916",
+      "raw_file": "rock-upright-master_static332_raw.glb",
+      "raw_sha256": "e1b7bd4d9d77094033304900bf2ab83d7fd3ae1207a17d766fa2735ed891d1fe",
+      "sha256": "2683f95ad69dc4f1bf1f01c976fdb1963df1dae6a61e311cef8543eb9aa3ee8d"
+    },
+    {
+      "id": "slab-low",
+      "source_sha256": "1b104d3d6288afab832f71c49fdecc03cc89199b0fbe97bab1922654d807e91f",
+      "raw_file": "slab-low-master_static332_raw.glb",
+      "raw_sha256": "6b4e04a170514bf51294cd452b23b7f356bff0a9b10bb40d06df51b375101e0b",
+      "sha256": "0ca831813a851d315da179b2447d9e812f1fe5f0784616669b4559806b78bd5e"
+    },
+    {
+      "id": "crate-collapsed",
+      "source_sha256": "dd16a7314a6b19f404f852550a84db13dbd811fab17d933acc4e4565cfdfee65",
+      "raw_file": "crate-collapsed-master_static332_raw.glb",
+      "raw_sha256": "c5f4868ee323947d85b0e65f5a7aa055b2fbd9417cef1022e615a4814cdbf044",
+      "sha256": "a742cd4a113915dfeea68e8c068abea6c5aeacd2b80466d3142b67994b278132"
+    },
+    {
+      "id": "barrel-split",
+      "source_sha256": "0bea73182baf23a3ed320382d2e99b469ca630ca18308401bfdd9590fdd38042",
+      "raw_file": "barrel-split-master_static332_raw.glb",
+      "raw_sha256": "69da97916db89bcdfbd65d6a47f0210f509cf633666f47206bf4bc7cac333741",
+      "sha256": "bbbde838ce062d63d0cf3c14ef7acd008b5fc785ef4f0a59241a86aa175aa6f9"
+    },
+    {
+      "id": "ore-bucket-dented",
+      "source_sha256": "72c9702ddf93bf1f8674c91f225465a4db6107029cfc435b89a0942d2f38455c",
+      "raw_file": "ore-bucket-dented-master_static332_raw.glb",
+      "raw_sha256": "dc685da0667bbce5ee43b963c3653742ff4fc5008f448093b92bee7ece36ce84",
+      "sha256": "0727da329bbc07b857df1292df56a53132c79993b148300d60afd51cad1868fd"
+    }
+  ]
+}
