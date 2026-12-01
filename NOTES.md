@@ -13,6 +13,11 @@ Format:
 
 ---
 
+## 2026-11-30 – Claude (Pale Newt: gills removed, cleaned)
+- Did: new `tools/triposg/blender/remove_thin.py` (deletes faces thinner than a threshold inside a box, untangles and closes the holes, relaxes the seam); `smooth_patch.py` gained `facing=all` and `iters`. Newt: gills removed, closed mesh, 1.8 m, 1,999 tris in `build/local-pale-newt-v1` (review only). Steps and lessons in `docs/local-3d-generation.md`.
+- Next: owner review; if used, it's a sculpt to rig/model from (the live newt has 24 bones and separate gills).
+- Watch out: a small dip on top of the back of the head.
+
 ## 2026-11-30 – ChatGPT (single-object source-concept contract, #330)
 - Decision: owner requires newly generated 3D-source concepts to show exactly one whole uncropped object/character, one three-quarter view, no background and no scale figures. AGENTS.md now requires genuine alpha transparency (`transparent_background=true`), complete silhouette/margins, and no scenery, ground plane, added plinth, cast shadow, reference silhouettes, extra characters, labels/measurements or additional view panels.
 - Did: updated `docs/local-3d-generation.md` with the same standard and a reusable prompt. Existing no-flames/glow/smoke/mist/water and simple cords/fringes/torn-cloth guidance remains. Its multi-view-sheet section is explicitly for reusing old references, not new generation commissions.
