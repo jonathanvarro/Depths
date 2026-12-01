@@ -1,0 +1,9 @@
+[gd_scene load_steps=3 format=3]
+[ext_resource type="Script" path="res://art/dressing/static-variety-v1/presentation.gd" id="script"]
+[ext_resource type="PackedScene" path="res://art/dressing/static-variety-v1/ore-bucket-dented.glb" id="model"]
+[node name="ore_bucket_dented" type="Node3D"]
+script=ExtResource("script")
+metadata/asset_id="ore-bucket-dented"
+metadata/family="debris"
+metadata/floor_origin=true
+[node name="Model" parent="." instance=ExtResource("model")]

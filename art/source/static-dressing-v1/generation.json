@@ -1,0 +1,180 @@
+{
+  "issue": 332,
+  "date": "2026-11-30",
+  "tool": "built-in image_gen",
+  "transparent_background": true,
+  "contract": "One whole object, one three-quarter view, no background, scale figures or effects.",
+  "assets": [
+    {
+      "id": "fallen-log-long",
+      "family": "timber",
+      "width": 1.25,
+      "budget": 1800,
+      "subject": "A single long fallen oak log lying on its side, roughly three times longer than its diameter. Grey-brown worn bark, two blunt sawn ends with subdued broad growth rings, one low rounded former branch knot close to the body. Both ends fully visible in three-quarter view. Slightly crooked but broad solid cylinder, no small branches, moss, grass, fungus or separate chips.",
+      "prompt": "Use case: stylized-concept. Asset type: a production source painting for image-to-3D generation of a single static dressing prop in Depths, a dark medieval dungeon crawler. Exactly ONE whole object, complete and uncropped, in ONE clear three-quarter view, centred with generous margins. Genuine transparent alpha background. No background, ground plane, display plinth, cast shadow, scale figure, extra character, labels, numbers, border, detached sample pieces, multi-view panels, flame, glow, smoke, mist, water or magical effects. Worn practical materials in muted brown, grey and charcoal; restrained painterly realism and clear soft upper-left light. Broad, smooth readable volumes; surface grain and age should be subtle painted colour, not sharp faceted highlights, tiny ridges, layered shards or excessive grooves. Solid, plausible construction suitable for a small low-poly game prop. No thin cords, frayed cloth, fine hair or fragile twigs. Paint only the described subject:\nA single long fallen oak log lying on its side, roughly three times longer than its diameter. Grey-brown worn bark, two blunt sawn ends with subdued broad growth rings, one low rounded former branch knot close to the body. Both ends fully visible in three-quarter view. Slightly crooked but broad solid cylinder, no small branches, moss, grass, fungus or separate chips.",
+      "generated_source": "C:\\Users\\jonat\\.codex\\generated_images\\01a14858-bf41-7241-a1a3-335ffc204971\\exec-82b547f7-d299-4d17-bbb4-df770a02010b.png",
+      "file": "fallen-log-long-master.png",
+      "sha256": "84b6afe7c8b1c46b75e338f11bf6dec530ec95aa4e00579b5c9d9156d1d17940",
+      "dimensions": [
+        1774,
+        887
+      ],
+      "alpha_range": [
+        0,
+        255
+      ]
+    },
+    {
+      "id": "fallen-log-knotted",
+      "family": "timber",
+      "width": 0.85,
+      "budget": 1600,
+      "subject": "A single short heavy knotted tree-trunk section lying on its side. Thick irregular oval body with a broad rounded burl on one side, one blunt broken end with only three large simple splinters, the opposite end worn smooth. Deep warm grey-brown bark remnants and a pale weathered heartwood patch. Compact and asymmetrical, no thin roots, twigs, detached chips or foliage.",
+      "prompt": "Use case: stylized-concept. Asset type: a production source painting for image-to-3D generation of a single static dressing prop in Depths, a dark medieval dungeon crawler. Exactly ONE whole object, complete and uncropped, in ONE clear three-quarter view, centred with generous margins. Genuine transparent alpha background. No background, ground plane, display plinth, cast shadow, scale figure, extra character, labels, numbers, border, detached sample pieces, multi-view panels, flame, glow, smoke, mist, water or magical effects. Worn practical materials in muted brown, grey and charcoal; restrained painterly realism and clear soft upper-left light. Broad, smooth readable volumes; surface grain and age should be subtle painted colour, not sharp faceted highlights, tiny ridges, layered shards or excessive grooves. Solid, plausible construction suitable for a small low-poly game prop. No thin cords, frayed cloth, fine hair or fragile twigs. Paint only the described subject:\nA single short heavy knotted tree-trunk section lying on its side. Thick irregular oval body with a broad rounded burl on one side, one blunt broken end with only three large simple splinters, the opposite end worn smooth. Deep warm grey-brown bark remnants and a pale weathered heartwood patch. Compact and asymmetrical, no thin roots, twigs, detached chips or foliage.",
+      "generated_source": "C:\\Users\\jonat\\.codex\\generated_images\\01a14858-bf41-7241-a1a3-335ffc204971\\exec-6e3b6b94-0b90-41fb-bbf6-af3755e12b47.png",
+      "file": "fallen-log-knotted-master.png",
+      "sha256": "1e655e4462efaebd04116b5375c4aad1e57fe297b481969dae674007dbd62274",
+      "dimensions": [
+        1536,
+        1024
+      ],
+      "alpha_range": [
+        0,
+        254
+      ]
+    },
+    {
+      "id": "sawn-stump",
+      "family": "timber",
+      "width": 0.65,
+      "budget": 1600,
+      "subject": "A single squat sawn tree stump, upright, with a broad flat top and four short thick root buttresses that merge directly into the base. Worn pale heartwood top, subdued broad growth rings, dark grey-brown bark on the sides. Rounded solid masses, no narrow roots, foliage, mushrooms, saw, axe or loose debris.",
+      "prompt": "Use case: stylized-concept. Asset type: a production source painting for image-to-3D generation of a single static dressing prop in Depths, a dark medieval dungeon crawler. Exactly ONE whole object, complete and uncropped, in ONE clear three-quarter view, centred with generous margins. Genuine transparent alpha background. No background, ground plane, display plinth, cast shadow, scale figure, extra character, labels, numbers, border, detached sample pieces, multi-view panels, flame, glow, smoke, mist, water or magical effects. Worn practical materials in muted brown, grey and charcoal; restrained painterly realism and clear soft upper-left light. Broad, smooth readable volumes; surface grain and age should be subtle painted colour, not sharp faceted highlights, tiny ridges, layered shards or excessive grooves. Solid, plausible construction suitable for a small low-poly game prop. No thin cords, frayed cloth, fine hair or fragile twigs. Paint only the described subject:\nA single squat sawn tree stump, upright, with a broad flat top and four short thick root buttresses that merge directly into the base. Worn pale heartwood top, subdued broad growth rings, dark grey-brown bark on the sides. Rounded solid masses, no narrow roots, foliage, mushrooms, saw, axe or loose debris.",
+      "generated_source": "C:\\Users\\jonat\\.codex\\generated_images\\01a14858-bf41-7241-a1a3-335ffc204971\\exec-0cd4a1ad-4d9a-425b-a35b-9ed2e4ec7748.png",
+      "file": "sawn-stump-master.png",
+      "sha256": "c01de86eb794615d2edd3017d085c8e9f813946857bf0679e3caea9c02fd6b69",
+      "dimensions": [
+        1536,
+        1024
+      ],
+      "alpha_range": [
+        0,
+        254
+      ]
+    },
+    {
+      "id": "boulder-rounded",
+      "family": "rock",
+      "width": 0.85,
+      "budget": 1400,
+      "subject": "A single squat rounded limestone boulder with a broad domed back, one asymmetric shoulder and a low stable base. Cool muted grey with subtle warm mineral staining and a few broad shallow weathered depressions. Smooth heavy natural volume, softly rounded contours; no polygon facet lines, crystal planes, sharp painted triangular highlights, stacked layers, sparkles, moss or separate stones.",
+      "prompt": "Use case: stylized-concept. Asset type: a production source painting for image-to-3D generation of a single static dressing prop in Depths, a dark medieval dungeon crawler. Exactly ONE whole object, complete and uncropped, in ONE clear three-quarter view, centred with generous margins. Genuine transparent alpha background. No background, ground plane, display plinth, cast shadow, scale figure, extra character, labels, numbers, border, detached sample pieces, multi-view panels, flame, glow, smoke, mist, water or magical effects. Worn practical materials in muted brown, grey and charcoal; restrained painterly realism and clear soft upper-left light. Broad, smooth readable volumes; surface grain and age should be subtle painted colour, not sharp faceted highlights, tiny ridges, layered shards or excessive grooves. Solid, plausible construction suitable for a small low-poly game prop. No thin cords, frayed cloth, fine hair or fragile twigs. Paint only the described subject:\nA single squat rounded limestone boulder with a broad domed back, one asymmetric shoulder and a low stable base. Cool muted grey with subtle warm mineral staining and a few broad shallow weathered depressions. Smooth heavy natural volume, softly rounded contours; no polygon facet lines, crystal planes, sharp painted triangular highlights, stacked layers, sparkles, moss or separate stones.",
+      "generated_source": "C:\\Users\\jonat\\.codex\\generated_images\\01a14858-bf41-7241-a1a3-335ffc204971\\exec-fcdb8e15-bcae-4225-ac39-a8383ba850dc.png",
+      "file": "boulder-rounded-master.png",
+      "sha256": "166285fed79b5675d7d46b696e7937114107a957a8237e44fcf08d922c7cecd5",
+      "dimensions": [
+        1536,
+        1024
+      ],
+      "alpha_range": [
+        0,
+        254
+      ]
+    },
+    {
+      "id": "rock-upright",
+      "family": "rock",
+      "width": 0.55,
+      "budget": 1400,
+      "subject": "A single tall narrow irregular limestone rock standing upright, about one and a half times as tall as wide, with a heavy lower half and a gently leaning rounded shoulder at the top. Muted charcoal-grey with faint warm-grey weathering. Rounded natural erosion, a few large shallow concave planes, no needle point, deep fissures, faceted triangular highlights, crystals, moss or other rocks.",
+      "prompt": "Use case: stylized-concept. Asset type: a production source painting for image-to-3D generation of a single static dressing prop in Depths, a dark medieval dungeon crawler. Exactly ONE whole object, complete and uncropped, in ONE clear three-quarter view, centred with generous margins. Genuine transparent alpha background. No background, ground plane, display plinth, cast shadow, scale figure, extra character, labels, numbers, border, detached sample pieces, multi-view panels, flame, glow, smoke, mist, water or magical effects. Worn practical materials in muted brown, grey and charcoal; restrained painterly realism and clear soft upper-left light. Broad, smooth readable volumes; surface grain and age should be subtle painted colour, not sharp faceted highlights, tiny ridges, layered shards or excessive grooves. Solid, plausible construction suitable for a small low-poly game prop. No thin cords, frayed cloth, fine hair or fragile twigs. Paint only the described subject:\nA single tall narrow irregular limestone rock standing upright, about one and a half times as tall as wide, with a heavy lower half and a gently leaning rounded shoulder at the top. Muted charcoal-grey with faint warm-grey weathering. Rounded natural erosion, a few large shallow concave planes, no needle point, deep fissures, faceted triangular highlights, crystals, moss or other rocks.",
+      "generated_source": "C:\\Users\\jonat\\.codex\\generated_images\\01a14858-bf41-7241-a1a3-335ffc204971\\exec-a0f3cabb-c9c2-47ab-b249-100022766163.png",
+      "file": "rock-upright-master.png",
+      "sha256": "e3a59efa622c15a1ac3dc16846a1d0c770ea4588de5916b47dac1aa62d0a6916",
+      "dimensions": [
+        1024,
+        1536
+      ],
+      "alpha_range": [
+        0,
+        254
+      ]
+    },
+    {
+      "id": "slab-low",
+      "family": "rock",
+      "width": 0.95,
+      "budget": 1300,
+      "subject": "A single low oblong limestone slab resting horizontally, about four times wider than thick. A broad gently undulating upper surface, rounded chipped corners and a stable thick edge with one simple missing corner. Muted medium grey and subtle warm sediment stains. Smooth broad shape; no stacked thin layers, extreme razor edges, chisel writing, faceted highlights, crystals, other stones or ground.",
+      "prompt": "Use case: stylized-concept. Asset type: a production source painting for image-to-3D generation of a single static dressing prop in Depths, a dark medieval dungeon crawler. Exactly ONE whole object, complete and uncropped, in ONE clear three-quarter view, centred with generous margins. Genuine transparent alpha background. No background, ground plane, display plinth, cast shadow, scale figure, extra character, labels, numbers, border, detached sample pieces, multi-view panels, flame, glow, smoke, mist, water or magical effects. Worn practical materials in muted brown, grey and charcoal; restrained painterly realism and clear soft upper-left light. Broad, smooth readable volumes; surface grain and age should be subtle painted colour, not sharp faceted highlights, tiny ridges, layered shards or excessive grooves. Solid, plausible construction suitable for a small low-poly game prop. No thin cords, frayed cloth, fine hair or fragile twigs. Paint only the described subject:\nA single low oblong limestone slab resting horizontally, about four times wider than thick. A broad gently undulating upper surface, rounded chipped corners and a stable thick edge with one simple missing corner. Muted medium grey and subtle warm sediment stains. Smooth broad shape; no stacked thin layers, extreme razor edges, chisel writing, faceted highlights, crystals, other stones or ground.",
+      "generated_source": "C:\\Users\\jonat\\.codex\\generated_images\\01a14858-bf41-7241-a1a3-335ffc204971\\exec-3e27a518-b6b3-4ba3-a36d-76d52698e88a.png",
+      "file": "slab-low-master.png",
+      "sha256": "1b104d3d6288afab832f71c49fdecc03cc89199b0fbe97bab1922654d807e91f",
+      "dimensions": [
+        1774,
+        887
+      ],
+      "alpha_range": [
+        0,
+        255
+      ]
+    },
+    {
+      "id": "crate-collapsed",
+      "family": "debris",
+      "width": 0.65,
+      "budget": 2000,
+      "subject": "A single collapsed empty wooden mining crate. Its square box body remains connected, one side has caved inward as three broad thick planks still attached at their ends, one top corner is crushed low, and the open top reveals an uncomplicated dark interior. Thick weathered brown boards, blunt ends and small black iron nail heads. No surrounding rubble, detached planks, spilled contents, ropes, fabric or narrow jagged splinters. This is one solid connected damaged container.",
+      "prompt": "Use case: stylized-concept. Asset type: a production source painting for image-to-3D generation of a single static dressing prop in Depths, a dark medieval dungeon crawler. Exactly ONE whole object, complete and uncropped, in ONE clear three-quarter view, centred with generous margins. Genuine transparent alpha background. No background, ground plane, display plinth, cast shadow, scale figure, extra character, labels, numbers, border, detached sample pieces, multi-view panels, flame, glow, smoke, mist, water or magical effects. Worn practical materials in muted brown, grey and charcoal; restrained painterly realism and clear soft upper-left light. Broad, smooth readable volumes; surface grain and age should be subtle painted colour, not sharp faceted highlights, tiny ridges, layered shards or excessive grooves. Solid, plausible construction suitable for a small low-poly game prop. No thin cords, frayed cloth, fine hair or fragile twigs. Paint only the described subject:\nA single collapsed empty wooden mining crate. Its square box body remains connected, one side has caved inward as three broad thick planks still attached at their ends, one top corner is crushed low, and the open top reveals an uncomplicated dark interior. Thick weathered brown boards, blunt ends and small black iron nail heads. No surrounding rubble, detached planks, spilled contents, ropes, fabric or narrow jagged splinters. This is one solid connected damaged container.",
+      "generated_source": "C:\\Users\\jonat\\.codex\\generated_images\\01a14858-bf41-7241-a1a3-335ffc204971\\exec-302b405e-b129-4634-a8a9-559a0a2b7b7a.png",
+      "file": "crate-collapsed-master.png",
+      "sha256": "dd16a7314a6b19f404f852550a84db13dbd811fab17d933acc4e4565cfdfee65",
+      "dimensions": [
+        1536,
+        1024
+      ],
+      "alpha_range": [
+        0,
+        254
+      ]
+    },
+    {
+      "id": "barrel-split",
+      "family": "debris",
+      "width": 0.62,
+      "budget": 2000,
+      "subject": "A single broken empty wooden barrel resting at a slight stable angle on its side. Its stout oval body has two broad dark iron hoops and a large simple opening where three staves have broken away together, revealing a thick rim and dark empty interior. Remaining staves thick, connected and blunt, weathered dark brown wood with restrained grain and dull rusted metal. No loose fragments, rocks, liquid, cloth, thin strips or spilled contents.",
+      "prompt": "Use case: stylized-concept. Asset type: a production source painting for image-to-3D generation of a single static dressing prop in Depths, a dark medieval dungeon crawler. Exactly ONE whole object, complete and uncropped, in ONE clear three-quarter view, centred with generous margins. Genuine transparent alpha background. No background, ground plane, display plinth, cast shadow, scale figure, extra character, labels, numbers, border, detached sample pieces, multi-view panels, flame, glow, smoke, mist, water or magical effects. Worn practical materials in muted brown, grey and charcoal; restrained painterly realism and clear soft upper-left light. Broad, smooth readable volumes; surface grain and age should be subtle painted colour, not sharp faceted highlights, tiny ridges, layered shards or excessive grooves. Solid, plausible construction suitable for a small low-poly game prop. No thin cords, frayed cloth, fine hair or fragile twigs. Paint only the described subject:\nA single broken empty wooden barrel resting at a slight stable angle on its side. Its stout oval body has two broad dark iron hoops and a large simple opening where three staves have broken away together, revealing a thick rim and dark empty interior. Remaining staves thick, connected and blunt, weathered dark brown wood with restrained grain and dull rusted metal. No loose fragments, rocks, liquid, cloth, thin strips or spilled contents.",
+      "generated_source": "C:\\Users\\jonat\\.codex\\generated_images\\01a14858-bf41-7241-a1a3-335ffc204971\\exec-5de7ba3b-a4cc-482e-bedb-386e92f8c666.png",
+      "file": "barrel-split-master.png",
+      "sha256": "0bea73182baf23a3ed320382d2e99b469ca630ca18308401bfdd9590fdd38042",
+      "dimensions": [
+        1536,
+        1024
+      ],
+      "alpha_range": [
+        0,
+        254
+      ]
+    },
+    {
+      "id": "ore-bucket-dented",
+      "family": "debris",
+      "width": 0.48,
+      "budget": 1600,
+      "subject": "A single battered empty iron ore bucket standing upright. Squat tapering body, thick rolled rim crushed inward at one corner, broad dents in two sides and a flat stable base. Dark charcoal iron with muted brown rust patches and worn grey edges. Two small thick handle-mount lugs attached flush to the sides; the carrying handle is missing. Open top and solid thick interior visible. No wire handle, ropes, contents, liquid, tools, loose scraps or base scenery.",
+      "prompt": "Use case: stylized-concept. Asset type: a production source painting for image-to-3D generation of a single static dressing prop in Depths, a dark medieval dungeon crawler. Exactly ONE whole object, complete and uncropped, in ONE clear three-quarter view, centred with generous margins. Genuine transparent alpha background. No background, ground plane, display plinth, cast shadow, scale figure, extra character, labels, numbers, border, detached sample pieces, multi-view panels, flame, glow, smoke, mist, water or magical effects. Worn practical materials in muted brown, grey and charcoal; restrained painterly realism and clear soft upper-left light. Broad, smooth readable volumes; surface grain and age should be subtle painted colour, not sharp faceted highlights, tiny ridges, layered shards or excessive grooves. Solid, plausible construction suitable for a small low-poly game prop. No thin cords, frayed cloth, fine hair or fragile twigs. Paint only the described subject:\nA single battered empty iron ore bucket standing upright. Squat tapering body, thick rolled rim crushed inward at one corner, broad dents in two sides and a flat stable base. Dark charcoal iron with muted brown rust patches and worn grey edges. Two small thick handle-mount lugs attached flush to the sides; the carrying handle is missing. Open top and solid thick interior visible. No wire handle, ropes, contents, liquid, tools, loose scraps or base scenery.",
+      "generated_source": "C:\\Users\\jonat\\.codex\\generated_images\\01a14858-bf41-7241-a1a3-335ffc204971\\exec-17380186-e03e-4357-8928-921031b42d22.png",
+      "file": "ore-bucket-dented-master.png",
+      "sha256": "72c9702ddf93bf1f8674c91f225465a4db6107029cfc435b89a0942d2f38455c",
+      "dimensions": [
+        1536,
+        1024
+      ],
+      "alpha_range": [
+        0,
+        254
+      ]
+    }
+  ]
+}

@@ -56,6 +56,12 @@ It writes `<name>_raw.glb` and a simplified `<name>_3000.glb` to
 Pictures with a transparent background use their own outline; others go
 through BiRefNet.
 
+For images with their own alpha, the terminal generator explicitly inverts
+ComfyUI's background mask before passing it to TripoSG (#332). The node's
+automatic polarity guess otherwise reconstructs background mass when the object
+covers over half the canvas. BiRefNet's route is unchanged. Retained original
+and corrected raw trials are in `build/local-static-dressing-v1`.
+
 ## Good input pictures
 
 **Owner's standard for newly generated source concepts (2026-11-30, #330):**

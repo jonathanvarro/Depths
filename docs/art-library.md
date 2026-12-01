@@ -43,15 +43,17 @@ The first seven curated tasks are:
 | Lamp-eaters' lamp | Adapt a suitable existing lantern after checking floor registration and states. |
 | Fallen traveller A/B | Main already uses the models; review older quest-context pictures and intended identity. |
 
-The queue also includes seven delivered Hollows/Grove object groups awaiting
-merge/integration and thirty automatically identified **review candidates**.
+The seven delivered Hollows/Grove object groups and five regional equipment
+pictures are now merged and live (#324/#327); their obsolete pending-delivery
+labels have been removed. Nine additional static timber/rock/debris props from
+#332 link to their source paintings and native gallery. The queue also includes
+automatically identified **review candidates**.
 These thirty are not thirty approved modelling commissions: thin decals,
 water surfaces and other painted effects may remain 2D. Use **Next step** to
 show only the two confirmed source-preparation tasks or the four binding
-reviews. Five completed regional inventory pictures in PR #327 are indexed
-as ready art, outside the 3D conversion queue. The initial ready view therefore
-has thirteen entries: the unbound iron seam, seven Hollows/Grove groups, and
-five inventory pictures.
+reviews. The remaining ready replacement is the iron seam; its quest context
+still needs review. Merged regional inventory pictures are current art outside
+the 3D conversion queue.
 
 The masculine Flower Knight v2 remains selected. Its v1 image is explicitly
 archived as a retained linked comparison. No rejected unlockable character

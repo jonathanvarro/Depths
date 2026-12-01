@@ -59,6 +59,18 @@ Templates > Download and Install; already installed on the owner's PC).
 
 ## Project structure
 
+- #332 adds nine original single-object paintings and cleaned local TripoSG
+  props in `art/dressing/static-variety-v1`: two logs, stump, three rocks,
+  collapsed crate, split barrel and dented bucket. Physical UVs/opaque vertex
+  paint, shared materials, metric floor, 1–2 surfaces, 1300–2000 triangles.
+  `static_dressing_variety.gd` adds at most six seeded wall-edge props, excluding
+  interactions, sites, water, fights, slopes and existing furniture/machinery.
+  No game RNG/map/save changes. Generator now explicitly inverts LoadImage's
+  background mask; BiRefNet unchanged. Sources/prompts: `art/source/static-dressing-v1`;
+  raw trials/Blender masters/native review: `build/local-static-dressing-v1`.
+  Native 4,677 checks/53 captures and 73 pipeline checks pass after syncing main.
+  See `docs/static-dressing-variety.md`. Physical iPhone/owner style review remains.
+
 - #325 supplies five original painted regional equipment pictures in
   `art/items/area-equipment-v1`: rootwood_maul, spore_veil, jailers_cudgel,
   sluice_hammer and headsmans_axe. Exact built-in imagegen prompts/immutable

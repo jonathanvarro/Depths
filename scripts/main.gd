@@ -6,6 +6,7 @@ const UiTheme := preload("res://scripts/ui_theme.gd")
 
 const DungeonMap := preload("res://scripts/dungeon_map.gd")
 const Dressing := preload("res://scripts/dressing.gd")
+const StaticVariety := preload("res://scripts/static_dressing_variety.gd")
 const Landmarks := preload("res://scripts/landmarks.gd")
 const Areas := preload("res://scripts/areas.gd")
 const WallLights := preload("res://scripts/wall_lights.gd")
@@ -1125,9 +1126,10 @@ func _build_level() -> void:
 			Galleries.dress_galleries(_level, _map, CELL_SIZE, _site_seed)
 		if _area == "reservoir":  # water edges, then the stairs by the gate (#168)
 			Galleries.dress_reservoir(_level, _map, CELL_SIZE, _site_seed, Quests.has_flag(_camp_state, "reservoir", "diverted"))
+		StaticVariety.dress(_level,_map,_area,_site_seed,CELL_SIZE,landmarks)
 
 	if not _map.elevations.is_empty():
-		for branch in ["Dressing","Landmarks","KayKitPilot"]:
+		for branch in ["Dressing","Landmarks","KayKitPilot","StaticVariety"]:
 			var root := _level.get_node_or_null(branch)
 			if root: CavernTerrain.ground_branch(root,_map,CELL_SIZE)
 

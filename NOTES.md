@@ -13,6 +13,16 @@ Format:
 
 ---
 
+## 2026-12-01 – Claude (review fixes on PR #333)
+- Did: merged current main into the branch (NOTES kept both sides; art catalogue rebuilt from the merged registry, 10/10 tests). `static_dressing_variety.gd` now shuffles every eligible cell with the presentation dice before taking six, so props spread over the floor instead of the first rows scanned, and skips `marks["bodies"]` cells. `generate.py` pads a transparent source with a clear margin only when its top-left pixel is opaque (the node pack can otherwise re-flip the mask); none of the nine #332 sources is affected, recorded in `provenance.json` `recipe_revisions`.
+- Validation: `tools/static_variety/check.gd` headless 4,626/0 (new: bodies excluded, spread over the lower half); `check_pipeline.py` 73/0; padding unit test; a real crate generation through the transparent path.
+
+## 2026-12-01 – ChatGPT (static dressing variety, #332)
+- Did: nine original transparent three-quarter source paintings and cleaned local TripoSG props: two logs, stump, rounded/upright/slab rocks, collapsed crate, split barrel and dented bucket. Sources/prompts/hashes retained in `art/source/static-dressing-v1`; solid floor-registered GLBs/scenes under `art/dressing/static-variety-v1`. Shared physical-grain materials, 1300–2000 triangles, 1–2 draws. Raw trials and editable masters stay local.
+- Integration: sparse seeded wall-edge variety after existing dressers, at most six per supported area. Keeps interactions, sites, fights, floor cuts, water, slopes and furniture/machinery footprints clear; Main's Cavern grounding runs once. No gameplay RNG/map/save schema changes. Synced main including live Hollows models. Refreshed library and removed stale pending labels for merged #324/#327.
+- Validation: 4,624 headless checks before sync; 4,677 native checks / 53 captures after sync, 73 pipeline checks and 10 catalogue regressions pass. Private desktop never displayed and test never foreground; owner saves/settings untouched. Review: `build/local-static-dressing-v1/inspector.html`; contract: `docs/static-dressing-variety.md`.
+- Watch out: LoadImage's background mask made over-half-canvas subjects reconstruct negative mass; terminal generator now explicitly inverts it before TripoSG. BiRefNet unchanged; whole batch regenerated, original raw trials retained. Physical iPhone and owner style/play review remain. Next art: Goblin stash, ancient stonework, adapt Lamp-eaters' lamp; existing seam/gate need binding review, not duplicate models.
+
 ## 2026-12-01 – Claude (ancient stonework live in 3D)
 - Did: `art/props/ancient-stonework-v1/scene.tscn` now uses `stonework.glb` (TripoSG mass + projected painting, 1,500 tris, opaque) as `Stone`; the `Pulse` sprite is unchanged except moved to the model's centre (y 0.876) and just in front of the face (z 0.13). So floor 6's "Old stonework" quest shows it with no rule or binding change. `check_descent_library.gd` now checks floor/height/opaque/budget/pulse-in-front instead of the old 192px texture. Art registry entry cleared from the queue and the catalogue rebuilt (it was also stale since #324/#327: +14 entries, file sizes).
 - Validation: descent library 49/0; galleries_check passes (stonework placed, vision plays); `check_ancient_stonework.gd` on the hidden desktop 14/0 with refreshed captures; art catalogue tests 10/0.
