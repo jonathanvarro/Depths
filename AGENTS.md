@@ -526,6 +526,12 @@ Templates > Download and Install; already installed on the owner's PC).
   recolour `tools/art/build_kaykit_pilot.py`, `tools/kaykit_pilot_check.gd`.
   `project.godot` turns off Blender import: `.blend` masters under build/
   broke every headless import.
+- `docs/local-3d-generation.md` – local image-to-3D shapes (2026-11-30): TripoSG
+  in ComfyUI on the owner's AMD RX 9070 XT (`C:\AI\ComfyUI_windows_portable`,
+  outside the repo; TRELLIS.2 needs NVIDIA). Shape only, MIT. Workflow/launcher/
+  headless `generate.py` in `tools/triposg`; output to `build/local-triposg`.
+  Never use its Hunyuan3D-2.1 Paint texturer (licence excludes EU/UK/S. Korea).
+  Generated meshes are starting sculpts: scale, decimate, UV and record provenance.
 - `docs/animation-library.md` – shared list of every character animation clip
   (source, frames, per-body status). Clips stay local; update the list when
   adding, testing or dropping one.

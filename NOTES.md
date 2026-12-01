@@ -13,6 +13,11 @@ Format:
 
 ---
 
+## 2026-11-30 – Claude (local 3D shape generation: TripoSG on the owner's AMD PC)
+- Did: owner asked for a local TRELLIS.2; it needs NVIDIA 24 GB + Linux and the PC has an AMD RX 9070 XT (16 GB), so with the owner's OK we set up TripoSG instead: ComfyUI v0.46 Windows portable for AMD (ROCm 7.2.1) + ComfyUI-3D-rocm at `C:\AI\ComfyUI_windows_portable` (outside the repo), TripoSG and BiRefNet weights (both MIT). Shape only. Repo: `docs/local-3d-generation.md`, `tools/triposg/` (shape-only ComfyUI workflow, `start_comfyui.cmd`, headless `generate.py`). Test: goblin-stash painting -> 354K-face mesh in 17 s; renders in `build/local-triposg`.
+- Next: owner tries it on real prop pictures; any generated asset still goes through Blender (scale, decimate to budget, UVs, shared materials) and gets a provenance record.
+- Watch out: never use the node pack's Hunyuan3D-2.1 Paint texturer for Depths (Tencent licence excludes the EU/UK/South Korea, including its output). The working copy's uncommitted #193 "equipment by area: built" changes were left untouched and uncommitted.
+
 ## 2026-11-29 – Claude (equipment after the area network: proposal, #193)
 - Did: the #193 model and the owner's decisions were already built; what it predates is the area network. `docs/equipment-areas-proposal.md` proposes gear regions by area (the Hollows get their own pool and spider silk; the City becomes region 4), a few signature pieces per area, armour for four newer creatures, and tunings for two bosses. New `tools/balance/area_probe.py` (reuses equipment_probe's formulas; fights in `data/equipment/area_bosses.json`, which the game doesn't read) found: the Drowned Mother 98–100% even with a knife (proposed x4 health and a second leech: weak gear 49%), the Heartrot healthy (fresh 39%, several 75–94% routes), the Headsman nearly impossible (0–50%; proposed 55 health and 5–8: three counters at 85–95% once mastered). Report: `docs/equipment-model/area-probe-report.md`.
 - Next: owner decisions (five, listed in the doc); then `GearModel.region_of` by area, the approved bases, enemy numbers, probes and suite.
