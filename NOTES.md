@@ -13,6 +13,11 @@ Format:
 
 ---
 
+## 2026-12-01 – Claude (owner decision: one regional dressing set)
+- Decision (owner): the nine #334 regional props were built twice in parallel (Claude's PR #337, merged; ChatGPT's PR #338 / issue #336). The owner chose to keep #337's set: `art/dressing/regional-variety-v1`, placed through #332's pools in `scripts/static_dressing_variety.gd`. PR #338 and issue #336 are closed; branch `codex/regional-dressing-production` and `build/local-regional-production-v1` are kept for reference, nothing deleted.
+- Possible ports from #338 if wanted later: its mooring post's separate iron-collar surface, and its 2 m headroom rule for ceiling pieces (#337's lobe hangs from 2.4 m with ~0.35 m body, so clearance is ~2.05 m).
+- Watch out: before producing an asset batch, check open issues/PRs for the same work (#336 was opened while #337 was being built).
+
 ## 2026-12-01 – Claude (regional dressing: nine 3D models from #334, on #335)
 - Did: reviewed PR #335's sources (all nine meet the single-object standard; 65 source checks pass; tight margins on the drain elbow/cup fungus; one stale stonework line fixed). Merged main into a build branch from it, then generated all nine with TripoSG and finished them in Blender (`tools/regional_dressing/finish_meshes.py`, adapted from #332's): envelope fit, flat floor contact or ceiling pad, budgets, physical UVs and vertex colour sampled from each painting. Three new shared shaders (fungus, clay, wicker); `presentation.gd`, nine scenes. `static_dressing_variety.gd` adds each region's three to its #332 pool; the lobe hangs at Main's `_wall_height()`. Docs: `docs/regional-dressing-3d.md`; registry/catalogue updated (queue 36).
 - Validation: `tools/regional_dressing/check.gd` headless 100/0, native on the hidden desktop 137/0 with 37 captures; `tools/static_variety/check.gd` 5,274/0 (all 18 types, mount heights); catalogue tests 10/10.
