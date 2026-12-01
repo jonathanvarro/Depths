@@ -60,6 +60,9 @@ through BiRefNet.
 
 - One object, whole and uncropped, with a plain or transparent background.
 - A three-quarter view shows the most of its shape. TripoSG guesses the back.
+- Leave out flames, glow, smoke, mist and water, and keep rope, cords, fringes,
+  torn cloth and hair simple or out (see the firepit and goblin stash examples
+  below). The same guidance for ChatGPT, which paints most sources, is in AGENTS.md.
 - Painted, pixel-art and concept pictures work. The existing 1254px
   transparent sources in `art/source/` are good candidates.
 

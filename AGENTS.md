@@ -532,6 +532,14 @@ Templates > Download and Install; already installed on the owner's PC).
   headless `generate.py` in `tools/triposg`; output to `build/local-triposg`.
   Never use its Hunyuan3D-2.1 Paint texturer (licence excludes EU/UK/S. Korea).
   Generated meshes are starting sculpts: scale, decimate, UV and record provenance.
+  Cleanup scripts: `tools/triposg/blender` (firepit/goblin-stash examples in the doc).
+  **Painting source pictures for it (ChatGPT, 2026-11-30):** one object, whole and
+  uncropped, three-quarter view, plain or transparent background, one per picture.
+  Leave out flames, glow, smoke, mist and water (they become solid noise; add them
+  later as effects) and keep rope, cords, fringes, torn cloth and hair simple or
+  out (they shatter at the ~3,000-triangle props budget). Solid things work best:
+  rocks, crates, barrels, chests, stonework, bones, furniture. Save beside the other
+  sources in `art/source/` and note that it's meant for 3D generation.
 - `docs/animation-library.md` – shared list of every character animation clip
   (source, frames, per-body status). Clips stay local; update the list when
   adding, testing or dropping one.
