@@ -40,8 +40,8 @@ const PACKS := {
 		"seen": "A miner's lamp swings in the dark, carried by something that stopped being a miner long ago: the Hollow Foreman, still walking his shift."},
 	# The Damp Caves' named pack (2026-11-26; a stand-in model until hers).
 	"drowned": {"name": "The Drowned Mother's brood", "leader": "The Drowned Mother", "floors": [2],
-		"types": ["pale_newt", "pale_newt", "pale_newt", "leech_swarm"], "marks": ["Hardened", "Venomous"], "light": Color(0.45, 0.7, 0.95),
-		"leader_marks": ["Savage"], "leader_health": 3.0,
+		"types": ["pale_newt", "pale_newt", "pale_newt", "leech_swarm", "leech_swarm"], "marks": ["Hardened", "Venomous"], "light": Color(0.45, 0.7, 0.95),
+		"leader_marks": ["Savage"], "leader_health": 4.0,  # owner, 2026-11-29: x4 and a second swarm (docs/equipment-areas-proposal.md)
 		"seen": "A cold blue glow moves through the water: the Drowned Mother, a swollen pale newt trailing leeches, and her brood."},
 	"gristle": {"name": "Gristle's pack", "leader": "Gristle", "floors": [3, 5],
 		"types": ["breach_hound", "breach_hound", "breach_hound"], "marks": ["Swift", "Savage"], "light": Color(1.0, 0.3, 0.25),

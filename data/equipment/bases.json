@@ -1,602 +1,825 @@
 {
-  "_about": "Table 1 of 6 (live data, read by the game): base items (#193). Stable IDs, slot, region tier and starting numbers. Region 1 = the Old Workings (floors 1-2), 2 = the Goblin Marches and the Queen's Hold (floors 3-4), 3 = the Drowned Galleries (floors 5-6, sketch only). 'grows' lists the stats mastery improves. 'strike' is the damage type the regional table's weaknesses refer to (a proposal: today it is presentation only). Existing bases keep their live numbers; new ones are marked new.",
-  "bases": [
-    {
-      "id": "companion_short_sword",
-      "name": "Short sword",
-      "slot": "weapon",
-      "region": 1,
-      "damage": [
-        3,
-        5
-      ],
-      "accuracy": 0.05,
-      "light": true,
-      "force": false,
-      "reach": false,
-      "strike": "slash",
-      "grows": [
-        "damage"
-      ],
-      "live": "companion_short_sword",
-      "no_drop": true
-    },
-    {
-      "id": "companion_mace",
-      "name": "Light mace",
-      "slot": "weapon",
-      "region": 1,
-      "damage": [
-        3,
-        5
-      ],
-      "accuracy": 0.0,
-      "light": true,
-      "force": false,
-      "reach": false,
-      "strike": "smash",
-      "grows": [
-        "damage"
-      ],
-      "live": "companion_mace",
-      "no_drop": true
-    },
-    {
-      "id": "camp_forged_blade",
-      "name": "Camp-forged blade",
-      "slot": "weapon",
-      "region": 1,
-      "damage": [
-        4,
-        6
-      ],
-      "accuracy": 0.0,
-      "light": true,
-      "force": false,
-      "reach": false,
-      "strike": "slash",
-      "grows": [
-        "damage"
-      ],
-      "live": "camp_forged_blade",
-      "no_drop": true
-    },
-    {
-      "id": "riveted_knife",
-      "name": "Riveted knife",
-      "slot": "weapon",
-      "region": 1,
-      "damage": [
-        1,
-        3
-      ],
-      "accuracy": 0.1,
-      "light": true,
-      "force": false,
-      "reach": false,
-      "strike": "slash",
-      "grows": [
-        "accuracy",
-        "damage"
-      ],
-      "live": "plain_knife"
-    },
-    {
-      "id": "oak_club",
-      "name": "Knotted oak club",
-      "slot": "weapon",
-      "region": 1,
-      "damage": [
-        2,
-        4
-      ],
-      "accuracy": 0.0,
-      "light": false,
-      "force": true,
-      "reach": false,
-      "strike": "smash",
-      "grows": [
-        "damage"
-      ],
-      "live": "wooden_club"
-    },
-    {
-      "id": "ash_spear",
-      "name": "Ash-shaft spear",
-      "slot": "weapon",
-      "region": 1,
-      "damage": [
-        2,
-        5
-      ],
-      "accuracy": 0.0,
-      "light": false,
-      "force": true,
-      "reach": true,
-      "strike": "pierce",
-      "grows": [
-        "damage"
-      ],
-      "live": "simple_spear"
-    },
-    {
-      "id": "woodcutters_axe",
-      "name": "Woodcutter's axe",
-      "slot": "weapon",
-      "region": 1,
-      "damage": [
-        3,
-        5
-      ],
-      "accuracy": -0.1,
-      "light": false,
-      "force": true,
-      "reach": false,
-      "strike": "slash",
-      "grows": [
-        "accuracy",
-        "damage"
-      ],
-      "live": "woodcutters_axe"
-    },
-    {
-      "id": "iron_sword",
-      "name": "Iron sword",
-      "slot": "weapon",
-      "region": 2,
-      "damage": [
-        3,
-        5
-      ],
-      "accuracy": 0.05,
-      "light": false,
-      "force": true,
-      "reach": false,
-      "strike": "slash",
-      "grows": [
-        "damage"
-      ],
-      "live": "iron_sword"
-    },
-    {
-      "id": "light_mace",
-      "name": "Light mace",
-      "slot": "weapon",
-      "region": 2,
-      "damage": [
-        3,
-        5
-      ],
-      "accuracy": 0.0,
-      "light": true,
-      "force": false,
-      "reach": false,
-      "strike": "smash",
-      "grows": [
-        "damage"
-      ],
-      "live": "companion_mace",
-      "icon": "res://art/items/regional-equipment-v1/light_mace.png"
-    },
-    {
-      "id": "boar_spear",
-      "name": "Boar spear",
-      "slot": "weapon",
-      "region": 2,
-      "damage": [
-        3,
-        6
-      ],
-      "accuracy": -0.05,
-      "light": false,
-      "force": true,
-      "reach": true,
-      "strike": "pierce",
-      "grows": [
-        "damage"
-      ],
-      "new": true,
-      "template": "simple_spear",
-      "price": 36,
-      "description": "A broad-bladed spear with a crossbar to stop what it skewers.",
-      "icon": "res://art/items/equipment-live-v1/boar_spear.png"
-    },
-    {
-      "id": "goblin_cleaver",
-      "name": "Goblin cleaver",
-      "slot": "weapon",
-      "region": 2,
-      "damage": [
-        4,
-        6
-      ],
-      "accuracy": -0.05,
-      "light": false,
-      "force": true,
-      "reach": false,
-      "strike": "slash",
-      "grows": [
-        "accuracy",
-        "damage"
-      ],
-      "new": true,
-      "template": "woodcutters_axe",
-      "price": 34,
-      "description": "A heavy goblin blade, more chopper than sword. Crude, and it bites.",
-      "icon": "res://art/items/equipment-live-v1/goblin_cleaver.png"
-    },
-    {
-      "id": "quilted_coat",
-      "name": "Quilted coat",
-      "slot": "body",
-      "region": 1,
-      "armour": 1,
-      "initiative_penalty": 0,
-      "grows": [
-        "health"
-      ],
-      "live": "padded_coat",
-      "weight": "light",
-      "icon": "res://art/items/regional-equipment-v2/quilted_coat.png"
-    },
-    {
-      "id": "leather_jerkin",
-      "name": "Patched leather jerkin",
-      "slot": "body",
-      "region": 1,
-      "armour": 2,
-      "initiative_penalty": 2,
-      "grows": [
-        "health"
-      ],
-      "live": "leather_jerkin",
-      "weight": "medium"
-    },
-    {
-      "id": "studded_jerkin",
-      "name": "Studded jerkin",
-      "slot": "body",
-      "region": 2,
-      "armour": 2,
-      "initiative_penalty": 1,
-      "grows": [
-        "health"
-      ],
-      "new": true,
-      "weight": "medium",
-      "template": "leather_jerkin",
-      "price": 52,
-      "description": "Leather set with iron studs. Better made than it looks.",
-      "icon": "res://art/items/regional-equipment-v2/studded_jerkin.png"
-    },
-    {
-      "id": "goblin_scale",
-      "name": "Goblin scale shirt",
-      "slot": "body",
-      "region": 2,
-      "armour": 3,
-      "initiative_penalty": 3,
-      "grows": [
-        "health",
-        "handling"
-      ],
-      "new": true,
-      "weight": "heavy",
-      "template": "leather_jerkin",
-      "price": 70,
-      "description": "Overlapping goblin-forged scales on a stiff backing. It stops a lot, and slows you.",
-      "icon": "res://art/items/regional-equipment-v2/goblin_scale.png"
-    },
-    {
-      "id": "sling",
-      "name": "Leather sling",
-      "slot": "weapon",
-      "region": 1,
-      "damage": [
-        2,
-        3
-      ],
-      "accuracy": 0.0,
-      "light": false,
-      "force": false,
-      "reach": true,
-      "strike": "smash",
-      "grows": [
-        "damage"
-      ],
-      "new": true,
-      "live": "sling",
-      "price": 8,
-      "description": "A leather pouch on two cords. Throws a stone hard from the back row; strength doesn't help.",
-      "icon": "res://art/items/ranged-focus-v2/sling-128.png"
-    },
-    {
-      "id": "short_bow",
-      "name": "Short bow",
-      "slot": "weapon",
-      "region": 2,
-      "damage": [
-        2,
-        4
-      ],
-      "accuracy": 0.03,
-      "light": false,
-      "force": false,
-      "reach": true,
-      "strike": "pierce",
-      "grows": [
-        "damage"
-      ],
-      "new": true,
-      "live": "short_bow",
-      "price": 26,
-      "description": "A hunter's bow, short enough for tunnels. Shoots from the back row; strength doesn't help.",
-      "icon": "res://art/items/ranged-focus-v2/short-bow-128.png"
-    },
-    {
-      "id": "wand",
-      "name": "Prayer wand",
-      "slot": "weapon",
-      "region": 1,
-      "damage": [
-        1,
-        2
-      ],
-      "accuracy": 0.0,
-      "light": false,
-      "force": false,
-      "reach": true,
-      "strike": "smash",
-      "grows": [
-        "damage"
-      ],
-      "new": true,
-      "live": "wand",
-      "price": 14,
-      "description": "A thin blackthorn rod, worn smooth. A weak bolt from the back row, and a Mage's prayers grow with it.",
-      "icon": "res://art/items/ranged-focus-v2/wand-128.png"
-    },
-    {
-      "id": "oak_staff",
-      "name": "Oak staff",
-      "slot": "weapon",
-      "region": 1,
-      "damage": [
-        1,
-        3
-      ],
-      "accuracy": 0.0,
-      "light": false,
-      "force": true,
-      "reach": false,
-      "strike": "smash",
-      "grows": [
-        "damage"
-      ],
-      "new": true,
-      "live": "oak_staff",
-      "price": 12,
-      "description": "A Mage's walking staff. A plain blow up close, and a Mage's prayers grow with it.",
-      "icon": "res://art/items/ranged-focus-v2/oak-staff-128.png"
-    },
-    {
-      "id": "cracked_staff",
-      "name": "Split walking staff",
-      "slot": "weapon",
-      "region": 1,
-      "damage": [
-        1,
-        2
-      ],
-      "accuracy": 0.0,
-      "light": true,
-      "force": false,
-      "reach": false,
-      "strike": "smash",
-      "grows": [
-        "damage"
-      ],
-      "live": "cracked_staff"
-    },
-    {
-      "id": "drowned_pick",
-      "name": "Drowned miner's pick",
-      "slot": "weapon",
-      "region": 3,
-      "damage": [
-        4,
-        7
-      ],
-      "accuracy": -0.05,
-      "light": false,
-      "force": true,
-      "reach": false,
-      "strike": "pierce",
-      "grows": [
-        "damage"
-      ],
-      "new": true,
-      "sketch": true,
-      "template": "woodcutters_axe",
-      "price": 45,
-      "description": "A miner's pick, black with silt. It goes through anything."
-    },
-    {
-      "id": "keeper_mail",
-      "name": "Old keeper's mail",
-      "slot": "body",
-      "region": 3,
-      "armour": 3,
-      "initiative_penalty": 2,
-      "grows": [
-        "health",
-        "handling"
-      ],
-      "new": true,
-      "sketch": true,
-      "weight": "heavy",
-      "template": "leather_jerkin",
-      "price": 80,
-      "description": "Fine dark rings, older than the mine."
-    },
-    {
-      "id": "buckler",
-      "name": "Iron-rimmed buckler",
-      "slot": "back",
-      "kind": "shield",
-      "region": 1,
-      "guard": 1,
-      "initiative_penalty": 0,
-      "grows": [
-        "health"
-      ],
-      "new": true,
-      "live": "buckler",
-      "price": 22,
-      "description": "A small iron-rimmed shield, strapped to the back between fights.",
-      "icon": "res://art/items/equipment-live-v1/buckler.png"
-    },
-    {
-      "id": "goblin_shield",
-      "name": "Goblin round shield",
-      "slot": "back",
-      "kind": "shield",
-      "region": 2,
-      "guard": 1,
-      "initiative_penalty": 1,
-      "grows": [
-        "health",
-        "handling"
-      ],
-      "new": true,
-      "template": "wool_cape",
-      "price": 34,
-      "description": "A round goblin shield of hide on wood.",
-      "icon": "res://art/items/regional-equipment-v2/goblin_shield.png"
-    },
-    {
-      "id": "oilcloth_cloak",
-      "name": "Oilcloth cloak",
-      "slot": "back",
-      "kind": "cape",
-      "region": 1,
-      "grows": [],
-      "live": "oilcloth_cloak",
-      "effect": {
-        "strain_rate": 0.9,
-        "oil_rate": 0.9
-      }
-    },
-    {
-      "id": "wool_cape",
-      "name": "Heavy wool cape",
-      "slot": "back",
-      "kind": "cape",
-      "region": 1,
-      "grows": [],
-      "live": "wool_cape",
-      "effect": {
-        "max_health": 2
-      }
-    },
-    {
-      "id": "shadow_cape",
-      "name": "Shadow-dyed cape",
-      "slot": "back",
-      "kind": "cape",
-      "region": 2,
-      "grows": [],
-      "new": true,
-      "effect": {
-        "rear_damage_taken": 1.25,
-        "trap_spotting": 0.15
-      },
-      "template": "oilcloth_cloak",
-      "price": 30,
-      "description": "Dyed the colour of the dark. Things behind you see less of you.",
-      "icon": "res://art/items/equipment-live-v1/shadow_cape.png"
-    },
-    {
-      "id": "satchel",
-      "name": "Leather satchel",
-      "slot": "back",
-      "kind": "pack",
-      "region": 1,
-      "pack_slots": 2,
-      "initiative_penalty": 0,
-      "grows": [],
-      "live": "satchel"
-    },
-    {
-      "id": "frame_pack",
-      "name": "Miner's frame pack",
-      "slot": "back",
-      "kind": "pack",
-      "region": 1,
-      "pack_slots": 4,
-      "initiative_penalty": 1,
-      "grows": [],
-      "live": "frame_pack"
-    }
-  ],
-  "weights": {
-    "_about": "Owner, 2026-10-31: body armour comes in three weights. Heavier: more armour, more slowing.",
-    "light": "armour 1, no slowing",
-    "medium": "armour 2, a little slowing",
-    "heavy": "armour 3, slows the most; grows handling"
+ "_about": "Table 1 of 6 (live data, read by the game): base items (#193). Stable IDs, slot, region tier and starting numbers. Region 1 = the Old Workings (floors 1-2), 2 = the Goblin Marches and the Queen's Hold (floors 3-4), 3 = the Drowned Galleries (floors 5-6, sketch only). 'grows' lists the stats mastery improves. 'strike' is the damage type the regional table's weaknesses refer to (a proposal: today it is presentation only). Existing bases keep their live numbers; new ones are marked new.",
+ "bases": [
+  {
+   "id": "companion_short_sword",
+   "name": "Short sword",
+   "slot": "weapon",
+   "region": 1,
+   "damage": [
+    3,
+    5
+   ],
+   "accuracy": 0.05,
+   "light": true,
+   "force": false,
+   "reach": false,
+   "strike": "slash",
+   "grows": [
+    "damage"
+   ],
+   "live": "companion_short_sword",
+   "no_drop": true
   },
-  "back_kinds": {
-    "_about": "Owner, 2026-10-31: the shared back/utility slot holds one of three. No wear: shield 'durability' means survivability.",
-    "shield": "guard: +armour against blows from the front; grows health",
-    "cape": "exploration: dodge (rear blows hurt less), trap spotting, nerves and light",
-    "pack": "capacity: pack slots, some slowing"
+  {
+   "id": "companion_mace",
+   "name": "Light mace",
+   "slot": "weapon",
+   "region": 1,
+   "damage": [
+    3,
+    5
+   ],
+   "accuracy": 0.0,
+   "light": true,
+   "force": false,
+   "reach": false,
+   "strike": "smash",
+   "grows": [
+    "damage"
+   ],
+   "live": "companion_mace",
+   "no_drop": true
   },
-  "classes": {
-    "_about": "Who may wear what (#179). Body: anyone, any weight (owner, 2026-11-17, #192); heavier than the class is used to slows it more (classes.gd ARMOUR_DRAG). Back: as listed.",
-    "melee": {
-      "body": [
-        "light",
-        "medium",
-        "heavy"
-      ],
-      "back": [
-        "shield",
-        "cape",
-        "pack"
-      ]
-    },
-    "scout": {
-      "body": [
-        "light",
-        "medium",
-        "heavy"
-      ],
-      "back": [
-        "cape",
-        "pack"
-      ]
-    },
-    "mage": {
-      "body": [
-        "light",
-        "medium",
-        "heavy"
-      ],
-      "back": [
-        "cape",
-        "pack"
-      ]
-    },
-    "fixer": {
-      "body": [
-        "light",
-        "medium",
-        "heavy"
-      ],
-      "back": [
-        "cape",
-        "pack"
-      ]
-    }
+  {
+   "id": "camp_forged_blade",
+   "name": "Camp-forged blade",
+   "slot": "weapon",
+   "region": 1,
+   "damage": [
+    4,
+    6
+   ],
+   "accuracy": 0.0,
+   "light": true,
+   "force": false,
+   "reach": false,
+   "strike": "slash",
+   "grows": [
+    "damage"
+   ],
+   "live": "camp_forged_blade",
+   "no_drop": true
+  },
+  {
+   "id": "riveted_knife",
+   "name": "Riveted knife",
+   "slot": "weapon",
+   "region": 1,
+   "damage": [
+    1,
+    3
+   ],
+   "accuracy": 0.1,
+   "light": true,
+   "force": false,
+   "reach": false,
+   "strike": "slash",
+   "grows": [
+    "accuracy",
+    "damage"
+   ],
+   "live": "plain_knife"
+  },
+  {
+   "id": "oak_club",
+   "name": "Knotted oak club",
+   "slot": "weapon",
+   "region": 1,
+   "damage": [
+    2,
+    4
+   ],
+   "accuracy": 0.0,
+   "light": false,
+   "force": true,
+   "reach": false,
+   "strike": "smash",
+   "grows": [
+    "damage"
+   ],
+   "live": "wooden_club"
+  },
+  {
+   "id": "ash_spear",
+   "name": "Ash-shaft spear",
+   "slot": "weapon",
+   "region": 1,
+   "damage": [
+    2,
+    5
+   ],
+   "accuracy": 0.0,
+   "light": false,
+   "force": true,
+   "reach": true,
+   "strike": "pierce",
+   "grows": [
+    "damage"
+   ],
+   "live": "simple_spear"
+  },
+  {
+   "id": "woodcutters_axe",
+   "name": "Woodcutter's axe",
+   "slot": "weapon",
+   "region": 1,
+   "damage": [
+    3,
+    5
+   ],
+   "accuracy": -0.1,
+   "light": false,
+   "force": true,
+   "reach": false,
+   "strike": "slash",
+   "grows": [
+    "accuracy",
+    "damage"
+   ],
+   "live": "woodcutters_axe"
+  },
+  {
+   "id": "iron_sword",
+   "name": "Iron sword",
+   "slot": "weapon",
+   "region": 2,
+   "damage": [
+    3,
+    5
+   ],
+   "accuracy": 0.05,
+   "light": false,
+   "force": true,
+   "reach": false,
+   "strike": "slash",
+   "grows": [
+    "damage"
+   ],
+   "live": "iron_sword"
+  },
+  {
+   "id": "light_mace",
+   "name": "Light mace",
+   "slot": "weapon",
+   "region": 2,
+   "damage": [
+    3,
+    5
+   ],
+   "accuracy": 0.0,
+   "light": true,
+   "force": false,
+   "reach": false,
+   "strike": "smash",
+   "grows": [
+    "damage"
+   ],
+   "live": "companion_mace",
+   "icon": "res://art/items/regional-equipment-v1/light_mace.png"
+  },
+  {
+   "id": "boar_spear",
+   "name": "Boar spear",
+   "slot": "weapon",
+   "region": 2,
+   "damage": [
+    3,
+    6
+   ],
+   "accuracy": -0.05,
+   "light": false,
+   "force": true,
+   "reach": true,
+   "strike": "pierce",
+   "grows": [
+    "damage"
+   ],
+   "new": true,
+   "template": "simple_spear",
+   "price": 36,
+   "description": "A broad-bladed spear with a crossbar to stop what it skewers.",
+   "icon": "res://art/items/equipment-live-v1/boar_spear.png"
+  },
+  {
+   "id": "goblin_cleaver",
+   "name": "Goblin cleaver",
+   "slot": "weapon",
+   "region": 2,
+   "damage": [
+    4,
+    6
+   ],
+   "accuracy": -0.05,
+   "light": false,
+   "force": true,
+   "reach": false,
+   "strike": "slash",
+   "grows": [
+    "accuracy",
+    "damage"
+   ],
+   "new": true,
+   "template": "woodcutters_axe",
+   "price": 34,
+   "description": "A heavy goblin blade, more chopper than sword. Crude, and it bites.",
+   "icon": "res://art/items/equipment-live-v1/goblin_cleaver.png"
+  },
+  {
+   "id": "quilted_coat",
+   "name": "Quilted coat",
+   "slot": "body",
+   "region": 1,
+   "armour": 1,
+   "initiative_penalty": 0,
+   "grows": [
+    "health"
+   ],
+   "live": "padded_coat",
+   "weight": "light",
+   "icon": "res://art/items/regional-equipment-v2/quilted_coat.png"
+  },
+  {
+   "id": "leather_jerkin",
+   "name": "Patched leather jerkin",
+   "slot": "body",
+   "region": 1,
+   "armour": 2,
+   "initiative_penalty": 2,
+   "grows": [
+    "health"
+   ],
+   "live": "leather_jerkin",
+   "weight": "medium"
+  },
+  {
+   "id": "studded_jerkin",
+   "name": "Studded jerkin",
+   "slot": "body",
+   "region": 2,
+   "armour": 2,
+   "initiative_penalty": 1,
+   "grows": [
+    "health"
+   ],
+   "new": true,
+   "weight": "medium",
+   "template": "leather_jerkin",
+   "price": 52,
+   "description": "Leather set with iron studs. Better made than it looks.",
+   "icon": "res://art/items/regional-equipment-v2/studded_jerkin.png"
+  },
+  {
+   "id": "goblin_scale",
+   "name": "Goblin scale shirt",
+   "slot": "body",
+   "region": 2,
+   "armour": 3,
+   "initiative_penalty": 3,
+   "grows": [
+    "health",
+    "handling"
+   ],
+   "new": true,
+   "weight": "heavy",
+   "template": "leather_jerkin",
+   "price": 70,
+   "description": "Overlapping goblin-forged scales on a stiff backing. It stops a lot, and slows you.",
+   "icon": "res://art/items/regional-equipment-v2/goblin_scale.png"
+  },
+  {
+   "id": "sling",
+   "name": "Leather sling",
+   "slot": "weapon",
+   "region": 1,
+   "damage": [
+    2,
+    3
+   ],
+   "accuracy": 0.0,
+   "light": false,
+   "force": false,
+   "reach": true,
+   "strike": "smash",
+   "grows": [
+    "damage"
+   ],
+   "new": true,
+   "live": "sling",
+   "price": 8,
+   "description": "A leather pouch on two cords. Throws a stone hard from the back row; strength doesn't help.",
+   "icon": "res://art/items/ranged-focus-v2/sling-128.png"
+  },
+  {
+   "id": "short_bow",
+   "name": "Short bow",
+   "slot": "weapon",
+   "region": 2,
+   "damage": [
+    2,
+    4
+   ],
+   "accuracy": 0.03,
+   "light": false,
+   "force": false,
+   "reach": true,
+   "strike": "pierce",
+   "grows": [
+    "damage"
+   ],
+   "new": true,
+   "live": "short_bow",
+   "price": 26,
+   "description": "A hunter's bow, short enough for tunnels. Shoots from the back row; strength doesn't help.",
+   "icon": "res://art/items/ranged-focus-v2/short-bow-128.png"
+  },
+  {
+   "id": "wand",
+   "name": "Prayer wand",
+   "slot": "weapon",
+   "region": 1,
+   "damage": [
+    1,
+    2
+   ],
+   "accuracy": 0.0,
+   "light": false,
+   "force": false,
+   "reach": true,
+   "strike": "smash",
+   "grows": [
+    "damage"
+   ],
+   "new": true,
+   "live": "wand",
+   "price": 14,
+   "description": "A thin blackthorn rod, worn smooth. A weak bolt from the back row, and a Mage's prayers grow with it.",
+   "icon": "res://art/items/ranged-focus-v2/wand-128.png"
+  },
+  {
+   "id": "oak_staff",
+   "name": "Oak staff",
+   "slot": "weapon",
+   "region": 1,
+   "damage": [
+    1,
+    3
+   ],
+   "accuracy": 0.0,
+   "light": false,
+   "force": true,
+   "reach": false,
+   "strike": "smash",
+   "grows": [
+    "damage"
+   ],
+   "new": true,
+   "live": "oak_staff",
+   "price": 12,
+   "description": "A Mage's walking staff. A plain blow up close, and a Mage's prayers grow with it.",
+   "icon": "res://art/items/ranged-focus-v2/oak-staff-128.png"
+  },
+  {
+   "id": "cracked_staff",
+   "name": "Split walking staff",
+   "slot": "weapon",
+   "region": 1,
+   "damage": [
+    1,
+    2
+   ],
+   "accuracy": 0.0,
+   "light": true,
+   "force": false,
+   "reach": false,
+   "strike": "smash",
+   "grows": [
+    "damage"
+   ],
+   "live": "cracked_staff"
+  },
+  {
+   "id": "drowned_pick",
+   "name": "Drowned miner's pick",
+   "slot": "weapon",
+   "region": 3,
+   "damage": [
+    4,
+    7
+   ],
+   "accuracy": -0.05,
+   "light": false,
+   "force": true,
+   "reach": false,
+   "strike": "pierce",
+   "grows": [
+    "damage"
+   ],
+   "new": true,
+   "sketch": true,
+   "template": "woodcutters_axe",
+   "price": 45,
+   "description": "A miner's pick, black with silt. It goes through anything."
+  },
+  {
+   "id": "keeper_mail",
+   "name": "Old keeper's mail",
+   "slot": "body",
+   "region": 3,
+   "armour": 3,
+   "initiative_penalty": 2,
+   "grows": [
+    "health",
+    "handling"
+   ],
+   "new": true,
+   "sketch": true,
+   "weight": "heavy",
+   "template": "leather_jerkin",
+   "price": 80,
+   "description": "Fine dark rings, older than the mine."
+  },
+  {
+   "id": "buckler",
+   "name": "Iron-rimmed buckler",
+   "slot": "back",
+   "kind": "shield",
+   "region": 1,
+   "guard": 1,
+   "initiative_penalty": 0,
+   "grows": [
+    "health"
+   ],
+   "new": true,
+   "live": "buckler",
+   "price": 22,
+   "description": "A small iron-rimmed shield, strapped to the back between fights.",
+   "icon": "res://art/items/equipment-live-v1/buckler.png"
+  },
+  {
+   "id": "goblin_shield",
+   "name": "Goblin round shield",
+   "slot": "back",
+   "kind": "shield",
+   "region": 2,
+   "guard": 1,
+   "initiative_penalty": 1,
+   "grows": [
+    "health",
+    "handling"
+   ],
+   "new": true,
+   "template": "wool_cape",
+   "price": 34,
+   "description": "A round goblin shield of hide on wood.",
+   "icon": "res://art/items/regional-equipment-v2/goblin_shield.png"
+  },
+  {
+   "id": "oilcloth_cloak",
+   "name": "Oilcloth cloak",
+   "slot": "back",
+   "kind": "cape",
+   "region": 1,
+   "grows": [],
+   "live": "oilcloth_cloak",
+   "effect": {
+    "strain_rate": 0.9,
+    "oil_rate": 0.9
+   }
+  },
+  {
+   "id": "wool_cape",
+   "name": "Heavy wool cape",
+   "slot": "back",
+   "kind": "cape",
+   "region": 1,
+   "grows": [],
+   "live": "wool_cape",
+   "effect": {
+    "max_health": 2
+   }
+  },
+  {
+   "id": "shadow_cape",
+   "name": "Shadow-dyed cape",
+   "slot": "back",
+   "kind": "cape",
+   "region": 2,
+   "grows": [],
+   "new": true,
+   "effect": {
+    "rear_damage_taken": 1.25,
+    "trap_spotting": 0.15
+   },
+   "template": "oilcloth_cloak",
+   "price": 30,
+   "description": "Dyed the colour of the dark. Things behind you see less of you.",
+   "icon": "res://art/items/equipment-live-v1/shadow_cape.png"
+  },
+  {
+   "id": "satchel",
+   "name": "Leather satchel",
+   "slot": "back",
+   "kind": "pack",
+   "region": 1,
+   "pack_slots": 2,
+   "initiative_penalty": 0,
+   "grows": [],
+   "live": "satchel"
+  },
+  {
+   "id": "frame_pack",
+   "name": "Miner's frame pack",
+   "slot": "back",
+   "kind": "pack",
+   "region": 1,
+   "pack_slots": 4,
+   "initiative_penalty": 1,
+   "grows": [],
+   "live": "frame_pack"
+  },
+  {
+   "id": "rootwood_maul",
+   "name": "Rootwood maul",
+   "slot": "weapon",
+   "region": 2,
+   "areas": [
+    "hollows",
+    "grove"
+   ],
+   "damage": [
+    3,
+    6
+   ],
+   "accuracy": -0.05,
+   "light": false,
+   "force": true,
+   "reach": false,
+   "strike": "smash",
+   "grows": [
+    "damage"
+   ],
+   "new": true,
+   "template": "companion_mace",
+   "price": 30,
+   "material": "spider_silk",
+   "description": "A knot of root as hard as iron, bound to a haft. Slow, and it cracks shells."
+  },
+  {
+   "id": "spore_veil",
+   "name": "Spore veil",
+   "slot": "back",
+   "kind": "cape",
+   "region": 2,
+   "areas": [
+    "hollows",
+    "grove"
+   ],
+   "grows": [],
+   "new": true,
+   "template": "wool_cape",
+   "price": 24,
+   "material": "spider_silk",
+   "description": "Fine silk drawn over mouth and shoulders. The Hollows' spores catch in it.",
+   "effect": {
+    "spore_sickness": 0.5
+   }
+  },
+  {
+   "id": "jailers_cudgel",
+   "name": "Jailer's cudgel",
+   "slot": "weapon",
+   "region": 2,
+   "areas": [
+    "fortress",
+    "jail",
+    "execution"
+   ],
+   "damage": [
+    3,
+    5
+   ],
+   "accuracy": 0.0,
+   "light": true,
+   "force": false,
+   "reach": false,
+   "strike": "smash",
+   "grows": [
+    "accuracy",
+    "damage"
+   ],
+   "new": true,
+   "template": "companion_mace",
+   "price": 26,
+   "description": "Iron-shod oak, worn smooth by the goblins' guards. Made for armour."
+  },
+  {
+   "id": "headsmans_axe",
+   "name": "The Headsman's axe",
+   "slot": "weapon",
+   "region": 2,
+   "no_drop": true,
+   "named_trophy": true,
+   "damage": [
+    5,
+    8
+   ],
+   "accuracy": -0.05,
+   "light": false,
+   "force": true,
+   "reach": false,
+   "strike": "slash",
+   "grows": [
+    "damage"
+   ],
+   "new": true,
+   "template": "woodcutters_axe",
+   "price": 80,
+   "fixed_mods": [
+    "unwieldy"
+   ],
+   "description": "A broad blade, notched by its work. Strong, and slow to lift.",
+   "quality": "fine"
+  },
+  {
+   "id": "sluice_hammer",
+   "name": "Sluice hammer",
+   "slot": "weapon",
+   "region": 3,
+   "damage": [
+    4,
+    7
+   ],
+   "accuracy": -0.05,
+   "light": false,
+   "force": true,
+   "reach": false,
+   "strike": "smash",
+   "grows": [
+    "damage"
+   ],
+   "new": true,
+   "template": "companion_mace",
+   "price": 44,
+   "description": "The keepers' hammer for seized sluice pins. Heavy, and it ignores plate."
   }
+ ],
+ "weights": {
+  "_about": "Owner, 2026-10-31: body armour comes in three weights. Heavier: more armour, more slowing.",
+  "light": "armour 1, no slowing",
+  "medium": "armour 2, a little slowing",
+  "heavy": "armour 3, slows the most; grows handling"
+ },
+ "back_kinds": {
+  "_about": "Owner, 2026-10-31: the shared back/utility slot holds one of three. No wear: shield 'durability' means survivability.",
+  "shield": "guard: +armour against blows from the front; grows health",
+  "cape": "exploration: dodge (rear blows hurt less), trap spotting, nerves and light",
+  "pack": "capacity: pack slots, some slowing"
+ },
+ "classes": {
+  "_about": "Who may wear what (#179). Body: anyone, any weight (owner, 2026-11-17, #192); heavier than the class is used to slows it more (classes.gd ARMOUR_DRAG). Back: as listed.",
+  "melee": {
+   "body": [
+    "light",
+    "medium",
+    "heavy"
+   ],
+   "back": [
+    "shield",
+    "cape",
+    "pack"
+   ]
+  },
+  "scout": {
+   "body": [
+    "light",
+    "medium",
+    "heavy"
+   ],
+   "back": [
+    "cape",
+    "pack"
+   ]
+  },
+  "mage": {
+   "body": [
+    "light",
+    "medium",
+    "heavy"
+   ],
+   "back": [
+    "cape",
+    "pack"
+   ]
+  },
+  "fixer": {
+   "body": [
+    "light",
+    "medium",
+    "heavy"
+   ],
+   "back": [
+    "cape",
+    "pack"
+   ]
+  }
+ },
+ "areas": {
+  "_about": "Gear by area (owner, 2026-11-29, docs/equipment-areas-proposal.md): each area's region (its pool and tempering material), its signature pieces (a quarter of finds there) and pieces left out of its pool. Areas not listed use their depth's region (GearModel.region_of). Region 4 has no pieces yet and falls back to region 3.",
+  "signature_share": 0.25,
+  "mines": {
+   "region": 1
+  },
+  "damp": {
+   "region": 1,
+   "signature": [
+    "ash_spear",
+    "oilcloth_cloak"
+   ]
+  },
+  "cavern": {
+   "region": 2,
+   "signature": [
+    "boar_spear",
+    "wool_cape"
+   ],
+   "exclude": [
+    "jailers_cudgel"
+   ]
+  },
+  "rest": {
+   "region": 2,
+   "exclude": [
+    "jailers_cudgel"
+   ]
+  },
+  "fortress": {
+   "region": 2,
+   "signature": [
+    "goblin_cleaver",
+    "goblin_scale",
+    "goblin_shield",
+    "jailers_cudgel"
+   ]
+  },
+  "jail": {
+   "region": 2,
+   "signature": [
+    "jailers_cudgel",
+    "goblin_cleaver",
+    "goblin_scale"
+   ]
+  },
+  "execution": {
+   "region": 2,
+   "signature": [
+    "goblin_cleaver",
+    "goblin_scale",
+    "jailers_cudgel"
+   ]
+  },
+  "hollows": {
+   "region": 2,
+   "signature": [
+    "rootwood_maul",
+    "spore_veil"
+   ],
+   "exclude": [
+    "goblin_cleaver",
+    "goblin_scale",
+    "goblin_shield",
+    "jailers_cudgel"
+   ]
+  },
+  "grove": {
+   "region": 2,
+   "signature": [
+    "rootwood_maul",
+    "spore_veil"
+   ],
+   "exclude": [
+    "goblin_cleaver",
+    "goblin_scale",
+    "goblin_shield",
+    "jailers_cudgel"
+   ]
+  },
+  "galleries": {
+   "region": 3,
+   "signature": [
+    "sluice_hammer",
+    "drowned_pick"
+   ]
+  },
+  "reservoir": {
+   "region": 3,
+   "signature": [
+    "keeper_mail",
+    "sluice_hammer"
+   ]
+  },
+  "city": {
+   "region": 4
+  }
+ }
 }

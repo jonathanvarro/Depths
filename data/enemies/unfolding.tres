@@ -15,6 +15,7 @@ max_health = 18
 damage_min = 3
 damage_max = 6
 accuracy = 0.7
+armour = 1
 initiative = 6
 injury_chance = 0.12
 injuries = Array[ExtResource("injury_script")]([ExtResource("wound")])

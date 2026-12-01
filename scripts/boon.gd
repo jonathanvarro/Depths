@@ -28,6 +28,8 @@ extends Resource
 @export var healing := 1.0
 ## Multiplies the oil the lantern burns while this hero is with the party.
 @export var oil_rate := 1.0
+## Multiplies how long spore sickness lasts (#304; the spore veil halves it).
+@export var spore_sickness := 1.0
 ## The party sees traps, as with Mara's keen eyes (#95).
 @export var reveals_traps := false
 ## Events that can end in an ambush do so twice as often.
@@ -64,6 +66,8 @@ func effects_text() -> String:
 		parts.append("healing %+d%%" % roundi((healing - 1.0) * 100))
 	if not is_equal_approx(oil_rate, 1.0):
 		parts.append("the lantern burns %d%% %s" % [absi(roundi((oil_rate - 1.0) * 100)), "faster" if oil_rate > 1.0 else "slower"])
+	if not is_equal_approx(spore_sickness, 1.0):
+		parts.append("spore sickness lasts %d%% %s" % [absi(roundi((spore_sickness - 1.0) * 100)), "longer" if spore_sickness > 1.0 else "less"])
 	if reveals_traps:
 		parts.append("traps show")
 	if draws_ambush:

@@ -1941,7 +1941,7 @@ func _trinket_drops(state) -> void:
 		if foe.health > 0:
 			continue
 		var find = Trinkets.drop(_rng, _depth, foe.type.max_health, foe.elite != "")
-		var gear: Equipment = GearGen.drop(_rng, _depth, "foe", foe.type.max_health, foe.elite != "")
+		var gear: Equipment = GearGen.drop(_rng, _depth, "foe", foe.type.max_health, foe.elite != "", -1.0, _area)
 		if foe.type.drop and _rng.randf() < foe.type.drop_chance:  # a hollow miner's pick (#140)
 			if _party_state.supplies.add_what_fits(foe.type.drop) > 0:
 				# Salvage (owner, 2026-10-31): a beast's pelt or silk sells at camp.
@@ -2184,7 +2184,13 @@ func _patrol(group, taken: Dictionary) -> void:
 ## `into`: a pile to add the finds to (to take beside the pack) instead of
 ## putting them in the pack; gold always goes straight in.
 func _open_tiered(tier: String, container := "", into = null) -> void:
-	var loot: Dictionary = ChestTiers.loot(_rng, tier, _depth, container)
+	var loot: Dictionary = ChestTiers.loot(_rng, tier, _depth, container, _area)
+	# A boss lair's trophy (owner, 2026-11-29): its named piece, once, in its hoard.
+	var lair: String = _map.marks.get("lair", "") if _map else ""
+	var trophy: String = Areas.LAIRS.get(lair, {}).get("trophy", "")
+	if tier == "gold" and trophy != "" and _map.marks.get("boss_beaten", false) and not ("trophy:" + lair) in _camp_state.elites_looted:
+		_camp_state.elites_looted.append("trophy:" + lair)
+		loot["gear"].append(GearModel.generate(_rng, trophy))
 	if loot["gold"] > 0:
 		_party_state.supplies.gold += loot["gold"]
 		_party_state.supplies.changed.emit()
@@ -3835,7 +3841,7 @@ func _lair_won() -> void:
 	if _drop_chest(_party.cell, "silver"):
 		_show_message("The lair is quiet. Its hoard sits among the bones: a silver-bound chest.")
 		return
-	var prize: Equipment = GearModel.conceal(GearModel.random_find(_rng, _depth, 2 if _rng.randf() < LAIR_RARE_CHANCE else 1))  # #192; read it later
+	var prize: Equipment = GearModel.conceal(GearModel.random_find(_rng, _depth, 2 if _rng.randf() < LAIR_RARE_CHANCE else 1, _area))  # #192; read it later
 	var gold := LAIR_GOLD + 5 * _depth
 	_party_state.supplies.gold += gold
 	_party_state.supplies.changed.emit()

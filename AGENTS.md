@@ -865,6 +865,13 @@ Templates > Download and Install; already installed on the owner's PC).
   (`kindle`), `PartyState.watch_left`, `Minimap.sensed`; CombatState
   `hero_cast`/`is_bound`; Cast in map fights and the Pack's Status tab.
   `tools/magic_check.gd`. Art: #216.
+- Gear by area (owner, 2026-11-29): `data/equipment/bases.json` "areas" gives
+  each area its region, signature pieces (a quarter of finds) and exclusions;
+  `GearModel.region_for`/`random_find(..., area)`. New bases: rootwood maul,
+  spore veil (`Boon.spore_sickness`), jailer's cudgel, sluice hammer, the
+  Headsman's axe (lair trophy, `Areas.LAIRS[..]["trophy"]`). Proposal and as-built:
+  `docs/equipment-areas-proposal.md`; `tools/area_gear_check.gd`,
+  `tools/balance/area_probe.py`.
 - Identification (#223, 2026-11-03): Equipment `identified`; GearModel
   `conceal` (found pieces with modifiers: GearGen.drop, lair prizes),
   `known` (what shows: no modifiers or curse; numbers, cards, resale) and
