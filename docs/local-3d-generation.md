@@ -338,6 +338,22 @@ A better route is one or two single leeches generated on their own, copied and
 arranged by hand, rather than the whole tangle as one mesh. Renders:
 `build/local-triposg/leech-swarm-3q_renders.png` and `_closeup.png`.
 
+**A single leech, cut from the swarm (2026-11-30):** no single-leech picture
+exists, so the big foreground leech was traced out of the three-quarter view
+by hand (`build/local-triposg/inputs/leech-single.png`). It was only about 290
+pixels across, so it was enlarged three times. 10 s, 99,556 faces.
+- **Kept:** the overall curve and the round sucker mouth.
+- **Lost:** the ringed segments the swarm version kept; the result is a
+  smooth-sided, blocky tube with flat facets.
+- **Rear end:** where the leech had been cut off from the pile, the end became
+  an odd bent knob.
+
+**Lesson:** small, enlarged crops give TripoSG too little detail, and it falls
+back on a plain, generic shape. Crops should be large and sharp at their
+original size. For a single leech, paint a new picture to the source standard
+(one leech, whole, transparent background, three-quarter view). Renders:
+`build/local-triposg/leech-single_renders.png` and `_closeup.png`.
+
 ## Test result (2026-11-30)
 
 `art/source/backlog96-v1/goblin-stash.png` (own alpha, seed 42, 25 steps,
