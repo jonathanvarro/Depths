@@ -108,7 +108,7 @@ checking the caller. Do not group unrelated objects because their filenames
 or version numbers look similar.
 
 Pending PR records are an explicitly dated production snapshot: PR #324 head
-`25b2207d`, PR #327 head `10c98e2c`, against main `591c9e49`. When a delivery
+`25b2207d`, PR #327 head `10c98e2c`, against main `3db56600`. When a delivery
 merges, reconcile its curated pending record with the newly discovered scene
 or kit before rebuilding; remove the pending claim and verify the actual game
 binding. Until then its missing files are not evidence of unfinished modelling.

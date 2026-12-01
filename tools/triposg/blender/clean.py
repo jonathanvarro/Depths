@@ -16,15 +16,22 @@ Options (defaults suit the firepit):
     piece=0.05      remove loose pieces narrower than this (metres) or rising < 3 cm above the cut
     name=firepit    prefix for object/material names
     main=stones_logs  name of the main object after the prefix
+    split=x0,x1,y0,y1,z0,z1  move faces whose centre is inside this box (final metres, after the
+                    cut) into their own object, fill the holes on both sides, and give it its own budget
+    split_tris=1000 triangles for the split part (taken from TRIS)
+    split_name=part name of the split part after the prefix
 
     firepit:      ... -- firepit-unlit.blend firepit-unlit.glb 0.06 2900
-    goblin stash: ... -- goblin-stash.blend goblin-stash.glb 0.005 2900 voxel=0.005 mound=0 piece=0.03 name=goblin_stash main=pile
+    goblin stash: ... -- goblin-stash.blend goblin-stash.glb 0.005 2900 voxel=0 mound=0 piece=0.03 name=goblin_stash main=pile
+    idol niche:   ... -- idol-niche.blend idol-niche.glb 0.005 2900 size=1.2 voxel=0 mound=0 name=idol_niche main=niche
+                      split=-0.26,0.28,-0.27,0.23,0.235,0.9 split_tris=1000 split_name=idol
 """
 import bpy, bmesh, sys, math, mathutils, random
 argv=sys.argv[sys.argv.index('--')+1:]
 out_blend,out_glb=argv[0],argv[1]
 CUT=float(argv[2]); TRIS=int(argv[3])
-opt=dict(size='1.0',voxel='0.008',mound='1',piece='0.05',name='firepit',main='stones_logs')
+opt=dict(size='1.0',voxel='0.008',mound='1',piece='0.05',name='firepit',main='stones_logs',
+         split='',split_tris='1000',split_name='part')
 for a in argv[4:]:
     k,v=a.split('=',1)
     if k not in opt: sys.exit(f'unknown option {k}')
@@ -63,18 +70,72 @@ for p in kept: p.select_set(True)
 kept.sort(key=lambda p:-len(p.data.vertices))
 bpy.context.view_layer.objects.active=kept[0]; bpy.ops.object.join(); o=bpy.context.view_layer.objects.active
 o.name=MAIN; o.data.name=MAIN
-before=sum(len(p.vertices)-2 for p in o.data.polygons)
-ASH_TRIS=320 if MOUND else 0
-d=o.modifiers.new('dec','DECIMATE'); d.decimate_type='COLLAPSE'; d.ratio=(TRIS-ASH_TRIS)/before; d.use_collapse_triangulate=True
-bpy.ops.object.modifier_apply(modifier=d.name)
-for v in o.data.vertices: v.co.z=max(v.co.z,0.0)
-bpy.ops.object.shade_auto_smooth(angle=math.radians(60))
-for md in list(o.modifiers): bpy.ops.object.modifier_apply(modifier=md.name)
 def material(name,col,rough):
     m=bpy.data.materials.new(name); m.use_nodes=True
     b=m.node_tree.nodes['Principled BSDF']; b.inputs['Base Color'].default_value=col; b.inputs['Roughness'].default_value=rough; return m
+def fill_holes_in(ob,box):
+    """Close open boundary loops whose centre lies inside box (the seam left by a split)."""
+    bm=bmesh.new(); bm.from_mesh(ob.data)
+    edges=[e for e in bm.edges if e.is_boundary]
+    seen=set(); filled=0
+    for e in edges:
+        if e in seen: continue
+        loop=[]; st=[e]; seen.add(e)
+        while st:
+            x=st.pop(); loop.append(x)
+            for v in x.verts:
+                for y in v.link_edges:
+                    if y.is_boundary and y not in seen: seen.add(y); st.append(y)
+        c=sum((v.co for x in loop for v in x.verts),mathutils.Vector())/(2*len(loop))
+        if inside(c,box):
+            bmesh.ops.holes_fill(bm,edges=loop,sides=0); filled+=1
+    bmesh.ops.triangulate(bm,faces=[f for f in bm.faces if len(f.verts)>4])
+    bmesh.ops.recalc_face_normals(bm,faces=bm.faces[:])
+    bm.to_mesh(ob.data); bm.free(); return filled
+def inside(c,b): return b[0]<=c.x<=b[1] and b[2]<=c.y<=b[3] and b[4]<=c.z<=b[5]
+def decimate(ob,tris):
+    before=sum(len(p.vertices)-2 for p in ob.data.polygons)
+    d=ob.modifiers.new('dec','DECIMATE'); d.decimate_type='COLLAPSE'; d.ratio=min(1.0,tris/before); d.use_collapse_triangulate=True
+    bpy.ops.object.select_all(action='DESELECT'); ob.select_set(True); bpy.context.view_layer.objects.active=ob
+    bpy.ops.object.modifier_apply(modifier=d.name)
+    for v in ob.data.vertices: v.co.z=max(v.co.z,0.0)
+    bpy.ops.object.shade_auto_smooth(angle=math.radians(60))
+    for md in list(ob.modifiers): bpy.ops.object.modifier_apply(modifier=md.name)
+ASH_TRIS=320 if MOUND else 0
+part=None
+if opt['split']:
+    box=[float(x) for x in opt['split'].split(',')]
+    PART=f"{NAME}_{opt['split_name']}"
+    bm=bmesh.new(); bm.from_mesh(o.data)
+    inbox=set(f for f in bm.faces if inside(f.calc_center_median(),box))
+    # keep only the largest connected chunk inside the box; stray slivers of walls stay in the main object
+    sel=[]; seen=set()
+    for f in inbox:
+        if f in seen: continue
+        comp=[]; st=[f]; seen.add(f)
+        while st:
+            x=st.pop(); comp.append(x)
+            for e in x.edges:
+                for y in e.link_faces:
+                    if y in inbox and y not in seen: seen.add(y); st.append(y)
+        if len(comp)>len(sel): sel=comp
+    print('split box held',len(inbox),'faces; largest chunk',len(sel))
+    pm=bpy.data.meshes.new(PART); pbm=bmesh.new(); vmap={}
+    for f in sel:
+        vs=[]
+        for v in f.verts:
+            if v not in vmap: vmap[v]=pbm.verts.new(v.co)
+            vs.append(vmap[v])
+        pbm.faces.new(vs)
+    pbm.to_mesh(pm); pbm.free()
+    bmesh.ops.delete(bm,geom=sel,context='FACES'); bm.to_mesh(o.data); bm.free()
+    part=bpy.data.objects.new(PART,pm); bpy.context.scene.collection.objects.link(part)
+    print('split',len(sel),'faces into',PART,'; holes filled: main',fill_holes_in(o,box),'part',fill_holes_in(part,box))
+    decimate(part,int(opt['split_tris']))
+    part.data.materials.append(material(f'{NAME}_{opt["split_name"]}',(0.62,0.60,0.56,1),0.85))
+decimate(o,TRIS-ASH_TRIS-(int(opt['split_tris']) if part else 0))
 o.data.materials.clear(); o.data.materials.append(material(f'{NAME}_stone',(0.42,0.40,0.37,1),0.9))
-objs=[o]
+objs=[o]+([part] if part else [])
 if MOUND:
     # ash mound: low polar disc, one-sided top surface
     rng=random.Random(7); R=0.47*SIZE; RINGS=9; SEG=20; H=0.05
