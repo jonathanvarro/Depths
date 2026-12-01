@@ -8,15 +8,29 @@ const ROCKS := ["boulder-rounded","rock-upright","slab-low"]
 const TIMBER := ["fallen-log-long","fallen-log-knotted"]
 const DEBRIS := ["crate-collapsed","barrel-split","ore-bucket-dented"]
 const LIMIT := 6
+## #334: each region's own three pieces, drawn alongside the general ones.
+const REGIONAL_DIR := "res://art/dressing/regional-variety-v1/"
+const FUNGI := ["hollows-cup-fungus","hollows-split-bole","hollows-hanging-lobe"]
+const CELL_LIFE := ["jail-ration-bowl","jail-wooden-headrest","jail-folded-blanket"]
+const WATERWORKS := ["waterworks-drain-elbow","waterworks-fish-trap","waterworks-mooring-post"]
 
 static func pool(area: String) -> Array:
 	match area:
 		"mines","damp","fortress":return ROCKS+TIMBER+DEBRIS
 		"cavern":return ROCKS+["fallen-log-knotted","crate-collapsed","ore-bucket-dented"]
-		"hollows","grove":return ROCKS+TIMBER+["sawn-stump"]
-		"jail":return ["slab-low","crate-collapsed","ore-bucket-dented"]
-		"galleries","reservoir":return ROCKS+["barrel-split","ore-bucket-dented"]
+		"hollows","grove":return ROCKS+TIMBER+["sawn-stump"]+FUNGI
+		"jail":return ["slab-low","crate-collapsed","ore-bucket-dented"]+CELL_LIFE
+		"galleries","reservoir":return ROCKS+["barrel-split","ore-bucket-dented"]+WATERWORKS
 	return []
+
+## Both catalogues' rows by id, each with the scene to instantiate.
+static func rows() -> Dictionary:
+	var result: Dictionary={}
+	for dir in [DIR,REGIONAL_DIR]:
+		var catalogue: Dictionary=JSON.parse_string(FileAccess.get_file_as_string(dir+"catalog.json"))
+		for row: Dictionary in catalogue.assets:
+			row["scene_path"]=dir+str(row.id)+".tscn";result[row.id]=row
+	return result
 
 static func eligible(map,cell: Vector2i,avoid: Dictionary) -> bool:
 	if map.is_wall(cell) or avoid.has(cell) or cell==map.start_cell:return false
@@ -54,14 +68,13 @@ static func occupied(level: Node3D,size: float) -> Dictionary:
 				cells[Vector2i(roundi(p.x/size),roundi(p.z/size))]=true
 	return cells
 
-static func dress(level: Node3D,map,area: String,seed_value: int,size: float,avoid: Dictionary={}) -> int:
+## `ceiling` is the area's roof height: ceiling-mounted pieces (origin at their pad) hang from it.
+static func dress(level: Node3D,map,area: String,seed_value: int,size: float,avoid: Dictionary={},ceiling: float=2.4) -> int:
 	var choices:=pool(area)
 	if choices.is_empty() or map.marks.has("rest_approach"):return 0
 	var used:=occupied(level,size)
 	for cell in avoid:used[cell]=true
-	var catalogue: Dictionary=JSON.parse_string(FileAccess.get_file_as_string(DIR+"catalog.json"))
-	var rows: Dictionary={}
-	for row: Dictionary in catalogue.assets:rows[row.id]=row
+	var rows:=rows()
 	var branch:=Node3D.new();branch.name="StaticVariety";level.add_child(branch)
 	var dice:=RandomNumberGenerator.new();dice.seed=hash([seed_value,area,"static-dressing-332"])
 	# Every eligible wall-edge cell on the floor, then a seeded shuffle, so the six
@@ -89,8 +102,9 @@ static func dress(level: Node3D,map,area: String,seed_value: int,size: float,avo
 		var factor:=minf(dice.randf_range(.82,1.0),.48/maxf(.01,thickness))
 		var half: float=thickness*factor*.5
 		var offset: Vector3=Vector3(side.x,0,side.y)*(size*.5-.08-half)-Vector3(box.get_center().x,0,box.get_center().z)*factor
-		var node: Node3D=load(DIR+id+".tscn").instantiate()
-		node.position=Vector3(cell.x*size,0,cell.y*size)+offset;node.rotation.y=yaw;node.scale=Vector3.ONE*factor
+		var node: Node3D=load(row.scene_path).instantiate()
+		var height: float=ceiling if row.get("mount","floor")=="ceiling" else 0.0
+		node.position=Vector3(cell.x*size,height,cell.y*size)+offset;node.rotation.y=yaw;node.scale=Vector3.ONE*factor
 		node.set_meta("variety_cell",cell);node.set_meta("variety_seed",seed_value);branch.add_child(node);used[cell]=true
 	return branch.get_child_count()
 

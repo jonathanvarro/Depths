@@ -1,0 +1,9 @@
+[gd_scene load_steps=3 format=3]
+[ext_resource type="Script" path="res://art/dressing/regional-variety-v1/presentation.gd" id="script"]
+[ext_resource type="PackedScene" path="res://art/dressing/regional-variety-v1/hollows-cup-fungus.glb" id="model"]
+[node name="hollows_cup_fungus" type="Node3D"]
+script=ExtResource("script")
+metadata/asset_id="hollows-cup-fungus"
+metadata/region="Fungal Hollows"
+metadata/floor_origin=true
+[node name="Model" parent="." instance=ExtResource("model")]

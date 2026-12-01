@@ -69,6 +69,13 @@ Templates > Download and Install; already installed on the owner's PC).
   handoff. Source proposals only: no GLBs, live rules or placements supplied.
   No owner style/model approval implied. Preserve source alpha; use #333's
   explicit object-mask correction for local reconstruction before cleanup.
+  Converted (Claude, 2026-12-01): nine static 3D props in
+  `art/dressing/regional-variety-v1` (1,100–1,800 tris, one opaque draw each,
+  painting-sampled vertex colour under shared Fungus/Clay/Wicker/Wood/Iron/Cloth
+  micro-texture; the hanging lobe has a ceiling origin). They join #332's
+  pools in `static_dressing_variety.gd` (`dress(..., ceiling)` from Main's
+  `_wall_height()`). Finisher `tools/regional_dressing/finish_meshes.py`, check
+  `tools/regional_dressing/check.gd`; see `docs/regional-dressing-3d.md`.
 
 - #332 adds nine original single-object paintings and cleaned local TripoSG
   props in `art/dressing/static-variety-v1`: two logs, stump, three rocks,

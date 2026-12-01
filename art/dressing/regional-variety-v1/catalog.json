@@ -1,0 +1,394 @@
+{
+  "issue": 334,
+  "assets": [
+    {
+      "id": "hollows-cup-fungus",
+      "region": "Fungal Hollows",
+      "mount": "floor",
+      "scene": "res://art/dressing/regional-variety-v1/hollows-cup-fungus.tscn",
+      "model": "res://art/dressing/regional-variety-v1/hollows-cup-fungus.glb",
+      "source": "art/source/regional-dressing-v1/hollows-cup-fungus-master.png",
+      "source_sha256": "fa1267d845bd2cc8bece7cbad1c24c6aab067d4d771897f7d65b7040eeaa0b7f",
+      "raw_file": "hollows-cup-fungus-master_raw.glb",
+      "raw_sha256": "1316b94778524d1975afd7dd64bd63dca663c52df6dbdb6f775ca34f46541fbe",
+      "raw_triangles": 370830,
+      "triangles": 1400,
+      "budget": 1400,
+      "surfaces": [
+        "Fungus"
+      ],
+      "draws": 1,
+      "envelope": [
+        0.58,
+        0.38,
+        0.46
+      ],
+      "min": [
+        -0.29047691822052,
+        0.0,
+        -0.229340061545372
+      ],
+      "max": [
+        0.28932273387908936,
+        0.36815470457077026,
+        0.2306498885154724
+      ],
+      "sha256": "13c52008c6ce95b26a02d95eb062138b6eb0e432ee5822a487d5df36a5a4eccf",
+      "cleanup": {
+        "components": 1,
+        "removed_vertices": 0,
+        "contact_cut_metres": 0.00348,
+        "smooth_iterations": 2,
+        "decimation": "Blender collapse",
+        "colour": "softened source painting projected from the front into opaque vertex colour",
+        "uv": "physical metres (wood follows the long axis) + UV2 phase"
+      }
+    },
+    {
+      "id": "hollows-split-bole",
+      "region": "Fungal Hollows",
+      "mount": "floor",
+      "scene": "res://art/dressing/regional-variety-v1/hollows-split-bole.tscn",
+      "model": "res://art/dressing/regional-variety-v1/hollows-split-bole.glb",
+      "source": "art/source/regional-dressing-v1/hollows-split-bole-master.png",
+      "source_sha256": "2f067d95ff636efd542616bdd7c0d8ab0fdfe3e3c98e3f671451f855b1d36914",
+      "raw_file": "hollows-split-bole-master_raw.glb",
+      "raw_sha256": "37608cdf2f94142e613a16a7ed8c9600fe4ade6769fe8c0f7d253c05d9b17bb4",
+      "raw_triangles": 456512,
+      "triangles": 1800,
+      "budget": 1800,
+      "surfaces": [
+        "Fungus"
+      ],
+      "draws": 1,
+      "envelope": [
+        0.42,
+        0.75,
+        0.4
+      ],
+      "min": [
+        -0.20142947137355804,
+        0.0,
+        -0.20144082605838776
+      ],
+      "max": [
+        0.2028450071811676,
+        0.434024453163147,
+        0.20148566365242004
+      ],
+      "sha256": "d6241a66341561fb11103254968798362a3014fea3bf565de98f44183e1db671",
+      "cleanup": {
+        "components": 1,
+        "removed_vertices": 0,
+        "contact_cut_metres": 0.00252,
+        "smooth_iterations": 2,
+        "decimation": "Blender collapse",
+        "colour": "softened source painting projected from the front into opaque vertex colour",
+        "uv": "physical metres (wood follows the long axis) + UV2 phase"
+      }
+    },
+    {
+      "id": "hollows-hanging-lobe",
+      "region": "Fungal Hollows",
+      "mount": "ceiling",
+      "scene": "res://art/dressing/regional-variety-v1/hollows-hanging-lobe.tscn",
+      "model": "res://art/dressing/regional-variety-v1/hollows-hanging-lobe.glb",
+      "source": "art/source/regional-dressing-v1/hollows-hanging-lobe-master.png",
+      "source_sha256": "b0435dec134d545f4fa4739536e26106448419e6fb2bab3ccbfcd222e9e5afb9",
+      "raw_file": "hollows-hanging-lobe-master_raw.glb",
+      "raw_sha256": "1c147df44c93f2cbfc390c1a37dd513d438e7511a4898ca7dc772d7cb9b2246d",
+      "raw_triangles": 476048,
+      "triangles": 1600,
+      "budget": 1600,
+      "surfaces": [
+        "Fungus"
+      ],
+      "draws": 1,
+      "envelope": [
+        0.38,
+        0.66,
+        0.32
+      ],
+      "min": [
+        -0.16218999028205872,
+        -0.34603387117385864,
+        -0.16096344590187073
+      ],
+      "max": [
+        0.16148290038108826,
+        0.0,
+        0.15974846482276917
+      ],
+      "sha256": "565b61a80b645ac0e399df8e541265222ca063436f77883739d0366ff7a440a9",
+      "cleanup": {
+        "components": 3,
+        "removed_vertices": 172,
+        "contact_cut_metres": 0.00228,
+        "smooth_iterations": 2,
+        "decimation": "Blender collapse",
+        "colour": "softened source painting projected from the front into opaque vertex colour",
+        "uv": "physical metres (wood follows the long axis) + UV2 phase"
+      }
+    },
+    {
+      "id": "jail-ration-bowl",
+      "region": "Jail",
+      "mount": "floor",
+      "scene": "res://art/dressing/regional-variety-v1/jail-ration-bowl.tscn",
+      "model": "res://art/dressing/regional-variety-v1/jail-ration-bowl.glb",
+      "source": "art/source/regional-dressing-v1/jail-ration-bowl-master.png",
+      "source_sha256": "fcf78d4860710e74ded694958b3e8c63f04c4e6d96eff29c0c1d5bcdc8bec6cd",
+      "raw_file": "jail-ration-bowl-master_raw.glb",
+      "raw_sha256": "08660dd556d9aa00bee39add67e0917de919f1c890a48b8f25ca841f68e82a75",
+      "raw_triangles": 308344,
+      "triangles": 1100,
+      "budget": 1100,
+      "surfaces": [
+        "Iron"
+      ],
+      "draws": 1,
+      "envelope": [
+        0.28,
+        0.09,
+        0.25
+      ],
+      "min": [
+        -0.1402214616537094,
+        0.0,
+        -0.11040157079696655
+      ],
+      "max": [
+        0.14059782028198242,
+        0.07077284902334213,
+        0.11050437390804291
+      ],
+      "sha256": "c83ada1e5852f189e60dd5c54edfa7f4a8de1e88ee01f84714a431a17b67a502",
+      "cleanup": {
+        "components": 1,
+        "removed_vertices": 0,
+        "contact_cut_metres": 0.0016800000000000003,
+        "smooth_iterations": 2,
+        "decimation": "Blender collapse",
+        "colour": "softened source painting projected from the front into opaque vertex colour",
+        "uv": "physical metres (wood follows the long axis) + UV2 phase"
+      }
+    },
+    {
+      "id": "jail-wooden-headrest",
+      "region": "Jail",
+      "mount": "floor",
+      "scene": "res://art/dressing/regional-variety-v1/jail-wooden-headrest.tscn",
+      "model": "res://art/dressing/regional-variety-v1/jail-wooden-headrest.glb",
+      "source": "art/source/regional-dressing-v1/jail-wooden-headrest-master.png",
+      "source_sha256": "13be7b0bb2a6ccbbfa5753452a207707dd08e911bf0ace6e522c007f417c867f",
+      "raw_file": "jail-wooden-headrest-master_raw.glb",
+      "raw_sha256": "75e6cdc4f7c7b0eae912ce06ed46bf99490b76f92ff7505dd61f685faa271450",
+      "raw_triangles": 233460,
+      "triangles": 1200,
+      "budget": 1200,
+      "surfaces": [
+        "Wood"
+      ],
+      "draws": 1,
+      "envelope": [
+        0.42,
+        0.16,
+        0.21
+      ],
+      "min": [
+        -0.1817600280046463,
+        0.0,
+        -0.08376505225896835
+      ],
+      "max": [
+        0.1818300485610962,
+        0.15757670998573303,
+        0.08363527059555054
+      ],
+      "sha256": "a146d3f8d52e8dbc3179866f22a1e38690ce0ddef89be98c4fe8a85888cfc2f0",
+      "cleanup": {
+        "components": 1,
+        "removed_vertices": 0,
+        "contact_cut_metres": 0.00252,
+        "smooth_iterations": 2,
+        "decimation": "Blender collapse",
+        "colour": "softened source painting projected from the front into opaque vertex colour",
+        "uv": "physical metres (wood follows the long axis) + UV2 phase"
+      }
+    },
+    {
+      "id": "jail-folded-blanket",
+      "region": "Jail",
+      "mount": "floor",
+      "scene": "res://art/dressing/regional-variety-v1/jail-folded-blanket.tscn",
+      "model": "res://art/dressing/regional-variety-v1/jail-folded-blanket.glb",
+      "source": "art/source/regional-dressing-v1/jail-folded-blanket-master.png",
+      "source_sha256": "30b8a8e32c94df1f9583b623f42c1e0530c8ebad0547a1e1166d2e07f050dd05",
+      "raw_file": "jail-folded-blanket-master_raw.glb",
+      "raw_sha256": "636ab0c61122c3023910db60b672097668cb3748c5230ff001a4024e420c7bad",
+      "raw_triangles": 427088,
+      "triangles": 1400,
+      "budget": 1400,
+      "surfaces": [
+        "Cloth"
+      ],
+      "draws": 1,
+      "envelope": [
+        0.48,
+        0.14,
+        0.34
+      ],
+      "min": [
+        -0.19146381318569183,
+        0.0,
+        -0.15307556092739105
+      ],
+      "max": [
+        0.19144436717033386,
+        0.13734661042690277,
+        0.15328097343444824
+      ],
+      "sha256": "5f3da41c06783e8768d43ed3e4a4e8c37518aa54b952df409823607ceb9747ce",
+      "cleanup": {
+        "components": 13,
+        "removed_vertices": 188,
+        "contact_cut_metres": 0.0028799999999999997,
+        "smooth_iterations": 2,
+        "decimation": "Blender collapse",
+        "colour": "softened source painting projected from the front into opaque vertex colour",
+        "uv": "physical metres (wood follows the long axis) + UV2 phase"
+      }
+    },
+    {
+      "id": "waterworks-drain-elbow",
+      "region": "Drowned Galleries / Black Reservoir",
+      "mount": "floor",
+      "scene": "res://art/dressing/regional-variety-v1/waterworks-drain-elbow.tscn",
+      "model": "res://art/dressing/regional-variety-v1/waterworks-drain-elbow.glb",
+      "source": "art/source/regional-dressing-v1/waterworks-drain-elbow-master.png",
+      "source_sha256": "bcf4f1242eb674801d16ac00169cc1e1629f77653b3dc8d4fd950bca077ed4fa",
+      "raw_file": "waterworks-drain-elbow-master_raw.glb",
+      "raw_sha256": "c34a3e4ed228177173cfa317068b4c96b2299ef5add50f50db087fce199c4372",
+      "raw_triangles": 533288,
+      "triangles": 1600,
+      "budget": 1600,
+      "surfaces": [
+        "Clay"
+      ],
+      "draws": 1,
+      "envelope": [
+        0.52,
+        0.35,
+        0.37
+      ],
+      "min": [
+        -0.23499876260757446,
+        0.0,
+        -0.17768175899982452
+      ],
+      "max": [
+        0.23578520119190216,
+        0.3473871648311615,
+        0.1784690022468567
+      ],
+      "sha256": "6b287b5d797b13d012c7655fd8b46c68ba5d93ec7ed4fb4bc007cfedfec912d9",
+      "cleanup": {
+        "components": 1,
+        "removed_vertices": 0,
+        "contact_cut_metres": 0.0031200000000000004,
+        "smooth_iterations": 2,
+        "decimation": "Blender collapse",
+        "colour": "softened source painting projected from the front into opaque vertex colour",
+        "uv": "physical metres (wood follows the long axis) + UV2 phase"
+      }
+    },
+    {
+      "id": "waterworks-fish-trap",
+      "region": "Drowned Galleries / Black Reservoir",
+      "mount": "floor",
+      "scene": "res://art/dressing/regional-variety-v1/waterworks-fish-trap.tscn",
+      "model": "res://art/dressing/regional-variety-v1/waterworks-fish-trap.glb",
+      "source": "art/source/regional-dressing-v1/waterworks-fish-trap-master.png",
+      "source_sha256": "4cf760bdd97f99fcfe2ed1778ab6cc0aff12f06041fc11ab952d0c5321aba9d4",
+      "raw_file": "waterworks-fish-trap-master_raw.glb",
+      "raw_sha256": "ed4273394feb4f143bcd299d0210eab9d4b92de7172aec83aa05228ea0e95b37",
+      "raw_triangles": 419614,
+      "triangles": 1798,
+      "budget": 1800,
+      "surfaces": [
+        "Wicker"
+      ],
+      "draws": 1,
+      "envelope": [
+        0.64,
+        0.33,
+        0.36
+      ],
+      "min": [
+        -0.2578277885913849,
+        0.0,
+        -0.15708816051483154
+      ],
+      "max": [
+        0.2575722336769104,
+        0.325454980134964,
+        0.15798620879650116
+      ],
+      "sha256": "3335b25790563b7f3107ca4dd84023eaf91b20558da9d1d59b8fb063a8b78bdf",
+      "cleanup": {
+        "components": 2,
+        "removed_vertices": 14,
+        "contact_cut_metres": 0.00384,
+        "smooth_iterations": 2,
+        "decimation": "Blender collapse",
+        "colour": "softened source painting projected from the front into opaque vertex colour",
+        "uv": "physical metres (wood follows the long axis) + UV2 phase"
+      }
+    },
+    {
+      "id": "waterworks-mooring-post",
+      "region": "Drowned Galleries / Black Reservoir",
+      "mount": "floor",
+      "scene": "res://art/dressing/regional-variety-v1/waterworks-mooring-post.tscn",
+      "model": "res://art/dressing/regional-variety-v1/waterworks-mooring-post.glb",
+      "source": "art/source/regional-dressing-v1/waterworks-mooring-post-master.png",
+      "source_sha256": "9d1a8516e1a3d4f3c3cf062104b67cd08e96ab7ab52fa7bff276d386503e936f",
+      "raw_file": "waterworks-mooring-post-master_raw.glb",
+      "raw_sha256": "eb093fc473f5e0833d95181139d693b2ba044b3428269282302cfb9e76509ed7",
+      "raw_triangles": 247712,
+      "triangles": 1200,
+      "budget": 1200,
+      "surfaces": [
+        "Wood"
+      ],
+      "draws": 1,
+      "envelope": [
+        0.26,
+        0.62,
+        0.24
+      ],
+      "min": [
+        -0.12195993959903717,
+        0.0,
+        -0.12069974094629288
+      ],
+      "max": [
+        0.1232837587594986,
+        0.5000251531600952,
+        0.12062343955039978
+      ],
+      "sha256": "afd02e59e2e73b791fd73066c151fcf23612887b7c164cb0111446469658dbe0",
+      "cleanup": {
+        "components": 1,
+        "removed_vertices": 0,
+        "contact_cut_metres": 0.0015600000000000002,
+        "smooth_iterations": 2,
+        "decimation": "Blender collapse",
+        "colour": "softened source painting projected from the front into opaque vertex colour",
+        "uv": "physical metres (wood follows the long axis) + UV2 phase"
+      }
+    }
+  ],
+  "source": "Original built-in ImageGen paintings (#334) -> local TripoSG shape-only -> Blender cleanup. No AI texturer.",
+  "runtime": "Opaque shared micro-texture materials over painting-sampled vertex colour; metric floor/ceiling origin; no lights/colliders/gameplay."
+}

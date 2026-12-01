@@ -21,8 +21,11 @@ No source picture has been cropped, recoloured, composited or resaved.
 | Galleries / Reservoir | `fortress-waterworks-3d-v1`: metal broken pipe, gutter and gate machinery; `damp-dressing-v1`: drowned debris, crates and barrel; #332 adds general rocks/timber/containers | Thick ceramic drain elbow; dense woven fish trap; short waterlogged mooring post. Clay, wicker and tide-stained timber provide material variety alongside the industrial iron kit. |
 
 No old model or painting is retired. The existing goblin stash, lamp and
-ancient-stonework work are separate; the latter is actively being refined by
-Claude. This pack does not replace functional props with cosmetic lookalikes.
+ancient-stonework work are separate; the stonework has since gone live in 3D
+(2026-12-01). This pack does not replace functional props with cosmetic lookalikes.
+
+**Converted (2026-12-01):** all nine are now 3D dressing in
+`art/dressing/regional-variety-v1`; see `docs/regional-dressing-3d.md`.
 
 ## Proposed conversion envelopes
 

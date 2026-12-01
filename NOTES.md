@@ -13,6 +13,11 @@ Format:
 
 ---
 
+## 2026-12-01 – Claude (regional dressing: nine 3D models from #334, on #335)
+- Did: reviewed PR #335's sources (all nine meet the single-object standard; 65 source checks pass; tight margins on the drain elbow/cup fungus; one stale stonework line fixed). Merged main into a build branch from it, then generated all nine with TripoSG and finished them in Blender (`tools/regional_dressing/finish_meshes.py`, adapted from #332's): envelope fit, flat floor contact or ceiling pad, budgets, physical UVs and vertex colour sampled from each painting. Three new shared shaders (fungus, clay, wicker); `presentation.gd`, nine scenes. `static_dressing_variety.gd` adds each region's three to its #332 pool; the lobe hangs at Main's `_wall_height()`. Docs: `docs/regional-dressing-3d.md`; registry/catalogue updated (queue 36).
+- Validation: `tools/regional_dressing/check.gd` headless 100/0, native on the hidden desktop 137/0 with 37 captures; `tools/static_variety/check.gd` 5,274/0 (all 18 types, mount heights); catalogue tests 10/10.
+- Watch out: the cup fungus is shallower than its painting with every seed tried. Owner style review and physical iPhone check remain.
+
 ## 2026-12-01 – ChatGPT (regional dressing source paintings, #334)
 - Did: nine original built-in image_gen sources, one whole object/three-quarter view/transparent background each: Hollows veined cup, split fungal bole and pendant lobe; Jail ration bowl, wooden headrest and folded blanket; waterworks ceramic drain elbow, wicker fish trap and mooring post. Unchanged PNG masters, exact prompts/hashes and proposed sizes/mounts/triangle ceilings in `art/source/regional-dressing-v1`. Review: `art/concepts/regional-dressing-v1/inspector.html`; audit/handoff: `docs/regional-dressing-sources.md`. Added nine source-stage conversion entries and a reconstruct/clean/review action to the library.
 - Next: Claude's local image-to-3D production stage: confirm explicit object-alpha polarity (#333), reconstruct, repair cavities, simplify, assign physical UV/shared opaque materials, floor/ceiling registration, native phone review, then regional placement. These are new source proposals, not approved models or live props. Preserve source masters and raw/editable outputs; no animation changes.

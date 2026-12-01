@@ -73,6 +73,8 @@ func placement_checks() -> void:
 			if branch:
 				for node in branch.get_children():
 					seen[node.get_meta("asset_id")]=true
+					# Ceiling pieces hang from the roof (2.4 by default); floor pieces stand at 0.
+					check(is_equal_approx(node.position.y,2.4 if node.has_meta("ceiling_origin") else 0.0),"Mount height "+str(node.get_meta("asset_id")))
 					placed+=1
 					if node.get_meta("variety_cell").y>=map.height/2:lower_half+=1
 				branch.free()
@@ -80,7 +82,10 @@ func placement_checks() -> void:
 			check(first==signature(level.get_node_or_null("StaticVariety")),"Seeded rebuild stable "+area)
 			check(before==Save.pack_object(map),"Dressing never mutates map/save "+area)
 			verify_placement(level,map,area,700+seed_value);level.free()
-	check(seen.size()==9,"All nine variants represented across seeded maps")
+	var every: Dictionary={}
+	for area in ["mines","damp","cavern","hollows","grove","fortress","jail","galleries","reservoir"]:
+		for id in Variety.pool(area):every[id]=true
+	check(seen.size()==every.size() and every.size()==18,"All %d variants (#332 + #334) represented across seeded maps (%d seen)"%[every.size(),seen.size()])
 	# A top-down scan used to fill the six slots in the first rooms reached.
 	check(placed>0 and lower_half>=placed*.3,"Props spread over the whole floor ("+str(lower_half)+"/"+str(placed)+" in the lower half)")
 	var map=Map.new(PackedStringArray(["#########","#S......#","#.......#","#.......#","#########"]))

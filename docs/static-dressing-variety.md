@@ -51,6 +51,8 @@ the existing dressing. It uses independent seeded presentation dice, never
 the game's random generator, map contents, flags or save fields. Existing
 libraries and placements remain intact.
 
+- #334's regional pieces join these pools (Hollows/Grove fungi, Jail bowl/
+  headrest/blanket, Galleries/Reservoir waterworks); see `docs/regional-dressing-3d.md`.
 - At most six additional props per supported area, chosen from a seeded shuffle
   of every eligible cell on the floor, so they spread over the whole floor
   rather than filling the first rooms in scan order (review fix, 2026-12-01).

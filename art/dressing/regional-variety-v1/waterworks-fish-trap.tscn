@@ -1,0 +1,9 @@
+[gd_scene load_steps=3 format=3]
+[ext_resource type="Script" path="res://art/dressing/regional-variety-v1/presentation.gd" id="script"]
+[ext_resource type="PackedScene" path="res://art/dressing/regional-variety-v1/waterworks-fish-trap.glb" id="model"]
+[node name="waterworks_fish_trap" type="Node3D"]
+script=ExtResource("script")
+metadata/asset_id="waterworks-fish-trap"
+metadata/region="Drowned Galleries / Black Reservoir"
+metadata/floor_origin=true
+[node name="Model" parent="." instance=ExtResource("model")]
