@@ -7,7 +7,7 @@ selected output hashes are in `art/source/area-equipment-v1/generation.json`;
 the five generated masters are retained byte-for-byte alongside it.
 
 The Rootwood maul, Spore veil, Jailer's cudgel, Sluice hammer and The Headsman's
-axe follow the existing pending gear descriptions. Their pictures introduce
+axe follow the existing gear descriptions. Their pictures introduce
 no new statistics, effects, prices, drops, faction emblems or rarity frames.
 
 Both 128px and 64px exports come directly from each retained master using

@@ -91,6 +91,9 @@ static func sickness_for(party, units: int) -> int:
 
 ## Makes `hero` spore sick for `units` (the longer of what they have and this).
 static func sicken(hero: Companion, units: int) -> void:
+	units = roundi(units * hero.boon_product("spore_sickness"))  # the spore veil (owner, 2026-11-29)
+	if units <= 0:
+		return
 	hero.spore_sick = maxi(hero.spore_sick, units)
 	hero.emit_changed()
 

@@ -1,6 +1,6 @@
 # Equipment after the area network: a proposal (#193 follow-up)
 
-Claude, 2026-11-29. **For the owner's decision; nothing live has changed.**
+Claude, 2026-11-29. **The owner approved all five on 2026-11-29, and they are built** (see "Built" at the end). The numbers below are the proposal as reviewed.
 
 ## Where equipment stands
 
@@ -136,3 +136,21 @@ stored base and region.
 - **Probe:** `tools/balance/area_probe.py`, which reuses
   `tools/balance/equipment_probe.py`'s formulas.
 - **Report:** `docs/equipment-model/area-probe-report.md`.
+
+## Built (2026-11-29)
+
+- **Gear by area:** `data/equipment/bases.json` "areas" (region, signature
+  pieces, pieces left out, `signature_share` 0.25). `GearModel.region_for`
+  and `random_find(..., area)`; foe drops, chests and lair prizes pass the
+  area. An area's own pieces (bases with `areas`) come only as its signature,
+  and the smith doesn't sell them. Region 4 falls back to region 3.
+- **New pieces:** rootwood maul, spore veil (`effect.spore_sickness` 0.5,
+  read by `Hollows.sicken` through the new `Boon.spore_sickness`), jailer's
+  cudgel, sluice hammer, and the Headsman's axe. The axe is fine, always
+  Unwieldy and keeps its name; it is the Execution Halls' trophy, given once
+  in its gilded hoard (`Areas.LAIRS["headsman"]["trophy"]`). The Hollows'
+  pieces temper with spider silk (base `material`). All five borrow existing
+  icons until ChatGPT's.
+- **Creature armour and boss numbers** as proposed.
+- **Checks:** `tools/area_gear_check.gd`. `tools/balance/area_probe.py` now
+  reads the live numbers; its report is the as-built result.

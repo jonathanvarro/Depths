@@ -18,7 +18,7 @@ def main():
     snapshot=json.loads((out/'snapshot.json').read_text())
     assert not report['failures'] and launch['exit_code']==0 and not launch['timed_out']
     assert not launch['test_was_foreground'] and launch['foreground_unchanged']
-    assert snapshot['shared_sources_unchanged'] and report['pending_gear_snapshot']
+    assert snapshot['shared_sources_unchanged'] and report['gear_snapshot']
     catalog=json.loads((ROOT/'art/items/area-equipment-v1/catalog.json').read_text())
     for row in catalog['items']:
         for key,digest in [('icon','icon_sha256'),('compact_icon','compact_sha256')]:
@@ -34,7 +34,7 @@ def main():
     page='''<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Depths · Regional equipment native review</title>
 <style>:root{color-scheme:dark}body{background:#141a17;color:#e2d9c1;font:17px/1.5 system-ui;max-width:1450px;margin:auto;padding:24px}h1,h2{font-family:Georgia,serif;font-weight:400;color:#d4b77b}a{color:#d4b77b}main{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,550px),1fr));gap:22px}figure{margin:0;background:#22281f;border:1px solid #826f47;padding:12px}img{width:100%;height:auto}figcaption{padding-top:6px}</style>
 <h1>Five regional equipment pictures</h1><p>Rootwood maul · Spore veil · Jailer's cudgel · Sluice hammer · The Headsman's axe</p>
-<p>113 native checks / 22 actual captures, zero failures. Private pending-gear snapshot, five icon-only fields. Shared code/data and owner saves/settings unchanged. This art delivery prepares the bindings for Claude's gear integration; physical iPhone review remains.</p>
+<p>113 native checks / 22 actual captures, zero failures. Private gear snapshot, five icon-only fields. Owner saves/settings unchanged. All five pictures are bound in PR #327; physical iPhone review remains.</p>
 <p><a href="'''+html.escape(gallery_link,quote=True)+'''">128/64px drawings and source gallery</a> · <a href="snapshot.json">Snapshot</a> · <a href="native/validation.json">Native validation</a> · <a href="native/launch.json">Private desktop result</a> · <a href="headless/validation.json">Headless validation</a></p><h2>Actual Pack and loot contexts</h2><main>'''+''.join(cards)+'''</main></html>'''
     (out/'inspector.html').write_text(page,encoding='utf-8')
     # All local href/src targets must resolve before delivery.

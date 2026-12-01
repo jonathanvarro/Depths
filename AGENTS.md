@@ -63,11 +63,11 @@ Templates > Download and Install; already installed on the owner's PC).
   `art/items/area-equipment-v1`: rootwood_maul, spore_veil, jailers_cudgel,
   sluice_hammer and headsmans_axe. Exact built-in imagegen prompts/immutable
   masters are in `art/source/area-equipment-v1`; fitted 128/direct64 exports
-  follow the existing hard-alpha/padding/64-colour contract. The new bases
-  were still uncommitted elsewhere at delivery: `bindings.json` and explicit
-  `tools/art/build_area_equipment.py --wire <bases.json>` prepare only the
-  five icon fields, refusing absent IDs. No live hookup or rule changes in
-  this art branch. Native private pending-gear snapshot: 113 checks/22 captures,
+  follow the existing hard-alpha/padding/64-colour contract. Claude's new
+  base definitions landed in 52e6370b during delivery; PR #327 now binds the
+  five icon fields directly, preserving all nonvisual fields. `bindings.json`
+  and `tools/art/build_area_equipment.py --wire <bases.json>` reproduce the
+  icon-only change. Native private gear snapshot: 113 checks/22 captures,
   plus 91 headless checks, all pass. Docs: `docs/area-equipment-art.md`;
   local evidence: `build/local-area-equipment-v1/inspector.html`.
 
@@ -538,6 +538,12 @@ Templates > Download and Install; already installed on the owner's PC).
   recolour `tools/art/build_kaykit_pilot.py`, `tools/kaykit_pilot_check.gd`.
   `project.godot` turns off Blender import: `.blend` masters under build/
   broke every headless import.
+- `docs/local-3d-generation.md` – local image-to-3D shapes (2026-11-30): TripoSG
+  in ComfyUI on the owner's AMD RX 9070 XT (`C:\AI\ComfyUI_windows_portable`,
+  outside the repo; TRELLIS.2 needs NVIDIA). Shape only, MIT. Workflow/launcher/
+  headless `generate.py` in `tools/triposg`; output to `build/local-triposg`.
+  Never use its Hunyuan3D-2.1 Paint texturer (licence excludes EU/UK/S. Korea).
+  Generated meshes are starting sculpts: scale, decimate, UV and record provenance.
 - `docs/animation-library.md` – shared list of every character animation clip
   (source, frames, per-body status). Clips stay local; update the list when
   adding, testing or dropping one.
@@ -871,6 +877,13 @@ Templates > Download and Install; already installed on the owner's PC).
   (`kindle`), `PartyState.watch_left`, `Minimap.sensed`; CombatState
   `hero_cast`/`is_bound`; Cast in map fights and the Pack's Status tab.
   `tools/magic_check.gd`. Art: #216.
+- Gear by area (owner, 2026-11-29): `data/equipment/bases.json` "areas" gives
+  each area its region, signature pieces (a quarter of finds) and exclusions;
+  `GearModel.region_for`/`random_find(..., area)`. New bases: rootwood maul,
+  spore veil (`Boon.spore_sickness`), jailer's cudgel, sluice hammer, the
+  Headsman's axe (lair trophy, `Areas.LAIRS[..]["trophy"]`). Proposal and as-built:
+  `docs/equipment-areas-proposal.md`; `tools/area_gear_check.gd`,
+  `tools/balance/area_probe.py`.
 - Identification (#223, 2026-11-03): Equipment `identified`; GearModel
   `conceal` (found pieces with modifiers: GearGen.drop, lair prizes),
   `known` (what shows: no modifiers or curse; numbers, cards, resale) and

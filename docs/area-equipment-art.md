@@ -33,15 +33,14 @@ are exported directly from the retained master. The recorded masters and
 references suffice to rebuild; the original image service paths are provenance.
 The axe source's soft background is excluded by the normal hard-alpha export.
 
-## Integration boundary
+## Integration
 
-At delivery the five bases exist in Claude's **uncommitted shared area-equipment
-work**, but not in this branch's committed `data/equipment/bases.json`.
-Shared scripts/data were left untouched. `bindings.json` is the concrete
-five-ID handoff; no runtime override system or duplicated gear definitions
-were introduced.
+Claude committed the five bases in `52e6370b` during art delivery. This branch
+syncs that committed change and binds exactly five `icon` fields in
+`data/equipment/bases.json`. The shared working copy remains untouched.
+No runtime override system or duplicated gear definitions were introduced.
 
-After the new bases are present in the integration checkout, run:
+`bindings.json` records the five-ID mapping. To reproduce the icon-only change:
 
 ```text
 python tools/art/build_area_equipment.py --wire data/equipment/bases.json
@@ -50,17 +49,19 @@ python tools/art/build_area_equipment.py --wire data/equipment/bases.json
 Use a Python environment with Pillow/numpy (as the existing art pipeline does).
 The explicit binding step refuses missing IDs, is idempotent, and asserts that
 every non-icon field across the JSON document is unchanged. Review and commit
-the resulting five `icon` fields with the gear integration. Keep existing
+the resulting five `icon` fields. Keep existing
 templates, rolls, quality, materials, effects, prices and drop rules authoritative.
-No live binding or merge is claimed by this art-only delivery. Refs #193;
-this does not close its wider equipment work.
+PR #327 contains the direct bindings; merging into main is separate. Refs
+#193; this does not close its wider equipment work.
 
 ## Validation
 
-`tools/art/prepare_area_equipment_review.py --workspace <shared checkout>`
-copies pending scripts/data into an ignored private project and wires only
-the five icons there. The snapshot records source hashes and proves shared
-`bases.json` remained unchanged. Art/scenes/tools use the isolated art checkout.
+`tools/art/prepare_area_equipment_review.py --workspace <art checkout>
+--output <local review directory>` copies scripts/data into an ignored private
+project and checks the five icon bindings there. The snapshot records source
+hashes and proves source `bases.json` remained unchanged. Art/scenes/tools use
+the isolated art checkout. Final validation uses the committed #193 gear,
+following initial checks against a private copy while it was pending.
 
 `tools/art/check_area_equipment.gd` verifies every quality with identical RNG
 seeds before/after the icon change, unchanged serialized nonvisual fields and

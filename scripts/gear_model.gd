@@ -53,6 +53,15 @@ static func region_of(depth: int) -> int:
 	return 1 if depth <= 2 else (2 if depth <= 4 else 3)
 
 
+## Gear by area (owner, 2026-11-29): bases.json "areas", else the depth's region.
+static func area_gear(area: String) -> Dictionary:
+	return tables()["bases"].get("areas", {}).get(area, {})
+
+
+static func region_for(depth: int, area := "") -> int:
+	return int(area_gear(area).get("region", region_of(depth)))
+
+
 static func _weighted(rng: RandomNumberGenerator, table: Dictionary) -> String:
 	var roll := rng.randf()
 	for key in table:
@@ -75,7 +84,7 @@ static func generate(rng: RandomNumberGenerator, base_id: String, quality := "",
 	item.base_id = base_id
 	item.gear_version = VERSION
 	item.instance_id = rng.randi()
-	item.quality = quality if quality != "" else _weighted(rng, rolls["quality"]["weights"])
+	item.quality = quality if quality != "" else b.get("quality", _weighted(rng, rolls["quality"]["weights"]))  # a named piece's is fixed
 	if b["slot"] == "weapon":
 		item.damage_roll = int(_weighted(rng, rolls["stat_roll"]["weapon_damage_max"]))
 		item.accuracy_roll = int(_weighted(rng, rolls["stat_roll"]["weapon_accuracy_points"])) / 100.0
@@ -86,7 +95,9 @@ static func generate(rng: RandomNumberGenerator, base_id: String, quality := "",
 		growth[stat] = _weighted(rng, rolls["growth"]["weights_by_quality"][item.quality])
 	item.growth = growth
 	var count := maxi(min_mods, int(_weighted(rng, rolls["modifier_count"][str(int(b["region"]))])))
-	item.mods = PackedStringArray(_pick_mods(rng, b, count))
+	var fixed: Array = b.get("fixed_mods", [])  # a named piece's own (the Headsman's axe is Unwieldy)
+	var picked: Array = _pick_mods(rng, b, count).filter(func(id): return id not in fixed and _fits(fixed.map(func(f): return modifier(f)), modifier(id)))
+	item.mods = PackedStringArray(fixed + picked)
 	apply(item)
 	return item
 
@@ -163,9 +174,22 @@ static func _shuffle(rng: RandomNumberGenerator, list: Array) -> void:
 
 ## A find for a floor: a random base of the floor's region (not the heroes'
 ## own starting pieces), rolled.
-static func random_find(rng: RandomNumberGenerator, depth: int, min_mods := 0) -> Equipment:
-	var region := region_of(depth)
-	var pool: Array = tables()["bases"]["bases"].filter(func(b): return int(b["region"]) == region and not b.get("no_drop", false))
+## A found piece. `area` (owner, 2026-11-29): its region's pool less the
+## pieces it leaves out, and a quarter of the time one of its own pieces;
+## without an area, the depth's region as before.
+static func random_find(rng: RandomNumberGenerator, depth: int, min_mods := 0, area := "") -> Equipment:
+	var gear := area_gear(area)
+	var region := region_for(depth, area)
+	var bases: Array = tables()["bases"]["bases"]
+	var left_out: Array = gear.get("exclude", [])
+	var pool: Array = []
+	while pool.is_empty() and region > 0:  # region 4 has no pieces yet: the one below
+		pool = bases.filter(func(b): return int(b["region"]) == region and not b.get("no_drop", false) \
+				and b["id"] not in left_out and not b.has("areas"))  # an area's own pieces come only as its signature
+		region -= 1
+	var signature: Array = gear.get("signature", [])
+	if not signature.is_empty() and rng.randf() < float(tables()["bases"]["areas"].get("signature_share", 0.25)):
+		return generate(rng, signature[rng.randi_range(0, signature.size() - 1)], "", min_mods)
 	return generate(rng, pool[rng.randi_range(0, pool.size() - 1)]["id"], "", min_mods)
 
 
@@ -285,6 +309,8 @@ static func apply(item: Equipment) -> void:
 static func name_of(item: Equipment) -> String:
 	var b := base(item.base_id)
 	var name: String = b.get("name", item.display_name)
+	if b.get("named_trophy", false):  # a named piece keeps its name (owner, 2026-11-29)
+		return name if item.identified else "Unidentified " + name.substr(0, 1).to_lower() + name.substr(1)
 	for id in (item.mods if item.identified else PackedStringArray()):
 		var m_name: String = modifier(id).get("name", "")
 		if m_name.begins_with("of "):
@@ -397,8 +423,9 @@ static func temper_options(item: Equipment) -> Array:
 static func temper_cost(item: Equipment) -> Dictionary:
 	var t: Dictionary = tables()["mastery"]["smith_temper"]
 	var cost: Dictionary = t["cost"].get(str(temper_due(item)), {"gold": 0, "material": 0})
-	var region := str(int(base(item.base_id).get("region", 1)))
-	return {"gold": int(cost["gold"]), "material": int(cost["material"]), "material_id": t["materials"][region]}
+	var b := base(item.base_id)
+	var region := str(mini(3, int(b.get("region", 1))))
+	return {"gold": int(cost["gold"]), "material": int(cost["material"]), "material_id": b.get("material", t["materials"][region])}  # the Hollows' own: spider silk
 
 
 ## After a wipe (#174, owner 2026-10-30): the camp's plain spare kit for

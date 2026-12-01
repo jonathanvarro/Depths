@@ -62,7 +62,7 @@ static func bases() -> Array[Equipment]:
 ## Elites (#140) count as tougher whatever their health and carry most of
 ## the chance; ordinary tougher foes carry less.
 ## `chance` (0-1) overrides the source's usual odds: a real chest's (chest_tiers.gd).
-static func drop(rng: RandomNumberGenerator, depth: int, source: String, foe_health := 0, elite := false, chance_override := -1.0) -> Equipment:
+static func drop(rng: RandomNumberGenerator, depth: int, source: String, foe_health := 0, elite := false, chance_override := -1.0, area := "") -> Equipment:
 	var floor := clampi(depth, 1, 4)
 	if source == "foe" and foe_health < TOUGH_HEALTH and not elite:
 		return null
@@ -75,7 +75,7 @@ static func drop(rng: RandomNumberGenerator, depth: int, source: String, foe_hea
 		return null
 	# Since 2026-10-31 (#192): a piece of the floor's region, rolled by the
 	# equipment tables (quality, growth, modifiers).
-	var item := GearModel.random_find(rng, depth)
+	var item := GearModel.random_find(rng, depth, 0, area)  # the area's own pool (owner, 2026-11-29)
 	if not item.mods.is_empty() and floor >= 2 and rng.randf() < CURSED_SHARE:
 		item.curse = load("res://data/boons/%s.tres" % CURSES[rng.randi_range(0, CURSES.size() - 1)])
 	return GearModel.conceal(item)  # read later: smith, touchstone or Discern

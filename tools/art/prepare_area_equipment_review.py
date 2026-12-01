@@ -1,4 +1,4 @@
-"""Isolated native UI project using a read-only snapshot of pending gear code/data."""
+"""Isolated native UI project using a read-only snapshot of gear code/data."""
 import argparse
 import hashlib
 import json
@@ -12,8 +12,8 @@ ROOT=Path(__file__).resolve().parents[2]
 
 
 def main():
-    parser=argparse.ArgumentParser();parser.add_argument('--workspace',type=Path,required=True);args=parser.parse_args()
-    shared=args.workspace.resolve();out=shared/'build/local-area-equipment-v1';project=out/'project'
+    parser=argparse.ArgumentParser();parser.add_argument('--workspace',type=Path,required=True);parser.add_argument('--output',type=Path);args=parser.parse_args()
+    shared=args.workspace.resolve();out=args.output.resolve() if args.output else shared/'build/local-area-equipment-v1';project=out/'project'
     project.mkdir(parents=True,exist_ok=True);(out/'.gdignore').touch()
     # Only copy into the explicitly named ignored review project. Never mutate shared sources.
     for folder in ['scripts','data']:
@@ -30,7 +30,7 @@ def main():
     binding=bind(data,mapping)
     assert hashlib.sha256((shared/'data/equipment/bases.json').read_bytes()).hexdigest()==source_hash
     manifest={'shared_base_sha256':source_hash,'binding_validation':binding,'shared_sources_unchanged':True,
-              'snapshot':'Current pending scripts/data copied into ignored private project; art/tools are isolated-checkout junctions. Shared sources are read only.',
+              'snapshot':'Gear scripts/data copied into ignored private project; art/tools are isolated-checkout junctions. Source checkout is read only.',
               'source_hashes':{p:hashlib.sha256((shared/p).read_bytes()).hexdigest() for p in ['scripts/gear_model.gd','scripts/boon.gd','data/equipment/bases.json']}}
     (out/'snapshot.json').write_text(json.dumps(manifest,indent=2)+'\n')
     print('Prepared isolated native review, five icon-only fields; shared code/data unchanged:',project)

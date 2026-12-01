@@ -1,5 +1,5 @@
 extends "res://tools/art/check_regional_equipment_icons.gd"
-## Run on the isolated pending-gear snapshot, never against owner saves.
+## Run on the isolated gear snapshot, never against owner saves.
 const ART="res://art/items/area-equipment-v1/"
 const IDS=["rootwood_maul","spore_veil","jailers_cudgel","sluice_hammer","headsmans_axe"]
 
@@ -13,7 +13,7 @@ func run() -> void:
 	preload("res://scripts/ui_theme.gd").install()
 	var items: Array[Equipment]=[]
 	for id: String in IDS:
-		var base:=MODEL.base(id);check(not base.is_empty(),"Pending base exists "+id)
+		var base:=MODEL.base(id);check(not base.is_empty(),"Base exists "+id)
 		var uri: String=base.icon
 		check(uri==ART+id+".png","Dedicated base picture "+id)
 		for quality in ["cracked","bent","ordinary","fine","exceptional"]:
@@ -58,5 +58,5 @@ func run() -> void:
 				border.border_color=Color("a18c60");tile.add_theme_stylebox_override("panel",border);line.add_child(tile)
 				var icon:=TextureRect.new();icon.texture=item.icon if width==128 else load(ART+"compact64/"+item.base_id+".png");icon.expand_mode=TextureRect.EXPAND_IGNORE_SIZE;icon.stretch_mode=TextureRect.STRETCH_KEEP_ASPECT_CENTERED;icon.custom_minimum_size=Vector2(width,width);icon.texture_filter=CanvasItem.TEXTURE_FILTER_NEAREST;tile.add_child(icon)
 		root.size=Vector2i(844,390);await capture("slots-"+("parchment" if background.r>.5 else "dark"));screen.free()
-	FileAccess.open(out.path_join("validation.json"),FileAccess.WRITE).store_string(JSON.stringify({"checks":checks,"failures":failures,"captures":captures,"pending_gear_snapshot":true,"shared_data_unchanged":true,"physical_iPhone":false},"  "))
+	FileAccess.open(out.path_join("validation.json"),FileAccess.WRITE).store_string(JSON.stringify({"checks":checks,"failures":failures,"captures":captures,"gear_snapshot":true,"shared_data_unchanged":true,"physical_iPhone":false},"  "))
 	pack.free();chest.free();layer.free();await process_frame;print("AREA_EQUIPMENT ",checks," failures=",failures.size());quit(0 if failures.is_empty() else 1)

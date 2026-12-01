@@ -53,7 +53,7 @@ const RETURN_ART := {
 ## The boss lairs (placeholders until their art and bosses are made): who
 ## waits there, the warning at the way in, and the boss's own name.
 const LAIRS := {
-	"headsman": {"boss": "res://data/enemies/headsman.tres", "followers": ["res://data/enemies/goblin_guard.tres", "res://data/enemies/goblin.tres"],
+	"headsman": {"boss": "res://data/enemies/headsman.tres", "followers": ["res://data/enemies/goblin_guard.tres", "res://data/enemies/goblin.tres"], "trophy": "headsmans_axe",
 		"warning": "The stair down reeks of old blood. Chains rattle below, and something heavy is dragged across stone. Whatever waits in the Execution Halls has killed everyone sent down. Go in?"},
 	"heartrot": {"boss": "res://data/enemies/heartrot.tres", "followers": ["res://data/enemies/spider.tres", "res://data/enemies/spider.tres"],
 		"warning": "The way into the grove is thick with spores, and the growth there moves when nothing touches it. Those who went in are still in there, somewhere in the rot. Go in?"},

@@ -590,7 +590,7 @@ func smith_wares() -> Array[Equipment]:
 			if int(floors_reached[depth]) > 0:
 				deepest = maxi(deepest, int(depth))
 		var region := GearModel.region_of(deepest)
-		var pool: Array = GearModel.tables()["bases"]["bases"].filter(func(b): return int(b["region"]) <= region 				and not b.get("no_drop", false) and b.get("kind", "") != "shield")
+		var pool: Array = GearModel.tables()["bases"]["bases"].filter(func(b): return int(b["region"]) <= region 				and not b.get("no_drop", false) and b.get("kind", "") != "shield" and not b.has("areas"))  # an area's own pieces are found there, not sold (2026-11-29)
 		for path in smith_unlocks:
 			if ResourceLoader.exists(path):
 				wares.append(GearModel.ensure_instance(load(path)))

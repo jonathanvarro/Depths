@@ -67,7 +67,7 @@ static func set_tier(map, cell: Vector2i, tier: String) -> void:
 ## The extra loot on floor `depth` of a `tier` chest whose event is
 ## `container` (its file name): {"gear": [Equipment], "gold": int,
 ## "trinket": Equipment or null, "items": {SupplyItem: count}}.
-static func loot(rng: RandomNumberGenerator, tier: String, depth: int, container := "") -> Dictionary:
+static func loot(rng: RandomNumberGenerator, tier: String, depth: int, container := "", area := "") -> Dictionary:
 	var out := {"gear": [], "gold": 0, "trinket": null, "items": {}}
 	if tier == "common" and CONTAINERS.has(container):
 		var family: Dictionary = CONTAINERS[container]
@@ -77,13 +77,13 @@ static func loot(rng: RandomNumberGenerator, tier: String, depth: int, container
 		return out
 	var spec: Dictionary = LOOT[tier]
 	if tier == "common":
-		var find: Equipment = GearGen.drop(rng, depth, "chest", 0, false, float(spec["find_chance"]))
+		var find: Equipment = GearGen.drop(rng, depth, "chest", 0, false, float(spec["find_chance"]), area)
 		if find:
 			out["gear"].append(find)
 		out["gold"] = int(spec["gold"]) + int(spec["gold_per_floor"]) * depth
 		return out
 	for mods: int in spec["finds"]:
-		out["gear"].append(GearModel.conceal(GearModel.random_find(rng, depth, mods)))  # read later (#223)
+		out["gear"].append(GearModel.conceal(GearModel.random_find(rng, depth, mods, area)))  # read later (#223)
 	out["gold"] = int(spec["gold"]) + int(spec["gold_per_floor"]) * depth
 	if rng.randf() < float(spec["trinket"]):
 		out["trinket"] = Trinkets.drop(rng, depth, 999, true)
