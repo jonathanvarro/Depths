@@ -1,0 +1,204 @@
+{
+  "issue": 325,
+  "items": [
+    {
+      "id": "rootwood_maul",
+      "name": "Rootwood maul",
+      "icon": "res://art/items/area-equipment-v1/rootwood_maul.png",
+      "compact_icon": "res://art/items/area-equipment-v1/compact64/rootwood_maul.png",
+      "source": "art/source/area-equipment-v1/rootwood_maul-master.png",
+      "source_sha256": "26df200ae116e1d23926d61fc1240fa454670555c1dcccfad142fece71f03282",
+      "icon_sha256": "34027ec14b64ce09ad946f1c3cc18f49752741c8b96b5454f747c92e8a37c009",
+      "compact_sha256": "a21d4c6aefec721c50789c69e9734c8c810e17b13ab45141ef217cf6cf333afc",
+      "transform": {
+        "128": {
+          "source_bounds": [
+            122,
+            59,
+            1166,
+            1212
+          ],
+          "scale": 0.0971379011274935,
+          "offset": [
+            13,
+            8
+          ]
+        },
+        "64": {
+          "source_bounds": [
+            122,
+            59,
+            1166,
+            1212
+          ],
+          "scale": 0.04856895056374675,
+          "offset": [
+            6,
+            4
+          ]
+        }
+      }
+    },
+    {
+      "id": "spore_veil",
+      "name": "Spore veil",
+      "icon": "res://art/items/area-equipment-v1/spore_veil.png",
+      "compact_icon": "res://art/items/area-equipment-v1/compact64/spore_veil.png",
+      "source": "art/source/area-equipment-v1/spore_veil-master.png",
+      "source_sha256": "fcd5410bcecf952443e6cef92d63986491f163d4c2b93e17665ccbb28ceb2931",
+      "icon_sha256": "d425ead3ec992ce1298eb2b0661f0a866c58ed8e78c42239a6dbe8838d9b8752",
+      "compact_sha256": "c151c3090117b9a2207b4546015437a116ef1b88c347f7437f251e95650d8599",
+      "transform": {
+        "128": {
+          "source_bounds": [
+            160,
+            126,
+            1090,
+            1153
+          ],
+          "scale": 0.10905550146056475,
+          "offset": [
+            13,
+            8
+          ]
+        },
+        "64": {
+          "source_bounds": [
+            160,
+            126,
+            1090,
+            1153
+          ],
+          "scale": 0.054527750730282376,
+          "offset": [
+            6,
+            4
+          ]
+        }
+      }
+    },
+    {
+      "id": "jailers_cudgel",
+      "name": "Jailer's cudgel",
+      "icon": "res://art/items/area-equipment-v1/jailers_cudgel.png",
+      "compact_icon": "res://art/items/area-equipment-v1/compact64/jailers_cudgel.png",
+      "source": "art/source/area-equipment-v1/jailers_cudgel-master.png",
+      "source_sha256": "1599e5ecd2d095c33e12cfdfbe654fa93fdcd97baf3cfd756346e0953065e70a",
+      "icon_sha256": "51774f351258826221b2a39b51f5d32b29e8ce39f9ddeaf01d57c0d6188f876e",
+      "compact_sha256": "c6e97bed23e47c95a90d930e5866fdf9fb49e8e51e457b0eee4e3cbd20157102",
+      "transform": {
+        "128": {
+          "source_bounds": [
+            136,
+            110,
+            1134,
+            1214
+          ],
+          "scale": 0.10144927536231885,
+          "offset": [
+            13,
+            8
+          ]
+        },
+        "64": {
+          "source_bounds": [
+            136,
+            110,
+            1134,
+            1214
+          ],
+          "scale": 0.050724637681159424,
+          "offset": [
+            6,
+            4
+          ]
+        }
+      }
+    },
+    {
+      "id": "sluice_hammer",
+      "name": "Sluice hammer",
+      "icon": "res://art/items/area-equipment-v1/sluice_hammer.png",
+      "compact_icon": "res://art/items/area-equipment-v1/compact64/sluice_hammer.png",
+      "source": "art/source/area-equipment-v1/sluice_hammer-master.png",
+      "source_sha256": "c859aa206349838614c0fdc6056061849bc02e3fcb1f67dcc5927e663d422f74",
+      "icon_sha256": "d7df5c655ef0d9a187be9ce9abfbafc0d3f33f5a265294cf307011f34b0c6efa",
+      "compact_sha256": "40ff235874290ff65815145590afb6632b9f5361ab3d37e40841ec9a8514bd7d",
+      "transform": {
+        "128": {
+          "source_bounds": [
+            127,
+            53,
+            1144,
+            1220
+          ],
+          "scale": 0.0959725792630677,
+          "offset": [
+            15,
+            8
+          ]
+        },
+        "64": {
+          "source_bounds": [
+            127,
+            53,
+            1144,
+            1220
+          ],
+          "scale": 0.04798628963153385,
+          "offset": [
+            7,
+            4
+          ]
+        }
+      }
+    },
+    {
+      "id": "headsmans_axe",
+      "name": "The Headsman's axe",
+      "icon": "res://art/items/area-equipment-v1/headsmans_axe.png",
+      "compact_icon": "res://art/items/area-equipment-v1/compact64/headsmans_axe.png",
+      "source": "art/source/area-equipment-v1/headsmans_axe-master.png",
+      "source_sha256": "722b6de4fefc1840744b806e46a6d489f4661382cac82d034f224efe8ba7e3b3",
+      "icon_sha256": "8b6b15ff1995e455cbe95e920d6e934c41e5a5edfdd07b8a2cec046ffad4f9ed",
+      "compact_sha256": "69a307286b8c8cfd379c7486c3632cae05a444d003f7a3d4edd8d2a9b96ced6b",
+      "transform": {
+        "128": {
+          "source_bounds": [
+            167,
+            32,
+            1379,
+            1004
+          ],
+          "scale": 0.0924092409240924,
+          "offset": [
+            8,
+            19
+          ]
+        },
+        "64": {
+          "source_bounds": [
+            167,
+            32,
+            1379,
+            1004
+          ],
+          "scale": 0.0462046204620462,
+          "offset": [
+            4,
+            9
+          ]
+        }
+      }
+    }
+  ],
+  "pipeline": "Immutable built-in imagegen master -> alpha>=128 bounds -> fitted source reduction (not upscaling compact output) -> 128/64 hard alpha, <=64 colours, 8/4px padding; transparent RGB zero.",
+  "bindings": "Explicit icon fields only via tools/art/build_area_equipment.py --wire <bases.json>; refuses missing bases. No gameplay changes.",
+  "binding_map": {
+    "rootwood_maul": "res://art/items/area-equipment-v1/rootwood_maul.png",
+    "spore_veil": "res://art/items/area-equipment-v1/spore_veil.png",
+    "jailers_cudgel": "res://art/items/area-equipment-v1/jailers_cudgel.png",
+    "sluice_hammer": "res://art/items/area-equipment-v1/sluice_hammer.png",
+    "headsmans_axe": "res://art/items/area-equipment-v1/headsmans_axe.png"
+  }
+}
