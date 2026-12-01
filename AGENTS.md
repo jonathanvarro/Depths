@@ -59,6 +59,18 @@ Templates > Download and Install; already installed on the owner's PC).
 
 ## Project structure
 
+- #325 supplies five original painted regional equipment pictures in
+  `art/items/area-equipment-v1`: rootwood_maul, spore_veil, jailers_cudgel,
+  sluice_hammer and headsmans_axe. Exact built-in imagegen prompts/immutable
+  masters are in `art/source/area-equipment-v1`; fitted 128/direct64 exports
+  follow the existing hard-alpha/padding/64-colour contract. Claude's new
+  base definitions landed in 52e6370b during delivery; PR #327 now binds the
+  five icon fields directly, preserving all nonvisual fields. `bindings.json`
+  and `tools/art/build_area_equipment.py --wire <bases.json>` reproduce the
+  icon-only change. Native private gear snapshot: 113 checks/22 captures,
+  plus 91 headless checks, all pass. Docs: `docs/area-equipment-art.md`;
+  local evidence: `build/local-area-equipment-v1/inspector.html`.
+
 - #304 playable completion keeps the owner's confirmed **Glow and toll** rules
   (2026-11-29), including hidden health while sick; the alternative 20-relief /
   4-damage draft PR #321 is superseded. `PartyState.effective_light_band/fraction`

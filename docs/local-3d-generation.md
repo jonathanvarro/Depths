@@ -290,6 +290,21 @@ the head. No rig, animation, texture or replacement gills; it's a starting
 point for modelling and rigging, not a live asset. Review files:
 `build/local-pale-newt-v1/` (review only).
 
+**Tried on the Blind Crawler (2026-11-30):** three-quarter view cropped from
+`art/concepts/damp-creatures-v1/blind-crawler.png` (845 × 372; input in
+`build/local-triposg/inputs/`), 15 s, 236,908 faces. The best creature result so
+far:
+- the head plate, the big toothed crushing claw, the smaller pincer, the
+  jointed legs with pointed tips, the segmented body and the fan tail all came
+  out, with believable legs on the far side and underside;
+- the two long antennae survived as continuous thin rods, unlike flat strips
+  (cords, gills), because they're round tubes;
+- weaker: the back plates on top are lumpy and their segment edges blurred.
+
+At 3,000 faces the silhouette holds, with chunkier antennae. Renders:
+`build/local-triposg/blind-crawler-3q_renders.png` and `_closeup.png`. Armoured,
+hard-shelled creatures suit TripoSG better than ones with frills or membranes.
+
 ## Test result (2026-11-30)
 
 `art/source/backlog96-v1/goblin-stash.png` (own alpha, seed 42, 25 steps,
