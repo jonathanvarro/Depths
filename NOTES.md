@@ -13,6 +13,10 @@ Format:
 
 ---
 
+## 2026-11-30 – Claude (goblin stash cleanup; scripts generalised)
+- Did: `strip.py` can keep every piece above a vertex count; `clean.py` takes options (size, voxel, mound, piece, name), with defaults that reproduce the firepit exactly (re-checked). Goblin stash cleaned to 2,900 tris in `build/local-goblin-stash-v1` (review only): stones, rocks and staff good; the bundle's frayed flaps and cords break into shards at this budget, and remeshing doesn't fix it. Lesson recorded in `docs/local-3d-generation.md`.
+- Next: hand cleanup of the bundle if the owner wants it; otherwise paint thin cords/fringes out of source pictures before generating.
+
 ## 2026-11-30 – Claude (cleaning up a generated firepit)
 - Did: owner's TripoSG firepit (459K faces) cleaned in headless Blender: flames and ember noise removed, 1 m across on the floor, 2,900 tris, stone/wood/ash materials, UVs. Kept for review only (owner) in `build/local-firepit-v1`. Steps and lessons are in `docs/local-3d-generation.md` ("Cleaning up a generated prop"); reusable scripts in `tools/triposg/blender/` (strip, clean, wood, render), checked to reproduce the same result.
 - Next: textures and a scene only if the owner wants it live.

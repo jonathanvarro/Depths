@@ -95,7 +95,8 @@ Scripts in `tools/triposg/blender/` run in Blender with no window
 (`blender -b`; Blender 5.2 is at `C:\Program Files\Blender Foundation\Blender 5.2\blender.exe`):
 
 1. **Strip unwanted pieces:** `strip.py IN.glb OUT.blend` keeps only the largest
-   connected piece. On the firepit the flame spike was its own piece, so it
+   connected piece (add a vertex count, e.g. `200`, to keep every piece at least
+   that big instead). On the firepit the flame spike was its own piece, so it
    came off cleanly, along with 433 ember crumbs. Check the renders: anything
    wanted that was a separate piece must be kept by hand.
 2. **Clean, scale and simplify:** `clean.py OUT.blend OUT.glb 0.06 2900`
@@ -125,8 +126,31 @@ Placeholder stone/wood/ash materials with UVs, no textures yet. It's kept for re
 only (owner, 2026-11-30) in `build/local-firepit-v1/`, with its .blend master,
 before/after renders and a README. Textures and a scene come before any live use.
 
-The ash mound, the 1.0 m size and the wood radius suit a firepit. Change them in
-the scripts for other props. The general recipe is: strip loose junk, remesh,
+The ash mound, the 1.0 m size and the wood radius suit a firepit. `strip.py`
+and `clean.py` take options for other props (see the top of each script).
+
+### Second example: the goblin stash (partly successful)
+
+`strip.py IN.glb OUT.blend 200` kept 13 of 48 pieces: the pile, 11 loose rocks
+and the hanging bone charm. Only the largest piece would have lost all of
+those. Then:
+
+`clean.py OUT.blend stash.blend stash.glb 0.005 2900 voxel=0 mound=0 piece=0.03 name=goblin_stash main=pile`
+
+This gave 0.94 × 1.0 × 0.48 m (including the staff) and 2,900 triangles. The
+stones, rocks and staff read well. **The leather bundle's frayed flaps and the
+cords did not:** TripoSG models them as thin strips, and any simplification to
+~3,000 triangles breaks them into shards. Voxel remesh at 5, 10 and 14 mm
+didn't fix it, and the coarser ones also lost the small rocks. Both Blender's
+simplifier and the quadric one in `generate.py` do this. So:
+
+- **Thin, frayed or stringy detail** (rope, cords, fringes, torn cloth, hair)
+  doesn't survive the props budget. Paint it out of the source picture before
+  generating, or fix it by hand: delete the strips, simplify the shape.
+- Remeshing helps with *noise* (the firepit's embers) but not with *thin real
+  parts*. Use `voxel=0` when the mesh has no noise.
+
+Review files: `build/local-goblin-stash-v1/` (kept for review only, with a README). The general recipe is: strip loose junk, remesh,
 cut or replace the noisy parts, simplify to budget, split materials, then render
 to check.
 
