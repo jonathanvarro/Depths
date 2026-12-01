@@ -153,7 +153,30 @@ simplifier and the quadric one in `generate.py` do this. So:
 - Remeshing helps with *noise* (the firepit's embers) but not with *thin real
   parts*. Use `voxel=0` when the mesh has no noise.
 
-Review files: `build/local-goblin-stash-v1/` (kept for review only, with a README). The general recipe is: strip loose junk, remesh,
+Review files: `build/local-goblin-stash-v1/` (kept for review only, with a README).
+
+### Third example: the idol niche (split out a focal part)
+
+The idol niche picture is a plain front view of solid stone, and TripoSG made a
+deep alcove with a convincing back and a clean seated idol (764K faces, 18 s).
+At 3,000 triangles for the whole thing, though, the rock shell took almost
+everything and the idol became a blob. **Give a small focal part its own object
+and its own triangle budget:**
+
+`clean.py ... 0.005 2900 size=1.2 voxel=0 mound=0 name=idol_niche main=niche split=-0.26,0.28,-0.27,0.23,0.235,0.9 split_tris=1000 split_name=idol`
+
+- `split` is a box in final metres (after scaling and the floor cut). Faces
+  inside it become their own object. Only the largest connected chunk is
+  taken; stray slivers of wall the box also touched stay with the niche.
+- The holes on both sides of the seam are filled, so either part works alone.
+  The niche floor shows a flat footprint where the idol stood.
+- To find the box, read the vertex positions slice by slice: the idol's plinth
+  sat on the ledge top, with a clear gap to the back wall the whole way up.
+
+Result: niche 1.2 × 1.06 × 1.19 m (1,900 triangles) plus idol 0.39 × 0.40 × 0.55 m
+(1,000 triangles), each with its own material. Because the idol is a separate
+object, a taken, toppled or defiled state can swap just the idol. Review files:
+`build/local-idol-niche-v1/` (review only). The general recipe is: strip loose junk, remesh,
 cut or replace the noisy parts, simplify to budget, split materials, then render
 to check.
 

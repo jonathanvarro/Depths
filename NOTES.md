@@ -13,6 +13,10 @@ Format:
 
 ---
 
+## 2026-11-30 – Claude (idol niche: generated, idol split out)
+- Did: TripoSG on `art/source/backlog96-v1/idol-niche.png` (best result yet: deep alcove, clean seated idol). `clean.py` gained `split=box split_tris split_name`: moves the largest connected chunk inside a box to its own object with its own budget and fills the seam holes on both sides. Niche 1,900 + idol 1,000 tris in `build/local-idol-niche-v1` (review only). Firepit default run re-checked unchanged. Docs: third example in `docs/local-3d-generation.md`.
+- Watch out: small chest bump on the idol (painting highlight); niche edges a bit jagged at 1,900 tris.
+
 ## 2026-11-30 – Claude (goblin stash cleanup; scripts generalised)
 - Did: `strip.py` can keep every piece above a vertex count; `clean.py` takes options (size, voxel, mound, piece, name), with defaults that reproduce the firepit exactly (re-checked). Goblin stash cleaned to 2,900 tris in `build/local-goblin-stash-v1` (review only): stones, rocks and staff good; the bundle's frayed flaps and cords break into shards at this budget, and remeshing doesn't fix it. Lesson recorded in `docs/local-3d-generation.md`.
 - Next: hand cleanup of the bundle if the owner wants it; otherwise paint thin cords/fringes out of source pictures before generating.
