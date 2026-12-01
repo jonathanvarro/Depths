@@ -533,13 +533,20 @@ Templates > Download and Install; already installed on the owner's PC).
   Never use its Hunyuan3D-2.1 Paint texturer (licence excludes EU/UK/S. Korea).
   Generated meshes are starting sculpts: scale, decimate, UV and record provenance.
   Cleanup scripts: `tools/triposg/blender` (firepit/goblin-stash examples in the doc).
-  **Painting source pictures for it (ChatGPT, 2026-11-30):** one object, whole and
-  uncropped, three-quarter view, plain or transparent background, one per picture.
+  **Painting source concepts for 3D generation (owner, 2026-11-30, #330):**
+  exactly one whole, uncropped object or character in a single three-quarter
+  view, centred with clear margins, on a genuinely transparent alpha background
+  (`transparent_background=true`). No background/scenery, ground plane, added
+  plinth, cast shadow, scale figures/silhouettes, extra characters, labels,
+  measurements or additional front/side/back views. Keep the complete silhouette
+  inside the canvas. Use the reusable prompt in `docs/local-3d-generation.md`.
   Leave out flames, glow, smoke, mist and water (they become solid noise; add them
   later as effects) and keep rope, cords, fringes, torn cloth and hair simple or
   out (they shatter at the ~3,000-triangle props budget). Solid things work best:
   rocks, crates, barrels, chests, stonework, bones, furniture. Save beside the other
-  sources in `art/source/` and note that it's meant for 3D generation.
+  sources in `art/source/` and note that it's meant for 3D generation. Existing
+  multi-view sheets remain retained references; new generation inputs follow
+  this single-object contract.
 - `docs/animation-library.md` – shared list of every character animation clip
   (source, frames, per-body status). Clips stay local; update the list when
   adding, testing or dropping one.

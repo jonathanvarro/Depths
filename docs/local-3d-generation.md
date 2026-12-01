@@ -58,13 +58,42 @@ through BiRefNet.
 
 ## Good input pictures
 
-- One object, whole and uncropped, with a plain or transparent background.
-- A three-quarter view shows the most of its shape. TripoSG guesses the back.
+**Owner's standard for newly generated source concepts (2026-11-30, #330):**
+
+- Exactly one whole, uncropped object or character per image, centred with
+  clear margins around the entire silhouette.
+- One three-quarter view. TripoSG guesses the back; no additional front,
+  side or back panels in the same image.
+- A genuinely transparent alpha background. Set `transparent_background=true`
+  when generating. No scenery, ground plane, added display plinth or cast shadow.
+- No scale figures, human-reference silhouettes, extra characters, labels,
+  measurements, borders or detached sample parts.
 - Leave out flames, glow, smoke, mist and water, and keep rope, cords, fringes,
   torn cloth and hair simple or out (see the firepit and goblin stash examples
   below). The same guidance for ChatGPT, which paints most sources, is in AGENTS.md.
 - Painted, pixel-art and concept pictures work. The existing 1254px
   transparent sources in `art/source/` are good candidates.
+
+### Reusable source-concept prompt
+
+```text
+Paint exactly one [OBJECT OR CHARACTER] as a source concept for image-to-3D
+generation in Depths. Show the entire subject, whole and uncropped, centred
+with clear transparent margins, in one clear three-quarter view. Use a genuine
+transparent alpha background. Match the game's worn, muted painted materials
+and use clear, even lighting that explains the solid forms.
+
+No background, scenery, ground plane, added display plinth or cast shadow.
+No scale figures, reference silhouettes, extra characters, labels, measurements,
+borders, detached sample parts or additional views. Leave out flames, glow,
+smoke, mist and water. Keep cords, fringes, torn cloth and hair simple and solid.
+For a creature intended for animation, use a calm neutral pose with limbs clear.
+```
+
+Use `transparent_background=true` for the image-generation call. Retain the
+exact prompt and unmodified output with the object's source/provenance record.
+Older paintings may need extraction or cropping for experiments; they remain
+retained references. New source concepts use the standard above.
 
 ## Turning the output into a Depths asset
 
@@ -207,6 +236,10 @@ on their own and use existing rock models. Trial renders are in
 `build/local-triposg/old-workings_*`.
 
 ## Concept sheets with several views (e.g. enemies)
+
+This section is for reusing **existing** sheets. New generation-source concepts
+are commissioned as the single-object, transparent three-quarter image above,
+without a scale figure or additional view panels.
 
 TripoSG takes **one picture of one object**. A sheet with front, side,
 three-quarter and scale views (like `art/concepts/damp-creatures-v1/pale-newt.png`)
