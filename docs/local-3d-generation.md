@@ -391,6 +391,28 @@ texture or flat cards. The newt-specific scripts (`gills_cut.py`,
 (review only). The same cut → fit by a matching line → snap-to-surface method
 works for moving any part between two generated models of the same creature.
 
+### Ancient stonework (front view, 2026-12-01)
+
+`art/source/descent-production-v1/stonework-master.png` (1024 × 1536) is a
+straight front view of the Drowned Galleries' carved wall slab (live as a
+192px sprite plus a separate pulse). Its alpha channel isn't usable (the
+dark halo is about as opaque as the stone), so `generate.py --remove-background`
+let BiRefNet cut it out. 20 s, 192,752 faces.
+- **Good:** a solid oval slab about 0.24 m thick at its 1.75 m height, the ring
+  of boulders, the palm-worn hollow, and a plain flat back that suits a wall
+  piece. No maze, unlike the old workings' rock.
+- **Weak:** the carved grooves are soft and shallow and only loosely follow the
+  painted pattern, with a few faint streaks; at ~3,000 triangles most of the
+  carving would vanish anyway.
+
+**Suggested route:** model only the mass (slab, ring, hollow) and project
+the front-view painting straight onto the front face as its texture, which lines
+up almost exactly because the source is a front view. The painting then
+carries the carving and blue inlays, and the existing pulse overlay stays
+separate as the art library asks. A new three-quarter painting isn't needed
+for a wall piece whose back is never seen. Renders:
+`build/local-triposg/stonework-master_renders.png` and `_vs_painting.png`.
+
 Review folders under `build/` made for these tests contain a `.gdignore`, so
 the Godot editor doesn't import their GLBs and renders.
 
