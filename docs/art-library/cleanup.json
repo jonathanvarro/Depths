@@ -1,0 +1,3102 @@
+{
+  "removable_metadata": [],
+  "duplicate_groups": [
+    {
+      "sha256": "00308d78ea3e24d9691e599a494b881fdf3d6463c0eb60451c0dd1591930bd2d",
+      "paths": [
+        "art/concepts/backlog96-v1/camp-notice-desktop.png",
+        "art/concepts/campaign-v1/camp-before-desktop.png"
+      ],
+      "decision": "Retain pending purpose/link review",
+      "consumers": {
+        "art/concepts/backlog96-v1/camp-notice-desktop.png": [],
+        "art/concepts/campaign-v1/camp-before-desktop.png": [
+          "docs/camp-dressing-review.md"
+        ]
+      },
+      "dynamic_prefix_consumers": {
+        "art/concepts/backlog96-v1/camp-notice-desktop.png": [],
+        "art/concepts/campaign-v1/camp-before-desktop.png": []
+      }
+    },
+    {
+      "sha256": "00e31a5df80e4a98132ef0aabf1b68573e2d23ff136185a881cb9b6dabf51765",
+      "paths": [
+        "art/source/portrait-drawings-v4/brawler-a/eyes-closed-lash.png",
+        "art/source/portrait-drawings-v4/scout-a/eyes-closed-lash.png",
+        "art/source/portrait-drawings-v4/scout-b/eyes-closed-lash.png"
+      ],
+      "decision": "Retain pending purpose/link review",
+      "consumers": {
+        "art/source/portrait-drawings-v4/brawler-a/eyes-closed-lash.png": [
+          "art/concepts/portrait-drawings-v4/components.json"
+        ],
+        "art/source/portrait-drawings-v4/scout-a/eyes-closed-lash.png": [
+          "art/concepts/portrait-drawings-v4/components.json"
+        ],
+        "art/source/portrait-drawings-v4/scout-b/eyes-closed-lash.png": [
+          "art/concepts/portrait-drawings-v4/components.json"
+        ]
+      },
+      "dynamic_prefix_consumers": {
+        "art/source/portrait-drawings-v4/brawler-a/eyes-closed-lash.png": [],
+        "art/source/portrait-drawings-v4/scout-a/eyes-closed-lash.png": [],
+        "art/source/portrait-drawings-v4/scout-b/eyes-closed-lash.png": []
+      }
+    },
+    {
+      "sha256": "015d62969bee7322dbb6d33fd26d427f0b7ef33ec72999e73b4b8f1a40ea06f5",
+      "paths": [
+        "art/source/wounded-keeper-v1/defiant/eyes-half-lash.png",
+        "art/source/wounded-keeper-v1/neutral/eyes-half-lash.png",
+        "art/source/wounded-keeper-v1/pained/eyes-half-lash.png"
+      ],
+      "decision": "Retain pending purpose/link review",
+      "consumers": {
+        "art/source/wounded-keeper-v1/defiant/eyes-half-lash.png": [],
+        "art/source/wounded-keeper-v1/neutral/eyes-half-lash.png": [],
+        "art/source/wounded-keeper-v1/pained/eyes-half-lash.png": []
+      },
+      "dynamic_prefix_consumers": {
+        "art/source/wounded-keeper-v1/defiant/eyes-half-lash.png": [],
+        "art/source/wounded-keeper-v1/neutral/eyes-half-lash.png": [],
+        "art/source/wounded-keeper-v1/pained/eyes-half-lash.png": []
+      }
+    },
+    {
+      "sha256": "01fb0a28f6573d5cc0b7ff75c65d5cdb34f78dd6a90f9495a0632a715d55dcc3",
+      "paths": [
+        "art/concepts/combat-fog-v1/still-1278.png",
+        "art/concepts/combat-fog-v1/surge-1278-9.png"
+      ],
+      "decision": "Retain pending purpose/link review",
+      "consumers": {
+        "art/concepts/combat-fog-v1/still-1278.png": [
+          "art/concepts/combat-fog-v1/validation.json",
+          "art/concepts/interface/combined-live-v1/inspector.html",
+          "docs/combat-fog.md"
+        ],
+        "art/concepts/combat-fog-v1/surge-1278-9.png": [
+          "art/concepts/combat-fog-v1/validation.json"
+        ]
+      },
+      "dynamic_prefix_consumers": {
+        "art/concepts/combat-fog-v1/still-1278.png": [],
+        "art/concepts/combat-fog-v1/surge-1278-9.png": []
+      }
+    },
+    {
+      "sha256": "0262c026507c51a59158d9b084e5ecfed79492aece3d19bbb3ec834b447b9c43",
+      "paths": [
+        "art/concepts/early-equipment-v1/candidates128/quarry-hammer.png",
+        "art/items/regional-equipment-v1/miners_sledge.png"
+      ],
+      "decision": "Retain pending purpose/link review",
+      "consumers": {
+        "art/concepts/early-equipment-v1/candidates128/quarry-hammer.png": [
+          "art/concepts/early-equipment-v1/catalog.json",
+          "art/concepts/early-equipment-v1/inspector.html"
+        ],
+        "art/items/regional-equipment-v1/miners_sledge.png": [
+          "art/concepts/regional-equipment-v1/inspector.html",
+          "art/items/regional-equipment-v1/catalog.json",
+          "art/items/regional-equipment-v1/miners_sledge.png.import",
+          "data/gear/miners_sledge.tres",
+          "tools/art/check_regional_equipment_icons.gd"
+        ]
+      },
+      "dynamic_prefix_consumers": {
+        "art/concepts/early-equipment-v1/candidates128/quarry-hammer.png": [],
+        "art/items/regional-equipment-v1/miners_sledge.png": []
+      }
+    },
+    {
+      "sha256": "06e2f4e43f4a7eb326f88c56a70a60870a0962ab8a2a0eb6db5111d00e26c659",
+      "paths": [
+        "art/concepts/interface/pack-heroes-v3/assets/roll.png",
+        "art/ui/physical-kit-v1/roll.png"
+      ],
+      "decision": "Retain pending purpose/link review",
+      "consumers": {
+        "art/concepts/interface/pack-heroes-v3/assets/roll.png": [
+          "art/concepts/interface/pack-heroes-v3/manifest.json",
+          "art/concepts/interface/pack-heroes-v3/pack-heroes.html",
+          "art/concepts/interface/pack-heroes-v4/combined-kit.html",
+          "art/concepts/interface/pack-heroes-v4/manifest.json",
+          "art/concepts/interface/pack-heroes-v5/combined-kit.html",
+          "art/concepts/interface/pack-heroes-v5/manifest.json",
+          "art/ui/physical-kit-v1/catalog.json",
+          "tools/art/build_combined_kit_study.py",
+          "tools/art/build_refined_kit_study.py"
+        ],
+        "art/ui/physical-kit-v1/roll.png": [
+          "art/ui/physical-kit-v1/catalog.json",
+          "art/ui/physical-kit-v1/roll.png.import",
+          "scripts/kit_exchange.gd"
+        ]
+      },
+      "dynamic_prefix_consumers": {
+        "art/concepts/interface/pack-heroes-v3/assets/roll.png": [],
+        "art/ui/physical-kit-v1/roll.png": []
+      }
+    },
+    {
+      "sha256": "074bf257f4348b4299d93fca1dd70115ceb8a9b490194532d07dbd9159639005",
+      "paths": [
+        "art/source/portrait-components-v3/brawler-a/eyes-closed-ink.png",
+        "art/source/portrait-components-v3/scout-a/eyes-closed-ink.png",
+        "art/source/portrait-components-v3/scout-b/eyes-closed-ink.png"
+      ],
+      "decision": "Retain pending purpose/link review",
+      "consumers": {
+        "art/source/portrait-components-v3/brawler-a/eyes-closed-ink.png": [
+          "art/concepts/portrait-components-v3/components.json",
+          "art/source/portrait-components-v3/brawler-a/recipe.json"
+        ],
+        "art/source/portrait-components-v3/scout-a/eyes-closed-ink.png": [
+          "art/concepts/portrait-components-v3/components.json",
+          "art/source/portrait-components-v3/scout-a/recipe.json"
+        ],
+        "art/source/portrait-components-v3/scout-b/eyes-closed-ink.png": [
+          "art/concepts/portrait-components-v3/components.json",
+          "art/source/portrait-components-v3/scout-b/recipe.json"
+        ]
+      },
+      "dynamic_prefix_consumers": {
+        "art/source/portrait-components-v3/brawler-a/eyes-closed-ink.png": [],
+        "art/source/portrait-components-v3/scout-a/eyes-closed-ink.png": [],
+        "art/source/portrait-components-v3/scout-b/eyes-closed-ink.png": []
+      }
+    },
+    {
+      "sha256": "077e4c2c4db8043a48e2dd87a5b8d6bd13166867ffc9a2933cebb07e2956f683",
+      "paths": [
+        "art/concepts/interface/navigation-v2/assets/backpack.svg",
+        "art/ui/controls-v1/backpack.svg"
+      ],
+      "decision": "Retain pending purpose/link review",
+      "consumers": {
+        "art/concepts/interface/navigation-v2/assets/backpack.svg": [],
+        "art/ui/controls-v1/backpack.svg": [
+          "art/ui/controls-v1/backpack.svg.import",
+          "scripts/pack_screen.gd"
+        ]
+      },
+      "dynamic_prefix_consumers": {
+        "art/concepts/interface/navigation-v2/assets/backpack.svg": [],
+        "art/ui/controls-v1/backpack.svg": []
+      }
+    },
+    {
+      "sha256": "0c95dd0c25d6b5f390dece945ac98c218ddeb81259f167da8ef1f5c873527b40",
+      "paths": [
+        "art/concepts/named-cast-v1/maelin-v3-192.png",
+        "art/portraits/named-cast-v1/maelin.png"
+      ],
+      "decision": "Retain pending purpose/link review",
+      "consumers": {
+        "art/concepts/named-cast-v1/maelin-v3-192.png": [
+          "art/concepts/named-cast-v1/inspector.html"
+        ],
+        "art/portraits/named-cast-v1/maelin.png": [
+          "art/portraits/named-cast-v1/maelin.png.import",
+          "scripts/named_cast.gd"
+        ]
+      },
+      "dynamic_prefix_consumers": {
+        "art/concepts/named-cast-v1/maelin-v3-192.png": [],
+        "art/portraits/named-cast-v1/maelin.png": []
+      }
+    },
+    {
+      "sha256": "11832dc51409b2c1059172d9d6e1af562c6f7b17292e84fead9bb1954ec1c09e",
+      "paths": [
+        "art/concepts/early-equipment-v1/candidates128/quartermasters-pack.png",
+        "art/items/field-kit-v1/miners-frame-pack.png"
+      ],
+      "decision": "Retain pending purpose/link review",
+      "consumers": {
+        "art/concepts/early-equipment-v1/candidates128/quartermasters-pack.png": [
+          "art/concepts/early-equipment-v1/catalog.json",
+          "art/concepts/early-equipment-v1/inspector.html"
+        ],
+        "art/items/field-kit-v1/miners-frame-pack.png": [
+          "art/concepts/early-equipment-v1/catalog.json",
+          "art/concepts/early-equipment-v1/inspector.html",
+          "art/concepts/events-trinkets-v1/source-validation.json",
+          "art/concepts/field-kit-v1/inspector.html",
+          "art/items/field-kit-v1/catalog.json",
+          "art/items/field-kit-v1/miners-frame-pack.png.import",
+          "art/source/early-equipment-v1/brief.json",
+          "art/source/events-trinkets-v1/preserved-art.json",
+          "data/gear/frame_pack.tres",
+          "tools/story/build_back_gear.gd"
+        ]
+      },
+      "dynamic_prefix_consumers": {
+        "art/concepts/early-equipment-v1/candidates128/quartermasters-pack.png": [],
+        "art/items/field-kit-v1/miners-frame-pack.png": []
+      }
+    },
+    {
+      "sha256": "168dafc51bc58aa7369e117276538b80ecdfa2cc109794527c4fca9e1ecd02a6",
+      "paths": [
+        "art/portraits/recruit-roster-v1/scout-c/preview.png",
+        "art/source/portrait-components-v3/scout-c/resting-reference.png",
+        "art/source/portrait-pixel-repair-v1/scout-c/resting-reference.png"
+      ],
+      "decision": "Retain pending purpose/link review",
+      "consumers": {
+        "art/portraits/recruit-roster-v1/scout-c/preview.png": [
+          "art/concepts/recruit-roster-v1/asset-validation.json",
+          "art/portraits/recruit-roster-v1/catalog.json",
+          "art/portraits/recruit-roster-v1/scout-c/preview.png.import",
+          "art/source/fixer-v1/preserved-inputs.json"
+        ],
+        "art/source/portrait-components-v3/scout-c/resting-reference.png": [
+          "art/concepts/portrait-components-v3/components.json",
+          "art/concepts/portrait-drawings-v4/components.json",
+          "art/source/portrait-components-v3/scout-c/recipe.json"
+        ],
+        "art/source/portrait-pixel-repair-v1/scout-c/resting-reference.png": []
+      },
+      "dynamic_prefix_consumers": {
+        "art/portraits/recruit-roster-v1/scout-c/preview.png": [],
+        "art/source/portrait-components-v3/scout-c/resting-reference.png": [],
+        "art/source/portrait-pixel-repair-v1/scout-c/resting-reference.png": []
+      }
+    },
+    {
+      "sha256": "16d85d58025ae4645e65e8c457204a4b42cbacfb930754e0a1db3dd97162f2c3",
+      "paths": [
+        "art/concepts/descent-production-v1/underhound-combat-1278-larger-idle.png",
+        "art/concepts/underhound-poses-v1/combat-1278-larger-idle.png"
+      ],
+      "decision": "Retain pending purpose/link review",
+      "consumers": {
+        "art/concepts/descent-production-v1/underhound-combat-1278-larger-idle.png": [
+          "art/concepts/descent-production-v1/inspector.html",
+          "art/concepts/descent-production-v1/underhound-validation.json"
+        ],
+        "art/concepts/underhound-poses-v1/combat-1278-larger-idle.png": [
+          "art/concepts/underhound-poses-v1/godot-validation.json"
+        ]
+      },
+      "dynamic_prefix_consumers": {
+        "art/concepts/descent-production-v1/underhound-combat-1278-larger-idle.png": [],
+        "art/concepts/underhound-poses-v1/combat-1278-larger-idle.png": []
+      }
+    },
+    {
+      "sha256": "1caef1c737d3e83cc472f888ed7035036634617cea932c9117b12e76a1dbdd5b",
+      "paths": [
+        "art/features/web-silk-v2/silk.png",
+        "art/source/expedition-v1/web-intact.png"
+      ],
+      "decision": "Retain pending purpose/link review",
+      "consumers": {
+        "art/features/web-silk-v2/silk.png": [
+          "art/features/web-silk-v2/catalog.json",
+          "art/features/web-silk-v2/intact.tscn",
+          "art/features/web-silk-v2/silk.png.import",
+          "art/features/web-silk-v2/torn.tscn",
+          "tools/web_silk/build.gd"
+        ],
+        "art/source/expedition-v1/web-intact.png": [
+          "art/concepts/cave-dressing-v1/inspector.html",
+          "art/dressing/cave-v1/catalog.json",
+          "art/features/web-silk-v2/catalog.json",
+          "docs/refined-spider-webs.md",
+          "tools/art/build_cave_dressing.py",
+          "tools/web_silk/build.gd"
+        ]
+      },
+      "dynamic_prefix_consumers": {
+        "art/features/web-silk-v2/silk.png": [],
+        "art/source/expedition-v1/web-intact.png": []
+      }
+    },
+    {
+      "sha256": "1dee31ff67771296cf2c47aa0f0dd65196f27f0ebdecea69c57ada542efff874",
+      "paths": [
+        "art/portraits/recruit-kit-v1/scout-a/preview.png",
+        "art/source/portrait-components-v3/scout-a/resting-reference.png",
+        "art/source/portrait-pixel-repair-v1/scout-a/resting-reference.png"
+      ],
+      "decision": "Retain pending purpose/link review",
+      "consumers": {
+        "art/portraits/recruit-kit-v1/scout-a/preview.png": [
+          "art/concepts/recruit-kit-v1/asset-validation.json",
+          "art/portraits/recruit-kit-v1/catalog.json",
+          "art/portraits/recruit-kit-v1/scout-a/preview.png.import",
+          "art/portraits/recruit-roster-v1/catalog.json",
+          "art/source/fixer-v1/preserved-inputs.json",
+          "art/source/fixer-v1/superseded/exporter-v1.py",
+          "art/source/fixer-v1/superseded/generation.json",
+          "docs/recruit-portrait-kit.md"
+        ],
+        "art/source/portrait-components-v3/scout-a/resting-reference.png": [
+          "art/concepts/portrait-components-v3/components.json",
+          "art/concepts/portrait-drawings-v4/components.json",
+          "art/source/portrait-components-v3/scout-a/recipe.json"
+        ],
+        "art/source/portrait-pixel-repair-v1/scout-a/resting-reference.png": []
+      },
+      "dynamic_prefix_consumers": {
+        "art/portraits/recruit-kit-v1/scout-a/preview.png": [],
+        "art/source/portrait-components-v3/scout-a/resting-reference.png": [],
+        "art/source/portrait-pixel-repair-v1/scout-a/resting-reference.png": []
+      }
+    },
+    {
+      "sha256": "1e671e9b176b290a35ce8f5f22c773b3f5e9c7a9cf0e1991de51e44dd3a23e7c",
+      "paths": [
+        "art/third-party/kaykit-bones-v1/halloween/halloweenbits_texture.png",
+        "art/third-party/kaykit-mine-props-v1/halloween/halloweenbits_texture.png"
+      ],
+      "decision": "Retain pending purpose/link review",
+      "consumers": {
+        "art/third-party/kaykit-bones-v1/halloween/halloweenbits_texture.png": [
+          "art/third-party/kaykit-bones-v1/provenance.json"
+        ],
+        "art/third-party/kaykit-mine-props-v1/halloween/halloweenbits_texture.png": [
+          "art/third-party/kaykit-mine-props-v1/intake.json",
+          "art/third-party/kaykit-mine-props-v1/provenance.json"
+        ]
+      },
+      "dynamic_prefix_consumers": {
+        "art/third-party/kaykit-bones-v1/halloween/halloweenbits_texture.png": [],
+        "art/third-party/kaykit-mine-props-v1/halloween/halloweenbits_texture.png": []
+      }
+    },
+    {
+      "sha256": "1f2a91dcc9a285df9d7b422881bf8e3045cf73db6bea58e1f7b5267b0fc7f70c",
+      "paths": [
+        "art/concepts/fixer-v1/fixer-c-neutral.png",
+        "art/portraits/fixer-v1/fixer-c/preview.png"
+      ],
+      "decision": "Retain pending purpose/link review",
+      "consumers": {
+        "art/concepts/fixer-v1/fixer-c-neutral.png": [],
+        "art/portraits/fixer-v1/fixer-c/preview.png": [
+          "art/concepts/fixer-v1/inspector.html",
+          "art/portraits/fixer-v1/catalog.json",
+          "art/portraits/fixer-v1/fixer-c/preview.png.import",
+          "art/portraits/recruit-roster-v1/catalog.json"
+        ]
+      },
+      "dynamic_prefix_consumers": {
+        "art/concepts/fixer-v1/fixer-c-neutral.png": [],
+        "art/portraits/fixer-v1/fixer-c/preview.png": []
+      }
+    },
+    {
+      "sha256": "1fe3a162bef59765880254621f29c46c763fc2e70d19f795ae6e5009a71be977",
+      "paths": [
+        "art/source/portrait-components-v3/warden-a/eyes-erasure.png",
+        "art/source/portrait-components-v3/warden-c/eyes-erasure.png"
+      ],
+      "decision": "Retain pending purpose/link review",
+      "consumers": {
+        "art/source/portrait-components-v3/warden-a/eyes-erasure.png": [
+          "art/concepts/portrait-components-v3/components.json",
+          "art/concepts/portrait-drawings-v4/components.json",
+          "art/source/portrait-components-v3/warden-a/recipe.json"
+        ],
+        "art/source/portrait-components-v3/warden-c/eyes-erasure.png": [
+          "art/concepts/portrait-components-v3/components.json",
+          "art/concepts/portrait-drawings-v4/components.json",
+          "art/source/portrait-components-v3/warden-c/recipe.json"
+        ]
+      },
+      "dynamic_prefix_consumers": {
+        "art/source/portrait-components-v3/warden-a/eyes-erasure.png": [],
+        "art/source/portrait-components-v3/warden-c/eyes-erasure.png": []
+      }
+    },
+    {
+      "sha256": "206a09b04a2929b9ebd377bfad06c45bdfe3291ec7b704a4b7fd1d9cfa22a8be",
+      "paths": [
+        "art/concepts/descent-production-v1/underhound-combat-1280-normal-hurt.png",
+        "art/concepts/underhound-poses-v1/combat-1280-normal-hurt.png"
+      ],
+      "decision": "Retain pending purpose/link review",
+      "consumers": {
+        "art/concepts/descent-production-v1/underhound-combat-1280-normal-hurt.png": [
+          "art/concepts/descent-production-v1/inspector.html",
+          "art/concepts/descent-production-v1/underhound-validation.json"
+        ],
+        "art/concepts/underhound-poses-v1/combat-1280-normal-hurt.png": [
+          "art/concepts/underhound-poses-v1/godot-validation.json"
+        ]
+      },
+      "dynamic_prefix_consumers": {
+        "art/concepts/descent-production-v1/underhound-combat-1280-normal-hurt.png": [],
+        "art/concepts/underhound-poses-v1/combat-1280-normal-hurt.png": []
+      }
+    },
+    {
+      "sha256": "22a68aa42377a574c6fd01f459232c8399b63e2db1cf6a3cb3cd5878fc45a8d1",
+      "paths": [
+        "art/source/portrait-components-v3/warden-a/eyes-closed-ink.png",
+        "art/source/portrait-components-v3/warden-c/eyes-closed-ink.png"
+      ],
+      "decision": "Retain pending purpose/link review",
+      "consumers": {
+        "art/source/portrait-components-v3/warden-a/eyes-closed-ink.png": [
+          "art/concepts/portrait-components-v3/components.json",
+          "art/source/portrait-components-v3/warden-a/recipe.json"
+        ],
+        "art/source/portrait-components-v3/warden-c/eyes-closed-ink.png": [
+          "art/concepts/portrait-components-v3/components.json",
+          "art/source/portrait-components-v3/warden-c/recipe.json"
+        ]
+      },
+      "dynamic_prefix_consumers": {
+        "art/source/portrait-components-v3/warden-a/eyes-closed-ink.png": [],
+        "art/source/portrait-components-v3/warden-c/eyes-closed-ink.png": []
+      }
+    },
+    {
+      "sha256": "26a224b8bb9d9fcf3b3d292c23a2583b92a27e0e9b83d4cfc9af0ec4d5d1d5c1",
+      "paths": [
+        "art/source/portrait-pixel-repair-v1/warden-a/eyes-closed-edit-mask.png",
+        "art/source/portrait-pixel-repair-v1/warden-c/eyes-closed-edit-mask.png"
+      ],
+      "decision": "Retain pending purpose/link review",
+      "consumers": {
+        "art/source/portrait-pixel-repair-v1/warden-a/eyes-closed-edit-mask.png": [
+          "art/concepts/portrait-pixel-repair-v1/pixel-validation.json",
+          "art/source/portrait-pixel-repair-v1/warden-a/recipe.json"
+        ],
+        "art/source/portrait-pixel-repair-v1/warden-c/eyes-closed-edit-mask.png": [
+          "art/concepts/portrait-pixel-repair-v1/pixel-validation.json",
+          "art/source/portrait-pixel-repair-v1/warden-c/recipe.json"
+        ]
+      },
+      "dynamic_prefix_consumers": {
+        "art/source/portrait-pixel-repair-v1/warden-a/eyes-closed-edit-mask.png": [],
+        "art/source/portrait-pixel-repair-v1/warden-c/eyes-closed-edit-mask.png": []
+      }
+    },
+    {
+      "sha256": "282fa250ca44ef6b31521e960128e4596f3f30ed959eb3c812df051fbf37d9d9",
+      "paths": [
+        "art/portraits/recruit-roster-v1/warden-b/preview.png",
+        "art/source/portrait-components-v3/warden-b/resting-reference.png",
+        "art/source/portrait-pixel-repair-v1/warden-b/resting-reference.png"
+      ],
+      "decision": "Retain pending purpose/link review",
+      "consumers": {
+        "art/portraits/recruit-roster-v1/warden-b/preview.png": [
+          "art/concepts/recruit-roster-v1/asset-validation.json",
+          "art/portraits/recruit-roster-v1/catalog.json",
+          "art/portraits/recruit-roster-v1/warden-b/preview.png.import",
+          "art/source/fixer-v1/preserved-inputs.json",
+          "art/source/fixer-v1/superseded/exporter-v1.py",
+          "art/source/fixer-v1/superseded/generation.json"
+        ],
+        "art/source/portrait-components-v3/warden-b/resting-reference.png": [
+          "art/concepts/portrait-components-v3/components.json",
+          "art/concepts/portrait-drawings-v4/components.json",
+          "art/source/portrait-components-v3/warden-b/recipe.json"
+        ],
+        "art/source/portrait-pixel-repair-v1/warden-b/resting-reference.png": []
+      },
+      "dynamic_prefix_consumers": {
+        "art/portraits/recruit-roster-v1/warden-b/preview.png": [],
+        "art/source/portrait-components-v3/warden-b/resting-reference.png": [],
+        "art/source/portrait-pixel-repair-v1/warden-b/resting-reference.png": []
+      }
+    },
+    {
+      "sha256": "284f6dbad7298b700f290187d03809666060b86f7a20da597e0a7177d43e670d",
+      "paths": [
+        "art/concepts/character-lowpoly-v1/card-0-96.png",
+        "art/concepts/character-lowpoly-v1/card-1-96.png",
+        "art/concepts/character-lowpoly-v1/card-2-96.png"
+      ],
+      "decision": "Retain pending purpose/link review",
+      "consumers": {
+        "art/concepts/character-lowpoly-v1/card-0-96.png": [
+          "art/concepts/character-lowpoly-v1/inspector.html",
+          "art/concepts/character-lowpoly-v1/manifest.json"
+        ],
+        "art/concepts/character-lowpoly-v1/card-1-96.png": [
+          "art/concepts/character-lowpoly-v1/inspector.html",
+          "art/concepts/character-lowpoly-v1/manifest.json"
+        ],
+        "art/concepts/character-lowpoly-v1/card-2-96.png": [
+          "art/concepts/character-lowpoly-v1/inspector.html",
+          "art/concepts/character-lowpoly-v1/manifest.json"
+        ]
+      },
+      "dynamic_prefix_consumers": {
+        "art/concepts/character-lowpoly-v1/card-0-96.png": [],
+        "art/concepts/character-lowpoly-v1/card-1-96.png": [],
+        "art/concepts/character-lowpoly-v1/card-2-96.png": []
+      }
+    },
+    {
+      "sha256": "2b139f674e081169163eb743e95f18efcaf48958f243ffff57da13fc52111169",
+      "paths": [
+        "art/portraits/recruit-roster-v1/scout-b/preview.png",
+        "art/source/portrait-components-v3/scout-b/resting-reference.png",
+        "art/source/portrait-pixel-repair-v1/scout-b/resting-reference.png"
+      ],
+      "decision": "Retain pending purpose/link review",
+      "consumers": {
+        "art/portraits/recruit-roster-v1/scout-b/preview.png": [
+          "art/concepts/recruit-roster-v1/asset-validation.json",
+          "art/portraits/recruit-roster-v1/catalog.json",
+          "art/portraits/recruit-roster-v1/scout-b/preview.png.import",
+          "art/source/fixer-v1/preserved-inputs.json"
+        ],
+        "art/source/portrait-components-v3/scout-b/resting-reference.png": [
+          "art/concepts/portrait-components-v3/components.json",
+          "art/concepts/portrait-drawings-v4/components.json",
+          "art/source/portrait-components-v3/scout-b/recipe.json"
+        ],
+        "art/source/portrait-pixel-repair-v1/scout-b/resting-reference.png": []
+      },
+      "dynamic_prefix_consumers": {
+        "art/portraits/recruit-roster-v1/scout-b/preview.png": [],
+        "art/source/portrait-components-v3/scout-b/resting-reference.png": [],
+        "art/source/portrait-pixel-repair-v1/scout-b/resting-reference.png": []
+      }
+    },
+    {
+      "sha256": "2db6a0c63dc3f18b0a95eac93c97554daa81072b3f7d3f67961e83359454228b",
+      "paths": [
+        "art/source/portrait-drawings-v4/warden-a/eyes-closed-lash.png",
+        "art/source/portrait-drawings-v4/warden-c/eyes-closed-lash.png"
+      ],
+      "decision": "Retain pending purpose/link review",
+      "consumers": {
+        "art/source/portrait-drawings-v4/warden-a/eyes-closed-lash.png": [
+          "art/concepts/portrait-drawings-v4/components.json"
+        ],
+        "art/source/portrait-drawings-v4/warden-c/eyes-closed-lash.png": [
+          "art/concepts/portrait-drawings-v4/components.json"
+        ]
+      },
+      "dynamic_prefix_consumers": {
+        "art/source/portrait-drawings-v4/warden-a/eyes-closed-lash.png": [],
+        "art/source/portrait-drawings-v4/warden-c/eyes-closed-lash.png": []
+      }
+    },
+    {
+      "sha256": "303922bf7bd4a23a8fddf91905e9e44b0d4c959a41d6e4ad3fabca3af6619fba",
+      "paths": [
+        "art/source/wounded-keeper-v1/neutral/mouth-open-opening.png",
+        "art/source/wounded-keeper-v1/pained/mouth-open-opening.png"
+      ],
+      "decision": "Retain pending purpose/link review",
+      "consumers": {
+        "art/source/wounded-keeper-v1/neutral/mouth-open-opening.png": [],
+        "art/source/wounded-keeper-v1/pained/mouth-open-opening.png": []
+      },
+      "dynamic_prefix_consumers": {
+        "art/source/wounded-keeper-v1/neutral/mouth-open-opening.png": [],
+        "art/source/wounded-keeper-v1/pained/mouth-open-opening.png": []
+      }
+    },
+    {
+      "sha256": "330ce68092b11f00e0069060952df37e5f2f28343d30fcbb917298cef4800118",
+      "paths": [
+        "art/source/wounded-keeper-v1/defiant/eyes-half-iris.png",
+        "art/source/wounded-keeper-v1/neutral/eyes-half-iris.png",
+        "art/source/wounded-keeper-v1/pained/eyes-half-iris.png"
+      ],
+      "decision": "Retain pending purpose/link review",
+      "consumers": {
+        "art/source/wounded-keeper-v1/defiant/eyes-half-iris.png": [],
+        "art/source/wounded-keeper-v1/neutral/eyes-half-iris.png": [],
+        "art/source/wounded-keeper-v1/pained/eyes-half-iris.png": []
+      },
+      "dynamic_prefix_consumers": {
+        "art/source/wounded-keeper-v1/defiant/eyes-half-iris.png": [],
+        "art/source/wounded-keeper-v1/neutral/eyes-half-iris.png": [],
+        "art/source/wounded-keeper-v1/pained/eyes-half-iris.png": []
+      }
+    },
+    {
+      "sha256": "330ed7cec768ae2437ff089e023d25055b0af5e3b7056db29cfa55b8843227e7",
+      "paths": [
+        "art/concepts/fixer-v1/fixer-b-neutral.png",
+        "art/portraits/fixer-v1/fixer-b/preview.png"
+      ],
+      "decision": "Retain pending purpose/link review",
+      "consumers": {
+        "art/concepts/fixer-v1/fixer-b-neutral.png": [],
+        "art/portraits/fixer-v1/fixer-b/preview.png": [
+          "art/concepts/fixer-v1/inspector.html",
+          "art/portraits/fixer-v1/catalog.json",
+          "art/portraits/fixer-v1/fixer-b/preview.png.import",
+          "art/portraits/recruit-roster-v1/catalog.json"
+        ]
+      },
+      "dynamic_prefix_consumers": {
+        "art/concepts/fixer-v1/fixer-b-neutral.png": [],
+        "art/portraits/fixer-v1/fixer-b/preview.png": []
+      }
+    },
+    {
+      "sha256": "3546ca23be4fe8a1b5d6da43f68ceb9f6530e31dd8923e321678ed3f891ca3e6",
+      "paths": [
+        "art/portraits/main-heroes-v1/corin/preview.png",
+        "art/source/portrait-components-v3/corin/resting-reference.png",
+        "art/source/portrait-pixel-repair-v1/corin/resting-reference.png"
+      ],
+      "decision": "Retain pending purpose/link review",
+      "consumers": {
+        "art/portraits/main-heroes-v1/corin/preview.png": [
+          "art/concepts/interface/pack-heroes-v5/combined-kit.html",
+          "art/concepts/interface/pack-heroes-v5/item-data.json",
+          "art/concepts/overlook-v1/catalog.json",
+          "art/portraits/main-heroes-v1/corin/preview.png.import",
+          "art/source/fixer-v1/preserved-inputs.json",
+          "art/source/overlook-v1/generation.json",
+          "art/source/portrait-frames-v2/generation-manifest.json",
+          "data/companions/corin.tres"
+        ],
+        "art/source/portrait-components-v3/corin/resting-reference.png": [
+          "art/concepts/portrait-components-v3/components.json",
+          "art/concepts/portrait-drawings-v4/components.json",
+          "art/source/portrait-components-v3/corin/recipe.json"
+        ],
+        "art/source/portrait-pixel-repair-v1/corin/resting-reference.png": []
+      },
+      "dynamic_prefix_consumers": {
+        "art/portraits/main-heroes-v1/corin/preview.png": [],
+        "art/source/portrait-components-v3/corin/resting-reference.png": [],
+        "art/source/portrait-pixel-repair-v1/corin/resting-reference.png": []
+      }
+    },
+    {
+      "sha256": "369ab9fbbd3ae4da82a7f46b4fcb5f104ad57aeddad154c11bacb96e5ce40f29",
+      "paths": [
+        "art/concepts/descent-horror-v1/borrowed-pack.png",
+        "art/source/descent-horror-v1/borrowed-pack-master.png"
+      ],
+      "decision": "Retain pending purpose/link review",
+      "consumers": {
+        "art/concepts/descent-horror-v1/borrowed-pack.png": [
+          "art/concepts/descent-horror-v1/catalog.json",
+          "art/concepts/descent-horror-v1/inspector.html",
+          "art/concepts/descent-horror-v1/source-validation.json",
+          "art/source/descent-horror-v1/generation.json",
+          "art/source/descent-production-v1/lineage.json",
+          "docs/descent-horror-concepts.md"
+        ],
+        "art/source/descent-horror-v1/borrowed-pack-master.png": [
+          "art/concepts/descent-horror-v1/catalog.json",
+          "art/concepts/descent-horror-v1/inspector.html",
+          "art/source/descent-horror-v1/generation.json",
+          "art/source/descent-horror-v1/records/borrowed-pack.json"
+        ]
+      },
+      "dynamic_prefix_consumers": {
+        "art/concepts/descent-horror-v1/borrowed-pack.png": [],
+        "art/source/descent-horror-v1/borrowed-pack-master.png": []
+      }
+    },
+    {
+      "sha256": "378d7fb497e455e6be15d9dd8019d80c9dd7df618da200e207d9bb36921d6567",
+      "paths": [
+        "art/enemies/underhound-v1/hurt.png",
+        "art/enemies/underhound-v2/hurt.png"
+      ],
+      "decision": "Retain pending purpose/link review",
+      "consumers": {
+        "art/enemies/underhound-v1/hurt.png": [
+          "art/concepts/underhound-poses-v1/inspector.html",
+          "art/enemies/underhound-v1/frames.tres",
+          "art/enemies/underhound-v1/hurt.png.import",
+          "art/source/descent-production-v1/generation.json",
+          "tools/art/build_descent_production.py"
+        ],
+        "art/enemies/underhound-v2/hurt.png": [
+          "art/concepts/descent-production-v1/inspector.html",
+          "art/enemies/underhound-v2/frames.tres",
+          "art/enemies/underhound-v2/hurt.png.import"
+        ]
+      },
+      "dynamic_prefix_consumers": {
+        "art/enemies/underhound-v1/hurt.png": [],
+        "art/enemies/underhound-v2/hurt.png": []
+      }
+    },
+    {
+      "sha256": "3b2af270052874e0c750c34536ffe1b40df8fca574fc49a0ea7c68818a643c5f",
+      "paths": [
+        "art/source/portrait-pixel-repair-v1/warden-a/eyes-half-edit-mask.png",
+        "art/source/portrait-pixel-repair-v1/warden-c/eyes-half-edit-mask.png"
+      ],
+      "decision": "Retain pending purpose/link review",
+      "consumers": {
+        "art/source/portrait-pixel-repair-v1/warden-a/eyes-half-edit-mask.png": [
+          "art/concepts/portrait-pixel-repair-v1/pixel-validation.json",
+          "art/source/portrait-pixel-repair-v1/warden-a/recipe.json"
+        ],
+        "art/source/portrait-pixel-repair-v1/warden-c/eyes-half-edit-mask.png": [
+          "art/concepts/portrait-pixel-repair-v1/pixel-validation.json",
+          "art/source/portrait-pixel-repair-v1/warden-c/recipe.json"
+        ]
+      },
+      "dynamic_prefix_consumers": {
+        "art/source/portrait-pixel-repair-v1/warden-a/eyes-half-edit-mask.png": [],
+        "art/source/portrait-pixel-repair-v1/warden-c/eyes-half-edit-mask.png": []
+      }
+    },
+    {
+      "sha256": "3cfb192340b0167b07be46d61ac632a792058ddad59c62c55b746395d54482a2",
+      "paths": [
+        "art/source/portrait-drawings-v4/warden-a/mouth-small-opening.png",
+        "art/source/portrait-drawings-v4/warden-c/mouth-small-opening.png"
+      ],
+      "decision": "Retain pending purpose/link review",
+      "consumers": {
+        "art/source/portrait-drawings-v4/warden-a/mouth-small-opening.png": [
+          "art/concepts/portrait-drawings-v4/components.json"
+        ],
+        "art/source/portrait-drawings-v4/warden-c/mouth-small-opening.png": [
+          "art/concepts/portrait-drawings-v4/components.json"
+        ]
+      },
+      "dynamic_prefix_consumers": {
+        "art/source/portrait-drawings-v4/warden-a/mouth-small-opening.png": [],
+        "art/source/portrait-drawings-v4/warden-c/mouth-small-opening.png": []
+      }
+    },
+    {
+      "sha256": "3de8ba30a5c8f77831af640eef71a588b8f0b674c7bf333a38d326c4d93efd65",
+      "paths": [
+        "art/concepts/descent-horror-v1/open-door.png",
+        "art/source/descent-horror-v1/open-door-master.png"
+      ],
+      "decision": "Retain pending purpose/link review",
+      "consumers": {
+        "art/concepts/descent-horror-v1/open-door.png": [
+          "art/concepts/descent-horror-v1/catalog.json",
+          "art/concepts/descent-horror-v1/inspector.html",
+          "art/concepts/descent-horror-v1/source-validation.json",
+          "art/source/descent-horror-v1/generation.json",
+          "docs/descent-horror-concepts.md"
+        ],
+        "art/source/descent-horror-v1/open-door-master.png": [
+          "art/concepts/descent-horror-v1/catalog.json",
+          "art/concepts/descent-horror-v1/inspector.html",
+          "art/source/descent-horror-v1/generation.json",
+          "art/source/descent-horror-v1/records/open-door.json"
+        ]
+      },
+      "dynamic_prefix_consumers": {
+        "art/concepts/descent-horror-v1/open-door.png": [],
+        "art/source/descent-horror-v1/open-door-master.png": []
+      }
+    },
+    {
+      "sha256": "42041a44e864ab7c4369c4cfcf19137f7cd6436ed75cb6dd7885473776a61adf",
+      "paths": [
+        "art/concepts/descent-horror-v1/weight.png",
+        "art/source/descent-horror-v1/weight-master.png"
+      ],
+      "decision": "Retain pending purpose/link review",
+      "consumers": {
+        "art/concepts/descent-horror-v1/weight.png": [
+          "art/concepts/descent-horror-v1/catalog.json",
+          "art/concepts/descent-horror-v1/inspector.html",
+          "art/concepts/descent-horror-v1/source-validation.json",
+          "art/source/descent-horror-v1/generation.json",
+          "docs/descent-horror-concepts.md"
+        ],
+        "art/source/descent-horror-v1/weight-master.png": [
+          "art/concepts/descent-horror-v1/catalog.json",
+          "art/concepts/descent-horror-v1/inspector.html",
+          "art/source/descent-horror-v1/generation.json",
+          "art/source/descent-horror-v1/records/weight.json"
+        ]
+      },
+      "dynamic_prefix_consumers": {
+        "art/concepts/descent-horror-v1/weight.png": [],
+        "art/source/descent-horror-v1/weight-master.png": []
+      }
+    },
+    {
+      "sha256": "43df9b6abf3f112239016861a418ac1c5d577d84b534fe673c267403d849b143",
+      "paths": [
+        "art/concepts/interface/navigation-v2/assets/settings.svg",
+        "art/ui/controls-v1/settings.svg"
+      ],
+      "decision": "Retain pending purpose/link review",
+      "consumers": {
+        "art/concepts/interface/navigation-v2/assets/settings.svg": [],
+        "art/ui/controls-v1/settings.svg": [
+          "art/concepts/interface/journal-settings-v1/catalog.json",
+          "art/ui/controls-v1/settings.svg.import",
+          "scripts/camp_screen.gd",
+          "scripts/settings_screen.gd",
+          "tools/art/build_journal_settings_review.py"
+        ]
+      },
+      "dynamic_prefix_consumers": {
+        "art/concepts/interface/navigation-v2/assets/settings.svg": [],
+        "art/ui/controls-v1/settings.svg": []
+      }
+    },
+    {
+      "sha256": "453fd9f808a625ff49d8375410b67df85876c94fe66d6c7b374d3f7c2e121f5b",
+      "paths": [
+        "art/concepts/descent-horror-v1/choir-of-one.png",
+        "art/source/descent-horror-v1/choir-of-one-master.png"
+      ],
+      "decision": "Retain pending purpose/link review",
+      "consumers": {
+        "art/concepts/descent-horror-v1/choir-of-one.png": [
+          "art/concepts/descent-horror-v1/catalog.json",
+          "art/concepts/descent-horror-v1/inspector.html",
+          "art/concepts/descent-horror-v1/source-validation.json",
+          "art/source/descent-horror-v1/generation.json",
+          "docs/descent-horror-concepts.md"
+        ],
+        "art/source/descent-horror-v1/choir-of-one-master.png": [
+          "art/concepts/descent-horror-v1/catalog.json",
+          "art/concepts/descent-horror-v1/inspector.html",
+          "art/source/descent-horror-v1/generation.json",
+          "art/source/descent-horror-v1/records/choir-of-one.json"
+        ]
+      },
+      "dynamic_prefix_consumers": {
+        "art/concepts/descent-horror-v1/choir-of-one.png": [],
+        "art/source/descent-horror-v1/choir-of-one-master.png": []
+      }
+    },
+    {
+      "sha256": "4727e4ab2d5e54992e7972ed1bf7782d7f1014faa165bf920630783aa5002d1b",
+      "paths": [
+        "art/source/portrait-drawings-v4/brawler-a/eyes-half-lash.png",
+        "art/source/portrait-drawings-v4/scout-a/eyes-half-lash.png",
+        "art/source/portrait-drawings-v4/scout-b/eyes-half-lash.png"
+      ],
+      "decision": "Retain pending purpose/link review",
+      "consumers": {
+        "art/source/portrait-drawings-v4/brawler-a/eyes-half-lash.png": [
+          "art/concepts/portrait-drawings-v4/components.json"
+        ],
+        "art/source/portrait-drawings-v4/scout-a/eyes-half-lash.png": [
+          "art/concepts/portrait-drawings-v4/components.json"
+        ],
+        "art/source/portrait-drawings-v4/scout-b/eyes-half-lash.png": [
+          "art/concepts/portrait-drawings-v4/components.json"
+        ]
+      },
+      "dynamic_prefix_consumers": {
+        "art/source/portrait-drawings-v4/brawler-a/eyes-half-lash.png": [],
+        "art/source/portrait-drawings-v4/scout-a/eyes-half-lash.png": [],
+        "art/source/portrait-drawings-v4/scout-b/eyes-half-lash.png": []
+      }
+    },
+    {
+      "sha256": "47dd3d80d558e18ce6095b0cf7c8ddebd18dcda8339f6f398c5f15bc06b2bf30",
+      "paths": [
+        "art/concepts/early-equipment-v1/candidates128/pit-shield.png",
+        "art/items/equipment-live-v1/buckler.png"
+      ],
+      "decision": "Retain pending purpose/link review",
+      "consumers": {
+        "art/concepts/early-equipment-v1/candidates128/pit-shield.png": [
+          "art/concepts/early-equipment-v1/catalog.json",
+          "art/concepts/early-equipment-v1/inspector.html"
+        ],
+        "art/items/equipment-live-v1/buckler.png": [
+          "art/concepts/equipment-live-v1/inspector.html",
+          "art/items/equipment-live-v1/buckler.png.import",
+          "art/items/equipment-live-v1/catalog.json",
+          "art/source/equipment-live-v1/generation.json",
+          "data/equipment/bases.json",
+          "data/gear/buckler.tres"
+        ]
+      },
+      "dynamic_prefix_consumers": {
+        "art/concepts/early-equipment-v1/candidates128/pit-shield.png": [],
+        "art/items/equipment-live-v1/buckler.png": []
+      }
+    },
+    {
+      "sha256": "537b5c92ac096fbbbe6f784a66902e96588c9d76440f10cf1b6d1972d7848d51",
+      "paths": [
+        "art/concepts/interface/gothic-buttons-v1/assets/brass-centre.svg",
+        "art/source/reliquary-brass-v1/brass-centre.svg"
+      ],
+      "decision": "Retain pending purpose/link review",
+      "consumers": {
+        "art/concepts/interface/gothic-buttons-v1/assets/brass-centre.svg": [],
+        "art/source/reliquary-brass-v1/brass-centre.svg": [
+          "art/source/reliquary-brass-v1/brass-centre.svg.import"
+        ]
+      },
+      "dynamic_prefix_consumers": {
+        "art/concepts/interface/gothic-buttons-v1/assets/brass-centre.svg": [],
+        "art/source/reliquary-brass-v1/brass-centre.svg": []
+      }
+    },
+    {
+      "sha256": "56aea0bc1fa9e22f505f6e33f0406161defe05e1f2993ab42c0d13bacb51a581",
+      "paths": [
+        "art/concepts/descent-horror-v1/marrow-shepherd.png",
+        "art/source/descent-horror-v1/marrow-shepherd-master.png"
+      ],
+      "decision": "Retain pending purpose/link review",
+      "consumers": {
+        "art/concepts/descent-horror-v1/marrow-shepherd.png": [
+          "art/concepts/descent-horror-v1/catalog.json",
+          "art/concepts/descent-horror-v1/inspector.html",
+          "art/concepts/descent-horror-v1/source-validation.json",
+          "art/source/descent-horror-v1/generation.json",
+          "art/source/shepherd-gate-v1/generation.json",
+          "docs/descent-horror-concepts.md",
+          "tools/art/build_shepherd_gate.py"
+        ],
+        "art/source/descent-horror-v1/marrow-shepherd-master.png": [
+          "art/concepts/descent-horror-v1/catalog.json",
+          "art/concepts/descent-horror-v1/inspector.html",
+          "art/source/descent-horror-v1/generation.json",
+          "art/source/descent-horror-v1/records/marrow-shepherd.json"
+        ]
+      },
+      "dynamic_prefix_consumers": {
+        "art/concepts/descent-horror-v1/marrow-shepherd.png": [],
+        "art/source/descent-horror-v1/marrow-shepherd-master.png": []
+      }
+    },
+    {
+      "sha256": "59f36a09f9ee418df987580f2fd04dcb494104d41b22eebdc666b23f4ac4d48e",
+      "paths": [
+        "art/concepts/story-slice-v1/pack-camp-blade-desktop.png",
+        "art/concepts/story-slice-v1/pack-weapons-desktop.png"
+      ],
+      "decision": "Retain pending purpose/link review",
+      "consumers": {
+        "art/concepts/story-slice-v1/pack-camp-blade-desktop.png": [],
+        "art/concepts/story-slice-v1/pack-weapons-desktop.png": []
+      },
+      "dynamic_prefix_consumers": {
+        "art/concepts/story-slice-v1/pack-camp-blade-desktop.png": [],
+        "art/concepts/story-slice-v1/pack-weapons-desktop.png": []
+      }
+    },
+    {
+      "sha256": "5ae1024b45fdda648f636597ecdc46ac95a3c832f9467a3ad90d24901d138f32",
+      "paths": [
+        "art/concepts/interface/pack-heroes-v2/assets/oil.png",
+        "art/items/pack-64-v1/oil-flask.png"
+      ],
+      "decision": "Retain pending purpose/link review",
+      "consumers": {
+        "art/concepts/interface/pack-heroes-v2/assets/oil.png": [
+          "art/concepts/interface/navigation-v2/manifest.json",
+          "art/concepts/interface/pack-heroes-v2/manifest.json",
+          "art/concepts/interface/pack-heroes-v3/manifest.json",
+          "art/concepts/interface/pack-heroes-v3/pack-heroes.html",
+          "art/concepts/interface/pack-heroes-v4/combined-kit.html"
+        ],
+        "art/items/pack-64-v1/oil-flask.png": [
+          "art/concepts/interface/pack-heroes-v2/manifest.json",
+          "art/concepts/treasure-v1/asset-validation.json",
+          "art/expedition-v1/validation.json",
+          "art/items/pack-64-v1/oil-flask.png.import",
+          "art/items/refined-v2/catalog.json",
+          "art/source/inventory-64-v1/generation-manifest.json",
+          "art/source/treasure-v1/generation-manifest.json",
+          "art/ui/pack-v1/manifest.json",
+          "tools/art/build_pack_hero_study.py",
+          "tools/art/build_treasure_art.py"
+        ]
+      },
+      "dynamic_prefix_consumers": {
+        "art/concepts/interface/pack-heroes-v2/assets/oil.png": [],
+        "art/items/pack-64-v1/oil-flask.png": []
+      }
+    },
+    {
+      "sha256": "5cd8651031e79f855fb19efef802d2730fe46f3db68583cd71e8544af0d0a68f",
+      "paths": [
+        "art/concepts/fungal-caverns-v1/hall-phone-out.png",
+        "art/concepts/fungal-caverns-v1/hall-phone-still.png"
+      ],
+      "decision": "Retain pending purpose/link review",
+      "consumers": {
+        "art/concepts/fungal-caverns-v1/hall-phone-out.png": [
+          "art/concepts/fungal-caverns-v1/validation.json"
+        ],
+        "art/concepts/fungal-caverns-v1/hall-phone-still.png": [
+          "art/concepts/fungal-caverns-v1/validation.json"
+        ]
+      },
+      "dynamic_prefix_consumers": {
+        "art/concepts/fungal-caverns-v1/hall-phone-out.png": [],
+        "art/concepts/fungal-caverns-v1/hall-phone-still.png": []
+      }
+    },
+    {
+      "sha256": "5ce0c608728efb88f5c149143e99cf63ce3f1b48da076a167b55665bfcc22efe",
+      "paths": [
+        "art/source/portrait-pixel-repair-v1/brawler-a/eyes-half-edit-mask.png",
+        "art/source/portrait-pixel-repair-v1/scout-a/eyes-half-edit-mask.png",
+        "art/source/portrait-pixel-repair-v1/scout-b/eyes-half-edit-mask.png"
+      ],
+      "decision": "Retain pending purpose/link review",
+      "consumers": {
+        "art/source/portrait-pixel-repair-v1/brawler-a/eyes-half-edit-mask.png": [
+          "art/concepts/portrait-pixel-repair-v1/pixel-validation.json",
+          "art/source/portrait-pixel-repair-v1/brawler-a/recipe.json"
+        ],
+        "art/source/portrait-pixel-repair-v1/scout-a/eyes-half-edit-mask.png": [
+          "art/concepts/portrait-pixel-repair-v1/pixel-validation.json",
+          "art/source/portrait-pixel-repair-v1/scout-a/recipe.json"
+        ],
+        "art/source/portrait-pixel-repair-v1/scout-b/eyes-half-edit-mask.png": [
+          "art/concepts/portrait-pixel-repair-v1/pixel-validation.json",
+          "art/source/portrait-pixel-repair-v1/scout-b/recipe.json"
+        ]
+      },
+      "dynamic_prefix_consumers": {
+        "art/source/portrait-pixel-repair-v1/brawler-a/eyes-half-edit-mask.png": [],
+        "art/source/portrait-pixel-repair-v1/scout-a/eyes-half-edit-mask.png": [],
+        "art/source/portrait-pixel-repair-v1/scout-b/eyes-half-edit-mask.png": []
+      }
+    },
+    {
+      "sha256": "5eeb11ecdf2d278ba17f89c5b7b076e194d545128069c35f4c7307d1badeb9fa",
+      "paths": [
+        "art/concepts/items/plain-knife-v2.png",
+        "art/items/starter-v1/plain-knife.png"
+      ],
+      "decision": "Retain pending purpose/link review",
+      "consumers": {
+        "art/concepts/items/plain-knife-v2.png": [
+          "NOTES.md",
+          "art/concepts/items/plain-knife-v2.png.import",
+          "art/items/starter-v1/README.md",
+          "art/items/starter-v1/generation-manifest.json"
+        ],
+        "art/items/starter-v1/plain-knife.png": [
+          "art/concepts/field-audio-v1/source-validation.json",
+          "art/concepts/interface/pack-heroes-v2/manifest.json",
+          "art/concepts/inventory-64-v1/asset-validation.json",
+          "art/concepts/opening-tutorial-v1/asset-validation.json",
+          "art/concepts/treasure-v1/asset-validation.json",
+          "art/items/refined-v2/catalog.json",
+          "art/items/starter-v1/generation-manifest.json",
+          "art/items/starter-v1/plain-knife.png.import",
+          "art/items/starter-v1/validation.json",
+          "art/source/audio-galleries-v1/preserved-files.json",
+          "art/source/opening-tutorial-v1/generation-manifest.json",
+          "art/source/treasure-v1/generation-manifest.json",
+          "tools/art/build_pack_hero_study.py",
+          "tools/art/build_treasure_art.py"
+        ]
+      },
+      "dynamic_prefix_consumers": {
+        "art/concepts/items/plain-knife-v2.png": [],
+        "art/items/starter-v1/plain-knife.png": []
+      }
+    },
+    {
+      "sha256": "5f41a07edc183ceed7eeeeb8474c2f234057a21435875c6669dc60a6a6bf2935",
+      "paths": [
+        "art/concepts/descent-production-v1/underhound-combat-1278-normal-idle.png",
+        "art/concepts/underhound-poses-v1/combat-1278-normal-idle.png"
+      ],
+      "decision": "Retain pending purpose/link review",
+      "consumers": {
+        "art/concepts/descent-production-v1/underhound-combat-1278-normal-idle.png": [
+          "art/concepts/descent-production-v1/inspector.html",
+          "art/concepts/descent-production-v1/underhound-validation.json"
+        ],
+        "art/concepts/underhound-poses-v1/combat-1278-normal-idle.png": [
+          "art/concepts/underhound-poses-v1/godot-validation.json"
+        ]
+      },
+      "dynamic_prefix_consumers": {
+        "art/concepts/descent-production-v1/underhound-combat-1278-normal-idle.png": [],
+        "art/concepts/underhound-poses-v1/combat-1278-normal-idle.png": []
+      }
+    },
+    {
+      "sha256": "632b5f1b4b27c228e550b5e92a08264a8685309be86baaf8513d5cedfc299c05",
+      "paths": [
+        "art/concepts/character-lowpoly-v1/card-0-192.png",
+        "art/concepts/character-lowpoly-v1/card-1-192.png",
+        "art/concepts/character-lowpoly-v1/card-2-192.png"
+      ],
+      "decision": "Retain pending purpose/link review",
+      "consumers": {
+        "art/concepts/character-lowpoly-v1/card-0-192.png": [
+          "art/concepts/character-lowpoly-v1/manifest.json"
+        ],
+        "art/concepts/character-lowpoly-v1/card-1-192.png": [
+          "art/concepts/character-lowpoly-v1/manifest.json"
+        ],
+        "art/concepts/character-lowpoly-v1/card-2-192.png": [
+          "art/concepts/character-lowpoly-v1/manifest.json"
+        ]
+      },
+      "dynamic_prefix_consumers": {
+        "art/concepts/character-lowpoly-v1/card-0-192.png": [],
+        "art/concepts/character-lowpoly-v1/card-1-192.png": [],
+        "art/concepts/character-lowpoly-v1/card-2-192.png": []
+      }
+    },
+    {
+      "sha256": "6465f632c8aa1247975f8941f39ed17f9ca62a9db9189db0623a900a9221dacf",
+      "paths": [
+        "art/concepts/descent-horror-v1/underhound.png",
+        "art/source/descent-horror-v1/underhound-master.png"
+      ],
+      "decision": "Retain pending purpose/link review",
+      "consumers": {
+        "art/concepts/descent-horror-v1/underhound.png": [
+          "art/concepts/descent-horror-v1/catalog.json",
+          "art/concepts/descent-horror-v1/inspector.html",
+          "art/concepts/descent-horror-v1/source-validation.json",
+          "art/source/descent-horror-v1/generation.json",
+          "art/source/descent-horror-v1/records/borrowed-pack.json",
+          "art/source/descent-horror-v1/records/choir-of-one.json",
+          "art/source/descent-horror-v1/records/drowned-bell.json",
+          "art/source/descent-horror-v1/records/hollow-interval.json",
+          "art/source/descent-horror-v1/records/marrow-shepherd.json",
+          "art/source/descent-horror-v1/records/open-door.json",
+          "art/source/descent-horror-v1/records/sleeper-beyond-first.json",
+          "art/source/descent-horror-v1/records/unfolding.json",
+          "art/source/descent-horror-v1/records/weight.json",
+          "art/source/underhound-v1/generation.json",
+          "docs/descent-horror-concepts.md",
+          "docs/underhound-production.md"
+        ],
+        "art/source/descent-horror-v1/underhound-master.png": [
+          "art/concepts/descent-horror-v1/catalog.json",
+          "art/concepts/descent-horror-v1/inspector.html",
+          "art/source/descent-horror-v1/generation.json",
+          "art/source/descent-horror-v1/records/underhound.json"
+        ]
+      },
+      "dynamic_prefix_consumers": {
+        "art/concepts/descent-horror-v1/underhound.png": [],
+        "art/source/descent-horror-v1/underhound-master.png": []
+      }
+    },
+    {
+      "sha256": "6569a3c2cb74eb98fdf9776b870d440e58f5d5f95b24be87664e834246aa9013",
+      "paths": [
+        "art/source/wounded-keeper-v1/defiant/eye-mask.png",
+        "art/source/wounded-keeper-v1/neutral/eye-mask.png",
+        "art/source/wounded-keeper-v1/pained/eye-mask.png"
+      ],
+      "decision": "Retain pending purpose/link review",
+      "consumers": {
+        "art/source/wounded-keeper-v1/defiant/eye-mask.png": [],
+        "art/source/wounded-keeper-v1/neutral/eye-mask.png": [],
+        "art/source/wounded-keeper-v1/pained/eye-mask.png": []
+      },
+      "dynamic_prefix_consumers": {
+        "art/source/wounded-keeper-v1/defiant/eye-mask.png": [],
+        "art/source/wounded-keeper-v1/neutral/eye-mask.png": [],
+        "art/source/wounded-keeper-v1/pained/eye-mask.png": []
+      }
+    },
+    {
+      "sha256": "6811d50820f51721a71ee20457d8a0d47cb826c01a1f314076315865ae1a42c0",
+      "paths": [
+        "art/concepts/descent-production-v1/underhound-combat-1280-normal-idle.png",
+        "art/concepts/underhound-poses-v1/combat-1280-normal-idle.png"
+      ],
+      "decision": "Retain pending purpose/link review",
+      "consumers": {
+        "art/concepts/descent-production-v1/underhound-combat-1280-normal-idle.png": [
+          "art/concepts/descent-production-v1/inspector.html",
+          "art/concepts/descent-production-v1/underhound-validation.json"
+        ],
+        "art/concepts/underhound-poses-v1/combat-1280-normal-idle.png": [
+          "art/concepts/underhound-poses-v1/godot-validation.json"
+        ]
+      },
+      "dynamic_prefix_consumers": {
+        "art/concepts/descent-production-v1/underhound-combat-1280-normal-idle.png": [],
+        "art/concepts/underhound-poses-v1/combat-1280-normal-idle.png": []
+      }
+    },
+    {
+      "sha256": "70f7a900835796c374729fe58bc32a4e12285dc7a5daf946fde682a64efd9638",
+      "paths": [
+        "art/source/portrait-pixel-repair-v1/brawler-c/eyes-half-edit-mask.png",
+        "art/source/portrait-pixel-repair-v1/scout-c/eyes-half-edit-mask.png",
+        "art/source/portrait-pixel-repair-v1/warden-b/eyes-half-edit-mask.png"
+      ],
+      "decision": "Retain pending purpose/link review",
+      "consumers": {
+        "art/source/portrait-pixel-repair-v1/brawler-c/eyes-half-edit-mask.png": [
+          "art/concepts/portrait-pixel-repair-v1/pixel-validation.json",
+          "art/source/portrait-pixel-repair-v1/brawler-c/recipe.json"
+        ],
+        "art/source/portrait-pixel-repair-v1/scout-c/eyes-half-edit-mask.png": [
+          "art/concepts/portrait-pixel-repair-v1/pixel-validation.json",
+          "art/source/portrait-pixel-repair-v1/scout-c/recipe.json"
+        ],
+        "art/source/portrait-pixel-repair-v1/warden-b/eyes-half-edit-mask.png": [
+          "art/concepts/portrait-pixel-repair-v1/pixel-validation.json",
+          "art/source/portrait-pixel-repair-v1/warden-b/recipe.json"
+        ]
+      },
+      "dynamic_prefix_consumers": {
+        "art/source/portrait-pixel-repair-v1/brawler-c/eyes-half-edit-mask.png": [],
+        "art/source/portrait-pixel-repair-v1/scout-c/eyes-half-edit-mask.png": [],
+        "art/source/portrait-pixel-repair-v1/warden-b/eyes-half-edit-mask.png": []
+      }
+    },
+    {
+      "sha256": "7524dfb82d53061ac8c3108c00c95a8821f90cd1866a7be7b7ccdd8f7e09b560",
+      "paths": [
+        "art/concepts/kaykit-pilot-v1/palette.png",
+        "art/third-party/kaykit-dungeon-remastered/palette-floor1.png"
+      ],
+      "decision": "Retain pending purpose/link review",
+      "consumers": {
+        "art/concepts/kaykit-pilot-v1/palette.png": [],
+        "art/third-party/kaykit-dungeon-remastered/palette-floor1.png": [
+          "art/third-party/kaykit-dungeon-remastered/palette-floor1.png.import"
+        ]
+      },
+      "dynamic_prefix_consumers": {
+        "art/concepts/kaykit-pilot-v1/palette.png": [],
+        "art/third-party/kaykit-dungeon-remastered/palette-floor1.png": [
+          "scripts/kaykit_pilot.gd"
+        ]
+      }
+    },
+    {
+      "sha256": "761c66e08d6c51e2bdad4f6c64ad504c7292fc4faad4e6371f196fc46a9b85d0",
+      "paths": [
+        "art/concepts/descent-production-v1/underhound-combat-1280-normal-attack.png",
+        "art/concepts/underhound-poses-v1/combat-1280-normal-attack.png"
+      ],
+      "decision": "Retain pending purpose/link review",
+      "consumers": {
+        "art/concepts/descent-production-v1/underhound-combat-1280-normal-attack.png": [
+          "art/concepts/descent-production-v1/inspector.html",
+          "art/concepts/descent-production-v1/underhound-validation.json"
+        ],
+        "art/concepts/underhound-poses-v1/combat-1280-normal-attack.png": [
+          "art/concepts/underhound-poses-v1/godot-validation.json"
+        ]
+      },
+      "dynamic_prefix_consumers": {
+        "art/concepts/descent-production-v1/underhound-combat-1280-normal-attack.png": [],
+        "art/concepts/underhound-poses-v1/combat-1280-normal-attack.png": []
+      }
+    },
+    {
+      "sha256": "776f78c8fc0fe58b3148dad370ee173ebcc250a45c9279351c0238a66407b020",
+      "paths": [
+        "art/concepts/interface/pack-heroes-v2/assets/dressing.png",
+        "art/ui/pack-v1/clean-dressing.png"
+      ],
+      "decision": "Retain pending purpose/link review",
+      "consumers": {
+        "art/concepts/interface/pack-heroes-v2/assets/dressing.png": [
+          "art/concepts/interface/navigation-v2/manifest.json",
+          "art/concepts/interface/pack-heroes-v2/manifest.json",
+          "art/concepts/interface/pack-heroes-v3/manifest.json",
+          "art/concepts/interface/pack-heroes-v3/pack-heroes.html",
+          "art/concepts/interface/pack-heroes-v4/combined-kit.html"
+        ],
+        "art/ui/pack-v1/clean-dressing.png": [
+          "art/concepts/interface/pack-heroes-v2/manifest.json",
+          "art/ui/pack-v1/clean-dressing.png.import",
+          "art/ui/pack-v1/manifest.json",
+          "art/ui/pack-v1/pack_view.gd",
+          "tools/art/build_pack_hero_study.py"
+        ]
+      },
+      "dynamic_prefix_consumers": {
+        "art/concepts/interface/pack-heroes-v2/assets/dressing.png": [],
+        "art/ui/pack-v1/clean-dressing.png": []
+      }
+    },
+    {
+      "sha256": "78536c671bb50c98bbc5c441c170a64db7a1d659e8e9c41c7b30baf5abafd24e",
+      "paths": [
+        "art/source/wounded-keeper-v1/defiant/eyes-closed-lash.png",
+        "art/source/wounded-keeper-v1/neutral/eyes-closed-lash.png",
+        "art/source/wounded-keeper-v1/pained/eyes-closed-lash.png"
+      ],
+      "decision": "Retain pending purpose/link review",
+      "consumers": {
+        "art/source/wounded-keeper-v1/defiant/eyes-closed-lash.png": [],
+        "art/source/wounded-keeper-v1/neutral/eyes-closed-lash.png": [],
+        "art/source/wounded-keeper-v1/pained/eyes-closed-lash.png": []
+      },
+      "dynamic_prefix_consumers": {
+        "art/source/wounded-keeper-v1/defiant/eyes-closed-lash.png": [],
+        "art/source/wounded-keeper-v1/neutral/eyes-closed-lash.png": [],
+        "art/source/wounded-keeper-v1/pained/eyes-closed-lash.png": []
+      }
+    },
+    {
+      "sha256": "787ec6ddc75951ee39770ca7a69240d3f8209dadaaef72d8a97a4d074b179274",
+      "paths": [
+        "art/portraits/recruit-roster-v1/brawler-c/preview.png",
+        "art/source/portrait-components-v3/brawler-c/resting-reference.png",
+        "art/source/portrait-pixel-repair-v1/brawler-c/resting-reference.png"
+      ],
+      "decision": "Retain pending purpose/link review",
+      "consumers": {
+        "art/portraits/recruit-roster-v1/brawler-c/preview.png": [
+          "art/concepts/recruit-roster-v1/asset-validation.json",
+          "art/portraits/recruit-roster-v1/brawler-c/preview.png.import",
+          "art/portraits/recruit-roster-v1/catalog.json",
+          "art/source/fixer-v1/preserved-inputs.json"
+        ],
+        "art/source/portrait-components-v3/brawler-c/resting-reference.png": [
+          "art/concepts/portrait-components-v3/components.json",
+          "art/concepts/portrait-drawings-v4/components.json",
+          "art/source/portrait-components-v3/brawler-c/recipe.json"
+        ],
+        "art/source/portrait-pixel-repair-v1/brawler-c/resting-reference.png": []
+      },
+      "dynamic_prefix_consumers": {
+        "art/portraits/recruit-roster-v1/brawler-c/preview.png": [],
+        "art/source/portrait-components-v3/brawler-c/resting-reference.png": [],
+        "art/source/portrait-pixel-repair-v1/brawler-c/resting-reference.png": []
+      }
+    },
+    {
+      "sha256": "7a2582119c9e0244599a33f0f3bdc3a8e8e690f0ff05196e930957cfb2a7b75d",
+      "paths": [
+        "art/portraits/main-heroes-v1/alwen/preview.png",
+        "art/source/portrait-components-v3/alwen/resting-reference.png",
+        "art/source/portrait-pixel-repair-v1/alwen/resting-reference.png"
+      ],
+      "decision": "Retain pending purpose/link review",
+      "consumers": {
+        "art/portraits/main-heroes-v1/alwen/preview.png": [
+          "art/concepts/interface/pack-heroes-v5/combined-kit.html",
+          "art/concepts/interface/pack-heroes-v5/item-data.json",
+          "art/concepts/overlook-v1/catalog.json",
+          "art/portraits/main-heroes-v1/alwen/preview.png.import",
+          "art/source/fixer-v1/preserved-inputs.json",
+          "art/source/overlook-v1/generation.json",
+          "art/source/portrait-frames-v2/generation-manifest.json",
+          "art/source/skills-trainer-v1/generation.json",
+          "data/companions/alwen.tres"
+        ],
+        "art/source/portrait-components-v3/alwen/resting-reference.png": [
+          "art/concepts/portrait-components-v3/components.json",
+          "art/concepts/portrait-drawings-v4/components.json",
+          "art/source/portrait-components-v3/alwen/recipe.json"
+        ],
+        "art/source/portrait-pixel-repair-v1/alwen/resting-reference.png": []
+      },
+      "dynamic_prefix_consumers": {
+        "art/portraits/main-heroes-v1/alwen/preview.png": [],
+        "art/source/portrait-components-v3/alwen/resting-reference.png": [],
+        "art/source/portrait-pixel-repair-v1/alwen/resting-reference.png": []
+      }
+    },
+    {
+      "sha256": "7baf0710272880183a8f477deb535bc322bb4a01184a308290b18655ee2afe1f",
+      "paths": [
+        "art/source/portrait-components-v3/warden-a/eyes-half-ink.png",
+        "art/source/portrait-components-v3/warden-c/eyes-half-ink.png"
+      ],
+      "decision": "Retain pending purpose/link review",
+      "consumers": {
+        "art/source/portrait-components-v3/warden-a/eyes-half-ink.png": [
+          "art/concepts/portrait-components-v3/components.json",
+          "art/source/portrait-components-v3/warden-a/recipe.json"
+        ],
+        "art/source/portrait-components-v3/warden-c/eyes-half-ink.png": [
+          "art/concepts/portrait-components-v3/components.json",
+          "art/source/portrait-components-v3/warden-c/recipe.json"
+        ]
+      },
+      "dynamic_prefix_consumers": {
+        "art/source/portrait-components-v3/warden-a/eyes-half-ink.png": [],
+        "art/source/portrait-components-v3/warden-c/eyes-half-ink.png": []
+      }
+    },
+    {
+      "sha256": "7d1cfca06f022a2695316ce8d92a2d96dad7bf7309245c7242b16936080cfaa9",
+      "paths": [
+        "art/concepts/descent-production-v1/underhound-combat-1278-normal-hurt.png",
+        "art/concepts/underhound-poses-v1/combat-1278-normal-hurt.png"
+      ],
+      "decision": "Retain pending purpose/link review",
+      "consumers": {
+        "art/concepts/descent-production-v1/underhound-combat-1278-normal-hurt.png": [
+          "art/concepts/descent-production-v1/inspector.html",
+          "art/concepts/descent-production-v1/underhound-validation.json"
+        ],
+        "art/concepts/underhound-poses-v1/combat-1278-normal-hurt.png": [
+          "art/concepts/underhound-poses-v1/godot-validation.json"
+        ]
+      },
+      "dynamic_prefix_consumers": {
+        "art/concepts/descent-production-v1/underhound-combat-1278-normal-hurt.png": [],
+        "art/concepts/underhound-poses-v1/combat-1278-normal-hurt.png": []
+      }
+    },
+    {
+      "sha256": "815f2a1feebc97aca41b1a18c6b2126bbf14503b9ddbbf2f858c496774f9bd0d",
+      "paths": [
+        "art/source/wounded-keeper-v1/defiant/mouth-mask.png",
+        "art/source/wounded-keeper-v1/neutral/mouth-mask.png",
+        "art/source/wounded-keeper-v1/pained/mouth-mask.png"
+      ],
+      "decision": "Retain pending purpose/link review",
+      "consumers": {
+        "art/source/wounded-keeper-v1/defiant/mouth-mask.png": [],
+        "art/source/wounded-keeper-v1/neutral/mouth-mask.png": [],
+        "art/source/wounded-keeper-v1/pained/mouth-mask.png": []
+      },
+      "dynamic_prefix_consumers": {
+        "art/source/wounded-keeper-v1/defiant/mouth-mask.png": [],
+        "art/source/wounded-keeper-v1/neutral/mouth-mask.png": [],
+        "art/source/wounded-keeper-v1/pained/mouth-mask.png": []
+      }
+    },
+    {
+      "sha256": "8234d7fff4172340fd893476a0f201c76edc943674258c31dfb85437f3387216",
+      "paths": [
+        "art/source/portrait-drawings-v4/scout-c/eyes-half-lash.png",
+        "art/source/portrait-drawings-v4/warden-b/eyes-half-lash.png"
+      ],
+      "decision": "Retain pending purpose/link review",
+      "consumers": {
+        "art/source/portrait-drawings-v4/scout-c/eyes-half-lash.png": [
+          "art/concepts/portrait-drawings-v4/components.json"
+        ],
+        "art/source/portrait-drawings-v4/warden-b/eyes-half-lash.png": [
+          "art/concepts/portrait-drawings-v4/components.json"
+        ]
+      },
+      "dynamic_prefix_consumers": {
+        "art/source/portrait-drawings-v4/scout-c/eyes-half-lash.png": [],
+        "art/source/portrait-drawings-v4/warden-b/eyes-half-lash.png": []
+      }
+    },
+    {
+      "sha256": "82a48abad87367f35dd782247b54ee9eafa2744cf31f2e6a1e9a5f673f58afab",
+      "paths": [
+        "art/concepts/early-equipment-v1/candidates128/raiders-mantle.png",
+        "art/items/equipment-live-v1/shadow_cape.png"
+      ],
+      "decision": "Retain pending purpose/link review",
+      "consumers": {
+        "art/concepts/early-equipment-v1/candidates128/raiders-mantle.png": [
+          "art/concepts/early-equipment-v1/catalog.json",
+          "art/concepts/early-equipment-v1/inspector.html"
+        ],
+        "art/items/equipment-live-v1/shadow_cape.png": [
+          "art/concepts/equipment-live-v1/inspector.html",
+          "art/items/equipment-live-v1/catalog.json",
+          "art/items/equipment-live-v1/shadow_cape.png.import",
+          "art/source/equipment-live-v1/generation.json",
+          "data/equipment/bases.json"
+        ]
+      },
+      "dynamic_prefix_consumers": {
+        "art/concepts/early-equipment-v1/candidates128/raiders-mantle.png": [],
+        "art/items/equipment-live-v1/shadow_cape.png": []
+      }
+    },
+    {
+      "sha256": "85a5c2dd1b53e228aaed3a6913546ee5bf44a63b052eeb6c9a879d9c41943fce",
+      "paths": [
+        "art/concepts/descent-production-v1/underhound-combat-1280-larger-attack.png",
+        "art/concepts/underhound-poses-v1/combat-1280-larger-attack.png"
+      ],
+      "decision": "Retain pending purpose/link review",
+      "consumers": {
+        "art/concepts/descent-production-v1/underhound-combat-1280-larger-attack.png": [
+          "art/concepts/descent-production-v1/inspector.html",
+          "art/concepts/descent-production-v1/underhound-validation.json"
+        ],
+        "art/concepts/underhound-poses-v1/combat-1280-larger-attack.png": [
+          "art/concepts/underhound-poses-v1/godot-validation.json"
+        ]
+      },
+      "dynamic_prefix_consumers": {
+        "art/concepts/descent-production-v1/underhound-combat-1280-larger-attack.png": [],
+        "art/concepts/underhound-poses-v1/combat-1280-larger-attack.png": []
+      }
+    },
+    {
+      "sha256": "86f4670dcfebed8f8190ee77c9b2cb81937f79eaf9439ecbff8877514a19a6c0",
+      "paths": [
+        "art/concepts/backlog96-v1/camp-notice-phone.png",
+        "art/concepts/campaign-v1/camp-before-phone.png"
+      ],
+      "decision": "Retain pending purpose/link review",
+      "consumers": {
+        "art/concepts/backlog96-v1/camp-notice-phone.png": [],
+        "art/concepts/campaign-v1/camp-before-phone.png": [
+          "docs/camp-dressing-review.md"
+        ]
+      },
+      "dynamic_prefix_consumers": {
+        "art/concepts/backlog96-v1/camp-notice-phone.png": [],
+        "art/concepts/campaign-v1/camp-before-phone.png": []
+      }
+    },
+    {
+      "sha256": "87274d5ca21068274cd5e390964c2b2bc33340e9e59672b2025d858a0bcc6382",
+      "paths": [
+        "art/concepts/descent-horror-v1/unfolding.png",
+        "art/source/descent-horror-v1/unfolding-master.png"
+      ],
+      "decision": "Retain pending purpose/link review",
+      "consumers": {
+        "art/concepts/descent-horror-v1/unfolding.png": [
+          "art/concepts/descent-horror-v1/catalog.json",
+          "art/concepts/descent-horror-v1/inspector.html",
+          "art/concepts/descent-horror-v1/source-validation.json",
+          "art/source/descent-horror-v1/generation.json",
+          "docs/descent-horror-concepts.md"
+        ],
+        "art/source/descent-horror-v1/unfolding-master.png": [
+          "art/concepts/descent-horror-v1/catalog.json",
+          "art/concepts/descent-horror-v1/inspector.html",
+          "art/source/descent-horror-v1/generation.json",
+          "art/source/descent-horror-v1/records/unfolding.json"
+        ]
+      },
+      "dynamic_prefix_consumers": {
+        "art/concepts/descent-horror-v1/unfolding.png": [],
+        "art/source/descent-horror-v1/unfolding-master.png": []
+      }
+    },
+    {
+      "sha256": "899762de55cd569f715e73f0deb136c79213cc452624ed51a3e7be306cb25e9c",
+      "paths": [
+        "art/concepts/descent-horror-v1/sleeper-beyond-first.png",
+        "art/source/descent-horror-v1/sleeper-beyond-first-master.png"
+      ],
+      "decision": "Retain pending purpose/link review",
+      "consumers": {
+        "art/concepts/descent-horror-v1/sleeper-beyond-first.png": [
+          "art/concepts/descent-horror-v1/catalog.json",
+          "art/concepts/descent-horror-v1/inspector.html",
+          "art/concepts/descent-horror-v1/source-validation.json",
+          "art/source/descent-horror-v1/generation.json",
+          "docs/descent-horror-concepts.md"
+        ],
+        "art/source/descent-horror-v1/sleeper-beyond-first-master.png": [
+          "art/concepts/descent-horror-v1/catalog.json",
+          "art/concepts/descent-horror-v1/inspector.html",
+          "art/source/descent-horror-v1/generation.json",
+          "art/source/descent-horror-v1/records/sleeper-beyond-first.json",
+          "art/source/descent-horror-v1/records/sleeper-beyond.json"
+        ]
+      },
+      "dynamic_prefix_consumers": {
+        "art/concepts/descent-horror-v1/sleeper-beyond-first.png": [],
+        "art/source/descent-horror-v1/sleeper-beyond-first-master.png": []
+      }
+    },
+    {
+      "sha256": "8beb81582abd2d92e675252e98e255ff75cb12c4ddae28e6665e6ac399a16478",
+      "paths": [
+        "art/concepts/reference-creatures-v1/pale-hollow.png",
+        "art/source/reference-creatures-v1/pale-hollow-master.png"
+      ],
+      "decision": "Retain pending purpose/link review",
+      "consumers": {
+        "art/concepts/reference-creatures-v1/pale-hollow.png": [
+          "art/concepts/reference-creatures-v1/catalog.json",
+          "art/concepts/reference-creatures-v1/inspector.html",
+          "art/source/reference-creatures-v1/generation.json",
+          "docs/reference-creature-concepts.md"
+        ],
+        "art/source/reference-creatures-v1/pale-hollow-master.png": [
+          "art/concepts/reference-creatures-v1/catalog.json",
+          "art/concepts/reference-creatures-v1/inspector.html",
+          "art/source/reference-creatures-v1/generation.json",
+          "art/source/reference-creatures-v1/records/pale-hollow.json"
+        ]
+      },
+      "dynamic_prefix_consumers": {
+        "art/concepts/reference-creatures-v1/pale-hollow.png": [],
+        "art/source/reference-creatures-v1/pale-hollow-master.png": []
+      }
+    },
+    {
+      "sha256": "90bd7afa6ced8dda763c74e8ce3002e6f9f4708cca75a04d8c36f67d1b5bbea3",
+      "paths": [
+        "art/concepts/reference-creatures-v1/veiled-sovereign.png",
+        "art/source/reference-creatures-v1/veiled-sovereign-master.png"
+      ],
+      "decision": "Retain pending purpose/link review",
+      "consumers": {
+        "art/concepts/reference-creatures-v1/veiled-sovereign.png": [
+          "art/concepts/reference-creatures-v1/catalog.json",
+          "art/concepts/reference-creatures-v1/inspector.html",
+          "art/source/reference-creatures-v1/generation.json",
+          "docs/reference-creature-concepts.md"
+        ],
+        "art/source/reference-creatures-v1/veiled-sovereign-master.png": [
+          "art/concepts/reference-creatures-v1/catalog.json",
+          "art/concepts/reference-creatures-v1/inspector.html",
+          "art/source/reference-creatures-v1/generation.json",
+          "art/source/reference-creatures-v1/records/veiled-sovereign.json"
+        ]
+      },
+      "dynamic_prefix_consumers": {
+        "art/concepts/reference-creatures-v1/veiled-sovereign.png": [],
+        "art/source/reference-creatures-v1/veiled-sovereign-master.png": []
+      }
+    },
+    {
+      "sha256": "90c49060d21e8d05b85cd52220259a5dae7757c8b368cd9ada749af98fd2d04f",
+      "paths": [
+        "art/concepts/descent-production-v1/underhound-combat-1278-larger-hurt.png",
+        "art/concepts/underhound-poses-v1/combat-1278-larger-hurt.png"
+      ],
+      "decision": "Retain pending purpose/link review",
+      "consumers": {
+        "art/concepts/descent-production-v1/underhound-combat-1278-larger-hurt.png": [
+          "art/concepts/descent-production-v1/inspector.html",
+          "art/concepts/descent-production-v1/underhound-validation.json"
+        ],
+        "art/concepts/underhound-poses-v1/combat-1278-larger-hurt.png": [
+          "art/concepts/underhound-poses-v1/godot-validation.json"
+        ]
+      },
+      "dynamic_prefix_consumers": {
+        "art/concepts/descent-production-v1/underhound-combat-1278-larger-hurt.png": [],
+        "art/concepts/underhound-poses-v1/combat-1278-larger-hurt.png": []
+      }
+    },
+    {
+      "sha256": "9121d5b0c7ae9a4908ac08cd89673cc8755a1894827abf55b7f485ec07c0d2e5",
+      "paths": [
+        "art/concepts/descent-horror-v1/drowned-bell-revised.png",
+        "art/source/descent-horror-v1/drowned-bell-revised-master.png"
+      ],
+      "decision": "Retain pending purpose/link review",
+      "consumers": {
+        "art/concepts/descent-horror-v1/drowned-bell-revised.png": [
+          "art/concepts/descent-horror-v1/catalog.json",
+          "art/concepts/descent-horror-v1/inspector.html",
+          "art/concepts/descent-horror-v1/source-validation.json",
+          "art/source/descent-horror-v1/generation.json",
+          "docs/descent-horror-concepts.md"
+        ],
+        "art/source/descent-horror-v1/drowned-bell-revised-master.png": [
+          "art/concepts/descent-horror-v1/catalog.json",
+          "art/concepts/descent-horror-v1/inspector.html",
+          "art/source/descent-horror-v1/generation.json",
+          "art/source/descent-horror-v1/records/drowned-bell-revised.json"
+        ]
+      },
+      "dynamic_prefix_consumers": {
+        "art/concepts/descent-horror-v1/drowned-bell-revised.png": [],
+        "art/source/descent-horror-v1/drowned-bell-revised-master.png": []
+      }
+    },
+    {
+      "sha256": "91b557ac965463d4686c482f229b5a99cb55835513778bef31cd58520c312c60",
+      "paths": [
+        "art/source/portrait-drawings-v4/brawler-c/eyes-closed-lash.png",
+        "art/source/portrait-drawings-v4/scout-c/eyes-closed-lash.png",
+        "art/source/portrait-drawings-v4/warden-b/eyes-closed-lash.png"
+      ],
+      "decision": "Retain pending purpose/link review",
+      "consumers": {
+        "art/source/portrait-drawings-v4/brawler-c/eyes-closed-lash.png": [
+          "art/concepts/portrait-drawings-v4/components.json"
+        ],
+        "art/source/portrait-drawings-v4/scout-c/eyes-closed-lash.png": [
+          "art/concepts/portrait-drawings-v4/components.json"
+        ],
+        "art/source/portrait-drawings-v4/warden-b/eyes-closed-lash.png": [
+          "art/concepts/portrait-drawings-v4/components.json"
+        ]
+      },
+      "dynamic_prefix_consumers": {
+        "art/source/portrait-drawings-v4/brawler-c/eyes-closed-lash.png": [],
+        "art/source/portrait-drawings-v4/scout-c/eyes-closed-lash.png": [],
+        "art/source/portrait-drawings-v4/warden-b/eyes-closed-lash.png": []
+      }
+    },
+    {
+      "sha256": "944921c44d6053c7c53e1baf6b26eef097dffc0e8ac33c9f6a0f0d9d603f0833",
+      "paths": [
+        "art/concepts/results-v1/spoils-fade-phone.png",
+        "art/concepts/results-v1/spoils-fire-phone.png",
+        "art/concepts/results-v1/spoils-pierce-phone.png",
+        "art/concepts/results-v1/spoils-slash-phone.png",
+        "art/concepts/results-v1/spoils-smash-phone.png"
+      ],
+      "decision": "Retain pending purpose/link review",
+      "consumers": {
+        "art/concepts/results-v1/spoils-fade-phone.png": [],
+        "art/concepts/results-v1/spoils-fire-phone.png": [],
+        "art/concepts/results-v1/spoils-pierce-phone.png": [],
+        "art/concepts/results-v1/spoils-slash-phone.png": [],
+        "art/concepts/results-v1/spoils-smash-phone.png": []
+      },
+      "dynamic_prefix_consumers": {
+        "art/concepts/results-v1/spoils-fade-phone.png": [],
+        "art/concepts/results-v1/spoils-fire-phone.png": [],
+        "art/concepts/results-v1/spoils-pierce-phone.png": [],
+        "art/concepts/results-v1/spoils-slash-phone.png": [],
+        "art/concepts/results-v1/spoils-smash-phone.png": []
+      }
+    },
+    {
+      "sha256": "97da458815535e6e44da059cfd0cf75b380129f10a95c47e62addc7424e678f7",
+      "paths": [
+        "art/portraits/fixer-v1/fixer-a/bandage.png",
+        "art/portraits/fixer-v1/fixer-c/bandage.png"
+      ],
+      "decision": "Retain pending purpose/link review",
+      "consumers": {
+        "art/portraits/fixer-v1/fixer-a/bandage.png": [
+          "art/concepts/fixer-v1/inspector.html",
+          "art/portraits/fixer-v1/fixer-a/bandage.png.import",
+          "data/portraits/fixer-v1/fixer-a.tres"
+        ],
+        "art/portraits/fixer-v1/fixer-c/bandage.png": [
+          "art/concepts/fixer-v1/inspector.html",
+          "art/portraits/fixer-v1/fixer-c/bandage.png.import",
+          "data/portraits/fixer-v1/fixer-c.tres"
+        ]
+      },
+      "dynamic_prefix_consumers": {
+        "art/portraits/fixer-v1/fixer-a/bandage.png": [],
+        "art/portraits/fixer-v1/fixer-c/bandage.png": []
+      }
+    },
+    {
+      "sha256": "9b5251ead2eaacfac07599be1fbc59c31c4bbd276aeb28584f4ea90f959346a8",
+      "paths": [
+        "art/concepts/interface/pack-heroes-v2/assets/ration.png",
+        "art/items/pack-64-v1/ration.png"
+      ],
+      "decision": "Retain pending purpose/link review",
+      "consumers": {
+        "art/concepts/interface/pack-heroes-v2/assets/ration.png": [
+          "art/concepts/interface/navigation-v2/manifest.json",
+          "art/concepts/interface/pack-heroes-v2/manifest.json",
+          "art/concepts/interface/pack-heroes-v3/manifest.json",
+          "art/concepts/interface/pack-heroes-v3/pack-heroes.html",
+          "art/concepts/interface/pack-heroes-v4/combined-kit.html"
+        ],
+        "art/items/pack-64-v1/ration.png": [
+          "art/concepts/interface/pack-heroes-v2/manifest.json",
+          "art/expedition-v1/validation.json",
+          "art/items/pack-64-v1/ration.png.import",
+          "art/items/refined-v2/catalog.json",
+          "art/ui/pack-v1/manifest.json",
+          "tools/art/build_pack_hero_study.py"
+        ]
+      },
+      "dynamic_prefix_consumers": {
+        "art/concepts/interface/pack-heroes-v2/assets/ration.png": [],
+        "art/items/pack-64-v1/ration.png": []
+      }
+    },
+    {
+      "sha256": "9d66f724f211756eeec8f6e209ed853e6d68eed714184bb308f079a0bf632ffe",
+      "paths": [
+        "art/enemies/underhound-v1/idle.png",
+        "art/enemies/underhound-v2/idle.png"
+      ],
+      "decision": "Retain pending purpose/link review",
+      "consumers": {
+        "art/enemies/underhound-v1/idle.png": [
+          "NOTES.md",
+          "art/concepts/underhound-idle-v1/inspector.html",
+          "art/concepts/underhound-poses-v1/inspector.html",
+          "art/concepts/underhound-poses-v1/source-validation.json",
+          "art/enemies/underhound-v1/frames.tres",
+          "art/enemies/underhound-v1/idle.png.import",
+          "art/source/descent-production-v1/generation.json",
+          "art/source/descent-production-v1/lineage.json",
+          "art/source/underhound-v1/poses.json",
+          "docs/underhound-idle.md",
+          "tools/art/build_descent_production.py",
+          "tools/art/build_underhound_idle.py",
+          "tools/art/check_underhound_idle.gd"
+        ],
+        "art/enemies/underhound-v2/idle.png": [
+          "art/concepts/descent-production-v1/inspector.html",
+          "art/enemies/underhound-v2/frames.tres",
+          "art/enemies/underhound-v2/idle.png.import",
+          "art/source/shepherd-gate-v1/generation.json",
+          "art/ui/expedition-v1/thumbnails/catalog.json",
+          "tools/art/build_shepherd_gate.py"
+        ]
+      },
+      "dynamic_prefix_consumers": {
+        "art/enemies/underhound-v1/idle.png": [],
+        "art/enemies/underhound-v2/idle.png": []
+      }
+    },
+    {
+      "sha256": "9e975070d64922012f9300dd42060f3e968b6b3b3249c7d0285231071cbb05b4",
+      "paths": [
+        "art/enemies/underhound-v1/attack.png",
+        "art/enemies/underhound-v2/attack.png"
+      ],
+      "decision": "Retain pending purpose/link review",
+      "consumers": {
+        "art/enemies/underhound-v1/attack.png": [
+          "art/concepts/underhound-poses-v1/inspector.html",
+          "art/enemies/underhound-v1/attack.png.import",
+          "art/enemies/underhound-v1/frames.tres",
+          "art/source/descent-production-v1/generation.json"
+        ],
+        "art/enemies/underhound-v2/attack.png": [
+          "art/concepts/descent-production-v1/inspector.html",
+          "art/enemies/underhound-v2/attack.png.import",
+          "art/enemies/underhound-v2/frames.tres"
+        ]
+      },
+      "dynamic_prefix_consumers": {
+        "art/enemies/underhound-v1/attack.png": [],
+        "art/enemies/underhound-v2/attack.png": []
+      }
+    },
+    {
+      "sha256": "9fa932ac790b30641c2e6aa2ba068e9f59ab3f9b52b5fff3899ae394394c7378",
+      "paths": [
+        "art/concepts/descent-production-v1/underhound-combat-1278-larger-attack.png",
+        "art/concepts/underhound-poses-v1/combat-1278-larger-attack.png"
+      ],
+      "decision": "Retain pending purpose/link review",
+      "consumers": {
+        "art/concepts/descent-production-v1/underhound-combat-1278-larger-attack.png": [
+          "art/concepts/descent-production-v1/inspector.html",
+          "art/concepts/descent-production-v1/underhound-validation.json"
+        ],
+        "art/concepts/underhound-poses-v1/combat-1278-larger-attack.png": [
+          "art/concepts/underhound-poses-v1/godot-validation.json"
+        ]
+      },
+      "dynamic_prefix_consumers": {
+        "art/concepts/descent-production-v1/underhound-combat-1278-larger-attack.png": [],
+        "art/concepts/underhound-poses-v1/combat-1278-larger-attack.png": []
+      }
+    },
+    {
+      "sha256": "a00ef1a9cc3ebbda5574dd2d24d25b20c509d6e9f8067d768efce3e052f1be99",
+      "paths": [
+        "art/concepts/reference-creatures-v1/ribbound-wraith.png",
+        "art/source/reference-creatures-v1/ribbound-wraith-master.png"
+      ],
+      "decision": "Retain pending purpose/link review",
+      "consumers": {
+        "art/concepts/reference-creatures-v1/ribbound-wraith.png": [
+          "art/concepts/reference-creatures-v1/catalog.json",
+          "art/concepts/reference-creatures-v1/inspector.html",
+          "art/source/reference-creatures-v1/generation.json",
+          "docs/reference-creature-concepts.md"
+        ],
+        "art/source/reference-creatures-v1/ribbound-wraith-master.png": [
+          "art/concepts/reference-creatures-v1/catalog.json",
+          "art/concepts/reference-creatures-v1/inspector.html",
+          "art/source/reference-creatures-v1/generation.json",
+          "art/source/reference-creatures-v1/records/ribbound-wraith.json"
+        ]
+      },
+      "dynamic_prefix_consumers": {
+        "art/concepts/reference-creatures-v1/ribbound-wraith.png": [],
+        "art/source/reference-creatures-v1/ribbound-wraith-master.png": []
+      }
+    },
+    {
+      "sha256": "a0745b4c33ac0e657869412d9ddb6ff115692bd163febade3898d3d4200f747f",
+      "paths": [
+        "art/concepts/early-equipment-v1/candidates128/notched-falchion.png",
+        "art/items/equipment-live-v1/goblin_cleaver.png"
+      ],
+      "decision": "Retain pending purpose/link review",
+      "consumers": {
+        "art/concepts/early-equipment-v1/candidates128/notched-falchion.png": [
+          "art/concepts/early-equipment-v1/catalog.json",
+          "art/concepts/early-equipment-v1/inspector.html"
+        ],
+        "art/items/equipment-live-v1/goblin_cleaver.png": [
+          "art/concepts/equipment-live-v1/inspector.html",
+          "art/items/equipment-live-v1/catalog.json",
+          "art/items/equipment-live-v1/goblin_cleaver.png.import",
+          "art/source/equipment-live-v1/generation.json",
+          "data/equipment/bases.json"
+        ]
+      },
+      "dynamic_prefix_consumers": {
+        "art/concepts/early-equipment-v1/candidates128/notched-falchion.png": [],
+        "art/items/equipment-live-v1/goblin_cleaver.png": []
+      }
+    },
+    {
+      "sha256": "a120a5b804abbaa1c5dfb17f687bbcd1679a9784d8b0b13de5278a53d8bf9d30",
+      "paths": [
+        "art/source/portrait-drawings-v4/brawler-a/eyes-half-iris.png",
+        "art/source/portrait-drawings-v4/scout-a/eyes-half-iris.png",
+        "art/source/portrait-drawings-v4/scout-b/eyes-half-iris.png"
+      ],
+      "decision": "Retain pending purpose/link review",
+      "consumers": {
+        "art/source/portrait-drawings-v4/brawler-a/eyes-half-iris.png": [
+          "art/concepts/portrait-drawings-v4/components.json"
+        ],
+        "art/source/portrait-drawings-v4/scout-a/eyes-half-iris.png": [
+          "art/concepts/portrait-drawings-v4/components.json"
+        ],
+        "art/source/portrait-drawings-v4/scout-b/eyes-half-iris.png": [
+          "art/concepts/portrait-drawings-v4/components.json"
+        ]
+      },
+      "dynamic_prefix_consumers": {
+        "art/source/portrait-drawings-v4/brawler-a/eyes-half-iris.png": [],
+        "art/source/portrait-drawings-v4/scout-a/eyes-half-iris.png": [],
+        "art/source/portrait-drawings-v4/scout-b/eyes-half-iris.png": []
+      }
+    },
+    {
+      "sha256": "a271fe93d320673661a4d91aa3ced4ba48cdc76f939372507ca1cfd780e676eb",
+      "paths": [
+        "art/portraits/recruit-roster-v1/brawler-a/preview.png",
+        "art/source/portrait-components-v3/brawler-a/resting-reference.png",
+        "art/source/portrait-pixel-repair-v1/brawler-a/resting-reference.png"
+      ],
+      "decision": "Retain pending purpose/link review",
+      "consumers": {
+        "art/portraits/recruit-roster-v1/brawler-a/preview.png": [
+          "art/concepts/recruit-roster-v1/asset-validation.json",
+          "art/portraits/recruit-roster-v1/brawler-a/preview.png.import",
+          "art/portraits/recruit-roster-v1/catalog.json",
+          "art/source/fixer-v1/preserved-inputs.json"
+        ],
+        "art/source/portrait-components-v3/brawler-a/resting-reference.png": [
+          "art/concepts/portrait-components-v3/components.json",
+          "art/concepts/portrait-drawings-v4/components.json",
+          "art/source/portrait-components-v3/brawler-a/recipe.json"
+        ],
+        "art/source/portrait-pixel-repair-v1/brawler-a/resting-reference.png": []
+      },
+      "dynamic_prefix_consumers": {
+        "art/portraits/recruit-roster-v1/brawler-a/preview.png": [],
+        "art/source/portrait-components-v3/brawler-a/resting-reference.png": [],
+        "art/source/portrait-pixel-repair-v1/brawler-a/resting-reference.png": []
+      }
+    },
+    {
+      "sha256": "a2f0edb111b6c4a3e44e79d7f43bfb0bddd84845b68790b41814c249f8e5db99",
+      "paths": [
+        "art/concepts/descent-production-v1/underhound-combat-1278-normal-attack.png",
+        "art/concepts/underhound-poses-v1/combat-1278-normal-attack.png"
+      ],
+      "decision": "Retain pending purpose/link review",
+      "consumers": {
+        "art/concepts/descent-production-v1/underhound-combat-1278-normal-attack.png": [
+          "art/concepts/descent-production-v1/inspector.html",
+          "art/concepts/descent-production-v1/underhound-validation.json"
+        ],
+        "art/concepts/underhound-poses-v1/combat-1278-normal-attack.png": [
+          "art/concepts/underhound-poses-v1/godot-validation.json"
+        ]
+      },
+      "dynamic_prefix_consumers": {
+        "art/concepts/descent-production-v1/underhound-combat-1278-normal-attack.png": [],
+        "art/concepts/underhound-poses-v1/combat-1278-normal-attack.png": []
+      }
+    },
+    {
+      "sha256": "a581a75424a8c90aa656caedbb412a309f9a2aed8947fd77e90f6e52fa7b0a0d",
+      "paths": [
+        "art/concepts/results-v1/spoils-fade-desktop.png",
+        "art/concepts/results-v1/spoils-fire-desktop.png",
+        "art/concepts/results-v1/spoils-pierce-desktop.png",
+        "art/concepts/results-v1/spoils-slash-desktop.png",
+        "art/concepts/results-v1/spoils-smash-desktop.png"
+      ],
+      "decision": "Retain pending purpose/link review",
+      "consumers": {
+        "art/concepts/results-v1/spoils-fade-desktop.png": [],
+        "art/concepts/results-v1/spoils-fire-desktop.png": [],
+        "art/concepts/results-v1/spoils-pierce-desktop.png": [],
+        "art/concepts/results-v1/spoils-slash-desktop.png": [],
+        "art/concepts/results-v1/spoils-smash-desktop.png": []
+      },
+      "dynamic_prefix_consumers": {
+        "art/concepts/results-v1/spoils-fade-desktop.png": [],
+        "art/concepts/results-v1/spoils-fire-desktop.png": [],
+        "art/concepts/results-v1/spoils-pierce-desktop.png": [],
+        "art/concepts/results-v1/spoils-slash-desktop.png": [],
+        "art/concepts/results-v1/spoils-smash-desktop.png": []
+      }
+    },
+    {
+      "sha256": "a900c69c0b2d8215b3841f7cbbaa275505e317fbfbff989cc6a1622094c94dde",
+      "paths": [
+        "art/dressing/cave-v1/pale-mushrooms.png",
+        "art/dressing/cave-v2/floor-fungus.png"
+      ],
+      "decision": "Retain pending purpose/link review",
+      "consumers": {
+        "art/dressing/cave-v1/pale-mushrooms.png": [
+          "art/concepts/cave-dressing-v1/inspector.html",
+          "art/concepts/descent-finish-v1/inspector.html",
+          "art/concepts/descent-finish-v1/source-validation.json",
+          "art/dressing/cave-v1/catalog.json",
+          "art/dressing/cave-v1/pale-mushrooms.png.import",
+          "art/dressing/cave-v1/pale-mushrooms.tscn",
+          "art/dressing/cave-v2/catalog.json",
+          "art/source/cave-dressing-v2/reused-inputs.json",
+          "tools/art/build_descent_finish.py",
+          "tools/art/validate_descent_finish.py"
+        ],
+        "art/dressing/cave-v2/floor-fungus.png": [
+          "art/concepts/descent-finish-v1/inspector.html",
+          "art/concepts/fungal-caverns-v1/reused-assets.json",
+          "art/dressing/cave-v2/catalog.json",
+          "art/dressing/cave-v2/floor-fungus-lit.tscn",
+          "art/dressing/cave-v2/floor-fungus.png.import",
+          "art/dressing/cave-v2/floor-fungus.tscn",
+          "tools/art/validate_descent_finish.py"
+        ]
+      },
+      "dynamic_prefix_consumers": {
+        "art/dressing/cave-v1/pale-mushrooms.png": [
+          "scripts/dressing.gd",
+          "scripts/fungal_dressing.gd"
+        ],
+        "art/dressing/cave-v2/floor-fungus.png": [
+          "scripts/city_dressing.gd",
+          "scripts/fungal_dressing.gd"
+        ]
+      }
+    },
+    {
+      "sha256": "aae3d2ff98fd323995168c2878e9bb0a91d85b4f6bb074840bba837c6814436e",
+      "paths": [
+        "art/source/dark-elves-v1/dark-elf-man/eyes-closed-iris.png",
+        "art/source/dark-elves-v1/dark-elf-woman/eyes-closed-iris.png",
+        "art/source/elves-v1/elf-man/eyes-closed-iris.png",
+        "art/source/elves-v1/elf-woman/eyes-closed-iris.png",
+        "art/source/fixer-v1/fixer-a-closed-iris.png",
+        "art/source/fixer-v1/fixer-b-closed-iris.png",
+        "art/source/fixer-v1/fixer-c-closed-iris.png",
+        "art/source/portrait-drawings-v4/alwen/eyes-closed-iris.png",
+        "art/source/portrait-drawings-v4/brawler-a/eyes-closed-iris.png",
+        "art/source/portrait-drawings-v4/brawler-b/eyes-closed-iris.png",
+        "art/source/portrait-drawings-v4/brawler-c/eyes-closed-iris.png",
+        "art/source/portrait-drawings-v4/corin/eyes-closed-iris.png",
+        "art/source/portrait-drawings-v4/mara/eyes-closed-iris.png",
+        "art/source/portrait-drawings-v4/scout-a/eyes-closed-iris.png",
+        "art/source/portrait-drawings-v4/scout-b/eyes-closed-iris.png",
+        "art/source/portrait-drawings-v4/scout-c/eyes-closed-iris.png",
+        "art/source/portrait-drawings-v4/warden-a/eyes-closed-iris.png",
+        "art/source/portrait-drawings-v4/warden-b/eyes-closed-iris.png",
+        "art/source/portrait-drawings-v4/warden-c/eyes-closed-iris.png",
+        "art/source/wounded-keeper-v1/defiant/eyes-closed-iris.png",
+        "art/source/wounded-keeper-v1/neutral/eyes-closed-iris.png",
+        "art/source/wounded-keeper-v1/pained/eyes-closed-iris.png"
+      ],
+      "decision": "Retain pending purpose/link review",
+      "consumers": {
+        "art/source/dark-elves-v1/dark-elf-man/eyes-closed-iris.png": [],
+        "art/source/dark-elves-v1/dark-elf-woman/eyes-closed-iris.png": [],
+        "art/source/elves-v1/elf-man/eyes-closed-iris.png": [],
+        "art/source/elves-v1/elf-woman/eyes-closed-iris.png": [],
+        "art/source/fixer-v1/fixer-a-closed-iris.png": [],
+        "art/source/fixer-v1/fixer-b-closed-iris.png": [],
+        "art/source/fixer-v1/fixer-c-closed-iris.png": [],
+        "art/source/portrait-drawings-v4/alwen/eyes-closed-iris.png": [
+          "art/concepts/portrait-drawings-v4/components.json"
+        ],
+        "art/source/portrait-drawings-v4/brawler-a/eyes-closed-iris.png": [
+          "art/concepts/portrait-drawings-v4/components.json"
+        ],
+        "art/source/portrait-drawings-v4/brawler-b/eyes-closed-iris.png": [
+          "art/concepts/portrait-drawings-v4/components.json"
+        ],
+        "art/source/portrait-drawings-v4/brawler-c/eyes-closed-iris.png": [
+          "art/concepts/portrait-drawings-v4/components.json"
+        ],
+        "art/source/portrait-drawings-v4/corin/eyes-closed-iris.png": [
+          "art/concepts/portrait-drawings-v4/components.json"
+        ],
+        "art/source/portrait-drawings-v4/mara/eyes-closed-iris.png": [
+          "art/concepts/portrait-drawings-v4/components.json"
+        ],
+        "art/source/portrait-drawings-v4/scout-a/eyes-closed-iris.png": [
+          "art/concepts/portrait-drawings-v4/components.json"
+        ],
+        "art/source/portrait-drawings-v4/scout-b/eyes-closed-iris.png": [
+          "art/concepts/portrait-drawings-v4/components.json"
+        ],
+        "art/source/portrait-drawings-v4/scout-c/eyes-closed-iris.png": [
+          "art/concepts/portrait-drawings-v4/components.json"
+        ],
+        "art/source/portrait-drawings-v4/warden-a/eyes-closed-iris.png": [
+          "art/concepts/portrait-drawings-v4/components.json"
+        ],
+        "art/source/portrait-drawings-v4/warden-b/eyes-closed-iris.png": [
+          "art/concepts/portrait-drawings-v4/components.json"
+        ],
+        "art/source/portrait-drawings-v4/warden-c/eyes-closed-iris.png": [
+          "art/concepts/portrait-drawings-v4/components.json"
+        ],
+        "art/source/wounded-keeper-v1/defiant/eyes-closed-iris.png": [],
+        "art/source/wounded-keeper-v1/neutral/eyes-closed-iris.png": [],
+        "art/source/wounded-keeper-v1/pained/eyes-closed-iris.png": []
+      },
+      "dynamic_prefix_consumers": {
+        "art/source/dark-elves-v1/dark-elf-man/eyes-closed-iris.png": [],
+        "art/source/dark-elves-v1/dark-elf-woman/eyes-closed-iris.png": [],
+        "art/source/elves-v1/elf-man/eyes-closed-iris.png": [],
+        "art/source/elves-v1/elf-woman/eyes-closed-iris.png": [],
+        "art/source/fixer-v1/fixer-a-closed-iris.png": [],
+        "art/source/fixer-v1/fixer-b-closed-iris.png": [],
+        "art/source/fixer-v1/fixer-c-closed-iris.png": [],
+        "art/source/portrait-drawings-v4/alwen/eyes-closed-iris.png": [],
+        "art/source/portrait-drawings-v4/brawler-a/eyes-closed-iris.png": [],
+        "art/source/portrait-drawings-v4/brawler-b/eyes-closed-iris.png": [],
+        "art/source/portrait-drawings-v4/brawler-c/eyes-closed-iris.png": [],
+        "art/source/portrait-drawings-v4/corin/eyes-closed-iris.png": [],
+        "art/source/portrait-drawings-v4/mara/eyes-closed-iris.png": [],
+        "art/source/portrait-drawings-v4/scout-a/eyes-closed-iris.png": [],
+        "art/source/portrait-drawings-v4/scout-b/eyes-closed-iris.png": [],
+        "art/source/portrait-drawings-v4/scout-c/eyes-closed-iris.png": [],
+        "art/source/portrait-drawings-v4/warden-a/eyes-closed-iris.png": [],
+        "art/source/portrait-drawings-v4/warden-b/eyes-closed-iris.png": [],
+        "art/source/portrait-drawings-v4/warden-c/eyes-closed-iris.png": [],
+        "art/source/wounded-keeper-v1/defiant/eyes-closed-iris.png": [],
+        "art/source/wounded-keeper-v1/neutral/eyes-closed-iris.png": [],
+        "art/source/wounded-keeper-v1/pained/eyes-closed-iris.png": []
+      }
+    },
+    {
+      "sha256": "b57d27ef3431ae22428246d8593072011ea6d7bf0a5984ec2646357853344d16",
+      "paths": [
+        "art/concepts/descent-horror-v1/sleeper-beyond.png",
+        "art/source/descent-horror-v1/sleeper-beyond-master.png"
+      ],
+      "decision": "Retain pending purpose/link review",
+      "consumers": {
+        "art/concepts/descent-horror-v1/sleeper-beyond.png": [
+          "art/concepts/descent-horror-v1/catalog.json",
+          "art/concepts/descent-horror-v1/inspector.html",
+          "art/concepts/descent-horror-v1/source-validation.json",
+          "art/source/descent-horror-v1/generation.json",
+          "art/source/descent-horror-v1/records/sleeper-beyond-revised.json",
+          "docs/descent-horror-concepts.md"
+        ],
+        "art/source/descent-horror-v1/sleeper-beyond-master.png": [
+          "art/concepts/descent-horror-v1/catalog.json",
+          "art/concepts/descent-horror-v1/inspector.html",
+          "art/source/descent-horror-v1/generation.json",
+          "art/source/descent-horror-v1/records/sleeper-beyond.json"
+        ]
+      },
+      "dynamic_prefix_consumers": {
+        "art/concepts/descent-horror-v1/sleeper-beyond.png": [],
+        "art/source/descent-horror-v1/sleeper-beyond-master.png": []
+      }
+    },
+    {
+      "sha256": "b7368d921d8a5bc6bf577b5ef540e713e3d61ff678847fe09fa9419f0b1f1149",
+      "paths": [
+        "art/concepts/campaign-v1/camp-after-1278.png",
+        "art/concepts/campaign-v1/camp-after-phone.png"
+      ],
+      "decision": "Retain pending purpose/link review",
+      "consumers": {
+        "art/concepts/campaign-v1/camp-after-1278.png": [],
+        "art/concepts/campaign-v1/camp-after-phone.png": [
+          "art/source/camp-organic-v2/generation-manifest.json",
+          "docs/camp-dressing-review.md",
+          "docs/campaign-art-pass.md"
+        ]
+      },
+      "dynamic_prefix_consumers": {
+        "art/concepts/campaign-v1/camp-after-1278.png": [],
+        "art/concepts/campaign-v1/camp-after-phone.png": []
+      }
+    },
+    {
+      "sha256": "bc2e6ac911d13097dfe152f05a96a7b1ff857b5b32a367416e207f250b45a489",
+      "paths": [
+        "art/portraits/recruit-roster-v1/warden-c/preview.png",
+        "art/source/portrait-components-v3/warden-c/resting-reference.png",
+        "art/source/portrait-pixel-repair-v1/warden-c/resting-reference.png"
+      ],
+      "decision": "Retain pending purpose/link review",
+      "consumers": {
+        "art/portraits/recruit-roster-v1/warden-c/preview.png": [
+          "art/concepts/recruit-roster-v1/asset-validation.json",
+          "art/portraits/recruit-roster-v1/catalog.json",
+          "art/portraits/recruit-roster-v1/warden-c/preview.png.import",
+          "art/source/fixer-v1/preserved-inputs.json"
+        ],
+        "art/source/portrait-components-v3/warden-c/resting-reference.png": [
+          "art/concepts/portrait-components-v3/components.json",
+          "art/concepts/portrait-drawings-v4/components.json",
+          "art/source/portrait-components-v3/warden-c/recipe.json"
+        ],
+        "art/source/portrait-pixel-repair-v1/warden-c/resting-reference.png": []
+      },
+      "dynamic_prefix_consumers": {
+        "art/portraits/recruit-roster-v1/warden-c/preview.png": [],
+        "art/source/portrait-components-v3/warden-c/resting-reference.png": [],
+        "art/source/portrait-pixel-repair-v1/warden-c/resting-reference.png": []
+      }
+    },
+    {
+      "sha256": "bf65d54f2d65c4857ba0373ca44e98f02c9b98956be544f9106d6eaf521823de",
+      "paths": [
+        "art/concepts/descent-horror-v1/sleeper-beyond-revised.png",
+        "art/source/descent-horror-v1/sleeper-beyond-revised-master.png"
+      ],
+      "decision": "Retain pending purpose/link review",
+      "consumers": {
+        "art/concepts/descent-horror-v1/sleeper-beyond-revised.png": [
+          "art/concepts/descent-horror-v1/catalog.json",
+          "art/concepts/descent-horror-v1/inspector.html",
+          "art/concepts/descent-horror-v1/source-validation.json",
+          "art/source/descent-horror-v1/generation.json",
+          "docs/descent-horror-concepts.md"
+        ],
+        "art/source/descent-horror-v1/sleeper-beyond-revised-master.png": [
+          "art/concepts/descent-horror-v1/catalog.json",
+          "art/concepts/descent-horror-v1/inspector.html",
+          "art/source/descent-horror-v1/generation.json",
+          "art/source/descent-horror-v1/records/sleeper-beyond-revised.json"
+        ]
+      },
+      "dynamic_prefix_consumers": {
+        "art/concepts/descent-horror-v1/sleeper-beyond-revised.png": [],
+        "art/source/descent-horror-v1/sleeper-beyond-revised-master.png": []
+      }
+    },
+    {
+      "sha256": "bff80449dcdf9389e8919717237b999a2e4731bcf3b0e1be2c4eef2356df3bf6",
+      "paths": [
+        "art/portraits/fixer-v1/fixer-b/blood.png",
+        "art/portraits/fixer-v1/fixer-c/blood.png"
+      ],
+      "decision": "Retain pending purpose/link review",
+      "consumers": {
+        "art/portraits/fixer-v1/fixer-b/blood.png": [
+          "art/concepts/fixer-v1/inspector.html",
+          "art/portraits/fixer-v1/fixer-b/blood.png.import",
+          "data/portraits/fixer-v1/fixer-b.tres"
+        ],
+        "art/portraits/fixer-v1/fixer-c/blood.png": [
+          "art/concepts/fixer-v1/inspector.html",
+          "art/portraits/fixer-v1/fixer-c/blood.png.import",
+          "data/portraits/fixer-v1/fixer-c.tres"
+        ]
+      },
+      "dynamic_prefix_consumers": {
+        "art/portraits/fixer-v1/fixer-b/blood.png": [],
+        "art/portraits/fixer-v1/fixer-c/blood.png": []
+      }
+    },
+    {
+      "sha256": "c0124301973ffe154340fb90fead0f95075e4a7d4415ca0e4274ab9e90bae5d6",
+      "paths": [
+        "art/enemies/campaign-v1/archer/attack.png",
+        "art/enemies/campaign-v1/archer/draw.png"
+      ],
+      "decision": "Retain pending purpose/link review",
+      "consumers": {
+        "art/enemies/campaign-v1/archer/attack.png": [
+          "art/concepts/campaign-v1/asset-validation.json",
+          "art/concepts/monsters-v1/source-validation.json",
+          "art/enemies/campaign-v1/archer/attack.png.import",
+          "art/enemies/campaign-v1/archer/frames.tres",
+          "art/source/monsters-v1/preserved-art.json"
+        ],
+        "art/enemies/campaign-v1/archer/draw.png": [
+          "art/concepts/campaign-v1/asset-validation.json",
+          "art/concepts/monsters-v1/source-validation.json",
+          "art/enemies/campaign-v1/archer/draw.png.import",
+          "art/enemies/campaign-v1/archer/frames.tres",
+          "art/source/monsters-v1/preserved-art.json"
+        ]
+      },
+      "dynamic_prefix_consumers": {
+        "art/enemies/campaign-v1/archer/attack.png": [],
+        "art/enemies/campaign-v1/archer/draw.png": []
+      }
+    },
+    {
+      "sha256": "c0c4eb44d4deccf0c5be4fe00ac029b37bfa9da2ae220ba5c5d27309c2654868",
+      "paths": [
+        "art/concepts/interface/gothic-buttons-v1/assets/brass-left.svg",
+        "art/source/reliquary-brass-v1/brass-left.svg"
+      ],
+      "decision": "Retain pending purpose/link review",
+      "consumers": {
+        "art/concepts/interface/gothic-buttons-v1/assets/brass-left.svg": [],
+        "art/source/reliquary-brass-v1/brass-left.svg": [
+          "art/source/reliquary-brass-v1/brass-left.svg.import"
+        ]
+      },
+      "dynamic_prefix_consumers": {
+        "art/concepts/interface/gothic-buttons-v1/assets/brass-left.svg": [],
+        "art/source/reliquary-brass-v1/brass-left.svg": []
+      }
+    },
+    {
+      "sha256": "c13b064841857dcfc7a3abb6f800a2379f7339a88f56d0e02786020f0c646278",
+      "paths": [
+        "art/concepts/named-cast-v1/nessa-192.png",
+        "art/portraits/named-cast-v1/nessa.png"
+      ],
+      "decision": "Retain pending purpose/link review",
+      "consumers": {
+        "art/concepts/named-cast-v1/nessa-192.png": [
+          "art/concepts/named-cast-v1/inspector.html"
+        ],
+        "art/portraits/named-cast-v1/nessa.png": [
+          "art/portraits/named-cast-v1/nessa.png.import",
+          "scripts/named_cast.gd"
+        ]
+      },
+      "dynamic_prefix_consumers": {
+        "art/concepts/named-cast-v1/nessa-192.png": [],
+        "art/portraits/named-cast-v1/nessa.png": []
+      }
+    },
+    {
+      "sha256": "c2febb8f59ee4c83d77a8c9eebe298ee09498a0a8d4a452eab47474ebcbd142e",
+      "paths": [
+        "art/concepts/fixer-v1/fixer-a-neutral.png",
+        "art/portraits/fixer-v1/fixer-a/preview.png"
+      ],
+      "decision": "Retain pending purpose/link review",
+      "consumers": {
+        "art/concepts/fixer-v1/fixer-a-neutral.png": [],
+        "art/portraits/fixer-v1/fixer-a/preview.png": [
+          "art/concepts/fixer-v1/inspector.html",
+          "art/concepts/named-cast-v1/inspector.html",
+          "art/concepts/overlook-v1/catalog.json",
+          "art/portraits/fixer-v1/catalog.json",
+          "art/portraits/fixer-v1/fixer-a/preview.png.import",
+          "art/portraits/recruit-roster-v1/catalog.json",
+          "art/source/overlook-v1/generation.json",
+          "scripts/named_cast.gd",
+          "tools/playtest_nov23b_check.gd"
+        ]
+      },
+      "dynamic_prefix_consumers": {
+        "art/concepts/fixer-v1/fixer-a-neutral.png": [],
+        "art/portraits/fixer-v1/fixer-a/preview.png": []
+      }
+    },
+    {
+      "sha256": "c3e63dd5b7d87279b4786f87eb9ca15271f545698e5fdb9461b4a163eebd4e01",
+      "paths": [
+        "art/concepts/interface/pack-heroes-v3/assets/bag.png",
+        "art/ui/physical-kit-v1/bag.png"
+      ],
+      "decision": "Retain pending purpose/link review",
+      "consumers": {
+        "art/concepts/interface/pack-heroes-v3/assets/bag.png": [
+          "art/concepts/interface/pack-heroes-v3/manifest.json",
+          "art/concepts/interface/pack-heroes-v3/pack-heroes.html",
+          "art/concepts/interface/pack-heroes-v4/combined-kit.html",
+          "art/concepts/interface/pack-heroes-v4/manifest.json",
+          "art/concepts/interface/pack-heroes-v5/combined-kit.html",
+          "art/concepts/interface/pack-heroes-v5/manifest.json",
+          "art/ui/physical-kit-v1/catalog.json",
+          "tools/art/build_combined_kit_study.py",
+          "tools/art/build_refined_kit_study.py"
+        ],
+        "art/ui/physical-kit-v1/bag.png": [
+          "art/concepts/early-equipment-v1/inspector.html",
+          "art/ui/field-kit-v3/generation-manifest.json",
+          "art/ui/physical-kit-v1/bag.png.import",
+          "art/ui/physical-kit-v1/catalog.json",
+          "scripts/kit_bag.gd"
+        ]
+      },
+      "dynamic_prefix_consumers": {
+        "art/concepts/interface/pack-heroes-v3/assets/bag.png": [],
+        "art/ui/physical-kit-v1/bag.png": []
+      }
+    },
+    {
+      "sha256": "c53875cbbb6fca0c4b69c5e072456f972d71062505d227bf7b60d1648ec7efec",
+      "paths": [
+        "art/source/portrait-drawings-v4/warden-a/eyes-half-lash.png",
+        "art/source/portrait-drawings-v4/warden-c/eyes-half-lash.png"
+      ],
+      "decision": "Retain pending purpose/link review",
+      "consumers": {
+        "art/source/portrait-drawings-v4/warden-a/eyes-half-lash.png": [
+          "art/concepts/portrait-drawings-v4/components.json"
+        ],
+        "art/source/portrait-drawings-v4/warden-c/eyes-half-lash.png": [
+          "art/concepts/portrait-drawings-v4/components.json"
+        ]
+      },
+      "dynamic_prefix_consumers": {
+        "art/source/portrait-drawings-v4/warden-a/eyes-half-lash.png": [],
+        "art/source/portrait-drawings-v4/warden-c/eyes-half-lash.png": []
+      }
+    },
+    {
+      "sha256": "c5b647e126a90c5911fb17c00b4a7fe71582dd4b560c1da1934af38175b2f90a",
+      "paths": [
+        "art/source/portrait-pixel-repair-v1/brawler-a/eyes-closed-edit-mask.png",
+        "art/source/portrait-pixel-repair-v1/scout-a/eyes-closed-edit-mask.png",
+        "art/source/portrait-pixel-repair-v1/scout-b/eyes-closed-edit-mask.png"
+      ],
+      "decision": "Retain pending purpose/link review",
+      "consumers": {
+        "art/source/portrait-pixel-repair-v1/brawler-a/eyes-closed-edit-mask.png": [
+          "art/concepts/portrait-pixel-repair-v1/pixel-validation.json",
+          "art/source/portrait-pixel-repair-v1/brawler-a/recipe.json"
+        ],
+        "art/source/portrait-pixel-repair-v1/scout-a/eyes-closed-edit-mask.png": [
+          "art/concepts/portrait-pixel-repair-v1/pixel-validation.json",
+          "art/source/portrait-pixel-repair-v1/scout-a/recipe.json"
+        ],
+        "art/source/portrait-pixel-repair-v1/scout-b/eyes-closed-edit-mask.png": [
+          "art/concepts/portrait-pixel-repair-v1/pixel-validation.json",
+          "art/source/portrait-pixel-repair-v1/scout-b/recipe.json"
+        ]
+      },
+      "dynamic_prefix_consumers": {
+        "art/source/portrait-pixel-repair-v1/brawler-a/eyes-closed-edit-mask.png": [],
+        "art/source/portrait-pixel-repair-v1/scout-a/eyes-closed-edit-mask.png": [],
+        "art/source/portrait-pixel-repair-v1/scout-b/eyes-closed-edit-mask.png": []
+      }
+    },
+    {
+      "sha256": "c7ca7d671eccc98e83d348baaf1a3c5e335f6a83a4a214daec21ebd6f6472f65",
+      "paths": [
+        "art/concepts/descent-horror-v1/hollow-interval.png",
+        "art/source/descent-horror-v1/hollow-interval-master.png"
+      ],
+      "decision": "Retain pending purpose/link review",
+      "consumers": {
+        "art/concepts/descent-horror-v1/hollow-interval.png": [
+          "art/concepts/descent-horror-v1/catalog.json",
+          "art/concepts/descent-horror-v1/inspector.html",
+          "art/concepts/descent-horror-v1/source-validation.json",
+          "art/source/descent-horror-v1/generation.json",
+          "docs/descent-horror-concepts.md"
+        ],
+        "art/source/descent-horror-v1/hollow-interval-master.png": [
+          "art/concepts/descent-horror-v1/catalog.json",
+          "art/concepts/descent-horror-v1/inspector.html",
+          "art/source/descent-horror-v1/generation.json",
+          "art/source/descent-horror-v1/records/hollow-interval.json"
+        ]
+      },
+      "dynamic_prefix_consumers": {
+        "art/concepts/descent-horror-v1/hollow-interval.png": [],
+        "art/source/descent-horror-v1/hollow-interval-master.png": []
+      }
+    },
+    {
+      "sha256": "c9cb4c501e8004727405d31b3d045e4ee81034e3a0de2c830af8f8de8fb95142",
+      "paths": [
+        "art/dressing/cave-v2/stranger-mark-ink.png",
+        "art/source/cave-dressing-v2/native/stranger-mark-ink.png"
+      ],
+      "decision": "Retain pending purpose/link review",
+      "consumers": {
+        "art/dressing/cave-v2/stranger-mark-ink.png": [
+          "art/concepts/descent-finish-v1/inspector.html",
+          "art/dressing/cave-v2/catalog.json",
+          "art/dressing/cave-v2/stranger-mark-ink.png.import",
+          "tools/art/validate_descent_finish.py"
+        ],
+        "art/source/cave-dressing-v2/native/stranger-mark-ink.png": []
+      },
+      "dynamic_prefix_consumers": {
+        "art/dressing/cave-v2/stranger-mark-ink.png": [
+          "scripts/city_dressing.gd",
+          "scripts/fungal_dressing.gd"
+        ],
+        "art/source/cave-dressing-v2/native/stranger-mark-ink.png": []
+      }
+    },
+    {
+      "sha256": "caa8994a284a6c0542aff86dc32f6a95ed75df37763624dbcc46420d8a8d77ae",
+      "paths": [
+        "art/concepts/interface/pack-heroes-v2/assets/draught.png",
+        "art/items/pack-64-v1/restorative-draught.png"
+      ],
+      "decision": "Retain pending purpose/link review",
+      "consumers": {
+        "art/concepts/interface/pack-heroes-v2/assets/draught.png": [
+          "art/concepts/interface/navigation-v2/manifest.json",
+          "art/concepts/interface/pack-heroes-v2/manifest.json",
+          "art/concepts/interface/pack-heroes-v3/manifest.json",
+          "art/concepts/interface/pack-heroes-v3/pack-heroes.html",
+          "art/concepts/interface/pack-heroes-v4/combined-kit.html"
+        ],
+        "art/items/pack-64-v1/restorative-draught.png": [
+          "art/concepts/interface/pack-heroes-v2/manifest.json",
+          "art/expedition-v1/validation.json",
+          "art/items/pack-64-v1/restorative-draught.png.import",
+          "art/items/refined-v2/catalog.json",
+          "art/ui/pack-v1/manifest.json",
+          "tools/art/build_pack_hero_study.py"
+        ]
+      },
+      "dynamic_prefix_consumers": {
+        "art/concepts/interface/pack-heroes-v2/assets/draught.png": [],
+        "art/items/pack-64-v1/restorative-draught.png": []
+      }
+    },
+    {
+      "sha256": "d5c971e044927987518f097dfca429a33e9d1039ea8a42231cd9cc558b1315ea",
+      "paths": [
+        "art/concepts/descent-production-v1/underhound-combat-1280-larger-idle.png",
+        "art/concepts/underhound-poses-v1/combat-1280-larger-idle.png"
+      ],
+      "decision": "Retain pending purpose/link review",
+      "consumers": {
+        "art/concepts/descent-production-v1/underhound-combat-1280-larger-idle.png": [
+          "art/concepts/descent-production-v1/inspector.html",
+          "art/concepts/descent-production-v1/underhound-validation.json"
+        ],
+        "art/concepts/underhound-poses-v1/combat-1280-larger-idle.png": [
+          "art/concepts/underhound-poses-v1/godot-validation.json"
+        ]
+      },
+      "dynamic_prefix_consumers": {
+        "art/concepts/descent-production-v1/underhound-combat-1280-larger-idle.png": [],
+        "art/concepts/underhound-poses-v1/combat-1280-larger-idle.png": []
+      }
+    },
+    {
+      "sha256": "d89536257993a84720c1d3172e1535d942c4ced625f62a75fa9edd86a8f0c1b3",
+      "paths": [
+        "art/concepts/descent-horror-v1/drowned-bell.png",
+        "art/source/descent-horror-v1/drowned-bell-master.png"
+      ],
+      "decision": "Retain pending purpose/link review",
+      "consumers": {
+        "art/concepts/descent-horror-v1/drowned-bell.png": [
+          "art/concepts/descent-horror-v1/catalog.json",
+          "art/concepts/descent-horror-v1/inspector.html",
+          "art/concepts/descent-horror-v1/source-validation.json",
+          "art/source/descent-horror-v1/generation.json",
+          "art/source/descent-horror-v1/records/drowned-bell-revised.json",
+          "docs/descent-horror-concepts.md"
+        ],
+        "art/source/descent-horror-v1/drowned-bell-master.png": [
+          "art/concepts/descent-horror-v1/catalog.json",
+          "art/concepts/descent-horror-v1/inspector.html",
+          "art/source/descent-horror-v1/generation.json",
+          "art/source/descent-horror-v1/records/drowned-bell.json"
+        ]
+      },
+      "dynamic_prefix_consumers": {
+        "art/concepts/descent-horror-v1/drowned-bell.png": [],
+        "art/source/descent-horror-v1/drowned-bell-master.png": []
+      }
+    },
+    {
+      "sha256": "dcbe3f593abf4cc9c96838eead24b1436493930958fa00b7df3526d97f7a5f2a",
+      "paths": [
+        "art/source/portrait-drawings-v4/warden-a/eyes-half-iris.png",
+        "art/source/portrait-drawings-v4/warden-c/eyes-half-iris.png"
+      ],
+      "decision": "Retain pending purpose/link review",
+      "consumers": {
+        "art/source/portrait-drawings-v4/warden-a/eyes-half-iris.png": [
+          "art/concepts/portrait-drawings-v4/components.json"
+        ],
+        "art/source/portrait-drawings-v4/warden-c/eyes-half-iris.png": [
+          "art/concepts/portrait-drawings-v4/components.json"
+        ]
+      },
+      "dynamic_prefix_consumers": {
+        "art/source/portrait-drawings-v4/warden-a/eyes-half-iris.png": [],
+        "art/source/portrait-drawings-v4/warden-c/eyes-half-iris.png": []
+      }
+    },
+    {
+      "sha256": "dcc218dfab5fa10211bf3333208b979eafe6e017ec321d9ad3a6b3472446cad4",
+      "paths": [
+        "art/concepts/interface/gothic-buttons-v1/assets/brass-right.svg",
+        "art/source/reliquary-brass-v1/brass-right.svg"
+      ],
+      "decision": "Retain pending purpose/link review",
+      "consumers": {
+        "art/concepts/interface/gothic-buttons-v1/assets/brass-right.svg": [],
+        "art/source/reliquary-brass-v1/brass-right.svg": [
+          "art/source/reliquary-brass-v1/brass-right.svg.import"
+        ]
+      },
+      "dynamic_prefix_consumers": {
+        "art/concepts/interface/gothic-buttons-v1/assets/brass-right.svg": [],
+        "art/source/reliquary-brass-v1/brass-right.svg": []
+      }
+    },
+    {
+      "sha256": "e1fd4a4b1a1809d017717d308af10519cdfd6a66c321cd9796499f531aa0ec4c",
+      "paths": [
+        "art/portraits/recruit-roster-v1/brawler-b/preview.png",
+        "art/source/portrait-components-v3/brawler-b/resting-reference.png",
+        "art/source/portrait-pixel-repair-v1/brawler-b/resting-reference.png"
+      ],
+      "decision": "Retain pending purpose/link review",
+      "consumers": {
+        "art/portraits/recruit-roster-v1/brawler-b/preview.png": [
+          "art/concepts/recruit-roster-v1/asset-validation.json",
+          "art/portraits/recruit-roster-v1/brawler-b/preview.png.import",
+          "art/portraits/recruit-roster-v1/catalog.json",
+          "art/source/brawler-concept-v1/generation-manifest.json",
+          "art/source/fixer-v1/preserved-inputs.json"
+        ],
+        "art/source/portrait-components-v3/brawler-b/resting-reference.png": [
+          "art/concepts/portrait-components-v3/components.json",
+          "art/concepts/portrait-drawings-v4/components.json",
+          "art/source/portrait-components-v3/brawler-b/recipe.json"
+        ],
+        "art/source/portrait-pixel-repair-v1/brawler-b/resting-reference.png": []
+      },
+      "dynamic_prefix_consumers": {
+        "art/portraits/recruit-roster-v1/brawler-b/preview.png": [],
+        "art/source/portrait-components-v3/brawler-b/resting-reference.png": [],
+        "art/source/portrait-pixel-repair-v1/brawler-b/resting-reference.png": []
+      }
+    },
+    {
+      "sha256": "e85ced8dabef5a987c0e336f90cd180d42343120e1a13e24a9230b19b511a56b",
+      "paths": [
+        "art/concepts/reference-creatures-v1/thorn-regent.png",
+        "art/source/reference-creatures-v1/thorn-regent-master.png"
+      ],
+      "decision": "Retain pending purpose/link review",
+      "consumers": {
+        "art/concepts/reference-creatures-v1/thorn-regent.png": [
+          "art/concepts/reference-creatures-v1/catalog.json",
+          "art/concepts/reference-creatures-v1/inspector.html",
+          "art/source/reference-creatures-v1/generation.json",
+          "docs/reference-creature-concepts.md"
+        ],
+        "art/source/reference-creatures-v1/thorn-regent-master.png": [
+          "art/concepts/reference-creatures-v1/catalog.json",
+          "art/concepts/reference-creatures-v1/inspector.html",
+          "art/source/reference-creatures-v1/generation.json",
+          "art/source/reference-creatures-v1/records/thorn-regent.json"
+        ]
+      },
+      "dynamic_prefix_consumers": {
+        "art/concepts/reference-creatures-v1/thorn-regent.png": [],
+        "art/source/reference-creatures-v1/thorn-regent-master.png": []
+      }
+    },
+    {
+      "sha256": "eba993fff6233a7ddd0bd52f311cd278ff9788440b9c4e09146d25f55ba4d29f",
+      "paths": [
+        "art/portraits/wounded-keeper-v1/defiant/highlight.png",
+        "art/portraits/wounded-keeper-v1/neutral/highlight.png",
+        "art/portraits/wounded-keeper-v1/pained/highlight.png"
+      ],
+      "decision": "Retain pending purpose/link review",
+      "consumers": {
+        "art/portraits/wounded-keeper-v1/defiant/highlight.png": [
+          "art/concepts/wounded-keeper-v1/inspector.html",
+          "art/portraits/wounded-keeper-v1/defiant/highlight.png.import",
+          "data/portraits/wounded-keeper-v1/defiant.tres"
+        ],
+        "art/portraits/wounded-keeper-v1/neutral/highlight.png": [
+          "art/concepts/wounded-keeper-v1/inspector.html",
+          "art/portraits/wounded-keeper-v1/neutral/highlight.png.import",
+          "data/portraits/wounded-keeper-v1/neutral.tres"
+        ],
+        "art/portraits/wounded-keeper-v1/pained/highlight.png": [
+          "art/concepts/wounded-keeper-v1/inspector.html",
+          "art/portraits/wounded-keeper-v1/pained/highlight.png.import",
+          "data/portraits/wounded-keeper-v1/pained.tres"
+        ]
+      },
+      "dynamic_prefix_consumers": {
+        "art/portraits/wounded-keeper-v1/defiant/highlight.png": [],
+        "art/portraits/wounded-keeper-v1/neutral/highlight.png": [],
+        "art/portraits/wounded-keeper-v1/pained/highlight.png": []
+      }
+    },
+    {
+      "sha256": "ebfc7cb2e5911f5d32b1997483afd85d64a2f7f76225ff5241310b42b6b41fd7",
+      "paths": [
+        "art/portraits/mara-neutral-v1/preview.png",
+        "art/source/portrait-components-v3/mara/resting-reference.png",
+        "art/source/portrait-pixel-repair-v1/mara/resting-reference.png"
+      ],
+      "decision": "Retain pending purpose/link review",
+      "consumers": {
+        "art/portraits/mara-neutral-v1/preview.png": [
+          "art/concepts/interface/pack-heroes-v3/manifest.json",
+          "art/concepts/interface/pack-heroes-v3/pack-heroes.html",
+          "art/concepts/interface/pack-heroes-v4/combined-kit.html",
+          "art/concepts/interface/pack-heroes-v5/combined-kit.html",
+          "art/concepts/interface/pack-heroes-v5/item-data.json",
+          "art/concepts/overlook-v1/catalog.json",
+          "art/portraits/mara-neutral-v1/preview.png.import",
+          "art/source/brawler-concept-v1/generation-manifest.json",
+          "art/source/campaign-v1/generation-manifest.json",
+          "art/source/fixer-v1/preserved-inputs.json",
+          "art/source/overlook-v1/generation.json",
+          "data/companions/mara.tres",
+          "tools/art/build_physical_pack_study.py"
+        ],
+        "art/source/portrait-components-v3/mara/resting-reference.png": [
+          "art/concepts/portrait-components-v3/components.json",
+          "art/concepts/portrait-drawings-v4/components.json",
+          "art/source/portrait-components-v3/mara/recipe.json"
+        ],
+        "art/source/portrait-pixel-repair-v1/mara/resting-reference.png": []
+      },
+      "dynamic_prefix_consumers": {
+        "art/portraits/mara-neutral-v1/preview.png": [],
+        "art/source/portrait-components-v3/mara/resting-reference.png": [],
+        "art/source/portrait-pixel-repair-v1/mara/resting-reference.png": []
+      }
+    },
+    {
+      "sha256": "ed973218d1b622e361cfb5fb0e4117f47c1e3d09c38eac95e9ed3b462bc9df4f",
+      "paths": [
+        "art/concepts/reference-creatures-v1/cinder-eye.png",
+        "art/source/reference-creatures-v1/cinder-eye-master.png"
+      ],
+      "decision": "Retain pending purpose/link review",
+      "consumers": {
+        "art/concepts/reference-creatures-v1/cinder-eye.png": [
+          "art/concepts/reference-creatures-v1/catalog.json",
+          "art/concepts/reference-creatures-v1/inspector.html",
+          "art/source/reference-creatures-v1/generation.json",
+          "docs/reference-creature-concepts.md"
+        ],
+        "art/source/reference-creatures-v1/cinder-eye-master.png": [
+          "art/concepts/reference-creatures-v1/catalog.json",
+          "art/concepts/reference-creatures-v1/inspector.html",
+          "art/source/reference-creatures-v1/generation.json",
+          "art/source/reference-creatures-v1/records/cinder-eye.json"
+        ]
+      },
+      "dynamic_prefix_consumers": {
+        "art/concepts/reference-creatures-v1/cinder-eye.png": [],
+        "art/source/reference-creatures-v1/cinder-eye-master.png": []
+      }
+    },
+    {
+      "sha256": "ee00e1ba45c82d130d3176713735363380868e537568fe4259627aacd0c151a1",
+      "paths": [
+        "art/portraits/wounded-keeper-v1/defiant/shadow.png",
+        "art/portraits/wounded-keeper-v1/neutral/shadow.png",
+        "art/portraits/wounded-keeper-v1/pained/shadow.png"
+      ],
+      "decision": "Retain pending purpose/link review",
+      "consumers": {
+        "art/portraits/wounded-keeper-v1/defiant/shadow.png": [
+          "art/concepts/wounded-keeper-v1/inspector.html",
+          "art/portraits/wounded-keeper-v1/defiant/shadow.png.import",
+          "data/portraits/wounded-keeper-v1/defiant.tres"
+        ],
+        "art/portraits/wounded-keeper-v1/neutral/shadow.png": [
+          "art/concepts/wounded-keeper-v1/inspector.html",
+          "art/portraits/wounded-keeper-v1/neutral/shadow.png.import",
+          "data/portraits/wounded-keeper-v1/neutral.tres"
+        ],
+        "art/portraits/wounded-keeper-v1/pained/shadow.png": [
+          "art/concepts/wounded-keeper-v1/inspector.html",
+          "art/portraits/wounded-keeper-v1/pained/shadow.png.import",
+          "data/portraits/wounded-keeper-v1/pained.tres"
+        ]
+      },
+      "dynamic_prefix_consumers": {
+        "art/portraits/wounded-keeper-v1/defiant/shadow.png": [],
+        "art/portraits/wounded-keeper-v1/neutral/shadow.png": [],
+        "art/portraits/wounded-keeper-v1/pained/shadow.png": []
+      }
+    },
+    {
+      "sha256": "f04229182ae587bf77c2d045a933e54622fb8b6efbe4bceff814e3479c0654da",
+      "paths": [
+        "art/source/portrait-drawings-v4/brawler-c/eyes-half-iris.png",
+        "art/source/portrait-drawings-v4/scout-c/eyes-half-iris.png",
+        "art/source/portrait-drawings-v4/warden-b/eyes-half-iris.png"
+      ],
+      "decision": "Retain pending purpose/link review",
+      "consumers": {
+        "art/source/portrait-drawings-v4/brawler-c/eyes-half-iris.png": [
+          "art/concepts/portrait-drawings-v4/components.json"
+        ],
+        "art/source/portrait-drawings-v4/scout-c/eyes-half-iris.png": [
+          "art/concepts/portrait-drawings-v4/components.json"
+        ],
+        "art/source/portrait-drawings-v4/warden-b/eyes-half-iris.png": [
+          "art/concepts/portrait-drawings-v4/components.json"
+        ]
+      },
+      "dynamic_prefix_consumers": {
+        "art/source/portrait-drawings-v4/brawler-c/eyes-half-iris.png": [],
+        "art/source/portrait-drawings-v4/scout-c/eyes-half-iris.png": [],
+        "art/source/portrait-drawings-v4/warden-b/eyes-half-iris.png": []
+      }
+    },
+    {
+      "sha256": "f051a96ec20630778b303b3c1bb86cfaea8ad14772b40c24c0038021f9cacfa4",
+      "paths": [
+        "art/source/portrait-components-v3/brawler-a/eyes-half-ink.png",
+        "art/source/portrait-components-v3/scout-b/eyes-half-ink.png"
+      ],
+      "decision": "Retain pending purpose/link review",
+      "consumers": {
+        "art/source/portrait-components-v3/brawler-a/eyes-half-ink.png": [
+          "art/concepts/portrait-components-v3/components.json",
+          "art/source/portrait-components-v3/brawler-a/recipe.json"
+        ],
+        "art/source/portrait-components-v3/scout-b/eyes-half-ink.png": [
+          "art/concepts/portrait-components-v3/components.json",
+          "art/source/portrait-components-v3/scout-b/recipe.json"
+        ]
+      },
+      "dynamic_prefix_consumers": {
+        "art/source/portrait-components-v3/brawler-a/eyes-half-ink.png": [],
+        "art/source/portrait-components-v3/scout-b/eyes-half-ink.png": []
+      }
+    },
+    {
+      "sha256": "f0fc157231fb75ea70e9b2ecbae986d6e4f095692dd925b49977ab31b9420ff0",
+      "paths": [
+        "art/concepts/descent-production-v1/underhound-combat-1280-larger-hurt.png",
+        "art/concepts/underhound-poses-v1/combat-1280-larger-hurt.png"
+      ],
+      "decision": "Retain pending purpose/link review",
+      "consumers": {
+        "art/concepts/descent-production-v1/underhound-combat-1280-larger-hurt.png": [
+          "art/concepts/descent-production-v1/inspector.html",
+          "art/concepts/descent-production-v1/underhound-validation.json"
+        ],
+        "art/concepts/underhound-poses-v1/combat-1280-larger-hurt.png": [
+          "art/concepts/underhound-poses-v1/godot-validation.json"
+        ]
+      },
+      "dynamic_prefix_consumers": {
+        "art/concepts/descent-production-v1/underhound-combat-1280-larger-hurt.png": [],
+        "art/concepts/underhound-poses-v1/combat-1280-larger-hurt.png": []
+      }
+    },
+    {
+      "sha256": "f1ad8ed1dfeb2a8526d0ab437ec6b9817cfbcc5a2829ec196fa8c4595a2caab1",
+      "paths": [
+        "art/portraits/recruit-kit-v1/warden-a/preview.png",
+        "art/source/portrait-components-v3/warden-a/resting-reference.png",
+        "art/source/portrait-pixel-repair-v1/warden-a/resting-reference.png"
+      ],
+      "decision": "Retain pending purpose/link review",
+      "consumers": {
+        "art/portraits/recruit-kit-v1/warden-a/preview.png": [
+          "art/concepts/recruit-kit-v1/asset-validation.json",
+          "art/portraits/recruit-kit-v1/catalog.json",
+          "art/portraits/recruit-kit-v1/warden-a/preview.png.import",
+          "art/portraits/recruit-roster-v1/catalog.json",
+          "art/source/fixer-v1/preserved-inputs.json",
+          "docs/recruit-portrait-kit.md"
+        ],
+        "art/source/portrait-components-v3/warden-a/resting-reference.png": [
+          "art/concepts/portrait-components-v3/components.json",
+          "art/concepts/portrait-drawings-v4/components.json",
+          "art/source/portrait-components-v3/warden-a/recipe.json"
+        ],
+        "art/source/portrait-pixel-repair-v1/warden-a/resting-reference.png": []
+      },
+      "dynamic_prefix_consumers": {
+        "art/portraits/recruit-kit-v1/warden-a/preview.png": [],
+        "art/source/portrait-components-v3/warden-a/resting-reference.png": [],
+        "art/source/portrait-pixel-repair-v1/warden-a/resting-reference.png": []
+      }
+    },
+    {
+      "sha256": "f7329e1565c244f971f3a4275d0724ef183f276bc90781da7f975a96e3fb43ca",
+      "paths": [
+        "art/source/wounded-keeper-v1/neutral/mouth-small-opening.png",
+        "art/source/wounded-keeper-v1/pained/mouth-small-opening.png"
+      ],
+      "decision": "Retain pending purpose/link review",
+      "consumers": {
+        "art/source/wounded-keeper-v1/neutral/mouth-small-opening.png": [],
+        "art/source/wounded-keeper-v1/pained/mouth-small-opening.png": []
+      },
+      "dynamic_prefix_consumers": {
+        "art/source/wounded-keeper-v1/neutral/mouth-small-opening.png": [],
+        "art/source/wounded-keeper-v1/pained/mouth-small-opening.png": []
+      }
+    },
+    {
+      "sha256": "fc36363e63f13c31d9df3e499b3078578572ac4fef2abb207a0844ec84da3fca",
+      "paths": [
+        "art/concepts/named-cast-v1/branna-192.png",
+        "art/portraits/named-cast-v1/branna.png"
+      ],
+      "decision": "Retain pending purpose/link review",
+      "consumers": {
+        "art/concepts/named-cast-v1/branna-192.png": [
+          "art/concepts/named-cast-v1/inspector.html"
+        ],
+        "art/portraits/named-cast-v1/branna.png": [
+          "art/portraits/named-cast-v1/branna.png.import",
+          "scripts/named_cast.gd"
+        ]
+      },
+      "dynamic_prefix_consumers": {
+        "art/concepts/named-cast-v1/branna-192.png": [],
+        "art/portraits/named-cast-v1/branna.png": []
+      }
+    },
+    {
+      "sha256": "fd8e9f4dbd58b348b9e34a9d6fd38676c2049aabc05eba06bd1cca051c9b3be7",
+      "paths": [
+        "art/source/portrait-pixel-repair-v1/brawler-c/eyes-closed-edit-mask.png",
+        "art/source/portrait-pixel-repair-v1/scout-c/eyes-closed-edit-mask.png",
+        "art/source/portrait-pixel-repair-v1/warden-b/eyes-closed-edit-mask.png"
+      ],
+      "decision": "Retain pending purpose/link review",
+      "consumers": {
+        "art/source/portrait-pixel-repair-v1/brawler-c/eyes-closed-edit-mask.png": [
+          "art/concepts/portrait-pixel-repair-v1/pixel-validation.json",
+          "art/source/portrait-pixel-repair-v1/brawler-c/recipe.json"
+        ],
+        "art/source/portrait-pixel-repair-v1/scout-c/eyes-closed-edit-mask.png": [
+          "art/concepts/portrait-pixel-repair-v1/pixel-validation.json",
+          "art/source/portrait-pixel-repair-v1/scout-c/recipe.json"
+        ],
+        "art/source/portrait-pixel-repair-v1/warden-b/eyes-closed-edit-mask.png": [
+          "art/concepts/portrait-pixel-repair-v1/pixel-validation.json",
+          "art/source/portrait-pixel-repair-v1/warden-b/recipe.json"
+        ]
+      },
+      "dynamic_prefix_consumers": {
+        "art/source/portrait-pixel-repair-v1/brawler-c/eyes-closed-edit-mask.png": [],
+        "art/source/portrait-pixel-repair-v1/scout-c/eyes-closed-edit-mask.png": [],
+        "art/source/portrait-pixel-repair-v1/warden-b/eyes-closed-edit-mask.png": []
+      }
+    },
+    {
+      "sha256": "fe312b06d088b17f50fc6e69fdd9474dbeec475bb1332b6984ce0dd7a6b02f07",
+      "paths": [
+        "art/concepts/early-equipment-v1/candidates128/prospectors-satchel.png",
+        "art/items/field-kit-v1/leather-satchel.png"
+      ],
+      "decision": "Retain pending purpose/link review",
+      "consumers": {
+        "art/concepts/early-equipment-v1/candidates128/prospectors-satchel.png": [
+          "art/concepts/early-equipment-v1/catalog.json",
+          "art/concepts/early-equipment-v1/inspector.html"
+        ],
+        "art/items/field-kit-v1/leather-satchel.png": [
+          "art/concepts/early-equipment-v1/catalog.json",
+          "art/concepts/early-equipment-v1/inspector.html",
+          "art/concepts/events-trinkets-v1/source-validation.json",
+          "art/concepts/field-kit-v1/inspector.html",
+          "art/items/field-kit-v1/catalog.json",
+          "art/items/field-kit-v1/leather-satchel.png.import",
+          "art/source/early-equipment-v1/brief.json",
+          "art/source/events-trinkets-v1/preserved-art.json",
+          "data/gear/satchel.tres",
+          "tools/story/build_back_gear.gd"
+        ]
+      },
+      "dynamic_prefix_consumers": {
+        "art/concepts/early-equipment-v1/candidates128/prospectors-satchel.png": [],
+        "art/items/field-kit-v1/leather-satchel.png": []
+      }
+    }
+  ],
+  "visual_deletion_candidates": [],
+  "policy": "No automatic visual deletion: retained sources, licences, build inputs, comparisons and dynamic lookups may be intentional.",
+  "removed_metadata": [
+    {
+      "path": "art/source/events-trinkets-v1/bloodstone-master.png.import",
+      "sha256": "ebc9dbc829824622f159ac6787d78b03611035572ebfa14cfcb4b8f2628b55ac",
+      "source_retained": "art/source/events-trinkets-v1/bloodstone-master.png",
+      "ignored_by": "art/source/events-trinkets-v1/.gdignore",
+      "reason": "Generated texture import metadata under tracked .gdignore; no tracked path/name/UID consumer.",
+      "bytes": 985
+    },
+    {
+      "path": "art/source/events-trinkets-v1/buried-cache-master.png.import",
+      "sha256": "33eaf906be404811a70d62946ff482da4108e2588fd66c6f161eb49ffb4ac24c",
+      "source_retained": "art/source/events-trinkets-v1/buried-cache-master.png",
+      "ignored_by": "art/source/events-trinkets-v1/.gdignore",
+      "reason": "Generated texture import metadata under tracked .gdignore; no tracked path/name/UID consumer.",
+      "bytes": 990
+    },
+    {
+      "path": "art/source/events-trinkets-v1/buried-cache-used-master.png.import",
+      "sha256": "4196334e89e0884dca63142634eff6e20a83652a50c93837ea84c95372e64fa5",
+      "source_retained": "art/source/events-trinkets-v1/buried-cache-used-master.png",
+      "ignored_by": "art/source/events-trinkets-v1/.gdignore",
+      "reason": "Generated texture import metadata under tracked .gdignore; no tracked path/name/UID consumer.",
+      "bytes": 1006
+    },
+    {
+      "path": "art/source/events-trinkets-v1/defiled-shrine-master.png.import",
+      "sha256": "51004af8fa552f164b297a09c2ab13b328656236fa55b25c076e425737fe1bce",
+      "source_retained": "art/source/events-trinkets-v1/defiled-shrine-master.png",
+      "ignored_by": "art/source/events-trinkets-v1/.gdignore",
+      "reason": "Generated texture import metadata under tracked .gdignore; no tracked path/name/UID consumer.",
+      "bytes": 997
+    },
+    {
+      "path": "art/source/events-trinkets-v1/defiled-shrine-used-master.png.import",
+      "sha256": "1625f17d2b248a7584a9db097e9cc7675413cdb5bbef12950b3cfaf5a6185c25",
+      "source_retained": "art/source/events-trinkets-v1/defiled-shrine-used-master.png",
+      "ignored_by": "art/source/events-trinkets-v1/.gdignore",
+      "reason": "Generated texture import metadata under tracked .gdignore; no tracked path/name/UID consumer.",
+      "bytes": 1011
+    },
+    {
+      "path": "art/source/events-trinkets-v1/fouled-well-master.png.import",
+      "sha256": "4a3b1dc8d46f308edfdb3b9ae3551781d19f3ee158b10424857d753b24cb2359",
+      "source_retained": "art/source/events-trinkets-v1/fouled-well-master.png",
+      "ignored_by": "art/source/events-trinkets-v1/.gdignore",
+      "reason": "Generated texture import metadata under tracked .gdignore; no tracked path/name/UID consumer.",
+      "bytes": 988
+    },
+    {
+      "path": "art/source/events-trinkets-v1/fouled-well-used-master.png.import",
+      "sha256": "2ff95ecf750db341c66e926c200e2bf44e9ef4d25675825977f0b550545ec15e",
+      "source_retained": "art/source/events-trinkets-v1/fouled-well-used-master.png",
+      "ignored_by": "art/source/events-trinkets-v1/.gdignore",
+      "reason": "Generated texture import metadata under tracked .gdignore; no tracked path/name/UID consumer.",
+      "bytes": 1003
+    },
+    {
+      "path": "art/source/events-trinkets-v1/moth-wing-brooch-master.png.import",
+      "sha256": "8277367a5b3982e8aeb3e990875e69215f09c5b3e7e0d4c83bb14404ca4c6764",
+      "source_retained": "art/source/events-trinkets-v1/moth-wing-brooch-master.png",
+      "ignored_by": "art/source/events-trinkets-v1/.gdignore",
+      "reason": "Generated texture import metadata under tracked .gdignore; no tracked path/name/UID consumer.",
+      "bytes": 1002
+    },
+    {
+      "path": "art/source/events-trinkets-v1/slingers-thumb-ring-master.png.import",
+      "sha256": "3dad445a6815559bc42d6e9351aeb14db9ed912ad2a8903b9973b6d73b5aa459",
+      "source_retained": "art/source/events-trinkets-v1/slingers-thumb-ring-master.png",
+      "ignored_by": "art/source/events-trinkets-v1/.gdignore",
+      "reason": "Generated texture import metadata under tracked .gdignore; no tracked path/name/UID consumer.",
+      "bytes": 1012
+    }
+  ]
+}

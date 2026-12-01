@@ -59,6 +59,18 @@ Templates > Download and Install; already installed on the owner's PC).
 
 ## Project structure
 
+- #328's art entry point is `art/README.md` -> `docs/art-library/index.html`.
+  Offline Current/Conversion/Ready/Concepts/Archive views link canonical scenes,
+  known source paintings, model references and retained variants. Rebuild with
+  `tools/art_library/build_catalogue.py`; curated IDs/approvals/aliases/next
+  steps are in its `registry.json`. Static bindings and directory references
+  are evidence, not proof of placement or obsolescence. Keep enemy sprite
+  fallbacks, masters and provenance. Only nine stale source `.png.import`
+  sidecars were removed under an existing `.gdignore`; hashes/retained-source
+  ledger and 118 retained duplicate groups are in the cleanup report. Pending
+  deliveries #324/#327 must be reconciled after merge, not commissioned again.
+  Read `docs/art-library.md` before reorganising or deleting art.
+
 - #304 playable completion keeps the owner's confirmed **Glow and toll** rules
   (2026-11-29), including hidden health while sick; the alternative 20-relief /
   4-damage draft PR #321 is superseded. `PartyState.effective_light_band/fraction`
