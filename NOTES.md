@@ -13,6 +13,13 @@ Format:
 
 ---
 
+## 2026-12-01 – Claude (TripoSG creature tests, newt gills, #332 prompts)
+- Did: more TripoSG tests, each recorded in `docs/local-3d-generation.md` (renders in `build/local-triposg/`). Drowned Mother: body/legs/tail good; gills mostly didn't form (crumbs and a crater) and the back leeches melted into the skin. Leech Swarm: puddle left out and distinct ringed tubes, but mouths/tail tips became lattice noise. A single leech cut from that sheet was too small and blurry (a plain blocky tube). The Pale Newt's front view made a short tailless body but clean gill stalks; those gills were cut out, fitted by head length/direction, snapped onto the cleaned newt's neck and enlarged: `build/local-pale-newt-v1/pale-newt-gills.glb`, 2,048 tris (body 1,649 + gills 399), review only, scripts beside it.
+- Did: added `.gdignore` to my review folders (`build/local-triposg`, `-firepit-v1`, `-goblin-stash-v1`, `-idol-niche-v1`, `-pale-newt-v1`) and removed the `.import` files Godot had made there. Other older build folders without one were left alone.
+- Did: posted nine source-painting prompts on #332 (logs, stump, rocks, crate, barrel, bucket) with the tests' lessons built in: rounded rock forms, thick blunt planks, no splinters/strips/glow, object filling a 1024px+ canvas, smooth shading rather than dithering, and target sizes for scaling (not to be drawn).
+- Next: ChatGPT paints the nine #332 sources into `art/source/`; then Claude generates, cleans, scales, reviews and places them.
+- Watch out: on 2026-11-30 my commit b14107c8 accidentally finished an in-progress merge of `codex/regional-five-icons` (PR #327) in this shared working copy and left conflict markers in NOTES.md (fixed in 0a36f4a0). The owner chose to keep #327 merged; no separate merge is needed. Check `git status`/`.git/MERGE_HEAD` before staging here.
+
 ## 2026-11-30 – Claude (art catalogue merged; Hollows sprite fallbacks)
 - Did: merged ChatGPT's PR #329 (art library catalogue; it removed only nine .png.import files under a .gdignore). Gave the five Hollows creatures their own sprite fallbacks, rendered from their models (`art/enemies/hollows-grove-v1/sprites`, `tools/art/render_hollows_fallbacks.gd` + `build_hollows_fallbacks.py`), in place of the borrowed hollow-miner/brute/guard sprites.
 - Not done: creature outlines on the map. The owner's 2026-11-23 playtest rule is that monster spawns have no map mark, so the `-map.svg` contours (Damp and Hollows) stay unused unless the owner changes that.
