@@ -1,0 +1,368 @@
+{
+  "objects": [
+    {
+      "id": "prop.goblin-stash",
+      "name": "Goblin stash",
+      "scene": "art/props/cave-events-v1/goblin-stash.tscn",
+      "regions": [
+        "Abandoned Mines",
+        "Goblin Fortress"
+      ],
+      "source": "art/source/backlog96-v1/goblin-stash.png",
+      "thumbnail": "art/props/cave-events-v1/goblin-stash.png",
+      "priority": 1,
+      "action": "repaint_then_model",
+      "notes": "Live closed/empty container. Local TripoSG foundation exists in build/local-goblin-stash-v1; review only. Simplify bundle cords/frayed flaps before another generation, or hand-clean the existing mesh. Preserve searched state. See docs/local-3d-generation.md."
+    },
+    {
+      "id": "prop.ancient-stonework",
+      "name": "Ancient stonework",
+      "scene": "art/props/ancient-stonework-v1/scene.tscn",
+      "regions": [
+        "Drowned Galleries"
+      ],
+      "source": "art/source/descent-production-v1/stonework-master.png",
+      "thumbnail": "art/props/ancient-stonework-v1/stone.png",
+      "priority": 2,
+      "action": "repaint_then_model",
+      "notes": "Stone mass is still a sprite. Paint one whole three-quarter stone structure without glow; preserve the separate pulse/effects behaviour after modelling. Current painting is the production reference, not a new concept approval."
+    },
+    {
+      "id": "prop.iron-seam",
+      "name": "Iron seam",
+      "scene": "art/props/cavern-rest-v1/iron-seam.tscn",
+      "aliases": [
+        "art/props/story-slice-v1/iron-seam.tscn"
+      ],
+      "regions": [
+        "Cavern"
+      ],
+      "source": "art/source/story-slice-v1/iron-seam-master.png",
+      "thumbnail": "art/props/story-slice-v1/iron-seam.png",
+      "priority": 3,
+      "action": "hookup_review",
+      "notes": "Existing fresh/worked 3D seam in the Cavern/Rest kit. The older quest resource still points to the painted scene; check actual runtime dispatch and saved worked state before changing a binding. Do not commission a duplicate model."
+    },
+    {
+      "id": "prop.lower-water-gate",
+      "name": "Lower water gate",
+      "scene": "art/props/fortress-waterworks-3d-v1/flow-gate.tscn",
+      "aliases": [
+        "art/props/story-slice-v1/lower-water-gate.tscn"
+      ],
+      "regions": [
+        "Goblin Fortress",
+        "Drowned Galleries"
+      ],
+      "thumbnail": "art/props/story-slice-v1/lower-water-gate.png",
+      "priority": 4,
+      "action": "hookup_review",
+      "notes": "A live 3D flow-gate fitting already exists; the lower-gate quest also retains a painted scene. Audit its puzzle dispatch, opening states and replacement stair before treating it as new modelling work."
+    },
+    {
+      "id": "prop.lamp-eaters-lamp",
+      "name": "Lamp-eaters' lamp",
+      "scene": "art/props/traps-lamps-v1/lamp.tscn",
+      "regions": [
+        "Shared / review"
+      ],
+      "priority": 5,
+      "action": "adapt_existing_model",
+      "notes": "The territory event still binds the flat closed/used lamp. Existing standing/hanging/held lantern models provide candidates, not a verified drop-in replacement. Match its floor registration and states before integration."
+    },
+    {
+      "id": "prop.fallen-traveller-a",
+      "name": "Fallen traveller A",
+      "scene": "art/props/opening-bodies-3d-v1/fallen-a.tscn",
+      "aliases": [
+        "art/props/opening-bodies-v1/fallen-a.tscn"
+      ],
+      "regions": [
+        "Tutorial",
+        "Shared / review"
+      ],
+      "thumbnail": "art/props/opening-bodies-v1/fallen-a.png",
+      "priority": 6,
+      "action": "hookup_review",
+      "notes": "Main's tutorial/recovery bodies already use the anonymous clothed 3D version. Keeper/left-behind quest resources retain the older picture. Review those contexts and identity before reusing the anonymous model; no new corpse model requested."
+    },
+    {
+      "id": "prop.fallen-traveller-b",
+      "name": "Fallen traveller B",
+      "scene": "art/props/opening-bodies-3d-v1/fallen-b.tscn",
+      "aliases": [
+        "art/props/opening-bodies-v1/fallen-b.tscn"
+      ],
+      "regions": [
+        "Tutorial",
+        "Shared / review"
+      ],
+      "thumbnail": "art/props/opening-bodies-v1/fallen-b.png",
+      "priority": 7,
+      "action": "hookup_review",
+      "notes": "Main already binds the 3D version. The left-behind packs event retains a painted body binding; confirm intended prop and saved search state rather than generating another body."
+    },
+    {
+      "id": "dressing.corner-web",
+      "name": "Corner web",
+      "scene": "art/dressing/cave-v1/corner-web.tscn",
+      "regions": [
+        "Abandoned Mines",
+        "Damp Caves"
+      ],
+      "action": "keep_2d",
+      "notes": "Thin silk dressing is intentionally a surface treatment; do not put it through automatic solid-object generation. Passage webs have their own authored bowed meshes."
+    }
+  ],
+  "concepts": [
+    {
+      "id": "hollows.fairy-light",
+      "name": "Fairy light",
+      "category": "enemies",
+      "regions": [
+        "Fungal Hollows"
+      ],
+      "status": "ready",
+      "format": "3D delivery",
+      "thumbnail": "art/concepts/fungal-hollows-grove-v1/01-fairy-light.png",
+      "thumbnail_role": "Approved concept, not a model render",
+      "source": "art/concepts/fungal-hollows-grove-v1/01-fairy-light.png",
+      "approval": "Owner accepted the concept and turnaround proportions; docs/fungal-hollows-grove-concepts.md, PR #324.",
+      "action": "pending_integration",
+      "priority": 20,
+      "notes": "Neutral/curious role; no hostile encounter or useful-light mechanic implied. Rigged model delivered in open PR #324; not in this checkout.",
+      "delivery": "https://github.com/jonathanvarro/Depths/pull/324"
+    },
+    {
+      "id": "hollows.shelfbound",
+      "name": "Shelfbound",
+      "category": "enemies",
+      "regions": [
+        "Fungal Hollows"
+      ],
+      "status": "ready",
+      "format": "3D delivery",
+      "thumbnail": "art/concepts/fungal-hollows-grove-v1/02-shelf-fungus-hollow.png",
+      "thumbnail_role": "Approved concept, not a model render",
+      "source": "art/concepts/fungal-hollows-grove-v1/02-shelf-fungus-hollow.png",
+      "approval": "Owner accepted concept and proportions; PR #324.",
+      "action": "pending_integration",
+      "priority": 21,
+      "notes": "Original rigged ordinary-creature model delivered in open PR #324. Live assignment remains separate.",
+      "delivery": "https://github.com/jonathanvarro/Depths/pull/324"
+    },
+    {
+      "id": "hollows.root-brute",
+      "name": "Root Brute",
+      "category": "enemies",
+      "regions": [
+        "Fungal Hollows"
+      ],
+      "status": "ready",
+      "format": "3D delivery",
+      "thumbnail": "art/concepts/fungal-hollows-grove-v1/03-hollows-brute.png",
+      "thumbnail_role": "Approved concept, not a model render",
+      "source": "art/concepts/fungal-hollows-grove-v1/03-hollows-brute.png",
+      "approval": "Owner accepted concept and proportions; PR #324.",
+      "action": "pending_integration",
+      "priority": 22,
+      "notes": "Rigged aggressive elite delivered in open PR #324; do not generate again.",
+      "delivery": "https://github.com/jonathanvarro/Depths/pull/324"
+    },
+    {
+      "id": "hollows.hollow-sentinel",
+      "name": "Hollow Sentinel",
+      "category": "enemies",
+      "regions": [
+        "Fungal Hollows"
+      ],
+      "status": "ready",
+      "format": "3D delivery",
+      "thumbnail": "art/concepts/fungal-hollows-grove-v1/06-armoured-elite.png",
+      "thumbnail_role": "Approved concept, not a model render",
+      "source": "art/concepts/fungal-hollows-grove-v1/06-armoured-elite.png",
+      "approval": "Owner accepted concept and proportions; PR #324.",
+      "action": "pending_integration",
+      "priority": 23,
+      "notes": "Rigged armoured elite delivered in open PR #324, with separate hand-bound poleaxe.",
+      "delivery": "https://github.com/jonathanvarro/Depths/pull/324"
+    },
+    {
+      "id": "hollows.fallen-explorer",
+      "name": "Fallen Explorer",
+      "category": "enemies",
+      "regions": [
+        "Fungal Hollows"
+      ],
+      "status": "ready",
+      "format": "3D delivery",
+      "thumbnail": "art/concepts/fungal-hollows-grove-v1/07-fallen-hollow.png",
+      "thumbnail_role": "Approved concept, not a model render",
+      "source": "art/concepts/fungal-hollows-grove-v1/07-fallen-hollow.png",
+      "approval": "Owner accepted concept and proportions; PR #324.",
+      "action": "pending_integration",
+      "priority": 24,
+      "notes": "Rigged creature delivered in open PR #324; distinct from anonymous static bodies.",
+      "delivery": "https://github.com/jonathanvarro/Depths/pull/324"
+    },
+    {
+      "id": "grove.flower-knight",
+      "name": "Flower Knight · masculine v2",
+      "category": "enemies",
+      "regions": [
+        "Grove"
+      ],
+      "status": "ready",
+      "format": "3D delivery",
+      "thumbnail": "art/concepts/fungal-hollows-grove-v1/08-grove-secret-boss-v2.png",
+      "thumbnail_role": "Approved concept, not a model render",
+      "source": "art/concepts/fungal-hollows-grove-v1/08-grove-secret-boss-v2.png",
+      "approval": "Owner explicitly accepted masculine v2 and turnaround proportions; PR #324.",
+      "action": "pending_integration",
+      "priority": 25,
+      "notes": "Rigged secret boss delivered in open PR #324. Existing Heartrot gameplay/arena reconciliation remains separate.",
+      "delivery": "https://github.com/jonathanvarro/Depths/pull/324"
+    },
+    {
+      "id": "hollows.rooted-remains",
+      "name": "Rooted Remains · three props",
+      "category": "props",
+      "regions": [
+        "Fungal Hollows",
+        "Grove"
+      ],
+      "status": "ready",
+      "format": "3D delivery",
+      "thumbnail": "art/concepts/fungal-hollows-grove-v1/05-rooted-remains-decor.png",
+      "thumbnail_role": "Approved concept, not a model render",
+      "source": "art/concepts/fungal-hollows-grove-v1/05-rooted-remains-decor.png",
+      "approval": "Owner accepted this decor direction; PR #324.",
+      "action": "pending_integration",
+      "priority": 26,
+      "notes": "Three grounded anonymous static props delivered in open PR #324; dressing placement pending.",
+      "delivery": "https://github.com/jonathanvarro/Depths/pull/324"
+    },
+    {
+      "id": "archive.flower-knight-v1",
+      "name": "Flower Knight · superseded v1",
+      "category": "concepts",
+      "regions": [
+        "Grove"
+      ],
+      "status": "archive",
+      "format": "Concept",
+      "thumbnail": "art/concepts/fungal-hollows-grove-v1/08-grove-secret-boss-v1.png",
+      "thumbnail_role": "Superseded comparison",
+      "source": "art/concepts/fungal-hollows-grove-v1/08-grove-secret-boss-v1.png",
+      "approval": "Superseded by owner-approved masculine v2; docs/fungal-hollows-grove-concepts.md.",
+      "action": "none",
+      "priority": 100,
+      "notes": "Retained as a linked comparison; not a current production direction or a deletion candidate."
+    },
+    {
+      "id": "gear.rootwood_maul",
+      "name": "Rootwood maul",
+      "category": "items",
+      "regions": [
+        "Fungal Hollows",
+        "Grove"
+      ],
+      "status": "ready",
+      "format": "Inventory picture",
+      "thumbnail": null,
+      "thumbnail_role": "",
+      "approval": "Artwork delivered; owner style review remains.",
+      "action": "none",
+      "priority": 30,
+      "notes": "Finished 128px/direct 64px inventory art with base-icon bindings in PR #327. No 3D conversion requested for this icon. Local review: build/local-area-equipment-v1/inspector.html.",
+      "delivery": "https://github.com/jonathanvarro/Depths/pull/327"
+    },
+    {
+      "id": "gear.spore_veil",
+      "name": "Spore veil",
+      "category": "items",
+      "regions": [
+        "Fungal Hollows",
+        "Grove"
+      ],
+      "status": "ready",
+      "format": "Inventory picture",
+      "thumbnail": null,
+      "thumbnail_role": "",
+      "approval": "Artwork delivered; owner style review remains.",
+      "action": "none",
+      "priority": 30,
+      "notes": "Finished 128px/direct 64px inventory art with base-icon bindings in PR #327. No 3D conversion requested for this icon. Local review: build/local-area-equipment-v1/inspector.html.",
+      "delivery": "https://github.com/jonathanvarro/Depths/pull/327"
+    },
+    {
+      "id": "gear.jailers_cudgel",
+      "name": "Jailer's cudgel",
+      "category": "items",
+      "regions": [
+        "Goblin Fortress",
+        "Jail"
+      ],
+      "status": "ready",
+      "format": "Inventory picture",
+      "thumbnail": null,
+      "thumbnail_role": "",
+      "approval": "Artwork delivered; owner style review remains.",
+      "action": "none",
+      "priority": 30,
+      "notes": "Finished 128px/direct 64px inventory art with base-icon bindings in PR #327. No 3D conversion requested for this icon. Local review: build/local-area-equipment-v1/inspector.html.",
+      "delivery": "https://github.com/jonathanvarro/Depths/pull/327"
+    },
+    {
+      "id": "gear.sluice_hammer",
+      "name": "Sluice hammer",
+      "category": "items",
+      "regions": [
+        "Drowned Galleries",
+        "Black Reservoir"
+      ],
+      "status": "ready",
+      "format": "Inventory picture",
+      "thumbnail": null,
+      "thumbnail_role": "",
+      "approval": "Artwork delivered; owner style review remains.",
+      "action": "none",
+      "priority": 30,
+      "notes": "Finished 128px/direct 64px inventory art with base-icon bindings in PR #327. No 3D conversion requested for this icon. Local review: build/local-area-equipment-v1/inspector.html.",
+      "delivery": "https://github.com/jonathanvarro/Depths/pull/327"
+    },
+    {
+      "id": "gear.headsmans_axe",
+      "name": "The Headsman's axe",
+      "category": "items",
+      "regions": [
+        "Execution Halls"
+      ],
+      "status": "ready",
+      "format": "Inventory picture",
+      "thumbnail": null,
+      "thumbnail_role": "",
+      "approval": "Artwork delivered; owner style review remains.",
+      "action": "none",
+      "priority": 30,
+      "notes": "Finished 128px/direct 64px inventory art with base-icon bindings in PR #327. No 3D conversion requested for this icon. Local review: build/local-area-equipment-v1/inspector.html.",
+      "delivery": "https://github.com/jonathanvarro/Depths/pull/327"
+    }
+  ],
+  "deliveries": [
+    {
+      "name": "Hollows / Grove models",
+      "url": "https://github.com/jonathanvarro/Depths/pull/324",
+      "status": "Open PR; not merged in catalogue basis",
+      "head": "25b2207d39b4c836c715a7f15b4b53acea663847",
+      "contents": "Six rigged creatures and three rooted-remains props. Local review: build/local-hollows-grove-v1/inspector.html."
+    },
+    {
+      "name": "Five regional equipment pictures",
+      "url": "https://github.com/jonathanvarro/Depths/pull/327",
+      "status": "Open PR; not merged in catalogue basis",
+      "head": "10c98e2c6671aaf90283ad9ba42915ae3d7a302d",
+      "contents": "Rootwood maul, Spore veil, Jailer's cudgel, Sluice hammer and The Headsman's axe. Painted inventory art, not missing 3D models. Local review: build/local-area-equipment-v1/inspector.html."
+    }
+  ]
+}
