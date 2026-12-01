@@ -1,0 +1,82 @@
+{
+  "issue": 336,
+  "source_issue": 334,
+  "workflow": "Original immutable single-object paintings -> local TripoSG shape-only -> Blender cleanup -> shared physical-UV opaque materials",
+  "versions": {
+    "ComfyUI": "0.46.0",
+    "Blender": "5.2.3 LTS",
+    "Godot": "4.7.2 Mobile"
+  },
+  "shape_recipe": {
+    "seed": 42,
+    "steps": 25,
+    "guidance": 7.0,
+    "octree_depth": 8,
+    "precision": "fp16",
+    "mask": "LoadImage background mask -> InvertMask; source corner verified clear",
+    "texturer": "none"
+  },
+  "recipe_hashes_lf": {
+    "tools/triposg/generate.py": "e23f4583a9f0727d2f84471f9354c8f642277bfd952f8ce2c2dcfa26882b4477",
+    "tools/regional_dressing/finish.py": "f92acc2f50df672f0771728c327f60b07c7e2c9efd3410898e774c68cab9e609",
+    "art/dressing/regional-production-v1/surface.gdshader": "14166ebadc0de4a817a9c4bbd686b6a56366f6c9ab7aea93051af64470fd10dd"
+  },
+  "local_raw": "build/local-regional-production-v1/raw",
+  "local_masters": "build/local-regional-production-v1/masters",
+  "assets": [
+    {
+      "id": "hollows-cup-fungus",
+      "source_sha256": "fa1267d845bd2cc8bece7cbad1c24c6aab067d4d771897f7d65b7040eeaa0b7f",
+      "raw_sha256": "1a050253360732173d04c3f3f7d97c917769ebd8646145ae084f33641634101f",
+      "sha256": "2863ff05a5ae752cd8f90790f25e75ffcc7ffc2a905a0b0f975e19810f854b7b"
+    },
+    {
+      "id": "hollows-split-bole",
+      "source_sha256": "2f067d95ff636efd542616bdd7c0d8ab0fdfe3e3c98e3f671451f855b1d36914",
+      "raw_sha256": "98e37cd6ba3c754f21aaf98fa4e88e7a1bf9b97550fc16a37e0b2efb8ec465d1",
+      "sha256": "e0cf9808e821f1be1ceefd2d374960f1a2aec63e3fc69dbeb003c837df89cf20"
+    },
+    {
+      "id": "hollows-hanging-lobe",
+      "source_sha256": "b0435dec134d545f4fa4739536e26106448419e6fb2bab3ccbfcd222e9e5afb9",
+      "raw_sha256": "af65047ee407ef794a256bd6d3cbc394da85bbe3cc6126d5b2d6c9bf6ecf3198",
+      "sha256": "18996f082403f1a4e027eff68c28996f7f0e1b38ca9cf5b4393a60089ab070c5"
+    },
+    {
+      "id": "jail-ration-bowl",
+      "source_sha256": "fcf78d4860710e74ded694958b3e8c63f04c4e6d96eff29c0c1d5bcdc8bec6cd",
+      "raw_sha256": "06d7f5ab345bcbd468ad613d2a464b21086ef5225a500d78128838d6e769c354",
+      "sha256": "18f4b81e5c5e91a1d33f1aa5a310234420587b1c09c8dc4dc45835ca39ed7f5d"
+    },
+    {
+      "id": "jail-wooden-headrest",
+      "source_sha256": "13be7b0bb2a6ccbbfa5753452a207707dd08e911bf0ace6e522c007f417c867f",
+      "raw_sha256": "fe35bce41022ecc7b806b1b7ab5b885720218e7534718ba2156e92ad25025e17",
+      "sha256": "6a7f691d6ab5088ca402411ef765efdbe64ac7d5da2e0928a40ae85b727680da"
+    },
+    {
+      "id": "jail-folded-blanket",
+      "source_sha256": "30b8a8e32c94df1f9583b623f42c1e0530c8ebad0547a1e1166d2e07f050dd05",
+      "raw_sha256": "d65558421f3d19c64dc5dafe230540f8ed8af97be8620b270c8f9554dfe23260",
+      "sha256": "dac29808bf4f9a23be9b8418d011468ac16f251eb35fcabcd8bc13db39e1f102"
+    },
+    {
+      "id": "waterworks-drain-elbow",
+      "source_sha256": "bcf4f1242eb674801d16ac00169cc1e1629f77653b3dc8d4fd950bca077ed4fa",
+      "raw_sha256": "f9f1e467298efaa2cdd1ce8d7cecdf75b06604ce8434bd1a8160b175e5f3c9a3",
+      "sha256": "17e47144e9cab1a40273a583173e8737b853ef035b3a2c8f959e63bd29e8d437"
+    },
+    {
+      "id": "waterworks-fish-trap",
+      "source_sha256": "4cf760bdd97f99fcfe2ed1778ab6cc0aff12f06041fc11ab952d0c5321aba9d4",
+      "raw_sha256": "1d186802870568bf8497d2e64e8f3ca02ea4bcbb9acdf14438759bd5440d1436",
+      "sha256": "abec6b2654d45a9e184c5b5bc15916555d82dfd85086e97d328b3c6fa766e0d6"
+    },
+    {
+      "id": "waterworks-mooring-post",
+      "source_sha256": "9d1a8516e1a3d4f3c3cf062104b67cd08e96ab7ab52fa7bff276d386503e936f",
+      "raw_sha256": "dabae6ddf01f6ed7b5c55e08fe51493c2eaafdf5f8fbc6d5d22c3211cbb56857",
+      "sha256": "868bf885eed3325d3e6ce768efb55b5048ae43f5f18b4c10bb823ad4bedf8bd5"
+    }
+  ]
+}

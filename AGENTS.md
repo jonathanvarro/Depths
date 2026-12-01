@@ -59,6 +59,21 @@ Templates > Download and Install; already installed on the owner's PC).
 
 ## Project structure
 
+- #336 produces all nine #334 regional dressing sources (source pack from
+  #335 included unchanged) in `art/dressing/regional-production-v1`: Hollows
+  cup/bole/ceiling lobe, Jail bowl/headrest/blanket, waterworks ceramic elbow,
+  fish trap and mooring post. Shape-only local TripoSG, cleaned closed Blender
+  surfaces, physical UVs/opaque paint and shared materials; 1–2 surfaces and
+  1096–1796 triangles. Floor y=0; ceiling lobe attaches at y=0/body negative y.
+  `regional_dressing.gd` adds at most four props after existing dressers with
+  separate seeded dice, reserved-cell/mesh clearance and >=2m ceiling headroom.
+  No map/gameplay RNG/save-field changes. Sources/prompts/hashes retained;
+  raws/masters/native review: `build/local-regional-production-v1/inspector.html`.
+  Read `docs/regional-dressing-production.md`. Physical iPhone and owner
+  style/play review remain; no animations added. Source-only PR #335 superseded.
+  Validation: 86 pipeline, 139 native model checks/46 captures, 2439 headless
+  live and 2463 native live checks/24 captures, plus ten catalogue tests pass.
+
 - #332 adds nine original single-object paintings and cleaned local TripoSG
   props in `art/dressing/static-variety-v1`: two logs, stump, three rocks,
   collapsed crate, split barrel and dented bucket. Physical UVs/opaque vertex

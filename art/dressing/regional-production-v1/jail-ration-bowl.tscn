@@ -1,0 +1,8 @@
+[gd_scene load_steps=3 format=3]
+[ext_resource type="Script" path="res://art/dressing/regional-production-v1/presentation.gd" id="script"]
+[ext_resource type="PackedScene" path="res://art/dressing/regional-production-v1/jail-ration-bowl.glb" id="model"]
+[node name="jail_ration_bowl" type="Node3D"]
+script=ExtResource("script")
+metadata/asset_id="jail-ration-bowl"
+metadata/mount="floor"
+[node name="Model" parent="." instance=ExtResource("model")]

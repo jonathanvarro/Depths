@@ -301,6 +301,147 @@
       "action": "none",
       "priority": 35,
       "notes": "Nine-prop static variety batch (#332). Sparse seeded wall-edge dressing; no loot or interaction. Native review: build/local-static-dressing-v1/inspector.html."
+    },
+    {
+      "id": "regional.dressing.hollows-cup-fungus",
+      "name": "Hollows Cup Fungus",
+      "scene": "art/dressing/regional-production-v1/hollows-cup-fungus.tscn",
+      "source": "art/source/regional-dressing-v1/hollows-cup-fungus-master.png",
+      "thumbnail": "art/source/regional-dressing-v1/hollows-cup-fungus-master.png",
+      "thumbnail_role": "Source painting, not a model render",
+      "regions": [
+        "Fungal Hollows",
+        "Grove"
+      ],
+      "action": "none",
+      "priority": 35,
+      "approval": "Owner authorised production from #334 sources; final style/play review remains.",
+      "notes": "#336: floor model, 1395 triangles/1 opaque surfaces. Live sparse regional placement. Review: build/local-regional-production-v1/inspector.html."
+    },
+    {
+      "id": "regional.dressing.hollows-split-bole",
+      "name": "Hollows Split Bole",
+      "scene": "art/dressing/regional-production-v1/hollows-split-bole.tscn",
+      "source": "art/source/regional-dressing-v1/hollows-split-bole-master.png",
+      "thumbnail": "art/source/regional-dressing-v1/hollows-split-bole-master.png",
+      "thumbnail_role": "Source painting, not a model render",
+      "regions": [
+        "Fungal Hollows",
+        "Grove"
+      ],
+      "action": "none",
+      "priority": 35,
+      "approval": "Owner authorised production from #334 sources; final style/play review remains.",
+      "notes": "#336: floor model, 1796 triangles/1 opaque surfaces. Live sparse regional placement. Review: build/local-regional-production-v1/inspector.html."
+    },
+    {
+      "id": "regional.dressing.hollows-hanging-lobe",
+      "name": "Hollows Hanging Lobe",
+      "scene": "art/dressing/regional-production-v1/hollows-hanging-lobe.tscn",
+      "source": "art/source/regional-dressing-v1/hollows-hanging-lobe-master.png",
+      "thumbnail": "art/source/regional-dressing-v1/hollows-hanging-lobe-master.png",
+      "thumbnail_role": "Source painting, not a model render",
+      "regions": [
+        "Fungal Hollows",
+        "Grove"
+      ],
+      "action": "none",
+      "priority": 35,
+      "approval": "Owner authorised production from #334 sources; final style/play review remains.",
+      "notes": "#336: ceiling model, 1596 triangles/1 opaque surfaces. Live sparse regional placement. Review: build/local-regional-production-v1/inspector.html."
+    },
+    {
+      "id": "regional.dressing.jail-ration-bowl",
+      "name": "Jail Ration Bowl",
+      "scene": "art/dressing/regional-production-v1/jail-ration-bowl.tscn",
+      "source": "art/source/regional-dressing-v1/jail-ration-bowl-master.png",
+      "thumbnail": "art/source/regional-dressing-v1/jail-ration-bowl-master.png",
+      "thumbnail_role": "Source painting, not a model render",
+      "regions": [
+        "Jail"
+      ],
+      "action": "none",
+      "priority": 35,
+      "approval": "Owner authorised production from #334 sources; final style/play review remains.",
+      "notes": "#336: floor model, 1096 triangles/1 opaque surfaces. Live sparse regional placement. Review: build/local-regional-production-v1/inspector.html."
+    },
+    {
+      "id": "regional.dressing.jail-wooden-headrest",
+      "name": "Jail Wooden Headrest",
+      "scene": "art/dressing/regional-production-v1/jail-wooden-headrest.tscn",
+      "source": "art/source/regional-dressing-v1/jail-wooden-headrest-master.png",
+      "thumbnail": "art/source/regional-dressing-v1/jail-wooden-headrest-master.png",
+      "thumbnail_role": "Source painting, not a model render",
+      "regions": [
+        "Jail"
+      ],
+      "action": "none",
+      "priority": 35,
+      "approval": "Owner authorised production from #334 sources; final style/play review remains.",
+      "notes": "#336: floor model, 1196 triangles/1 opaque surfaces. Live sparse regional placement. Review: build/local-regional-production-v1/inspector.html."
+    },
+    {
+      "id": "regional.dressing.jail-folded-blanket",
+      "name": "Jail Folded Blanket",
+      "scene": "art/dressing/regional-production-v1/jail-folded-blanket.tscn",
+      "source": "art/source/regional-dressing-v1/jail-folded-blanket-master.png",
+      "thumbnail": "art/source/regional-dressing-v1/jail-folded-blanket-master.png",
+      "thumbnail_role": "Source painting, not a model render",
+      "regions": [
+        "Jail"
+      ],
+      "action": "none",
+      "priority": 35,
+      "approval": "Owner authorised production from #334 sources; final style/play review remains.",
+      "notes": "#336: floor model, 1396 triangles/1 opaque surfaces. Live sparse regional placement. Review: build/local-regional-production-v1/inspector.html."
+    },
+    {
+      "id": "regional.dressing.waterworks-drain-elbow",
+      "name": "Waterworks Drain Elbow",
+      "scene": "art/dressing/regional-production-v1/waterworks-drain-elbow.tscn",
+      "source": "art/source/regional-dressing-v1/waterworks-drain-elbow-master.png",
+      "thumbnail": "art/source/regional-dressing-v1/waterworks-drain-elbow-master.png",
+      "thumbnail_role": "Source painting, not a model render",
+      "regions": [
+        "Drowned Galleries",
+        "Black Reservoir"
+      ],
+      "action": "none",
+      "priority": 35,
+      "approval": "Owner authorised production from #334 sources; final style/play review remains.",
+      "notes": "#336: floor model, 1596 triangles/1 opaque surfaces. Live sparse regional placement. Review: build/local-regional-production-v1/inspector.html."
+    },
+    {
+      "id": "regional.dressing.waterworks-fish-trap",
+      "name": "Waterworks Fish Trap",
+      "scene": "art/dressing/regional-production-v1/waterworks-fish-trap.tscn",
+      "source": "art/source/regional-dressing-v1/waterworks-fish-trap-master.png",
+      "thumbnail": "art/source/regional-dressing-v1/waterworks-fish-trap-master.png",
+      "thumbnail_role": "Source painting, not a model render",
+      "regions": [
+        "Drowned Galleries",
+        "Black Reservoir"
+      ],
+      "action": "none",
+      "priority": 35,
+      "approval": "Owner authorised production from #334 sources; final style/play review remains.",
+      "notes": "#336: floor model, 1796 triangles/1 opaque surfaces. Live sparse regional placement. Review: build/local-regional-production-v1/inspector.html."
+    },
+    {
+      "id": "regional.dressing.waterworks-mooring-post",
+      "name": "Waterworks Mooring Post",
+      "scene": "art/dressing/regional-production-v1/waterworks-mooring-post.tscn",
+      "source": "art/source/regional-dressing-v1/waterworks-mooring-post-master.png",
+      "thumbnail": "art/source/regional-dressing-v1/waterworks-mooring-post-master.png",
+      "thumbnail_role": "Source painting, not a model render",
+      "regions": [
+        "Drowned Galleries",
+        "Black Reservoir"
+      ],
+      "action": "none",
+      "priority": 35,
+      "approval": "Owner authorised production from #334 sources; final style/play review remains.",
+      "notes": "#336: floor model, 1196 triangles/2 opaque surfaces. Live sparse regional placement. Review: build/local-regional-production-v1/inspector.html."
     }
   ],
   "concepts": [

@@ -1,0 +1,420 @@
+{
+  "issue": 336,
+  "assets": [
+    {
+      "id": "hollows-cup-fungus",
+      "scene": "res://art/dressing/regional-production-v1/hollows-cup-fungus.tscn",
+      "model": "res://art/dressing/regional-production-v1/hollows-cup-fungus.glb",
+      "source": "art/source/regional-dressing-v1/hollows-cup-fungus-master.png",
+      "source_sha256": "fa1267d845bd2cc8bece7cbad1c24c6aab067d4d771897f7d65b7040eeaa0b7f",
+      "raw_file": "hollows-cup-fungus-master_regional336_raw.glb",
+      "raw_sha256": "1a050253360732173d04c3f3f7d97c917769ebd8646145ae084f33641634101f",
+      "raw_triangles": 370830,
+      "triangles": 1395,
+      "budget": 1400,
+      "draws": 1,
+      "surfaces": [
+        "Fungus"
+      ],
+      "mount": "floor",
+      "envelope": [
+        0.58,
+        0.38,
+        0.46
+      ],
+      "min": [
+        -0.2906458377838135,
+        0.0,
+        -0.22826682031154633
+      ],
+      "max": [
+        0.2863557040691376,
+        0.3726518154144287,
+        0.23150581121444702
+      ],
+      "sha256": "2863ff05a5ae752cd8f90790f25e75ffcc7ffc2a905a0b0f975e19810f854b7b",
+      "cleanup": {
+        "raw_components": 1,
+        "removed_crumb_vertices": 0,
+        "uniform_scale": 0.30824124834696437,
+        "mount_cut": 0.001116256982088089,
+        "smoothing_iterations": 2,
+        "decimator": "Blender collapse",
+        "uvs": "physical metres; UV2 height and phase",
+        "alpha": "opaque vertex colours; no alpha surfaces",
+        "voxel_metres": 0.00232,
+        "closed_boundary_edges": 0,
+        "custom_split_normals_cleared": true
+      }
+    },
+    {
+      "id": "hollows-split-bole",
+      "scene": "res://art/dressing/regional-production-v1/hollows-split-bole.tscn",
+      "model": "res://art/dressing/regional-production-v1/hollows-split-bole.glb",
+      "source": "art/source/regional-dressing-v1/hollows-split-bole-master.png",
+      "source_sha256": "2f067d95ff636efd542616bdd7c0d8ab0fdfe3e3c98e3f671451f855b1d36914",
+      "raw_file": "hollows-split-bole-master_regional336_raw.glb",
+      "raw_sha256": "98e37cd6ba3c754f21aaf98fa4e88e7a1bf9b97550fc16a37e0b2efb8ec465d1",
+      "raw_triangles": 456512,
+      "triangles": 1796,
+      "budget": 1800,
+      "draws": 1,
+      "surfaces": [
+        "Fungus"
+      ],
+      "mount": "floor",
+      "envelope": [
+        0.42,
+        0.75,
+        0.4
+      ],
+      "min": [
+        -0.198982834815979,
+        0.0,
+        -0.2023252546787262
+      ],
+      "max": [
+        0.19826693832874298,
+        0.4344562888145447,
+        0.20006145536899567
+      ],
+      "sha256": "e0cf9808e821f1be1ceefd2d374960f1a2aec63e3fc69dbeb003c837df89cf20",
+      "cleanup": {
+        "raw_components": 1,
+        "removed_crumb_vertices": 0,
+        "uniform_scale": 0.23304699888482122,
+        "mount_cut": 0.0013086293935775757,
+        "smoothing_iterations": 2,
+        "decimator": "Blender collapse",
+        "uvs": "physical metres; UV2 height and phase",
+        "alpha": "opaque vertex colours; no alpha surfaces",
+        "voxel_metres": 0.003,
+        "closed_boundary_edges": 0,
+        "custom_split_normals_cleared": true
+      }
+    },
+    {
+      "id": "hollows-hanging-lobe",
+      "scene": "res://art/dressing/regional-production-v1/hollows-hanging-lobe.tscn",
+      "model": "res://art/dressing/regional-production-v1/hollows-hanging-lobe.glb",
+      "source": "art/source/regional-dressing-v1/hollows-hanging-lobe-master.png",
+      "source_sha256": "b0435dec134d545f4fa4739536e26106448419e6fb2bab3ccbfcd222e9e5afb9",
+      "raw_file": "hollows-hanging-lobe-master_regional336_raw.glb",
+      "raw_sha256": "af65047ee407ef794a256bd6d3cbc394da85bbe3cc6126d5b2d6c9bf6ecf3198",
+      "raw_triangles": 476048,
+      "triangles": 1596,
+      "budget": 1600,
+      "draws": 1,
+      "surfaces": [
+        "Fungus"
+      ],
+      "mount": "ceiling",
+      "envelope": [
+        0.38,
+        0.66,
+        0.32
+      ],
+      "min": [
+        -0.16166436672210693,
+        -0.3479478657245636,
+        -0.16078388690948486
+      ],
+      "max": [
+        0.1622137874364853,
+        0.0,
+        0.15975958108901978
+      ],
+      "sha256": "18996f082403f1a4e027eff68c28996f7f0e1b38ca9cf5b4393a60089ab070c5",
+      "cleanup": {
+        "raw_components": 3,
+        "removed_crumb_vertices": 172,
+        "uniform_scale": 0.18576180323482488,
+        "mount_cut": 0.0010424135327339172,
+        "smoothing_iterations": 2,
+        "decimator": "Blender collapse",
+        "uvs": "physical metres; UV2 height and phase",
+        "alpha": "opaque vertex colours; no alpha surfaces",
+        "voxel_metres": 0.00264,
+        "closed_boundary_edges": 0,
+        "custom_split_normals_cleared": true
+      }
+    },
+    {
+      "id": "jail-ration-bowl",
+      "scene": "res://art/dressing/regional-production-v1/jail-ration-bowl.tscn",
+      "model": "res://art/dressing/regional-production-v1/jail-ration-bowl.glb",
+      "source": "art/source/regional-dressing-v1/jail-ration-bowl-master.png",
+      "source_sha256": "fcf78d4860710e74ded694958b3e8c63f04c4e6d96eff29c0c1d5bcdc8bec6cd",
+      "raw_file": "jail-ration-bowl-master_regional336_raw.glb",
+      "raw_sha256": "06d7f5ab345bcbd468ad613d2a464b21086ef5225a500d78128838d6e769c354",
+      "raw_triangles": 308344,
+      "triangles": 1096,
+      "budget": 1100,
+      "draws": 1,
+      "surfaces": [
+        "Iron"
+      ],
+      "mount": "floor",
+      "envelope": [
+        0.28,
+        0.09,
+        0.25
+      ],
+      "min": [
+        -0.13995197415351868,
+        0.0,
+        -0.11046921461820602
+      ],
+      "max": [
+        0.14011263847351074,
+        0.07253814488649368,
+        0.11007821559906006
+      ],
+      "sha256": "18f4b81e5c5e91a1d33f1aa5a310234420587b1c09c8dc4dc45835ca39ed7f5d",
+      "cleanup": {
+        "raw_components": 1,
+        "removed_crumb_vertices": 0,
+        "uniform_scale": 0.1493148785830202,
+        "mount_cut": 0.00021785406768321991,
+        "smoothing_iterations": 2,
+        "decimator": "Blender collapse",
+        "uvs": "physical metres; UV2 height and phase",
+        "alpha": "opaque vertex colours; no alpha surfaces",
+        "voxel_metres": 0.0011200000000000001,
+        "closed_boundary_edges": 0,
+        "custom_split_normals_cleared": true
+      }
+    },
+    {
+      "id": "jail-wooden-headrest",
+      "scene": "res://art/dressing/regional-production-v1/jail-wooden-headrest.tscn",
+      "model": "res://art/dressing/regional-production-v1/jail-wooden-headrest.glb",
+      "source": "art/source/regional-dressing-v1/jail-wooden-headrest-master.png",
+      "source_sha256": "13be7b0bb2a6ccbbfa5753452a207707dd08e911bf0ace6e522c007f417c867f",
+      "raw_file": "jail-wooden-headrest-master_regional336_raw.glb",
+      "raw_sha256": "fe35bce41022ecc7b806b1b7ab5b885720218e7534718ba2156e92ad25025e17",
+      "raw_triangles": 233460,
+      "triangles": 1196,
+      "budget": 1200,
+      "draws": 1,
+      "surfaces": [
+        "Wood"
+      ],
+      "mount": "floor",
+      "envelope": [
+        0.42,
+        0.16,
+        0.21
+      ],
+      "min": [
+        -0.1816895455121994,
+        0.0,
+        -0.08372971415519714
+      ],
+      "max": [
+        0.18179388344287872,
+        0.1595197319984436,
+        0.08367806673049927
+      ],
+      "sha256": "6a7f691d6ab5088ca402411ef765efdbe64ac7d5da2e0928a40ae85b727680da",
+      "cleanup": {
+        "raw_components": 1,
+        "removed_crumb_vertices": 0,
+        "uniform_scale": 0.19392965906843124,
+        "mount_cut": 0.0004799986481666565,
+        "smoothing_iterations": 2,
+        "decimator": "Blender collapse",
+        "uvs": "physical metres; UV2 height and phase",
+        "alpha": "opaque vertex colours; no alpha surfaces",
+        "voxel_metres": 0.00168,
+        "closed_boundary_edges": 0,
+        "custom_split_normals_cleared": true
+      }
+    },
+    {
+      "id": "jail-folded-blanket",
+      "scene": "res://art/dressing/regional-production-v1/jail-folded-blanket.tscn",
+      "model": "res://art/dressing/regional-production-v1/jail-folded-blanket.glb",
+      "source": "art/source/regional-dressing-v1/jail-folded-blanket-master.png",
+      "source_sha256": "30b8a8e32c94df1f9583b623f42c1e0530c8ebad0547a1e1166d2e07f050dd05",
+      "raw_file": "jail-folded-blanket-master_regional336_raw.glb",
+      "raw_sha256": "d65558421f3d19c64dc5dafe230540f8ed8af97be8620b270c8f9554dfe23260",
+      "raw_triangles": 427088,
+      "triangles": 1396,
+      "budget": 1400,
+      "draws": 1,
+      "surfaces": [
+        "Cloth"
+      ],
+      "mount": "floor",
+      "envelope": [
+        0.48,
+        0.14,
+        0.34
+      ],
+      "min": [
+        -0.19218136370182037,
+        0.0,
+        -0.15339767932891846
+      ],
+      "max": [
+        0.19127114117145538,
+        0.14065568149089813,
+        0.15282827615737915
+      ],
+      "sha256": "dac29808bf4f9a23be9b8418d011468ac16f251eb35fcabcd8bc13db39e1f102",
+      "cleanup": {
+        "raw_components": 13,
+        "removed_crumb_vertices": 188,
+        "uniform_scale": 0.20389334414139276,
+        "mount_cut": 0.00041995055973529814,
+        "smoothing_iterations": 2,
+        "decimator": "Blender collapse",
+        "uvs": "physical metres; UV2 height and phase",
+        "alpha": "opaque vertex colours; no alpha surfaces",
+        "voxel_metres": 0.00192,
+        "closed_boundary_edges": 0,
+        "custom_split_normals_cleared": true
+      }
+    },
+    {
+      "id": "waterworks-drain-elbow",
+      "scene": "res://art/dressing/regional-production-v1/waterworks-drain-elbow.tscn",
+      "model": "res://art/dressing/regional-production-v1/waterworks-drain-elbow.glb",
+      "source": "art/source/regional-dressing-v1/waterworks-drain-elbow-master.png",
+      "source_sha256": "bcf4f1242eb674801d16ac00169cc1e1629f77653b3dc8d4fd950bca077ed4fa",
+      "raw_file": "waterworks-drain-elbow-master_regional336_raw.glb",
+      "raw_sha256": "f9f1e467298efaa2cdd1ce8d7cecdf75b06604ce8434bd1a8160b175e5f3c9a3",
+      "raw_triangles": 533288,
+      "triangles": 1596,
+      "budget": 1600,
+      "draws": 1,
+      "surfaces": [
+        "Ceramic"
+      ],
+      "mount": "floor",
+      "envelope": [
+        0.52,
+        0.35,
+        0.37
+      ],
+      "min": [
+        -0.23508436977863312,
+        0.0,
+        -0.1780352145433426
+      ],
+      "max": [
+        0.23486638069152832,
+        0.3496873378753662,
+        0.17776347696781158
+      ],
+      "sha256": "17e47144e9cab1a40273a583173e8737b853ef035b3a2c8f959e63bd29e8d437",
+      "cleanup": {
+        "raw_components": 1,
+        "removed_crumb_vertices": 0,
+        "uniform_scale": 0.2514425382225676,
+        "mount_cut": 0.001049675613641739,
+        "smoothing_iterations": 2,
+        "decimator": "Blender collapse",
+        "uvs": "physical metres; UV2 height and phase",
+        "alpha": "opaque vertex colours; no alpha surfaces",
+        "voxel_metres": 0.0020800000000000003,
+        "closed_boundary_edges": 0,
+        "custom_split_normals_cleared": true
+      }
+    },
+    {
+      "id": "waterworks-fish-trap",
+      "scene": "res://art/dressing/regional-production-v1/waterworks-fish-trap.tscn",
+      "model": "res://art/dressing/regional-production-v1/waterworks-fish-trap.glb",
+      "source": "art/source/regional-dressing-v1/waterworks-fish-trap-master.png",
+      "source_sha256": "4cf760bdd97f99fcfe2ed1778ab6cc0aff12f06041fc11ab952d0c5321aba9d4",
+      "raw_file": "waterworks-fish-trap-master_regional336_raw.glb",
+      "raw_sha256": "1d186802870568bf8497d2e64e8f3ca02ea4bcbb9acdf14438759bd5440d1436",
+      "raw_triangles": 419614,
+      "triangles": 1796,
+      "budget": 1800,
+      "draws": 1,
+      "surfaces": [
+        "Wicker"
+      ],
+      "mount": "floor",
+      "envelope": [
+        0.64,
+        0.33,
+        0.36
+      ],
+      "min": [
+        -0.11039870232343674,
+        0.0,
+        -0.1792019009590149
+      ],
+      "max": [
+        0.10968704521656036,
+        0.2306206226348877,
+        0.17933370172977448
+      ],
+      "sha256": "abec6b2654d45a9e184c5b5bc15916555d82dfd85086e97d328b3c6fa766e0d6",
+      "cleanup": {
+        "raw_components": 2,
+        "removed_crumb_vertices": 14,
+        "uniform_scale": 0.19257020646576756,
+        "mount_cut": 0.0006919411271810532,
+        "smoothing_iterations": 2,
+        "decimator": "Blender collapse",
+        "uvs": "physical metres; UV2 height and phase",
+        "alpha": "opaque vertex colours; no alpha surfaces",
+        "voxel_metres": 0.00256,
+        "closed_boundary_edges": 0,
+        "custom_split_normals_cleared": true
+      }
+    },
+    {
+      "id": "waterworks-mooring-post",
+      "scene": "res://art/dressing/regional-production-v1/waterworks-mooring-post.tscn",
+      "model": "res://art/dressing/regional-production-v1/waterworks-mooring-post.glb",
+      "source": "art/source/regional-dressing-v1/waterworks-mooring-post-master.png",
+      "source_sha256": "9d1a8516e1a3d4f3c3cf062104b67cd08e96ab7ab52fa7bff276d386503e936f",
+      "raw_file": "waterworks-mooring-post-master_regional336_raw.glb",
+      "raw_sha256": "dabae6ddf01f6ed7b5c55e08fe51493c2eaafdf5f8fbc6d5d22c3211cbb56857",
+      "raw_triangles": 247712,
+      "triangles": 1196,
+      "budget": 1200,
+      "draws": 2,
+      "surfaces": [
+        "Wood",
+        "Iron"
+      ],
+      "mount": "floor",
+      "envelope": [
+        0.26,
+        0.62,
+        0.24
+      ],
+      "min": [
+        -0.12182985246181488,
+        0.0,
+        -0.12053140997886658
+      ],
+      "max": [
+        0.12338731437921524,
+        0.5007067322731018,
+        0.12026100605726242
+      ],
+      "sha256": "868bf885eed3325d3e6ce768efb55b5048ae43f5f18b4c10bb823ad4bedf8bd5",
+      "cleanup": {
+        "raw_components": 1,
+        "removed_crumb_vertices": 0,
+        "uniform_scale": 0.26807526114328584,
+        "mount_cut": 0.0015060290694236757,
+        "smoothing_iterations": 2,
+        "decimator": "Blender collapse",
+        "uvs": "physical metres; UV2 height and phase",
+        "alpha": "opaque vertex colours; no alpha surfaces",
+        "voxel_metres": 0.00248,
+        "closed_boundary_edges": 0,
+        "custom_split_normals_cleared": true
+      }
+    }
+  ]
+}

@@ -773,6 +773,231 @@
       "retention": "Keep source, state variants and build inputs; alias does not authorize deletion."
     },
     {
+      "id": "regional.dressing.hollows-cup-fungus",
+      "name": "Hollows Cup Fungus",
+      "category": "dressing",
+      "regions": [
+        "Fungal Hollows",
+        "Grove"
+      ],
+      "status": "current_3d",
+      "format": "3D",
+      "scene": "art/dressing/regional-production-v1/hollows-cup-fungus.tscn",
+      "models": [
+        "art/dressing/regional-production-v1/hollows-cup-fungus.glb"
+      ],
+      "aliases": [],
+      "manifest": "art/dressing/regional-production-v1/catalog.json",
+      "thumbnail": "art/source/regional-dressing-v1/hollows-cup-fungus-master.png",
+      "thumbnail_role": "Source painting, not a model render",
+      "source": "art/source/regional-dressing-v1/hollows-cup-fungus-master.png",
+      "approval": "Owner authorised production from #334 sources; final style/play review remains.",
+      "action": "none",
+      "priority": 35,
+      "notes": "#336: floor model, 1395 triangles/1 opaque surfaces. Live sparse regional placement. Review: build/local-regional-production-v1/inspector.html.",
+      "evidence": [
+        "art/dressing/regional-production-v1/catalog.json",
+        "scripts/regional_dressing.gd"
+      ],
+      "active_paths": [
+        "art/dressing/regional-production-v1/hollows-cup-fungus.tscn"
+      ],
+      "binding_state": "canonical_referenced",
+      "dynamic_evidence": [
+        "art/dressing/regional-production-v1/presentation.gd",
+        "scripts/fungal_dressing.gd",
+        "scripts/regional_dressing.gd"
+      ],
+      "retention": "Keep source, state variants and build inputs; alias does not authorize deletion."
+    },
+    {
+      "id": "regional.dressing.hollows-hanging-lobe",
+      "name": "Hollows Hanging Lobe",
+      "category": "dressing",
+      "regions": [
+        "Fungal Hollows",
+        "Grove"
+      ],
+      "status": "current_3d",
+      "format": "3D",
+      "scene": "art/dressing/regional-production-v1/hollows-hanging-lobe.tscn",
+      "models": [
+        "art/dressing/regional-production-v1/hollows-hanging-lobe.glb"
+      ],
+      "aliases": [],
+      "manifest": "art/dressing/regional-production-v1/catalog.json",
+      "thumbnail": "art/source/regional-dressing-v1/hollows-hanging-lobe-master.png",
+      "thumbnail_role": "Source painting, not a model render",
+      "source": "art/source/regional-dressing-v1/hollows-hanging-lobe-master.png",
+      "approval": "Owner authorised production from #334 sources; final style/play review remains.",
+      "action": "none",
+      "priority": 35,
+      "notes": "#336: ceiling model, 1596 triangles/1 opaque surfaces. Live sparse regional placement. Review: build/local-regional-production-v1/inspector.html.",
+      "evidence": [
+        "art/dressing/regional-production-v1/catalog.json",
+        "scripts/regional_dressing.gd"
+      ],
+      "active_paths": [
+        "art/dressing/regional-production-v1/hollows-hanging-lobe.tscn"
+      ],
+      "binding_state": "canonical_referenced",
+      "dynamic_evidence": [
+        "art/dressing/regional-production-v1/presentation.gd",
+        "scripts/fungal_dressing.gd",
+        "scripts/regional_dressing.gd"
+      ],
+      "retention": "Keep source, state variants and build inputs; alias does not authorize deletion."
+    },
+    {
+      "id": "regional.dressing.hollows-split-bole",
+      "name": "Hollows Split Bole",
+      "category": "dressing",
+      "regions": [
+        "Fungal Hollows",
+        "Grove"
+      ],
+      "status": "current_3d",
+      "format": "3D",
+      "scene": "art/dressing/regional-production-v1/hollows-split-bole.tscn",
+      "models": [
+        "art/dressing/regional-production-v1/hollows-split-bole.glb"
+      ],
+      "aliases": [],
+      "manifest": "art/dressing/regional-production-v1/catalog.json",
+      "thumbnail": "art/source/regional-dressing-v1/hollows-split-bole-master.png",
+      "thumbnail_role": "Source painting, not a model render",
+      "source": "art/source/regional-dressing-v1/hollows-split-bole-master.png",
+      "approval": "Owner authorised production from #334 sources; final style/play review remains.",
+      "action": "none",
+      "priority": 35,
+      "notes": "#336: floor model, 1796 triangles/1 opaque surfaces. Live sparse regional placement. Review: build/local-regional-production-v1/inspector.html.",
+      "evidence": [
+        "art/dressing/regional-production-v1/catalog.json",
+        "scripts/regional_dressing.gd"
+      ],
+      "active_paths": [
+        "art/dressing/regional-production-v1/hollows-split-bole.tscn"
+      ],
+      "binding_state": "canonical_referenced",
+      "dynamic_evidence": [
+        "art/dressing/regional-production-v1/presentation.gd",
+        "scripts/fungal_dressing.gd",
+        "scripts/regional_dressing.gd"
+      ],
+      "retention": "Keep source, state variants and build inputs; alias does not authorize deletion."
+    },
+    {
+      "id": "regional.dressing.jail-folded-blanket",
+      "name": "Jail Folded Blanket",
+      "category": "dressing",
+      "regions": [
+        "Jail"
+      ],
+      "status": "current_3d",
+      "format": "3D",
+      "scene": "art/dressing/regional-production-v1/jail-folded-blanket.tscn",
+      "models": [
+        "art/dressing/regional-production-v1/jail-folded-blanket.glb"
+      ],
+      "aliases": [],
+      "manifest": "art/dressing/regional-production-v1/catalog.json",
+      "thumbnail": "art/source/regional-dressing-v1/jail-folded-blanket-master.png",
+      "thumbnail_role": "Source painting, not a model render",
+      "source": "art/source/regional-dressing-v1/jail-folded-blanket-master.png",
+      "approval": "Owner authorised production from #334 sources; final style/play review remains.",
+      "action": "none",
+      "priority": 35,
+      "notes": "#336: floor model, 1396 triangles/1 opaque surfaces. Live sparse regional placement. Review: build/local-regional-production-v1/inspector.html.",
+      "evidence": [
+        "art/dressing/regional-production-v1/catalog.json",
+        "scripts/regional_dressing.gd"
+      ],
+      "active_paths": [
+        "art/dressing/regional-production-v1/jail-folded-blanket.tscn"
+      ],
+      "binding_state": "canonical_referenced",
+      "dynamic_evidence": [
+        "art/dressing/regional-production-v1/presentation.gd",
+        "scripts/fungal_dressing.gd",
+        "scripts/regional_dressing.gd"
+      ],
+      "retention": "Keep source, state variants and build inputs; alias does not authorize deletion."
+    },
+    {
+      "id": "regional.dressing.jail-ration-bowl",
+      "name": "Jail Ration Bowl",
+      "category": "dressing",
+      "regions": [
+        "Jail"
+      ],
+      "status": "current_3d",
+      "format": "3D",
+      "scene": "art/dressing/regional-production-v1/jail-ration-bowl.tscn",
+      "models": [
+        "art/dressing/regional-production-v1/jail-ration-bowl.glb"
+      ],
+      "aliases": [],
+      "manifest": "art/dressing/regional-production-v1/catalog.json",
+      "thumbnail": "art/source/regional-dressing-v1/jail-ration-bowl-master.png",
+      "thumbnail_role": "Source painting, not a model render",
+      "source": "art/source/regional-dressing-v1/jail-ration-bowl-master.png",
+      "approval": "Owner authorised production from #334 sources; final style/play review remains.",
+      "action": "none",
+      "priority": 35,
+      "notes": "#336: floor model, 1096 triangles/1 opaque surfaces. Live sparse regional placement. Review: build/local-regional-production-v1/inspector.html.",
+      "evidence": [
+        "art/dressing/regional-production-v1/catalog.json",
+        "scripts/regional_dressing.gd"
+      ],
+      "active_paths": [
+        "art/dressing/regional-production-v1/jail-ration-bowl.tscn"
+      ],
+      "binding_state": "canonical_referenced",
+      "dynamic_evidence": [
+        "art/dressing/regional-production-v1/presentation.gd",
+        "scripts/fungal_dressing.gd",
+        "scripts/regional_dressing.gd"
+      ],
+      "retention": "Keep source, state variants and build inputs; alias does not authorize deletion."
+    },
+    {
+      "id": "regional.dressing.jail-wooden-headrest",
+      "name": "Jail Wooden Headrest",
+      "category": "dressing",
+      "regions": [
+        "Jail"
+      ],
+      "status": "current_3d",
+      "format": "3D",
+      "scene": "art/dressing/regional-production-v1/jail-wooden-headrest.tscn",
+      "models": [
+        "art/dressing/regional-production-v1/jail-wooden-headrest.glb"
+      ],
+      "aliases": [],
+      "manifest": "art/dressing/regional-production-v1/catalog.json",
+      "thumbnail": "art/source/regional-dressing-v1/jail-wooden-headrest-master.png",
+      "thumbnail_role": "Source painting, not a model render",
+      "source": "art/source/regional-dressing-v1/jail-wooden-headrest-master.png",
+      "approval": "Owner authorised production from #334 sources; final style/play review remains.",
+      "action": "none",
+      "priority": 35,
+      "notes": "#336: floor model, 1196 triangles/1 opaque surfaces. Live sparse regional placement. Review: build/local-regional-production-v1/inspector.html.",
+      "evidence": [
+        "art/dressing/regional-production-v1/catalog.json",
+        "scripts/regional_dressing.gd"
+      ],
+      "active_paths": [
+        "art/dressing/regional-production-v1/jail-wooden-headrest.tscn"
+      ],
+      "binding_state": "canonical_referenced",
+      "dynamic_evidence": [
+        "art/dressing/regional-production-v1/presentation.gd",
+        "scripts/fungal_dressing.gd",
+        "scripts/regional_dressing.gd"
+      ],
+      "retention": "Keep source, state variants and build inputs; alias does not authorize deletion."
+    },
+    {
       "id": "dressing.static-variety.ore-bucket-dented",
       "name": "Ore Bucket Dented",
       "category": "dressing",
@@ -913,6 +1138,120 @@
       "dynamic_evidence": [
         "scripts/fungal_dressing.gd",
         "scripts/static_dressing_variety.gd"
+      ],
+      "retention": "Keep source, state variants and build inputs; alias does not authorize deletion."
+    },
+    {
+      "id": "regional.dressing.waterworks-drain-elbow",
+      "name": "Waterworks Drain Elbow",
+      "category": "dressing",
+      "regions": [
+        "Drowned Galleries",
+        "Black Reservoir"
+      ],
+      "status": "current_3d",
+      "format": "3D",
+      "scene": "art/dressing/regional-production-v1/waterworks-drain-elbow.tscn",
+      "models": [
+        "art/dressing/regional-production-v1/waterworks-drain-elbow.glb"
+      ],
+      "aliases": [],
+      "manifest": "art/dressing/regional-production-v1/catalog.json",
+      "thumbnail": "art/source/regional-dressing-v1/waterworks-drain-elbow-master.png",
+      "thumbnail_role": "Source painting, not a model render",
+      "source": "art/source/regional-dressing-v1/waterworks-drain-elbow-master.png",
+      "approval": "Owner authorised production from #334 sources; final style/play review remains.",
+      "action": "none",
+      "priority": 35,
+      "notes": "#336: floor model, 1596 triangles/1 opaque surfaces. Live sparse regional placement. Review: build/local-regional-production-v1/inspector.html.",
+      "evidence": [
+        "art/dressing/regional-production-v1/catalog.json",
+        "scripts/regional_dressing.gd"
+      ],
+      "active_paths": [
+        "art/dressing/regional-production-v1/waterworks-drain-elbow.tscn"
+      ],
+      "binding_state": "canonical_referenced",
+      "dynamic_evidence": [
+        "art/dressing/regional-production-v1/presentation.gd",
+        "scripts/fungal_dressing.gd",
+        "scripts/regional_dressing.gd"
+      ],
+      "retention": "Keep source, state variants and build inputs; alias does not authorize deletion."
+    },
+    {
+      "id": "regional.dressing.waterworks-fish-trap",
+      "name": "Waterworks Fish Trap",
+      "category": "dressing",
+      "regions": [
+        "Drowned Galleries",
+        "Black Reservoir"
+      ],
+      "status": "current_3d",
+      "format": "3D",
+      "scene": "art/dressing/regional-production-v1/waterworks-fish-trap.tscn",
+      "models": [
+        "art/dressing/regional-production-v1/waterworks-fish-trap.glb"
+      ],
+      "aliases": [],
+      "manifest": "art/dressing/regional-production-v1/catalog.json",
+      "thumbnail": "art/source/regional-dressing-v1/waterworks-fish-trap-master.png",
+      "thumbnail_role": "Source painting, not a model render",
+      "source": "art/source/regional-dressing-v1/waterworks-fish-trap-master.png",
+      "approval": "Owner authorised production from #334 sources; final style/play review remains.",
+      "action": "none",
+      "priority": 35,
+      "notes": "#336: floor model, 1796 triangles/1 opaque surfaces. Live sparse regional placement. Review: build/local-regional-production-v1/inspector.html.",
+      "evidence": [
+        "art/dressing/regional-production-v1/catalog.json",
+        "scripts/regional_dressing.gd"
+      ],
+      "active_paths": [
+        "art/dressing/regional-production-v1/waterworks-fish-trap.tscn"
+      ],
+      "binding_state": "canonical_referenced",
+      "dynamic_evidence": [
+        "art/dressing/regional-production-v1/presentation.gd",
+        "scripts/fungal_dressing.gd",
+        "scripts/regional_dressing.gd"
+      ],
+      "retention": "Keep source, state variants and build inputs; alias does not authorize deletion."
+    },
+    {
+      "id": "regional.dressing.waterworks-mooring-post",
+      "name": "Waterworks Mooring Post",
+      "category": "dressing",
+      "regions": [
+        "Drowned Galleries",
+        "Black Reservoir"
+      ],
+      "status": "current_3d",
+      "format": "3D",
+      "scene": "art/dressing/regional-production-v1/waterworks-mooring-post.tscn",
+      "models": [
+        "art/dressing/regional-production-v1/waterworks-mooring-post.glb"
+      ],
+      "aliases": [],
+      "manifest": "art/dressing/regional-production-v1/catalog.json",
+      "thumbnail": "art/source/regional-dressing-v1/waterworks-mooring-post-master.png",
+      "thumbnail_role": "Source painting, not a model render",
+      "source": "art/source/regional-dressing-v1/waterworks-mooring-post-master.png",
+      "approval": "Owner authorised production from #334 sources; final style/play review remains.",
+      "action": "none",
+      "priority": 35,
+      "notes": "#336: floor model, 1196 triangles/2 opaque surfaces. Live sparse regional placement. Review: build/local-regional-production-v1/inspector.html.",
+      "evidence": [
+        "art/dressing/regional-production-v1/catalog.json",
+        "scripts/regional_dressing.gd"
+      ],
+      "active_paths": [
+        "art/dressing/regional-production-v1/waterworks-mooring-post.tscn"
+      ],
+      "binding_state": "canonical_referenced",
+      "dynamic_evidence": [
+        "art/dressing/regional-production-v1/presentation.gd",
+        "scripts/fungal_dressing.gd",
+        "scripts/regional_dressing.gd"
       ],
       "retention": "Keep source, state variants and build inputs; alias does not authorize deletion."
     },
@@ -19828,6 +20167,60 @@
       "retention": "Keep until curated reconciliation."
     },
     {
+      "id": "concepts/regional-dressing-v1",
+      "name": "Regional dressing",
+      "category": "concepts",
+      "regions": [
+        "Shared / review"
+      ],
+      "status": "review",
+      "format": "Library",
+      "scene": null,
+      "models": [],
+      "aliases": [],
+      "thumbnail": null,
+      "thumbnail_role": "Library sample",
+      "source": null,
+      "review": "art/concepts/regional-dressing-v1/inspector.html",
+      "manifest": null,
+      "files": 2,
+      "bytes": 19568,
+      "action": "none",
+      "priority": 100,
+      "notes": "Browse the existing kit; a reference scan does not establish approval or obsolescence.",
+      "evidence": [],
+      "approval": "See selected concepts and provenance in the linked kit.",
+      "retention": "Keep until curated reconciliation."
+    },
+    {
+      "id": "source/regional-dressing-v1",
+      "name": "Regional dressing",
+      "category": "source",
+      "regions": [
+        "Shared / review"
+      ],
+      "status": "source",
+      "format": "Library",
+      "scene": null,
+      "models": [],
+      "aliases": [],
+      "thumbnail": "art/source/regional-dressing-v1/hollows-cup-fungus-master.png",
+      "thumbnail_role": "Library sample",
+      "source": "art/source/regional-dressing-v1",
+      "review": null,
+      "manifest": "art/source/regional-dressing-v1/generation.json",
+      "files": 12,
+      "bytes": 19387425,
+      "action": "none",
+      "priority": 100,
+      "notes": "Retained production inputs.",
+      "evidence": [
+        "art/dressing/regional-production-v1/catalog.json"
+      ],
+      "approval": "See selected concepts and provenance in the linked kit.",
+      "retention": "Keep until curated reconciliation."
+    },
+    {
       "id": "concepts/regional-equipment-v1",
       "name": "Regional equipment",
       "category": "concepts",
@@ -20533,7 +20926,7 @@
       "review": null,
       "manifest": "art/source/static-dressing-v1/generation.json",
       "files": 11,
-      "bytes": 15313863,
+      "bytes": 15313683,
       "action": "none",
       "priority": 100,
       "notes": "Retained production inputs.",
@@ -21347,6 +21740,7 @@
       "notes": "Browse the existing kit; a reference scan does not establish approval or obsolescence.",
       "evidence": [
         "art/dressing/mine-refined-v2/prop.gd",
+        "art/dressing/regional-production-v1/presentation.gd",
         "art/dressing/static-variety-v1/presentation.gd",
         "art/dressing/wall-torch-3d-v1/torch.gd",
         "art/features/campfire-3d-v1/fire.gd",
@@ -21447,21 +21841,21 @@
     }
   ],
   "summary": {
-    "tracked_art_files": 8557,
-    "tracked_art_bytes": 1430336741,
-    "world_scene_files": 512,
-    "scene_objects_after_aliases": 445,
+    "tracked_art_files": 8608,
+    "tracked_art_bytes": 1450394553,
+    "world_scene_files": 521,
+    "scene_objects_after_aliases": 454,
     "status_counts": {
       "archive": 1,
       "current_2d": 36,
-      "current_3d": 239,
+      "current_3d": 248,
       "current_art": 69,
       "ready": 1,
-      "review": 275,
-      "source": 74
+      "review": 276,
+      "source": 75
     },
     "conversion_queue": 36,
-    "tracked_3d_exports": 344
+    "tracked_3d_exports": 353
   },
   "deliveries": [
     {

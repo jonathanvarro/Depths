@@ -1,0 +1,8 @@
+[gd_scene load_steps=3 format=3]
+[ext_resource type="Script" path="res://art/dressing/regional-production-v1/presentation.gd" id="script"]
+[ext_resource type="PackedScene" path="res://art/dressing/regional-production-v1/waterworks-mooring-post.glb" id="model"]
+[node name="waterworks_mooring_post" type="Node3D"]
+script=ExtResource("script")
+metadata/asset_id="waterworks-mooring-post"
+metadata/mount="floor"
+[node name="Model" parent="." instance=ExtResource("model")]
