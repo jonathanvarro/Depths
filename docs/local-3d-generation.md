@@ -265,6 +265,31 @@ expected for thin detail. For a game model, delete the gills and rebuild them
 as simple fins or cards; they would also need to sway in animation anyway.
 Renders: `build/local-triposg/pale-newt-3q_renders.png` and `_closeup.png`.
 
+**Removing the gills (cleanup of the newt):**
+1. `strip.py` (largest piece) dropped 134 loose gill crumbs.
+2. **Find the thin parts first.** I mapped the share of faces less than 2 cm
+   from the opposite surface, slice by slice around the head. The gills formed
+   a clear block behind the skull. The open mouth (lips, teeth) and the toes
+   were thin too, but outside that block.
+3. `remove_thin.py STRIPPED.blend -- OUT.blend 0.04 -1,1,-0.71,-0.38,0.03,0.4`
+   deleted every face in that block thinner than 4 cm (12,337 faces); the skull
+   and neck are far thicker. At 2 cm, stubs were left at the gill roots.
+   - **Lesson:** the gill roots left tangled holes, where one vertex touches
+     several holes. The hole filler skipped those, and the open holes showed as
+     dark notches that smoothing couldn't fix. The script now removes those
+     tangle points first so each hole is a simple ring, then fills them all;
+     the mesh is closed again (0 open edges).
+4. `clean.py ... 0.003 2000 size=1.8 voxel=0 mound=0 piece=0.03 name=pale_newt main=body`
+   makes it 1.8 m long (the live newt must fit a 2 m tile) at 1,999 triangles.
+   A 1 cm remesh broke the surface, so `voxel=0`.
+5. `smooth_patch.py ... facing=all iters=6` on both sides of the neck. The
+   `facing` and `iters` options are new; fewer passes avoid shrinking the neck.
+
+Result: a clean, gill-less newt sculpt with one small dip on top of the back of
+the head. No rig, animation, texture or replacement gills; it's a starting
+point for modelling and rigging, not a live asset. Review files:
+`build/local-pale-newt-v1/` (review only).
+
 ## Test result (2026-11-30)
 
 `art/source/backlog96-v1/goblin-stash.png` (own alpha, seed 42, 25 steps,
