@@ -8,6 +8,34 @@ out of git (see `docs/blender-expedition-kit-tasks.md`).
 
 ## Where the files live
 
+### Fungal Hollows / Grove (2026-11-29, #320)
+
+`art/enemies/hollows-grove-v1` adds six original rigs and authored clips from
+the owner-approved proportions. Shelfbound, Fallen Explorer and Hollow
+Sentinel have 17 bones, Root Brute 16, masculine Flower Knight 23, Fairy Light
+5. No private body, external anatomy, recording or downloaded motion.
+
+All clips run at 24 fps. H1-H5 common: idle 48 frames (2s), attack 18 (.75s),
+hurt 12 (.5s), fall 24 (1s), walk 24 (1s), run 16 (2/3s).
+Shelfbound adds rise 24; Explorer spore_puff 24; Brute wind_up 36, slam/recover
+24; Sentinel brace 36, sweep 24; Knight guard 36, thrust/bloom/stagger 24.
+Idle/walk/run/wind_up/brace/guard loop; fall holds, rise/normal reactions
+return idle, slam leads into recover then idle. Rise is the reverse fall
+construction with the same floor registration, not an automatic revive rule.
+
+Fairy is ambient only: idle/drift 48-frame loops, flee/vanish 24. Vanish curls
+and hides at its end; another pose restores the Model. No attack/hurt/fall.
+Sampling uses seconds; exact still freezes optional mood-glow phase too.
+Separate bound equipment supports independent visibility/replacement.
+
+Three rooted remains are baked static poses, no rigs/Actions. Editable
+masters: `build/local-hollows-grove-v1/masters`; native Mobile/phone-size
+gallery in its `inspector.html`. Rebuild/validation: `tools/hollows_grove`.
+Actual imported skin/joints/floor/loops/envelopes and material states are
+checked. Physical iPhone and final owner model/listening review remain.
+No live encounter, actor assignment, gameplay or save changes. Full handoff:
+`docs/hollows-grove-models.md` and the asset READMEs/catalogues.
+
 ### Damp Caves creatures (2026-11-26, #302 I)
 
 `art/enemies/damp-creatures-v1` supplies four original skinned GLBs and native

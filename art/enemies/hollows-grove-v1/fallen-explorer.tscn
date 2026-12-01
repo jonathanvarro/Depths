@@ -1,0 +1,10 @@
+[gd_scene load_steps=3 format=3]
+[ext_resource type="Script" path="res://art/enemies/hollows-grove-v1/actor.gd" id="script"]
+[ext_resource type="PackedScene" path="res://art/enemies/hollows-grove-v1/fallen-explorer.glb" id="model"]
+[node name="HollowsCreature" type="Node3D"]
+script=ExtResource("script")
+pose_bounds={"attack": AABB(-0.380903, 0.008000, -0.422317, 0.716136, 1.606345, 1.015834), "fall": AABB(-0.348414, 0.008000, -0.667352, 0.696828, 1.606345, 1.334705), "hurt": AABB(-0.367482, 0.008000, -0.248187, 0.715313, 1.629888, 0.556611), "idle": AABB(-0.366450, 0.008000, -0.256646, 0.697621, 1.610086, 0.571619), "run": AABB(-0.369643, 0.008000, -0.272779, 0.706548, 1.594848, 0.766887), "spore_puff": AABB(-0.366634, 0.008000, -0.248187, 0.697164, 1.629379, 0.556611), "walk": AABB(-0.368205, 0.008000, -0.272779, 0.703701, 1.595654, 0.650146)}
+ambient=false
+metadata/asset_id="fallen-explorer"
+metadata/visual_height=1.618086
+[node name="Model" parent="." instance=ExtResource("model")]

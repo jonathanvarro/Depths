@@ -1,0 +1,11 @@
+[gd_scene load_steps=3 format=3]
+[ext_resource type="Script" path="res://art/enemies/hollows-grove-v1/actor.gd" id="script"]
+[ext_resource type="PackedScene" path="res://art/enemies/hollows-grove-v1/root-brute.glb" id="model"]
+[node name="HollowsCreature" type="Node3D"]
+script=ExtResource("script")
+pose_bounds={"attack": AABB(-0.943956, 0.008000, -0.442967, 1.827368, 1.578594, 1.376612), "fall": AABB(-0.913684, 0.008000, -0.725016, 1.827368, 1.638236, 1.450032), "hurt": AABB(-0.943956, 0.008000, -0.442967, 1.886621, 1.550135, 1.156644), "idle": AABB(-0.947655, 0.008000, -0.442967, 1.835780, 1.550175, 0.987262), "recover": AABB(-0.943956, 0.008000, -0.442967, 1.827368, 1.555080, 1.196364), "run": AABB(-0.961602, 0.008000, -0.495902, 1.866941, 1.556198, 1.167496), "slam": AABB(-0.943956, 0.008000, -0.442967, 1.827368, 1.555080, 1.196364), "walk": AABB(-0.959236, 0.008000, -0.465358, 1.862261, 1.556417, 1.071350), "wind_up": AABB(-0.943956, 0.008000, -0.442967, 1.827368, 1.548812, 1.024464)}
+ambient=false
+metadata/asset_id="root-brute"
+metadata/visual_height=1.558175
+held_poses=PackedStringArray("wind_up")
+[node name="Model" parent="." instance=ExtResource("model")]

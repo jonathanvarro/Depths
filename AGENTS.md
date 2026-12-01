@@ -70,6 +70,22 @@ Templates > Download and Install; already installed on the owner's PC).
   icon-only change. Native private gear snapshot: 113 checks/22 captures,
   plus 91 headless checks, all pass. Docs: `docs/area-equipment-art.md`;
   local evidence: `build/local-area-equipment-v1/inspector.html`.
+- #320 supplies six proportion-review sheets in
+  `art/concepts/hollows-grove-turnarounds-v1/inspector.html`, derived from
+  #306's approved plates, including masculine Flower Knight v2. Prompts,
+  reference/output hashes and proposed heights are retained. Painted scale
+  markers remain approximate; the separate metric diagram/table governs
+  proposed size. Owner approved the proportions on 2026-11-29. Six original
+  rigged actors in `art/enemies/hollows-grove-v1` and three static anonymous
+  props in `art/dressing/hollows-remains-v1` follow the brief. 24fps authored
+  clips, separate bound weapons/shield, cached explicit fades, exact still,
+  mood-only glow, union framing and +Z metric floor. Ordinary animation
+  envelopes fit 2m; Knight declares 3.2m lair envelope. Twelve native SVGs
+  and ten original sound candidates remain unbound. Native Mobile/phone-size
+  captures, separate local masters and gallery: `build/local-hollows-grove-v1`.
+  No live bindings/rules/saves changed; Claude integrates. Physical iPhone
+  and owner model/style/listening review remain. Read
+  `docs/hollows-grove-models.md` and the library READMEs/catalogues.
 
 - #304 playable completion keeps the owner's confirmed **Glow and toll** rules
   (2026-11-29), including hidden health while sick; the alternative 20-relief /

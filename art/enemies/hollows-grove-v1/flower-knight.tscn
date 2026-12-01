@@ -1,0 +1,11 @@
+[gd_scene load_steps=3 format=3]
+[ext_resource type="Script" path="res://art/enemies/hollows-grove-v1/actor.gd" id="script"]
+[ext_resource type="PackedScene" path="res://art/enemies/hollows-grove-v1/flower-knight.glb" id="model"]
+[node name="HollowsCreature" type="Node3D"]
+script=ExtResource("script")
+pose_bounds={"attack": AABB(-0.387390, 0.008000, -0.718999, 0.997414, 2.479041, 1.804802), "bloom": AABB(-0.382434, 0.008000, -0.289199, 0.972083, 2.475689, 0.843657), "fall": AABB(-0.486041, 0.008000, -1.205359, 0.972083, 2.475689, 2.410717), "guard": AABB(-0.383147, 0.008000, -0.295337, 0.930896, 2.484106, 1.180268), "hurt": AABB(-0.385592, 0.008000, -0.342297, 0.999630, 2.482494, 0.878624), "idle": AABB(-0.383564, 0.008000, -0.295337, 0.975921, 2.478002, 0.750429), "run": AABB(-0.382434, 0.008000, -0.256477, 0.982201, 2.478335, 0.794190), "stagger": AABB(-0.385592, 0.008000, -0.342297, 0.999630, 2.482494, 0.878624), "thrust": AABB(-0.457958, 0.008000, -0.915437, 1.073743, 2.482363, 2.241208), "walk": AABB(-0.382434, 0.008000, -0.235085, 0.981633, 2.480642, 0.726442)}
+ambient=false
+metadata/asset_id="flower-knight"
+metadata/visual_height=2.486002
+held_poses=PackedStringArray("guard")
+[node name="Model" parent="." instance=ExtResource("model")]

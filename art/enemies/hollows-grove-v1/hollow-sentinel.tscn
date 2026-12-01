@@ -1,0 +1,11 @@
+[gd_scene load_steps=3 format=3]
+[ext_resource type="Script" path="res://art/enemies/hollows-grove-v1/actor.gd" id="script"]
+[ext_resource type="PackedScene" path="res://art/enemies/hollows-grove-v1/hollow-sentinel.glb" id="model"]
+[node name="HollowsCreature" type="Node3D"]
+script=ExtResource("script")
+pose_bounds={"attack": AABB(-0.608256, 0.008000, -0.610872, 1.062961, 2.197532, 1.590872), "brace": AABB(-0.663852, 0.008000, -0.721081, 1.118558, 2.043055, 1.701082), "fall": AABB(-0.944247, 0.008000, -0.778538, 1.888494, 2.185767, 1.557076), "hurt": AABB(-0.608256, 0.008000, -0.200839, 1.062961, 2.196745, 0.571411), "idle": AABB(-0.609676, 0.008000, -0.200839, 1.064773, 2.188406, 0.411681), "run": AABB(-0.608801, 0.008000, -0.263632, 1.065723, 2.194419, 0.814862), "sweep": AABB(-0.668168, 0.008000, -0.286331, 1.124500, 2.202623, 0.996447), "walk": AABB(-0.609087, 0.008000, -0.200839, 1.065527, 2.195325, 0.631965)}
+ambient=false
+metadata/asset_id="hollow-sentinel"
+metadata/visual_height=2.196406
+held_poses=PackedStringArray("brace")
+[node name="Model" parent="." instance=ExtResource("model")]

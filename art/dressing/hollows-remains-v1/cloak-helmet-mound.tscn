@@ -1,0 +1,7 @@
+[gd_scene load_steps=3 format=3]
+[ext_resource type="Script" path="res://art/dressing/hollows-remains-v1/appearance.gd" id="script"]
+[ext_resource type="PackedScene" path="res://art/dressing/hollows-remains-v1/cloak-helmet-mound.glb" id="model"]
+[node name="RootedRemains" type="Node3D"]
+script=ExtResource("script")
+metadata/asset_id="cloak-helmet-mound"
+[node name="Model" parent="." instance=ExtResource("model")]
