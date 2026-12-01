@@ -13,6 +13,11 @@ Format:
 
 ---
 
+## 2026-11-30 – ChatGPT (single-object source-concept contract, #330)
+- Decision: owner requires newly generated 3D-source concepts to show exactly one whole uncropped object/character, one three-quarter view, no background and no scale figures. AGENTS.md now requires genuine alpha transparency (`transparent_background=true`), complete silhouette/margins, and no scenery, ground plane, added plinth, cast shadow, reference silhouettes, extra characters, labels/measurements or additional view panels.
+- Did: updated `docs/local-3d-generation.md` with the same standard and a reusable prompt. Existing no-flames/glow/smoke/mist/water and simple cords/fringes/torn-cloth guidance remains. Its multi-view-sheet section is explicitly for reusing old references, not new generation commissions.
+- Validation/scope: documentation consistency and diff checks only; no image, mesh, model setting or runtime code changed. Existing approved paintings/sheets and provenance are retained. Use this prompt standard for future 3D-generation source concepts.
+
 ## 2026-11-30 – Claude (old workings: rock failed; concept-sheet guidance)
 - Did: TripoSG on `art/source/backlog96-v1/old-workings.png`: pickaxe and basket good, the faceted rock a maze of thin ridges. Same with fp32/bf16, another seed, 50 steps, depth 7, a smoothed picture, and coarse remeshing, so it's the picture, not AMD precision. `generate.py` gained `--precision` and `--suffix`. Docs: fourth example and how to use multi-view concept sheets (crop one view; thin parts and poses).
 - Then tried the Pale Newt (three-quarter view cropped from its sheet): body, head, open mouth, legs, toes and tail good; the feathery gills shredded. Recorded in the doc.
