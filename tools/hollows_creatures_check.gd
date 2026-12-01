@@ -77,6 +77,10 @@ func _initialize() -> void:
 		check("%s has its own 3D model" % type.display_name, type.model.resource_path.begins_with("res://art/enemies/hollows-grove-v1/") and FoeView.is_model(node))
 		check("...and its own cries", Sounds.creature(type) != "deep" and Sounds.EFFECTS.has(Sounds.creature(type) + "_hurt") and Sounds.EFFECTS.has(Sounds.creature(type) + "_death"), Sounds.creature(type))
 		node.free()
+		var sprite: Node = type.scene.instantiate()
+		var frames: SpriteFrames = FoeView.sprite_of(sprite).sprite_frames if FoeView.sprite_of(sprite) else null
+		check("...and its own sprite fallback, rendered from its model", type.scene.resource_path.begins_with("res://art/enemies/hollows-grove-v1/sprites/") and frames != null and ["idle", "attack", "hurt", "defeated"].all(func(p): return frames.has_animation(p)))
+		sprite.free()
 
 	# The Shelfbound: down once, then up again - unless smashed or burned.
 	var party = party_of(["Melee", "Scout"])

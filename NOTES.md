@@ -13,6 +13,11 @@ Format:
 
 ---
 
+## 2026-11-30 – Claude (art catalogue merged; Hollows sprite fallbacks)
+- Did: merged ChatGPT's PR #329 (art library catalogue; it removed only nine .png.import files under a .gdignore). Gave the five Hollows creatures their own sprite fallbacks, rendered from their models (`art/enemies/hollows-grove-v1/sprites`, `tools/art/render_hollows_fallbacks.gd` + `build_hollows_fallbacks.py`), in place of the borrowed hollow-miner/brute/guard sprites.
+- Not done: creature outlines on the map. The owner's 2026-11-23 playtest rule is that monster spawns have no map mark, so the `-map.svg` contours (Damp and Hollows) stay unused unless the owner changes that.
+- Watch out: the fallbacks are still poses (one frame each), like the painted families.
+
 ## 2026-11-30 – Claude (Hollows creatures live, #320 hookup)
 - Did: merged PR #327 (area equipment icons) and PR #324 (Hollows/Grove models). Wired the creatures in with the owner's approved rules: Shelfbound rises once at 40% unless a blunt blow or fire felled it; Fallen Explorer bursts spores (30 units) on a third of close blows (not reach); Root Brute on the brute rhythm (its wind_up/slam clips); Hollow Sentinel sweeps the whole front row (1 lighter) and braces every third turn; the Flower Knight replaces the Heartrot (shield halves blows after the first each round, spear thrust at the back row, one bloom at half health that makes everyone spore sick). Knight tuned by the probe to 44 health, 4-6, armour 1 (fresh 32%, mastered sword 84%, maul/cleaver/spear/mace 92-98%). The Hollows/Grove pool is now mostly their own creatures; the Grove's roof is 3.2 m so the 2.5 m Knight fits. Fairy lights drift and vanish in the Hollows (mine_life.gd); rooted remains in Hollows rooms; new cries; bestiary uses the SVG contours.
 - Next: owner playtest of the Hollows and the Knight. Map contours (the `-map.svg`s) aren't used yet: the map shows no creature icons today.

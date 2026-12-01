@@ -3,7 +3,7 @@
 [ext_resource type="Script" path="res://scripts/injury.gd" id="1_inj"]
 [ext_resource type="Resource" path="res://data/injuries/deep_wound.tres" id="2_deep"]
 [ext_resource type="Resource" path="res://data/injuries/limp.tres" id="3_limp"]
-[ext_resource type="PackedScene" path="res://art/enemies/monsters-v1/goblin-brute/scene.tscn" id="4_sprite"]
+[ext_resource type="PackedScene" path="res://art/enemies/hollows-grove-v1/sprites/root-brute/scene.tscn" id="4_sprite"]
 [ext_resource type="PackedScene" path="res://art/enemies/hollows-grove-v1/root-brute.tscn" id="model"]
 [ext_resource type="Script" path="res://scripts/enemy_type.gd" id="5_type"]
 
