@@ -35,7 +35,17 @@ func run() -> void:
 	stone.set_motion(true);check(stone.is_processing(),"Motion enabled explicitly")
 	stone.set_motion(false);check(not stone.is_processing() and is_equal_approx(stone.get_node("Pulse").modulate.a,low),"Still resets phase")
 	stone.set_effects(false);check(not stone.get_node("Pulse").visible,"Reduced effects hide overlay")
-	check(stone.get_node("Stone").texture.get_size()==Vector2(192,192),"Stone native192")
+	# Stone is the 3D mass with the painting projected on its front (2026-12-01, docs/local-3d-generation.md).
+	var slab:MeshInstance3D=stone.get_node("Stone").find_children("*","MeshInstance3D",true,false)[0]
+	var box:=slab.get_aabb()
+	check(box.position.y>=-0.001 and absf(box.size.y-1.75)<0.02,"Stone stands on the floor at its 1.75m height")
+	check(box.end.z<stone.get_node("Pulse").position.z,"Pulse overlay sits just in front of the carved face")
+	var faces:=0
+	for i in slab.mesh.get_surface_count():
+		faces+=slab.mesh.surface_get_arrays(i)[Mesh.ARRAY_INDEX].size()/3
+		check(slab.get_active_material(i).transparency==BaseMaterial3D.TRANSPARENCY_DISABLED,"Stone surface "+str(i)+" opaque")
+	check(faces<=1500,"Stone within its 1,500-triangle budget")
+	check(slab.get_active_material(0).albedo_texture.get_size()==Vector2(512,808),"Stone face painting 512x808")
 	stone.free()
 	FileAccess.open(OUT+"headless-validation.json",FileAccess.WRITE).store_string(JSON.stringify({"checks":checks,"failures":failures},"  ")+"\n")
 	print("DESCENT_LIBRARY ",checks," failures=",failures.size())

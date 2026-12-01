@@ -671,6 +671,8 @@ Templates > Download and Install; already installed on the owner's PC).
   #168 ancient stonework has a separate optional eight-second mineral pulse
   and a fixed wall scene: `docs/descent-production-art.md`. Default is still;
   pass effects preferences explicitly. Existing vision/quest hookup is separate.
+  Since 2026-12-01 its `Stone` is a 3D TripoSG mass with the painting projected
+  on its front (`stonework.glb`, 1,500 tris); the pulse stays a separate sprite.
   #168's chain-hoisted flow gate has registered closed/open art and a fixed
   wall scene in `docs/shepherd-and-flow-gate.md`. Existing drain/quest rules
   remain unchanged; connect `state="empty"` and the real wall anchor on hookup.

@@ -24,8 +24,8 @@
       "source": "art/source/descent-production-v1/stonework-master.png",
       "thumbnail": "art/props/ancient-stonework-v1/stone.png",
       "priority": 2,
-      "action": "repaint_then_model",
-      "notes": "Stone mass is still a sprite. Paint one whole three-quarter stone structure without glow; preserve the separate pulse/effects behaviour after modelling. Current painting is the production reference, not a new concept approval."
+      "action": "none",
+      "notes": "Live 3D since 2026-12-01: TripoSG mass (1,500 tris) with the front-view stonework-master.png projected onto its front; the pulse stays a separate overlay. A front view suits this wall piece, so no new three-quarter painting was needed. Method: docs/local-3d-generation.md (Ancient stonework). The 192px stone.png is retained."
     },
     {
       "id": "prop.iron-seam",

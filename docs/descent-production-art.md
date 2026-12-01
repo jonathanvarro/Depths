@@ -19,6 +19,16 @@ high and about 1.1m wide. Root is floor-centred; local +Z faces the viewer. Plac
 it about 0.025m in front of a real wall, on a dry ledge, with the entire frame
 inside one 2m cell. It is a fixed shaded sprite, not a billboard or a new doorway.
 
+**3D since 2026-12-01 (Claude):** `Stone` is now `stonework.glb`, a TripoSG-generated
+solid mass (1.11 × 0.24 × 1.75m, 1,500 triangles, opaque) with the same
+`stonework-master.png` projected straight onto its front (a 512 × 808 extracted
+texture), rock texture on the rim and plain stone on the back. Root is still
+floor-centred with +Z toward the viewer; the slab's front reaches 0.12m out and
+its back sinks into the wall when Main mounts it. The pulse sprite is unchanged
+apart from moving to the model's centre (y 0.876) just in front of the carved face
+(z 0.13). `stone.png` is retained. How it was made: `docs/local-3d-generation.md`
+("Ancient stonework"); local masters: `build/local-ancient-stonework-v1`.
+
 For `quest_stonework.tres`, Claude can assign `prop` and `prop_on_wall=true`.
 Keep the existing choice, reservoir/touched flag and vision sequence authoritative;
 the artwork does not trigger or resolve anything. Preserve floor-six placement

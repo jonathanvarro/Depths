@@ -397,6 +397,53 @@ texture or flat cards. The newt-specific scripts (`gills_cut.py`,
 (review only). The same cut → fit by a matching line → snap-to-surface method
 works for moving any part between two generated models of the same creature.
 
+### Ancient stonework (front view, 2026-12-01)
+
+`art/source/descent-production-v1/stonework-master.png` (1024 × 1536) is a
+straight front view of the Drowned Galleries' carved wall slab (live as a
+192px sprite plus a separate pulse). Its alpha channel isn't usable (the
+dark halo is about as opaque as the stone), so `generate.py --remove-background`
+let BiRefNet cut it out. 20 s, 192,752 faces.
+- **Good:** a solid oval slab about 0.24 m thick at its 1.75 m height, the ring
+  of boulders, the palm-worn hollow, and a plain flat back that suits a wall
+  piece. No maze, unlike the old workings' rock.
+- **Weak:** the carved grooves are soft and shallow and only loosely follow the
+  painted pattern, with a few faint streaks; at ~3,000 triangles most of the
+  carving would vanish anyway.
+
+**Suggested route:** model only the mass (slab, ring, hollow) and project
+the front-view painting straight onto the front face as its texture, which lines
+up almost exactly because the source is a front view. The painting then
+carries the carving and blue inlays, and the existing pulse overlay stays
+separate as the art library asks. A new three-quarter painting isn't needed
+for a wall piece whose back is never seen. Renders:
+`build/local-triposg/stonework-master_renders.png` and `_vs_painting.png`.
+
+**Built (2026-12-01, review only):** `build/local-ancient-stonework-v1/`.
+1. `tools/triposg/mask.py PICTURE MASK` gets BiRefNet's outline from the running
+   ComfyUI and prints its bounding box. TripoSG fits the mesh to that box, so the
+   box's proportions match the mesh's (here 0.633 vs 0.631).
+2. `strip.py`, then `clean.py ... 0.003 1500 size=1.105 voxel=0 mound=0` gives
+   1.11 × 0.24 × 1.75 m at 1,500 triangles.
+3. The painting is cropped to the box and shrunk to 512 × 808.
+4. `tools/triposg/blender/project_front.py OBJECT TEXTURE R,G,B OUT.blend OUT.glb`
+   projects it straight onto the front faces. Rim faces get a strip of the
+   painting's rocky border mapped by depth, since the straight projection
+   smeared into streaks there; the back gets plain stone.
+
+Straight on it looks like the painting, and under side light the rim and
+boulders show real depth. This route suits any **front-view** painting of a
+wall piece or relief: the painting supplies the detail, the mesh only the
+mass.
+
+**Live (2026-12-01):** `art/props/ancient-stonework-v1/scene.tscn` now uses the
+model as `Stone`, with the existing pulse sprite moved to the model's centre and
+just in front of its face. The "Old stonework" quest on floor 6 shows it with
+no other change. Checks: `check_descent_library.gd` (49, now including floor,
+height, opaque surfaces, budget and pulse-in-front), `galleries_check.gd`
+(placement and vision), and `check_ancient_stonework.gd` on the hidden desktop
+(14 render checks; captures in `art/concepts/descent-production-v1/stone-*.png`).
+
 Review folders under `build/` made for these tests contain a `.gdignore`, so
 the Godot editor doesn't import their GLBs and renders.
 

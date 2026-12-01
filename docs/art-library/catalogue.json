@@ -51,19 +51,21 @@
       "regions": [
         "Drowned Galleries"
       ],
-      "status": "current_2d",
-      "format": "2D",
+      "status": "current_3d",
+      "format": "3D",
       "scene": "art/props/ancient-stonework-v1/scene.tscn",
-      "models": [],
+      "models": [
+        "art/props/ancient-stonework-v1/stonework.glb"
+      ],
       "aliases": [],
       "manifest": null,
       "thumbnail": "art/props/ancient-stonework-v1/stone.png",
       "thumbnail_role": "Painting / texture reference",
       "source": "art/source/descent-production-v1/stonework-master.png",
       "approval": "Current binding is not a separate concept approval",
-      "action": "repaint_then_model",
+      "action": "none",
       "priority": 2,
-      "notes": "Stone mass is still a sprite. Paint one whole three-quarter stone structure without glow; preserve the separate pulse/effects behaviour after modelling. Current painting is the production reference, not a new concept approval.",
+      "notes": "Live 3D since 2026-12-01: TripoSG mass (1,500 tris) with the front-view stonework-master.png projected onto its front; the pulse stays a separate overlay. A front view suits this wall piece, so no new three-quarter painting was needed. Method: docs/local-3d-generation.md (Ancient stonework). The 192px stone.png is retained.",
       "evidence": [
         "data/events/quest_stonework.tres"
       ],
@@ -16394,7 +16396,7 @@
       "review": "art/concepts/descent-production-v1/inspector.html",
       "manifest": "art/concepts/descent-production-v1/catalog.json",
       "files": 65,
-      "bytes": 7503640,
+      "bytes": 7591031,
       "action": "none",
       "priority": 100,
       "notes": "Browse the existing kit; a reference scan does not establish approval or obsolescence.",
@@ -21445,21 +21447,21 @@
     }
   ],
   "summary": {
-    "tracked_art_files": 8553,
-    "tracked_art_bytes": 1428650104,
+    "tracked_art_files": 8557,
+    "tracked_art_bytes": 1430336741,
     "world_scene_files": 512,
     "scene_objects_after_aliases": 445,
     "status_counts": {
       "archive": 1,
-      "current_2d": 37,
-      "current_3d": 238,
+      "current_2d": 36,
+      "current_3d": 239,
       "current_art": 69,
       "ready": 1,
       "review": 275,
       "source": 74
     },
-    "conversion_queue": 37,
-    "tracked_3d_exports": 343
+    "conversion_queue": 36,
+    "tracked_3d_exports": 344
   },
   "deliveries": [
     {
