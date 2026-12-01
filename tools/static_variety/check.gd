@@ -61,6 +61,7 @@ func verify_placement(level: Node3D,map,area: String,seed_value: int) -> void:
 
 func placement_checks() -> void:
 	var seen: Dictionary={}
+	var lower_half:=0;var placed:=0
 	for area in ["mines","damp","cavern","hollows","grove","fortress","jail","galleries","reservoir"]:
 		for seed_value in range(12):
 			var map=Map.new(Generator.generate(700+seed_value,true,1,area))
@@ -70,13 +71,18 @@ func placement_checks() -> void:
 			var branch:=level.get_node_or_null("StaticVariety")
 			var first:=signature(branch)
 			if branch:
-				for node in branch.get_children():seen[node.get_meta("asset_id")]=true
+				for node in branch.get_children():
+					seen[node.get_meta("asset_id")]=true
+					placed+=1
+					if node.get_meta("variety_cell").y>=map.height/2:lower_half+=1
 				branch.free()
 			Variety.dress(level,map,area,700+seed_value,2)
 			check(first==signature(level.get_node_or_null("StaticVariety")),"Seeded rebuild stable "+area)
 			check(before==Save.pack_object(map),"Dressing never mutates map/save "+area)
 			verify_placement(level,map,area,700+seed_value);level.free()
 	check(seen.size()==9,"All nine variants represented across seeded maps")
+	# A top-down scan used to fill the six slots in the first rooms reached.
+	check(placed>0 and lower_half>=placed*.3,"Props spread over the whole floor ("+str(lower_half)+"/"+str(placed)+" in the lower half)")
 	var map=Map.new(PackedStringArray(["#########","#S......#","#.......#","#.......#","#########"]))
 	var level:=Node3D.new();root.add_child(level)
 	map.marks["rest_approach"]=Rect2i(1,1,3,3)
@@ -90,6 +96,9 @@ func placement_checks() -> void:
 	map.marks.erase("floor_cut");map.marks["formation_gates"]={Vector2i(4,1):"test"}
 	check(not Variety.eligible(map,Vector2i(4,1),{}) and not Variety.eligible(map,Vector2i(5,1),{}),"Formation gates and approaches excluded")
 	map.marks.erase("formation_gates")
+	map.marks["bodies"]={Vector2i(4,1):{}}
+	check(not Variety.eligible(map,Vector2i(4,1),{}),"Lost companions' bodies excluded")
+	map.marks.erase("bodies")
 	var occupied:=Node3D.new();occupied.name="Dressing";level.add_child(occupied)
 	var prop:=Node3D.new();prop.position=Vector3(4.7,0,2);occupied.add_child(prop)
 	check(Variety.occupied(level,2).has(Vector2i(2,1)),"Existing dressing reserved")

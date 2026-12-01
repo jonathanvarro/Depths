@@ -18,11 +18,14 @@
     "texturing": "No AI texturer used"
   },
   "recipe_hashes": {
-    "tools/triposg/generate.py": "515d53defbabc932665aaf047486c049efae7893915d41066828cb83994d46cf",
+    "tools/triposg/generate.py": "e23f4583a9f0727d2f84471f9354c8f642277bfd952f8ce2c2dcfa26882b4477",
     "tools/static_variety/finish_meshes.py": "47d1d27e334eb100e7474e04ffc13aec25d9dc249908ed570657529363b1265e",
     "art/dressing/static-variety-v1/bark.gdshader": "547cd9d84738c7d6c51485d9cf9f90d033ee4679ca05bca5521a6837dea1aec4",
     "art/dressing/static-variety-v1/barrel.gdshader": "4774a55ff9d9bb2bfe907d93ca657983f551041f13d93e1782d72cd0bb28fa3a"
   },
+  "recipe_revisions": [
+    "2026-12-01 (Claude, PR #333 review): generate.py gained with_clear_corner(), which pads a transparent source with a 10% clear margin only when its top-left pixel is opaque. All nine sources have a transparent top-left pixel (alpha 0-1), so their generation inputs are unchanged; the hash above is of the revised file. The models were made with the earlier version (sha256 515d53defbabc932665aaf047486c049efae7893915d41066828cb83994d46cf)."
+  ],
   "local_raw": "build/local-static-dressing-v1/raw-explicit-alpha",
   "retained_initial_trials": "build/local-static-dressing-v1/raw",
   "editable_masters": "build/local-static-dressing-v1/masters",

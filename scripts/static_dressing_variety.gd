@@ -24,6 +24,7 @@ static func eligible(map,cell: Vector2i,avoid: Dictionary) -> bool:
 	if map.encounter_zones.has(cell) or map.water.has(cell) or map.in_story_site(cell,1):return false
 	if map.marks.get("shallow",{}).has(cell) or map.marks.get("wall_lights",{}).has(cell) or map.marks.get("exits",{}).has(cell):return false
 	if map.marks.get("floor_cut",{}).has(cell) or map.marks.get("formation_gates",{}).has(cell):return false
+	if map.marks.get("bodies",{}).has(cell):return false  # a fallen companion lies here (#180)
 	if cell in map.marks.get("hall",[]) or cell==map.marks.get("lost_cache",Vector2i(-1,-1)) or cell==map.marks.get("dripping_pool",Vector2i(-1,-1)):return false
 	if not map.elevations.is_empty() and not map.flat_landings.has(cell):return false
 	for side: Vector2i in SIDES:
@@ -63,27 +64,38 @@ static func dress(level: Node3D,map,area: String,seed_value: int,size: float,avo
 	for row: Dictionary in catalogue.assets:rows[row.id]=row
 	var branch:=Node3D.new();branch.name="StaticVariety";level.add_child(branch)
 	var dice:=RandomNumberGenerator.new();dice.seed=hash([seed_value,area,"static-dressing-332"])
+	# Every eligible wall-edge cell on the floor, then a seeded shuffle, so the six
+	# props spread over the whole floor instead of filling the first rows scanned.
+	var candidates: Array[Vector2i]=[]
 	for y in range(1,map.height-1):
 		for x in range(1,map.width-1):
 			var cell:=Vector2i(x,y)
-			if branch.get_child_count()>=LIMIT:return LIMIT
 			if not eligible(map,cell,used):continue
-			var walls: Array[Vector2i]=[]
-			for side: Vector2i in SIDES:
-				if map.is_wall(cell+side):walls.append(side)
-			# Keep corners, corridors and all route centres clear.
-			if walls.size()!=1 or dice.randi()%3!=0:continue
-			var id: String=choices[dice.randi()%choices.size()]
-			var side: Vector2i=walls[0]
-			var yaw: float=(PI/2 if side.x!=0 else 0.0)+(PI if dice.randi()%2==0 else 0.0)
-			var row: Dictionary=rows[id]
-			var low:=Vector3(row.min[0],row.min[1],row.min[2]);var high:=Vector3(row.max[0],row.max[1],row.max[2])
-			var box: AABB=Transform3D(Basis(Vector3.UP,yaw),Vector3.ZERO)*AABB(low,high-low)
-			var thickness: float=box.size.x if side.x!=0 else box.size.z
-			var factor:=minf(dice.randf_range(.82,1.0),.48/maxf(.01,thickness))
-			var half: float=thickness*factor*.5
-			var offset: Vector3=Vector3(side.x,0,side.y)*(size*.5-.08-half)-Vector3(box.get_center().x,0,box.get_center().z)*factor
-			var node: Node3D=load(DIR+id+".tscn").instantiate()
-			node.position=Vector3(x*size,0,y*size)+offset;node.rotation.y=yaw;node.scale=Vector3.ONE*factor
-			node.set_meta("variety_cell",cell);node.set_meta("variety_seed",seed_value);branch.add_child(node);used[cell]=true
+			# Keep corners, corridors and all route centres clear: exactly one wall.
+			if _walls(map,cell).size()==1:candidates.append(cell)
+	for i in range(candidates.size()-1,0,-1):  # Fisher-Yates with the presentation dice
+		var j:=dice.randi()%(i+1)
+		var swap:=candidates[i];candidates[i]=candidates[j];candidates[j]=swap
+	for cell: Vector2i in candidates:
+		if branch.get_child_count()>=LIMIT:break
+		if used.has(cell):continue
+		var id: String=choices[dice.randi()%choices.size()]
+		var side: Vector2i=_walls(map,cell)[0]
+		var yaw: float=(PI/2 if side.x!=0 else 0.0)+(PI if dice.randi()%2==0 else 0.0)
+		var row: Dictionary=rows[id]
+		var low:=Vector3(row.min[0],row.min[1],row.min[2]);var high:=Vector3(row.max[0],row.max[1],row.max[2])
+		var box: AABB=Transform3D(Basis(Vector3.UP,yaw),Vector3.ZERO)*AABB(low,high-low)
+		var thickness: float=box.size.x if side.x!=0 else box.size.z
+		var factor:=minf(dice.randf_range(.82,1.0),.48/maxf(.01,thickness))
+		var half: float=thickness*factor*.5
+		var offset: Vector3=Vector3(side.x,0,side.y)*(size*.5-.08-half)-Vector3(box.get_center().x,0,box.get_center().z)*factor
+		var node: Node3D=load(DIR+id+".tscn").instantiate()
+		node.position=Vector3(cell.x*size,0,cell.y*size)+offset;node.rotation.y=yaw;node.scale=Vector3.ONE*factor
+		node.set_meta("variety_cell",cell);node.set_meta("variety_seed",seed_value);branch.add_child(node);used[cell]=true
 	return branch.get_child_count()
+
+static func _walls(map,cell: Vector2i) -> Array[Vector2i]:
+	var walls: Array[Vector2i]=[]
+	for side: Vector2i in SIDES:
+		if map.is_wall(cell+side):walls.append(side)
+	return walls

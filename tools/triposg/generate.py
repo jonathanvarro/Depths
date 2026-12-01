@@ -58,6 +58,26 @@ def has_alpha(path):
     return im.mode in ("RGBA", "LA") and im.getchannel("A").getextrema()[0] < 255
 
 
+def with_clear_corner(path):
+    """Return a path to a copy with a transparent margin if the object touches the top-left pixel.
+
+    The node pack still re-flips a mask whose mean is over 0.5 and whose top-left pixel is set, so
+    a transparent object that fills most of the canvas and reaches that corner would be read as
+    background. A 10% clear margin keeps the corner transparent. Other pictures are used as they are.
+    """
+    import tempfile
+    from PIL import Image
+    im = Image.open(path).convert("RGBA")
+    if im.getchannel("A").getpixel((0, 0)) < 128:
+        return path
+    pad = max(8, round(max(im.size) * 0.1))
+    out = Image.new("RGBA", (im.width + 2 * pad, im.height + 2 * pad), (0, 0, 0, 0))
+    out.paste(im, (pad, pad))
+    padded = os.path.join(tempfile.mkdtemp(prefix="depths_triposg_"), os.path.basename(path))
+    out.save(padded)
+    return padded
+
+
 def workflow(image_name, prefix, seed, steps, octree_depth, use_alpha, precision="fp16"):
     wf = {
         "1": {"class_type": "LoadImage", "inputs": {"image": image_name}},
@@ -71,6 +91,8 @@ def workflow(image_name, prefix, seed, steps, octree_depth, use_alpha, precision
         # LoadImage emits 1 = transparent/background. TripoSG expects object
         # alpha; its foreground heuristic cannot infer polarity reliably when
         # the object covers more than half the canvas. Supply it explicitly.
+        # (The node still flips a mask that is mostly set *and* set at the
+        # top-left pixel; with_clear_corner() keeps that corner transparent.)
         wf["10"] = {"class_type": "InvertMask", "inputs": {"mask": ["1", 1]}}
         wf["3"]["inputs"]["mask"] = ["10", 0]
     else:
@@ -112,7 +134,7 @@ def main():
     for path in args.images:
         stem = os.path.splitext(os.path.basename(path))[0] + args.suffix
         use_alpha = has_alpha(path) and not args.remove_background
-        name = upload(args.server, path)
+        name = upload(args.server, with_clear_corner(path) if use_alpha else path)
         prompt_id = post_json(args.server, "/prompt", {
             "prompt": workflow(name, f"3d/depths_{stem}", args.seed, args.steps, args.octree_depth, use_alpha,
                                args.precision),

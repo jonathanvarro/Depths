@@ -51,14 +51,16 @@ the existing dressing. It uses independent seeded presentation dice, never
 the game's random generator, map contents, flags or save fields. Existing
 libraries and placements remain intact.
 
-- At most six additional props per supported area.
+- At most six additional props per supported area, chosen from a seeded shuffle
+  of every eligible cell on the floor, so they spread over the whole floor
+  rather than filling the first rooms in scan order (review fix, 2026-12-01).
 - Regional pools keep stump/root timber to the Hollows/Grove, and use mostly
   stone/working debris in the later occupied/water areas. Tutorial, Rest Area
   approach and unlisted boss/city areas receive no new dressing.
 - A prop needs an empty cell with exactly one adjacent wall. Corridors and
   corners, interactive cells, start, door/stair approaches, formation gates,
-  floor cuts and their approaches, exits, water, shallow puddles, quest-site margins, fights, landmarks and
-  existing dressing are excluded.
+  floor cuts and their approaches, exits, water, shallow puddles, quest-site margins, fights, landmarks,
+  lost companions' bodies and existing dressing are excluded.
 - Actual rotated bounds fit inside the tile, at least 8 cm from its boundary.
   The full prop stays outside the central walking envelope. Wide forms are
   scaled down in the wall-normal direction's budget; no collision is added.
