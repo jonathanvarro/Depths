@@ -13,6 +13,11 @@ Format:
 
 ---
 
+## 2026-12-01 – Claude (3D bindings: iron seam, left-behind bodies, Lamp-eaters' lamp)
+- Did: `quest_iron_seam` now uses the Cavern kit's 3D seam (`art/props/cavern-rest-v1/iron-seam.tscn`, wall-mounted; its site always has rock behind; Main's empty state shows `worked`). `quest_left_behind_fallen`/`_packs` use the 3D opening bodies like the tutorial. `territory_lamp_eaters` uses new `art/props/traps-lamps-v1/lamp-store-3d.tscn` (the Damp kit's lamp store, dry `mine` variant); Main.DAMP_PROPS still swaps it to the wet one in the Damp Caves. Builders (`tools/story/build_packages.gd`, `build_territories.gd`) updated so rebuilds keep these. Headless load/state probe passes; no full suite run.
+- Not swapped, needs new art: the lower water gate (its site is mid-room and becomes the stair, so the 3D wall flow-gate doesn't fit; wants a floor water-grate model) and the keeper quest's wounded elf (a living sitting woman; the dead-traveller models are the wrong identity).
+- Next: run tools/story and galleries/damp checks; update the art registry entries (iron seam, lamp, travellers -> done; lower gate/keeper -> new art).
+
 ## 2026-12-01 – Claude (owner decision: one regional dressing set)
 - Decision (owner): the nine #334 regional props were built twice in parallel (Claude's PR #337, merged; ChatGPT's PR #338 / issue #336). The owner chose to keep #337's set: `art/dressing/regional-variety-v1`, placed through #332's pools in `scripts/static_dressing_variety.gd`. PR #338 and issue #336 are closed; branch `codex/regional-dressing-production` and `build/local-regional-production-v1` are kept for reference, nothing deleted.
 - Possible ports from #338 if wanted later: its mooring post's separate iron-collar surface, and its 2 m headroom rule for ceiling pieces (#337's lobe hangs from 2.4 m with ~0.35 m body, so clearance is ~2.05 m).

@@ -3487,6 +3487,7 @@ func _add_room_props() -> void:
 const DAMP_PROPS := {
 	"res://art/props/cave-events-v1/goblin-stash.tscn": "res://art/dressing/damp-dressing-v1/goblin-stash.tscn",
 	"res://art/props/traps-lamps-v1/lamp.tscn": "res://art/dressing/damp-dressing-v1/lamp-store.tscn",
+	"res://art/props/traps-lamps-v1/lamp-store-3d.tscn": "res://art/dressing/damp-dressing-v1/lamp-store.tscn",
 }
 
 func _create_room_prop(cell: Vector2i,event: RoomEvent) -> Node3D:

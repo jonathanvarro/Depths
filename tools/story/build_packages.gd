@@ -67,12 +67,12 @@ func _initialize() -> void:
 			_choice("Collect evidence for Commander Vael", [_outcome(
 					"The survey map is rolled tight in its case - and someone has marked it in a hand none of your party used. Wedged under the guide is an arrow: a goblin shaft, fletched with something black and glossy that no goblin you know would use.\n\nEvidence found: the marked survey map and black-fletched arrow. Report to Commander Vael at camp.",
 					{"quest": "left_behind", "quest_flag": "found"})], 3)],
-			2, "res://art/props/opening-bodies-v1/fallen-a.tscn")
+			2, "res://art/props/opening-bodies-3d-v1/fallen-a.tscn")  # 3D like the opening (2026-12-01)
 	var packs := _event("left_behind_packs", "Their packs",
 			"Torn packs, half emptied by rats. Some of it is still worth carrying.",
 			[_choice("Take what's left", [_outcome("A ration in waxed cloth, clean linen, and a few coins the rats couldn't eat.",
 					{"loot": {ration: 1, dressing: 1}, "gold": 6})], 2)],
-			2, "res://art/props/opening-bodies-v1/fallen-b.tscn")
+			2, "res://art/props/opening-bodies-3d-v1/fallen-b.tscn")
 	_package("left_behind", Vector2i(1, 1), "left_behind", [A], [], [
 		"#######",
 		"#,,,,,#",
@@ -117,7 +117,8 @@ func _initialize() -> void:
 					_outcome("Iron for the smith, and a lump of copper besides.", {"quest": "iron_sample", "quest_flag": "have_ore", "loot": {copper: 1}, "weight": 2}),
 					_outcome("The face cracks and stones rain down - but you come away with the iron.", {"quest": "iron_sample", "quest_flag": "have_ore", "health": -2, "strain": 6.0}),
 				], 6)],
-			2, "res://art/props/story-slice-v1/iron-seam.tscn")
+			2, "res://art/props/cavern-rest-v1/iron-seam.tscn")
+	seam.prop_on_wall = true  # the 3D seam is a wall slab; its site always has rock behind it
 	_package("iron_seam", Vector2i(3, 3), "iron_sample", [A], ["have_ore"], [
 		"#####",
 		"#,1,#",

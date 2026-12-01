@@ -5,7 +5,7 @@
 [ext_resource type="Script" path="res://scripts/enemy_type.gd" id="3_djksq"]
 [ext_resource type="Script" path="res://scripts/equipment.gd" id="4_ghy8a"]
 [ext_resource type="Script" path="res://scripts/supply_item.gd" id="5_disj7"]
-[ext_resource type="PackedScene" path="res://art/props/opening-bodies-v1/fallen-b.tscn" id="6_hfyst"]
+[ext_resource type="PackedScene" path="res://art/props/opening-bodies-3d-v1/fallen-b.tscn" id="6_hfyst"]
 [ext_resource type="Script" path="res://scripts/room_event.gd" id="7_ricoc"]
 
 [sub_resource type="Resource" id="Resource_bnwyi"]
