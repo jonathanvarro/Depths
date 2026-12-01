@@ -13,6 +13,10 @@ Format:
 
 ---
 
+## 2026-12-01 – Claude (ancient stonework: 3D mass + projected painting)
+- Did: art library task `prop.ancient-stonework`. TripoSG on the front-view `stonework-master.png` (BiRefNet; its alpha is unusable) made a good slab/ring/hollow but soft carving, so the mesh carries only the mass (1.11 × 0.24 × 1.75 m, 1,500 tris) and the painting is projected straight onto the front; rim faces get rock texture mapped by depth, the back plain stone. Review files in `build/local-ancient-stonework-v1` (nothing live changed). New reusable `tools/triposg/mask.py` (BiRefNet outline + bounding box from ComfyUI) and `tools/triposg/blender/project_front.py`. Doc: "Ancient stonework" in `docs/local-3d-generation.md`.
+- Next: owner review; then a Godot scene that keeps the existing pulse (`pulse.gd`/`pulse.png`) as a separate overlay aligned to the 3D face, a wall-anchor fit check, and the `quest_stonework.tres` prop binding.
+
 ## 2026-12-01 – Claude (TripoSG creature tests, newt gills, #332 prompts)
 - Did: more TripoSG tests, each recorded in `docs/local-3d-generation.md` (renders in `build/local-triposg/`). Drowned Mother: body/legs/tail good; gills mostly didn't form (crumbs and a crater) and the back leeches melted into the skin. Leech Swarm: puddle left out and distinct ringed tubes, but mouths/tail tips became lattice noise. A single leech cut from that sheet was too small and blurry (a plain blocky tube). The Pale Newt's front view made a short tailless body but clean gill stalks; those gills were cut out, fitted by head length/direction, snapped onto the cleaned newt's neck and enlarged: `build/local-pale-newt-v1/pale-newt-gills.glb`, 2,048 tris (body 1,649 + gills 399), review only, scripts beside it.
 - Did: added `.gdignore` to my review folders (`build/local-triposg`, `-firepit-v1`, `-goblin-stash-v1`, `-idol-niche-v1`, `-pale-newt-v1`) and removed the `.import` files Godot had made there. Other older build folders without one were left alone.

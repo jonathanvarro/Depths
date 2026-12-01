@@ -413,6 +413,24 @@ separate as the art library asks. A new three-quarter painting isn't needed
 for a wall piece whose back is never seen. Renders:
 `build/local-triposg/stonework-master_renders.png` and `_vs_painting.png`.
 
+**Built (2026-12-01, review only):** `build/local-ancient-stonework-v1/`.
+1. `tools/triposg/mask.py PICTURE MASK` gets BiRefNet's outline from the running
+   ComfyUI and prints its bounding box. TripoSG fits the mesh to that box, so the
+   box's proportions match the mesh's (here 0.633 vs 0.631).
+2. `strip.py`, then `clean.py ... 0.003 1500 size=1.105 voxel=0 mound=0` gives
+   1.11 × 0.24 × 1.75 m at 1,500 triangles.
+3. The painting is cropped to the box and shrunk to 512 × 808.
+4. `tools/triposg/blender/project_front.py OBJECT TEXTURE R,G,B OUT.blend OUT.glb`
+   projects it straight onto the front faces. Rim faces get a strip of the
+   painting's rocky border mapped by depth, since the straight projection
+   smeared into streaks there; the back gets plain stone.
+
+Straight on it looks like the painting, and under side light the rim and
+boulders show real depth. This route suits any **front-view** painting of a
+wall piece or relief: the painting supplies the detail, the mesh only the
+mass. Still to do: a Godot scene with the pulse overlay re-aligned, a wall fit
+check and owner review.
+
 Review folders under `build/` made for these tests contain a `.gdignore`, so
 the Godot editor doesn't import their GLBs and renders.
 
