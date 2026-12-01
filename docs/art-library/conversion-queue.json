@@ -32,36 +32,6 @@
     "retention": "Keep source, state variants and build inputs; alias does not authorize deletion."
   },
   {
-    "id": "prop.ancient-stonework",
-    "name": "Ancient stonework",
-    "category": "props",
-    "regions": [
-      "Drowned Galleries"
-    ],
-    "status": "current_2d",
-    "format": "2D",
-    "scene": "art/props/ancient-stonework-v1/scene.tscn",
-    "models": [],
-    "aliases": [],
-    "manifest": null,
-    "thumbnail": "art/props/ancient-stonework-v1/stone.png",
-    "thumbnail_role": "Painting / texture reference",
-    "source": "art/source/descent-production-v1/stonework-master.png",
-    "approval": "Current binding is not a separate concept approval",
-    "action": "repaint_then_model",
-    "priority": 2,
-    "notes": "Stone mass is still a sprite. Paint one whole three-quarter stone structure without glow; preserve the separate pulse/effects behaviour after modelling. Current painting is the production reference, not a new concept approval.",
-    "evidence": [
-      "data/events/quest_stonework.tres"
-    ],
-    "active_paths": [
-      "art/props/ancient-stonework-v1/scene.tscn"
-    ],
-    "binding_state": "canonical_referenced",
-    "dynamic_evidence": [],
-    "retention": "Keep source, state variants and build inputs; alias does not authorize deletion."
-  },
-  {
     "id": "prop.iron-seam",
     "name": "Iron seam",
     "category": "props",

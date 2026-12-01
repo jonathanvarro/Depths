@@ -51,19 +51,21 @@
       "regions": [
         "Drowned Galleries"
       ],
-      "status": "current_2d",
-      "format": "2D",
+      "status": "current_3d",
+      "format": "3D",
       "scene": "art/props/ancient-stonework-v1/scene.tscn",
-      "models": [],
+      "models": [
+        "art/props/ancient-stonework-v1/stonework.glb"
+      ],
       "aliases": [],
       "manifest": null,
       "thumbnail": "art/props/ancient-stonework-v1/stone.png",
       "thumbnail_role": "Painting / texture reference",
       "source": "art/source/descent-production-v1/stonework-master.png",
       "approval": "Current binding is not a separate concept approval",
-      "action": "repaint_then_model",
+      "action": "none",
       "priority": 2,
-      "notes": "Stone mass is still a sprite. Paint one whole three-quarter stone structure without glow; preserve the separate pulse/effects behaviour after modelling. Current painting is the production reference, not a new concept approval.",
+      "notes": "Live 3D since 2026-12-01: TripoSG mass (1,500 tris) with the front-view stonework-master.png projected onto its front; the pulse stays a separate overlay. A front view suits this wall piece, so no new three-quarter painting was needed. Method: docs/local-3d-generation.md (Ancient stonework). The 192px stone.png is retained.",
       "evidence": [
         "data/events/quest_stonework.tres"
       ],
@@ -1338,6 +1340,40 @@
       "retention": "Keep source, state variants and build inputs; alias does not authorize deletion."
     },
     {
+      "id": "dressing/hollows-remains-v1/buried-ribs",
+      "name": "Buried ribs",
+      "category": "dressing",
+      "regions": [
+        "Fungal Hollows"
+      ],
+      "status": "current_3d",
+      "format": "3D",
+      "scene": "art/dressing/hollows-remains-v1/buried-ribs.tscn",
+      "models": [
+        "art/dressing/hollows-remains-v1/buried-ribs.glb"
+      ],
+      "aliases": [],
+      "manifest": "art/dressing/hollows-remains-v1/catalog.json",
+      "thumbnail": null,
+      "thumbnail_role": "",
+      "source": null,
+      "approval": "Current binding is not a separate concept approval",
+      "action": "none",
+      "priority": 90,
+      "notes": "",
+      "evidence": [
+        "scripts/fungal_dressing.gd"
+      ],
+      "active_paths": [
+        "art/dressing/hollows-remains-v1/buried-ribs.tscn"
+      ],
+      "binding_state": "canonical_referenced",
+      "dynamic_evidence": [
+        "scripts/fungal_dressing.gd"
+      ],
+      "retention": "Keep source, state variants and build inputs; alias does not authorize deletion."
+    },
+    {
       "id": "dressing/wall-torch-3d-v1/burnt-sconce",
       "name": "Burnt sconce",
       "category": "dressing",
@@ -2353,6 +2389,40 @@
       "binding_state": "unresolved",
       "dynamic_evidence": [
         "scripts/cavern_dressing.gd"
+      ],
+      "retention": "Keep source, state variants and build inputs; alias does not authorize deletion."
+    },
+    {
+      "id": "dressing/hollows-remains-v1/cloak-helmet-mound",
+      "name": "Cloak helmet mound",
+      "category": "dressing",
+      "regions": [
+        "Fungal Hollows"
+      ],
+      "status": "current_3d",
+      "format": "3D",
+      "scene": "art/dressing/hollows-remains-v1/cloak-helmet-mound.tscn",
+      "models": [
+        "art/dressing/hollows-remains-v1/cloak-helmet-mound.glb"
+      ],
+      "aliases": [],
+      "manifest": "art/dressing/hollows-remains-v1/catalog.json",
+      "thumbnail": null,
+      "thumbnail_role": "",
+      "source": null,
+      "approval": "Current binding is not a separate concept approval",
+      "action": "none",
+      "priority": 90,
+      "notes": "",
+      "evidence": [
+        "scripts/fungal_dressing.gd"
+      ],
+      "active_paths": [
+        "art/dressing/hollows-remains-v1/cloak-helmet-mound.tscn"
+      ],
+      "binding_state": "canonical_referenced",
+      "dynamic_evidence": [
+        "scripts/fungal_dressing.gd"
       ],
       "retention": "Keep source, state variants and build inputs; alias does not authorize deletion."
     },
@@ -3826,6 +3896,38 @@
       "retention": "Keep source, state variants and build inputs; alias does not authorize deletion."
     },
     {
+      "id": "enemies/hollows-grove-v1/fairy-light",
+      "name": "Fairy light",
+      "category": "enemies",
+      "regions": [
+        "Fungal Hollows"
+      ],
+      "status": "current_3d",
+      "format": "3D",
+      "scene": "art/enemies/hollows-grove-v1/fairy-light.tscn",
+      "models": [
+        "art/enemies/hollows-grove-v1/fairy-light.glb"
+      ],
+      "aliases": [],
+      "manifest": "art/enemies/hollows-grove-v1/catalog.json",
+      "thumbnail": null,
+      "thumbnail_role": "",
+      "source": null,
+      "approval": "Current binding is not a separate concept approval",
+      "action": "none",
+      "priority": 90,
+      "notes": "",
+      "evidence": [
+        "scripts/mine_life.gd"
+      ],
+      "active_paths": [
+        "art/enemies/hollows-grove-v1/fairy-light.tscn"
+      ],
+      "binding_state": "canonical_referenced",
+      "dynamic_evidence": [],
+      "retention": "Keep source, state variants and build inputs; alias does not authorize deletion."
+    },
+    {
       "id": "dressing/damp-dressing-v1/fallen-banner",
       "name": "Fallen banner",
       "category": "dressing",
@@ -3893,6 +3995,44 @@
         "scripts/landmarks.gd"
       ],
       "retention": "Keep source, state variants and build inputs; alias does not authorize deletion."
+    },
+    {
+      "id": "enemies/hollows-grove-v1/fallen-explorer",
+      "name": "Fallen explorer",
+      "category": "enemies",
+      "regions": [
+        "Fungal Hollows"
+      ],
+      "status": "current_3d",
+      "format": "3D",
+      "scene": "art/enemies/hollows-grove-v1/fallen-explorer.tscn",
+      "models": [
+        "art/enemies/hollows-grove-v1/fallen-explorer.glb"
+      ],
+      "aliases": [
+        "art/enemies/hollows-grove-v1/sprites/fallen-explorer/scene.tscn"
+      ],
+      "manifest": "art/enemies/hollows-grove-v1/catalog.json",
+      "thumbnail": null,
+      "thumbnail_role": "",
+      "source": null,
+      "approval": "Current binding is not a separate concept approval",
+      "action": "none",
+      "priority": 90,
+      "notes": "Already has a model binding. The retained sprite is required when enemy_models is off; it is not a missing conversion or obsolete artwork.",
+      "evidence": [
+        "data/enemies/fallen_explorer.tres"
+      ],
+      "active_paths": [
+        "art/enemies/hollows-grove-v1/fallen-explorer.tscn",
+        "art/enemies/hollows-grove-v1/sprites/fallen-explorer/scene.tscn"
+      ],
+      "binding_state": "canonical_referenced",
+      "dynamic_evidence": [],
+      "retention": "Keep source, state variants and build inputs; alias does not authorize deletion.",
+      "fallback_models": [
+        "art/enemies/hollows-grove-v1/fallen-explorer.tscn"
+      ]
     },
     {
       "id": "dressing/bone-decor-v1/fallen-skeleton",
@@ -4215,6 +4355,44 @@
         "scripts/fungal_dressing.gd"
       ],
       "retention": "Keep source, state variants and build inputs; alias does not authorize deletion."
+    },
+    {
+      "id": "enemies/hollows-grove-v1/flower-knight",
+      "name": "Flower knight",
+      "category": "enemies",
+      "regions": [
+        "Fungal Hollows"
+      ],
+      "status": "current_3d",
+      "format": "3D",
+      "scene": "art/enemies/hollows-grove-v1/flower-knight.tscn",
+      "models": [
+        "art/enemies/hollows-grove-v1/flower-knight.glb"
+      ],
+      "aliases": [
+        "art/enemies/hollows-grove-v1/sprites/flower-knight/scene.tscn"
+      ],
+      "manifest": "art/enemies/hollows-grove-v1/catalog.json",
+      "thumbnail": null,
+      "thumbnail_role": "",
+      "source": null,
+      "approval": "Current binding is not a separate concept approval",
+      "action": "none",
+      "priority": 90,
+      "notes": "Already has a model binding. The retained sprite is required when enemy_models is off; it is not a missing conversion or obsolete artwork.",
+      "evidence": [
+        "data/enemies/flower_knight.tres"
+      ],
+      "active_paths": [
+        "art/enemies/hollows-grove-v1/flower-knight.tscn",
+        "art/enemies/hollows-grove-v1/sprites/flower-knight/scene.tscn"
+      ],
+      "binding_state": "canonical_referenced",
+      "dynamic_evidence": [],
+      "retention": "Keep source, state variants and build inputs; alias does not authorize deletion.",
+      "fallback_models": [
+        "art/enemies/hollows-grove-v1/flower-knight.tscn"
+      ]
     },
     {
       "id": "dressing/cave-growth-3d-v1/flowstone-wall",
@@ -6312,6 +6490,44 @@
       "retention": "Keep source, state variants and build inputs; alias does not authorize deletion.",
       "fallback_models": [
         "art/enemies/early-creatures-3d-v1/hollow-miner.tscn"
+      ]
+    },
+    {
+      "id": "enemies/hollows-grove-v1/hollow-sentinel",
+      "name": "Hollow sentinel",
+      "category": "enemies",
+      "regions": [
+        "Fungal Hollows"
+      ],
+      "status": "current_3d",
+      "format": "3D",
+      "scene": "art/enemies/hollows-grove-v1/hollow-sentinel.tscn",
+      "models": [
+        "art/enemies/hollows-grove-v1/hollow-sentinel.glb"
+      ],
+      "aliases": [
+        "art/enemies/hollows-grove-v1/sprites/hollow-sentinel/scene.tscn"
+      ],
+      "manifest": "art/enemies/hollows-grove-v1/catalog.json",
+      "thumbnail": null,
+      "thumbnail_role": "",
+      "source": null,
+      "approval": "Current binding is not a separate concept approval",
+      "action": "none",
+      "priority": 90,
+      "notes": "Already has a model binding. The retained sprite is required when enemy_models is off; it is not a missing conversion or obsolete artwork.",
+      "evidence": [
+        "data/enemies/hollow_sentinel.tres"
+      ],
+      "active_paths": [
+        "art/enemies/hollows-grove-v1/hollow-sentinel.tscn",
+        "art/enemies/hollows-grove-v1/sprites/hollow-sentinel/scene.tscn"
+      ],
+      "binding_state": "canonical_referenced",
+      "dynamic_evidence": [],
+      "retention": "Keep source, state variants and build inputs; alias does not authorize deletion.",
+      "fallback_models": [
+        "art/enemies/hollows-grove-v1/hollow-sentinel.tscn"
       ]
     },
     {
@@ -10373,6 +10589,44 @@
       "retention": "Keep source, state variants and build inputs; alias does not authorize deletion."
     },
     {
+      "id": "enemies/hollows-grove-v1/root-brute",
+      "name": "Root brute",
+      "category": "enemies",
+      "regions": [
+        "Fungal Hollows"
+      ],
+      "status": "current_3d",
+      "format": "3D",
+      "scene": "art/enemies/hollows-grove-v1/root-brute.tscn",
+      "models": [
+        "art/enemies/hollows-grove-v1/root-brute.glb"
+      ],
+      "aliases": [
+        "art/enemies/hollows-grove-v1/sprites/root-brute/scene.tscn"
+      ],
+      "manifest": "art/enemies/hollows-grove-v1/catalog.json",
+      "thumbnail": null,
+      "thumbnail_role": "",
+      "source": null,
+      "approval": "Current binding is not a separate concept approval",
+      "action": "none",
+      "priority": 90,
+      "notes": "Already has a model binding. The retained sprite is required when enemy_models is off; it is not a missing conversion or obsolete artwork.",
+      "evidence": [
+        "data/enemies/root_brute.tres"
+      ],
+      "active_paths": [
+        "art/enemies/hollows-grove-v1/root-brute.tscn",
+        "art/enemies/hollows-grove-v1/sprites/root-brute/scene.tscn"
+      ],
+      "binding_state": "canonical_referenced",
+      "dynamic_evidence": [],
+      "retention": "Keep source, state variants and build inputs; alias does not authorize deletion.",
+      "fallback_models": [
+        "art/enemies/hollows-grove-v1/root-brute.tscn"
+      ]
+    },
+    {
       "id": "features/transitions-3d-v1/root-climb-up",
       "name": "Root climb up",
       "category": "features",
@@ -10713,6 +10967,40 @@
       "retention": "Keep source, state variants and build inputs; alias does not authorize deletion."
     },
     {
+      "id": "dressing/hollows-remains-v1/seated-husk",
+      "name": "Seated husk",
+      "category": "dressing",
+      "regions": [
+        "Fungal Hollows"
+      ],
+      "status": "current_3d",
+      "format": "3D",
+      "scene": "art/dressing/hollows-remains-v1/seated-husk.tscn",
+      "models": [
+        "art/dressing/hollows-remains-v1/seated-husk.glb"
+      ],
+      "aliases": [],
+      "manifest": "art/dressing/hollows-remains-v1/catalog.json",
+      "thumbnail": null,
+      "thumbnail_role": "",
+      "source": null,
+      "approval": "Current binding is not a separate concept approval",
+      "action": "none",
+      "priority": 90,
+      "notes": "",
+      "evidence": [
+        "scripts/fungal_dressing.gd"
+      ],
+      "active_paths": [
+        "art/dressing/hollows-remains-v1/seated-husk.tscn"
+      ],
+      "binding_state": "canonical_referenced",
+      "dynamic_evidence": [
+        "scripts/fungal_dressing.gd"
+      ],
+      "retention": "Keep source, state variants and build inputs; alias does not authorize deletion."
+    },
+    {
       "id": "dressing/bone-decor-v1/seated-skeleton",
       "name": "Seated skeleton",
       "category": "dressing",
@@ -10855,6 +11143,44 @@
         "scripts/fungal_dressing.gd"
       ],
       "retention": "Keep source, state variants and build inputs; alias does not authorize deletion."
+    },
+    {
+      "id": "enemies/hollows-grove-v1/shelfbound",
+      "name": "Shelfbound",
+      "category": "enemies",
+      "regions": [
+        "Fungal Hollows"
+      ],
+      "status": "current_3d",
+      "format": "3D",
+      "scene": "art/enemies/hollows-grove-v1/shelfbound.tscn",
+      "models": [
+        "art/enemies/hollows-grove-v1/shelfbound.glb"
+      ],
+      "aliases": [
+        "art/enemies/hollows-grove-v1/sprites/shelfbound/scene.tscn"
+      ],
+      "manifest": "art/enemies/hollows-grove-v1/catalog.json",
+      "thumbnail": null,
+      "thumbnail_role": "",
+      "source": null,
+      "approval": "Current binding is not a separate concept approval",
+      "action": "none",
+      "priority": 90,
+      "notes": "Already has a model binding. The retained sprite is required when enemy_models is off; it is not a missing conversion or obsolete artwork.",
+      "evidence": [
+        "data/enemies/shelfbound.tres"
+      ],
+      "active_paths": [
+        "art/enemies/hollows-grove-v1/shelfbound.tscn",
+        "art/enemies/hollows-grove-v1/sprites/shelfbound/scene.tscn"
+      ],
+      "binding_state": "canonical_referenced",
+      "dynamic_evidence": [],
+      "retention": "Keep source, state variants and build inputs; alias does not authorize deletion.",
+      "fallback_models": [
+        "art/enemies/hollows-grove-v1/shelfbound.tscn"
+      ]
     },
     {
       "id": "camp/overlook-v1/sites/shelter",
@@ -14203,6 +14529,86 @@
       "retention": "Keep until curated reconciliation."
     },
     {
+      "id": "concepts/area-equipment-v1",
+      "name": "Area equipment",
+      "category": "concepts",
+      "regions": [
+        "Shared / review"
+      ],
+      "status": "review",
+      "format": "Library",
+      "scene": null,
+      "models": [],
+      "aliases": [],
+      "thumbnail": null,
+      "thumbnail_role": "Library sample",
+      "source": null,
+      "review": "art/concepts/area-equipment-v1/inspector.html",
+      "manifest": null,
+      "files": 2,
+      "bytes": 5326,
+      "action": "none",
+      "priority": 100,
+      "notes": "Browse the existing kit; a reference scan does not establish approval or obsolescence.",
+      "evidence": [],
+      "approval": "See selected concepts and provenance in the linked kit.",
+      "retention": "Keep until curated reconciliation."
+    },
+    {
+      "id": "items/area-equipment-v1",
+      "name": "Area equipment",
+      "category": "items",
+      "regions": [
+        "Shared / review"
+      ],
+      "status": "current_art",
+      "format": "Library",
+      "scene": null,
+      "models": [],
+      "aliases": [],
+      "thumbnail": "art/items/area-equipment-v1/compact64/headsmans_axe.png",
+      "thumbnail_role": "Library sample",
+      "source": null,
+      "review": null,
+      "manifest": "art/items/area-equipment-v1/catalog.json",
+      "files": 23,
+      "bytes": 69252,
+      "action": "none",
+      "priority": 100,
+      "notes": "Browse the existing kit; a reference scan does not establish approval or obsolescence.",
+      "evidence": [
+        "data/equipment/bases.json"
+      ],
+      "approval": "See selected concepts and provenance in the linked kit.",
+      "retention": "Keep until curated reconciliation."
+    },
+    {
+      "id": "source/area-equipment-v1",
+      "name": "Area equipment",
+      "category": "source",
+      "regions": [
+        "Shared / review"
+      ],
+      "status": "source",
+      "format": "Library",
+      "scene": null,
+      "models": [],
+      "aliases": [],
+      "thumbnail": "art/source/area-equipment-v1/headsmans_axe-master.png",
+      "thumbnail_role": "Library sample",
+      "source": "art/source/area-equipment-v1",
+      "review": null,
+      "manifest": "art/source/area-equipment-v1/generation.json",
+      "files": 7,
+      "bytes": 4740104,
+      "action": "none",
+      "priority": 100,
+      "notes": "Retained production inputs.",
+      "evidence": [],
+      "approval": "See selected concepts and provenance in the linked kit.",
+      "retention": "Keep until curated reconciliation."
+    },
+    {
       "id": "ui/area-routes-v1",
       "name": "Area routes",
       "category": "ui",
@@ -14272,7 +14678,7 @@
       "review": null,
       "manifest": null,
       "files": 17,
-      "bytes": 18723272,
+      "bytes": 18723403,
       "action": "none",
       "priority": 100,
       "notes": "Retained production inputs.",
@@ -14298,7 +14704,7 @@
       "review": null,
       "manifest": null,
       "files": 5,
-      "bytes": 2311824,
+      "bytes": 2312623,
       "action": "none",
       "priority": 100,
       "notes": "Retained production inputs.",
@@ -14324,7 +14730,7 @@
       "review": null,
       "manifest": null,
       "files": 72,
-      "bytes": 11317827,
+      "bytes": 11317828,
       "action": "none",
       "priority": 100,
       "notes": "Browse the existing kit; a reference scan does not establish approval or obsolescence.",
@@ -14350,7 +14756,7 @@
       "review": null,
       "manifest": "art/source/backlog96-v1/generation-manifest.json",
       "files": 56,
-      "bytes": 19114532,
+      "bytes": 19114743,
       "action": "none",
       "priority": 100,
       "notes": "Retained production inputs.",
@@ -14410,7 +14816,7 @@
       "review": null,
       "manifest": null,
       "files": 5,
-      "bytes": 2589,
+      "bytes": 2592,
       "action": "none",
       "priority": 100,
       "notes": "Browse the existing kit; a reference scan does not establish approval or obsolescence.",
@@ -14478,7 +14884,7 @@
       "review": null,
       "manifest": "art/source/brawler-concept-v1/generation-manifest.json",
       "files": 4,
-      "bytes": 1204999,
+      "bytes": 1205000,
       "action": "none",
       "priority": 100,
       "notes": "Retained production inputs.",
@@ -14504,7 +14910,7 @@
       "review": null,
       "manifest": "art/items/brews-v1/catalog.json",
       "files": 27,
-      "bytes": 27897,
+      "bytes": 28060,
       "action": "none",
       "priority": 100,
       "notes": "Browse the existing kit; a reference scan does not establish approval or obsolescence.",
@@ -14799,7 +15205,7 @@
       "review": null,
       "manifest": "art/source/campaign-v1/generation-manifest.json",
       "files": 42,
-      "bytes": 29797321,
+      "bytes": 29797346,
       "action": "none",
       "priority": 100,
       "notes": "Retained production inputs.",
@@ -14877,7 +15283,7 @@
       "review": null,
       "manifest": null,
       "files": 21,
-      "bytes": 4989141,
+      "bytes": 4989142,
       "action": "none",
       "priority": 100,
       "notes": "Browse the existing kit; a reference scan does not establish approval or obsolescence.",
@@ -14903,7 +15309,7 @@
       "review": null,
       "manifest": "art/source/campsite-v1/generation-manifest.json",
       "files": 13,
-      "bytes": 13464212,
+      "bytes": 13464213,
       "action": "none",
       "priority": 100,
       "notes": "Retained production inputs.",
@@ -14929,7 +15335,7 @@
       "review": null,
       "manifest": null,
       "files": 11,
-      "bytes": 155443,
+      "bytes": 155470,
       "action": "none",
       "priority": 100,
       "notes": "Browse the existing kit; a reference scan does not establish approval or obsolescence.",
@@ -14965,7 +15371,7 @@
       "review": "art/concepts/cave-dressing-v1/inspector.html",
       "manifest": null,
       "files": 24,
-      "bytes": 4017631,
+      "bytes": 4017678,
       "action": "none",
       "priority": 100,
       "notes": "Browse the existing kit; a reference scan does not establish approval or obsolescence.",
@@ -14991,7 +15397,7 @@
       "review": null,
       "manifest": "art/source/cave-dressing-v1/generation.json",
       "files": 35,
-      "bytes": 30123137,
+      "bytes": 30123388,
       "action": "none",
       "priority": 100,
       "notes": "Retained production inputs.",
@@ -15153,7 +15559,7 @@
       "review": "art/concepts/character-3d-trial-v1/inspector.html",
       "manifest": "art/concepts/character-3d-trial-v1/manifest.json",
       "files": 54,
-      "bytes": 5062480,
+      "bytes": 5062692,
       "action": "none",
       "priority": 100,
       "notes": "Browse the existing kit; a reference scan does not establish approval or obsolescence.",
@@ -15179,7 +15585,7 @@
       "review": "art/concepts/character-lowpoly-v1/inspector.html",
       "manifest": "art/concepts/character-lowpoly-v1/manifest.json",
       "files": 39,
-      "bytes": 3973593,
+      "bytes": 3973756,
       "action": "none",
       "priority": 100,
       "notes": "Browse the existing kit; a reference scan does not establish approval or obsolescence.",
@@ -15318,7 +15724,7 @@
       "review": null,
       "manifest": "art/source/combat-fog-v1/generation.json",
       "files": 3,
-      "bytes": 1143882,
+      "bytes": 1143903,
       "action": "none",
       "priority": 100,
       "notes": "Retained production inputs.",
@@ -15642,7 +16048,7 @@
       "review": "art/concepts/descent-completion-v1/inspector.html",
       "manifest": "art/concepts/descent-completion-v1/catalog.json",
       "files": 33,
-      "bytes": 10283769,
+      "bytes": 10284209,
       "action": "none",
       "priority": 100,
       "notes": "Browse the existing kit; a reference scan does not establish approval or obsolescence.",
@@ -15670,7 +16076,7 @@
       "review": null,
       "manifest": "art/source/descent-completion-v1/generation.json",
       "files": 19,
-      "bytes": 38539401,
+      "bytes": 38539781,
       "action": "none",
       "priority": 100,
       "notes": "Retained production inputs.",
@@ -15696,7 +16102,7 @@
       "review": "art/concepts/descent-finish-v1/inspector.html",
       "manifest": null,
       "files": 55,
-      "bytes": 13125903,
+      "bytes": 13127229,
       "action": "none",
       "priority": 100,
       "notes": "Browse the existing kit; a reference scan does not establish approval or obsolescence.",
@@ -15774,7 +16180,7 @@
       "review": "art/concepts/descent-production-v1/inspector.html",
       "manifest": "art/concepts/descent-production-v1/catalog.json",
       "files": 65,
-      "bytes": 7503640,
+      "bytes": 7591036,
       "action": "none",
       "priority": 100,
       "notes": "Browse the existing kit; a reference scan does not establish approval or obsolescence.",
@@ -15974,7 +16380,7 @@
       "review": "art/concepts/drowned-water-v1/inspector.html",
       "manifest": null,
       "files": 32,
-      "bytes": 6736862,
+      "bytes": 6736892,
       "action": "none",
       "priority": 100,
       "notes": "Browse the existing kit; a reference scan does not establish approval or obsolescence.",
@@ -16060,7 +16466,7 @@
       "review": "art/concepts/early-equipment-v1/inspector.html",
       "manifest": "art/concepts/early-equipment-v1/catalog.json",
       "files": 36,
-      "bytes": 2502140,
+      "bytes": 2503129,
       "action": "none",
       "priority": 100,
       "notes": "Browse the existing kit; a reference scan does not establish approval or obsolescence.",
@@ -16086,7 +16492,7 @@
       "review": null,
       "manifest": "art/source/early-equipment-v1/generation.json",
       "files": 19,
-      "bytes": 15129050,
+      "bytes": 15129301,
       "action": "none",
       "priority": 100,
       "notes": "Retained production inputs.",
@@ -16112,7 +16518,7 @@
       "review": "art/concepts/elves-v1/inspector.html",
       "manifest": null,
       "files": 26,
-      "bytes": 2812730,
+      "bytes": 2813494,
       "action": "none",
       "priority": 100,
       "notes": "Browse the existing kit; a reference scan does not establish approval or obsolescence.",
@@ -16245,7 +16651,7 @@
       "review": "art/concepts/equipment-handworked-v1/inspector.html",
       "manifest": null,
       "files": 6,
-      "bytes": 91626,
+      "bytes": 91633,
       "action": "none",
       "priority": 100,
       "notes": "Browse the existing kit; a reference scan does not establish approval or obsolescence.",
@@ -16271,7 +16677,7 @@
       "review": null,
       "manifest": "art/source/equipment-handworked-v1/generation.json",
       "files": 4,
-      "bytes": 2446898,
+      "bytes": 2446969,
       "action": "none",
       "priority": 100,
       "notes": "Retained production inputs.",
@@ -16297,7 +16703,7 @@
       "review": "art/concepts/equipment-live-v1/inspector.html",
       "manifest": null,
       "files": 19,
-      "bytes": 8660700,
+      "bytes": 8660701,
       "action": "none",
       "priority": 100,
       "notes": "Browse the existing kit; a reference scan does not establish approval or obsolescence.",
@@ -16323,7 +16729,7 @@
       "review": null,
       "manifest": "art/items/equipment-live-v1/catalog.json",
       "files": 29,
-      "bytes": 149459,
+      "bytes": 149770,
       "action": "none",
       "priority": 100,
       "notes": "Browse the existing kit; a reference scan does not establish approval or obsolescence.",
@@ -16352,7 +16758,7 @@
       "review": null,
       "manifest": "art/source/equipment-live-v1/generation.json",
       "files": 7,
-      "bytes": 6031011,
+      "bytes": 6031323,
       "action": "none",
       "priority": 100,
       "notes": "Retained production inputs.",
@@ -16378,7 +16784,7 @@
       "review": "art/concepts/events-trinkets-v1/inspector.html",
       "manifest": null,
       "files": 30,
-      "bytes": 4565938,
+      "bytes": 4567533,
       "action": "none",
       "priority": 100,
       "notes": "Browse the existing kit; a reference scan does not establish approval or obsolescence.",
@@ -16404,7 +16810,7 @@
       "review": null,
       "manifest": "art/source/events-trinkets-v1/generation.json",
       "files": 40,
-      "bytes": 14310195,
+      "bytes": 14310374,
       "action": "none",
       "priority": 100,
       "notes": "Retained production inputs.",
@@ -16456,7 +16862,7 @@
       "review": null,
       "manifest": "art/ui/expedition-v1/catalog.json",
       "files": 195,
-      "bytes": 163326,
+      "bytes": 163399,
       "action": "none",
       "priority": 100,
       "notes": "Browse the existing kit; a reference scan does not establish approval or obsolescence.",
@@ -16545,7 +16951,7 @@
       "review": "art/concepts/field-kit-v1/inspector.html",
       "manifest": null,
       "files": 21,
-      "bytes": 1772975,
+      "bytes": 1772982,
       "action": "none",
       "priority": 100,
       "notes": "Browse the existing kit; a reference scan does not establish approval or obsolescence.",
@@ -16694,7 +17100,7 @@
       "review": "art/concepts/fixer-v1/inspector.html",
       "manifest": null,
       "files": 47,
-      "bytes": 5765957,
+      "bytes": 5765963,
       "action": "none",
       "priority": 100,
       "notes": "Browse the existing kit; a reference scan does not establish approval or obsolescence.",
@@ -16753,7 +17159,7 @@
       "review": null,
       "manifest": "art/source/fixer-v1/generation.json",
       "files": 44,
-      "bytes": 14380101,
+      "bytes": 14380600,
       "action": "none",
       "priority": 100,
       "notes": "Retained production inputs.",
@@ -16962,7 +17368,7 @@
       "review": "art/concepts/fungal-caverns-v1/inspector.html",
       "manifest": null,
       "files": 25,
-      "bytes": 3867192,
+      "bytes": 3867193,
       "action": "none",
       "priority": 100,
       "notes": "Browse the existing kit; a reference scan does not establish approval or obsolescence.",
@@ -17014,7 +17420,7 @@
       "review": "art/concepts/galleries-audio-v1/inspector.html",
       "manifest": null,
       "files": 9,
-      "bytes": 7407262,
+      "bytes": 7407269,
       "action": "none",
       "priority": 100,
       "notes": "Browse the existing kit; a reference scan does not establish approval or obsolescence.",
@@ -17075,6 +17481,58 @@
       "retention": "Keep until curated reconciliation."
     },
     {
+      "id": "ui/hollows-grove-v1",
+      "name": "Hollows grove",
+      "category": "ui",
+      "regions": [
+        "Fungal Hollows"
+      ],
+      "status": "review",
+      "format": "Library",
+      "scene": null,
+      "models": [],
+      "aliases": [],
+      "thumbnail": "art/ui/hollows-grove-v1/fairy-light-bestiary.svg",
+      "thumbnail_role": "Library sample",
+      "source": null,
+      "review": null,
+      "manifest": null,
+      "files": 24,
+      "bytes": 16654,
+      "action": "none",
+      "priority": 100,
+      "notes": "Browse the existing kit; a reference scan does not establish approval or obsolescence.",
+      "evidence": [],
+      "approval": "See selected concepts and provenance in the linked kit.",
+      "retention": "Keep until curated reconciliation."
+    },
+    {
+      "id": "concepts/hollows-grove-turnarounds-v1",
+      "name": "Hollows grove turnarounds",
+      "category": "concepts",
+      "regions": [
+        "Fungal Hollows"
+      ],
+      "status": "review",
+      "format": "Library",
+      "scene": null,
+      "models": [],
+      "aliases": [],
+      "thumbnail": "art/concepts/hollows-grove-turnarounds-v1/h1-shelfbound.png",
+      "thumbnail_role": "Library sample",
+      "source": null,
+      "review": "art/concepts/hollows-grove-turnarounds-v1/inspector.html",
+      "manifest": "art/concepts/hollows-grove-turnarounds-v1/generation.json",
+      "files": 10,
+      "bytes": 12571158,
+      "action": "none",
+      "priority": 100,
+      "notes": "Browse the existing kit; a reference scan does not establish approval or obsolescence.",
+      "evidence": [],
+      "approval": "See selected concepts and provenance in the linked kit.",
+      "retention": "Keep until curated reconciliation."
+    },
+    {
       "id": "concepts/interface",
       "name": "Interface",
       "category": "concepts",
@@ -17092,7 +17550,7 @@
       "review": "art/concepts/interface/combined-live-v1/inspector.html",
       "manifest": "art/concepts/interface/journal-settings-v1/catalog.json",
       "files": 329,
-      "bytes": 90331929,
+      "bytes": 90332357,
       "action": "none",
       "priority": 100,
       "notes": "Browse the existing kit; a reference scan does not establish approval or obsolescence.",
@@ -17118,7 +17576,7 @@
       "review": null,
       "manifest": null,
       "files": 20,
-      "bytes": 3014326,
+      "bytes": 3014406,
       "action": "none",
       "priority": 100,
       "notes": "Browse the existing kit; a reference scan does not establish approval or obsolescence.",
@@ -17170,7 +17628,7 @@
       "review": null,
       "manifest": "art/source/inventory-64-v1/generation-manifest.json",
       "files": 5,
-      "bytes": 2559674,
+      "bytes": 2559675,
       "action": "none",
       "priority": 100,
       "notes": "Retained production inputs.",
@@ -17469,7 +17927,7 @@
       "review": "art/concepts/landmarks-v1/inspector.html",
       "manifest": null,
       "files": 21,
-      "bytes": 4611093,
+      "bytes": 4611101,
       "action": "none",
       "priority": 100,
       "notes": "Browse the existing kit; a reference scan does not establish approval or obsolescence.",
@@ -17635,7 +18093,7 @@
       "review": null,
       "manifest": null,
       "files": 19,
-      "bytes": 2646126,
+      "bytes": 2646127,
       "action": "none",
       "priority": 100,
       "notes": "Browse the existing kit; a reference scan does not establish approval or obsolescence.",
@@ -17692,7 +18150,7 @@
       "review": null,
       "manifest": "art/source/mara-neutral-v1/generation-manifest.json",
       "files": 13,
-      "bytes": 9455816,
+      "bytes": 9455817,
       "action": "none",
       "priority": 100,
       "notes": "Retained production inputs.",
@@ -18173,7 +18631,7 @@
       "review": "art/concepts/overlook-v1/inspector.html",
       "manifest": "art/concepts/overlook-v1/catalog.json",
       "files": 30,
-      "bytes": 25618463,
+      "bytes": 25618464,
       "action": "none",
       "priority": 100,
       "notes": "Browse the existing kit; a reference scan does not establish approval or obsolescence.",
@@ -18199,7 +18657,7 @@
       "review": null,
       "manifest": "art/source/overlook-v1/generation.json",
       "files": 21,
-      "bytes": 23459784,
+      "bytes": 23459824,
       "action": "none",
       "priority": 100,
       "notes": "Retained production inputs.",
@@ -18329,7 +18787,7 @@
       "review": null,
       "manifest": "art/source/pallid-elves-v1/generation.json",
       "files": 3,
-      "bytes": 5437,
+      "bytes": 5455,
       "action": "none",
       "priority": 100,
       "notes": "Retained production inputs.",
@@ -18355,7 +18813,7 @@
       "review": null,
       "manifest": "art/ui/physical-kit-v1/catalog.json",
       "files": 13,
-      "bytes": 1536188,
+      "bytes": 1536223,
       "action": "none",
       "priority": 100,
       "notes": "Browse the existing kit; a reference scan does not establish approval or obsolescence.",
@@ -18671,7 +19129,7 @@
       "review": null,
       "manifest": null,
       "files": 28,
-      "bytes": 728951,
+      "bytes": 728952,
       "action": "none",
       "priority": 100,
       "notes": "Browse the existing kit; a reference scan does not establish approval or obsolescence.",
@@ -18870,7 +19328,7 @@
       "review": null,
       "manifest": null,
       "files": 31,
-      "bytes": 3368417,
+      "bytes": 3368418,
       "action": "none",
       "priority": 100,
       "notes": "Browse the existing kit; a reference scan does not establish approval or obsolescence.",
@@ -18935,7 +19393,7 @@
       "review": null,
       "manifest": "art/source/recruit-kit-v1/generation-manifest.json",
       "files": 18,
-      "bytes": 12930979,
+      "bytes": 12930980,
       "action": "none",
       "priority": 100,
       "notes": "Retained production inputs.",
@@ -18961,7 +19419,7 @@
       "review": null,
       "manifest": null,
       "files": 31,
-      "bytes": 6920576,
+      "bytes": 6920577,
       "action": "none",
       "priority": 100,
       "notes": "Browse the existing kit; a reference scan does not establish approval or obsolescence.",
@@ -19026,7 +19484,7 @@
       "review": null,
       "manifest": "art/source/recruit-roster-v1/generation-manifest.json",
       "files": 52,
-      "bytes": 42496262,
+      "bytes": 42496263,
       "action": "none",
       "priority": 100,
       "notes": "Retained production inputs.",
@@ -19418,7 +19876,7 @@
       "review": null,
       "manifest": null,
       "files": 9,
-      "bytes": 88575,
+      "bytes": 88596,
       "action": "none",
       "priority": 100,
       "notes": "Browse the existing kit; a reference scan does not establish approval or obsolescence.",
@@ -19449,7 +19907,7 @@
       "review": "art/concepts/results-v1/inspector.html",
       "manifest": null,
       "files": 32,
-      "bytes": 4267100,
+      "bytes": 4267105,
       "action": "none",
       "priority": 100,
       "notes": "Browse the existing kit; a reference scan does not establish approval or obsolescence.",
@@ -19587,7 +20045,7 @@
       "review": "art/concepts/salvage-v1/inspector.html",
       "manifest": null,
       "files": 21,
-      "bytes": 8805415,
+      "bytes": 8805416,
       "action": "none",
       "priority": 100,
       "notes": "Browse the existing kit; a reference scan does not establish approval or obsolescence.",
@@ -19648,7 +20106,7 @@
       "review": null,
       "manifest": "art/source/salvage-v1/generation.json",
       "files": 10,
-      "bytes": 11362308,
+      "bytes": 11362368,
       "action": "none",
       "priority": 100,
       "notes": "Retained production inputs.",
@@ -19674,7 +20132,7 @@
       "review": "art/concepts/shepherd-gate-v1/inspector.html",
       "manifest": "art/concepts/shepherd-gate-v1/catalog.json",
       "files": 60,
-      "bytes": 7758597,
+      "bytes": 7758602,
       "action": "none",
       "priority": 100,
       "notes": "Browse the existing kit; a reference scan does not establish approval or obsolescence.",
@@ -19752,7 +20210,7 @@
       "review": "art/concepts/sound-v1/inspector.html",
       "manifest": null,
       "files": 40,
-      "bytes": 6611994,
+      "bytes": 6613518,
       "action": "none",
       "priority": 100,
       "notes": "Browse the existing kit; a reference scan does not establish approval or obsolescence.",
@@ -19778,7 +20236,7 @@
       "review": null,
       "manifest": null,
       "files": 3,
-      "bytes": 651634,
+      "bytes": 651727,
       "action": "none",
       "priority": 100,
       "notes": "Browse the existing kit; a reference scan does not establish approval or obsolescence.",
@@ -19807,7 +20265,7 @@
       "review": null,
       "manifest": "art/items/starter-v1/generation-manifest.json",
       "files": 31,
-      "bytes": 10510418,
+      "bytes": 10510652,
       "action": "none",
       "priority": 100,
       "notes": "Browse the existing kit; a reference scan does not establish approval or obsolescence.",
@@ -19871,7 +20329,7 @@
       "review": null,
       "manifest": null,
       "files": 26,
-      "bytes": 8697375,
+      "bytes": 8697395,
       "action": "none",
       "priority": 100,
       "notes": "Browse the existing kit; a reference scan does not establish approval or obsolescence.",
@@ -19961,7 +20419,7 @@
       "review": null,
       "manifest": "art/source/story-slice-v1/generation.json",
       "files": 14,
-      "bytes": 17900873,
+      "bytes": 17900989,
       "action": "none",
       "priority": 100,
       "notes": "Retained production inputs.",
@@ -19987,7 +20445,7 @@
       "review": null,
       "manifest": "art/title/title-v1/generation-manifest.json",
       "files": 14,
-      "bytes": 3054216,
+      "bytes": 3054259,
       "action": "none",
       "priority": 100,
       "notes": "Browse the existing kit; a reference scan does not establish approval or obsolescence.",
@@ -20119,7 +20577,7 @@
       "review": null,
       "manifest": null,
       "files": 28,
-      "bytes": 2949962,
+      "bytes": 2949963,
       "action": "none",
       "priority": 100,
       "notes": "Browse the existing kit; a reference scan does not establish approval or obsolescence.",
@@ -20171,7 +20629,7 @@
       "review": null,
       "manifest": "art/source/treasure-v1/generation-manifest.json",
       "files": 15,
-      "bytes": 10790980,
+      "bytes": 10790981,
       "action": "none",
       "priority": 100,
       "notes": "Retained production inputs.",
@@ -20197,7 +20655,7 @@
       "review": null,
       "manifest": null,
       "files": 12,
-      "bytes": 519778,
+      "bytes": 519779,
       "action": "none",
       "priority": 100,
       "notes": "Browse the existing kit; a reference scan does not establish approval or obsolescence.",
@@ -20249,7 +20707,7 @@
       "review": null,
       "manifest": "art/source/treasure-extra-v1/generation-manifest.json",
       "files": 11,
-      "bytes": 6508456,
+      "bytes": 6508457,
       "action": "none",
       "priority": 100,
       "notes": "Retained production inputs.",
@@ -20366,7 +20824,7 @@
       "review": "art/concepts/underhound-idle-v1/inspector.html",
       "manifest": null,
       "files": 11,
-      "bytes": 1160082,
+      "bytes": 1160083,
       "action": "none",
       "priority": 100,
       "notes": "Browse the existing kit; a reference scan does not establish approval or obsolescence.",
@@ -20392,7 +20850,7 @@
       "review": "art/concepts/underhound-poses-v1/inspector.html",
       "manifest": null,
       "files": 20,
-      "bytes": 1114866,
+      "bytes": 1114867,
       "action": "none",
       "priority": 100,
       "notes": "Browse the existing kit; a reference scan does not establish approval or obsolescence.",
@@ -20444,7 +20902,7 @@
       "review": null,
       "manifest": "art/source/vampire-queen-v1/generation.json",
       "files": 6,
-      "bytes": 4779811,
+      "bytes": 4779916,
       "action": "none",
       "priority": 100,
       "notes": "Retained production inputs.",
@@ -20503,7 +20961,7 @@
       "review": "art/concepts/waterworks-v1/inspector.html",
       "manifest": null,
       "files": 30,
-      "bytes": 9207150,
+      "bytes": 9207155,
       "action": "none",
       "priority": 100,
       "notes": "Browse the existing kit; a reference scan does not establish approval or obsolescence.",
@@ -20650,7 +21108,7 @@
       "review": "art/concepts/wounded-keeper-v1/inspector.html",
       "manifest": null,
       "files": 24,
-      "bytes": 2829472,
+      "bytes": 2829478,
       "action": "none",
       "priority": 100,
       "notes": "Browse the existing kit; a reference scan does not establish approval or obsolescence.",
@@ -20718,21 +21176,21 @@
     }
   ],
   "summary": {
-    "tracked_art_files": 8336,
-    "tracked_art_bytes": 1392873807,
-    "world_scene_files": 489,
-    "scene_objects_after_aliases": 427,
+    "tracked_art_files": 8506,
+    "tracked_art_bytes": 1414401288,
+    "world_scene_files": 503,
+    "scene_objects_after_aliases": 436,
     "status_counts": {
       "archive": 1,
-      "current_2d": 37,
-      "current_3d": 220,
-      "current_art": 62,
+      "current_2d": 36,
+      "current_3d": 230,
+      "current_art": 63,
       "ready": 13,
-      "review": 271,
-      "source": 72
+      "review": 274,
+      "source": 73
     },
-    "conversion_queue": 44,
-    "tracked_3d_exports": 325
+    "conversion_queue": 43,
+    "tracked_3d_exports": 335
   },
   "deliveries": [
     {

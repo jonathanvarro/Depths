@@ -13,6 +13,11 @@ Format:
 
 ---
 
+## 2026-12-01 – Claude (ancient stonework live in 3D)
+- Did: `art/props/ancient-stonework-v1/scene.tscn` now uses `stonework.glb` (TripoSG mass + projected painting, 1,500 tris, opaque) as `Stone`; the `Pulse` sprite is unchanged except moved to the model's centre (y 0.876) and just in front of the face (z 0.13). So floor 6's "Old stonework" quest shows it with no rule or binding change. `check_descent_library.gd` now checks floor/height/opaque/budget/pulse-in-front instead of the old 192px texture. Art registry entry cleared from the queue and the catalogue rebuilt (it was also stale since #324/#327: +14 entries, file sizes).
+- Validation: descent library 49/0; galleries_check passes (stonework placed, vision plays); `check_ancient_stonework.gd` on the hidden desktop 14/0 with refreshed captures; art catalogue tests 10/0.
+- Watch out: Godot extracted the GLB's texture to `stonework_stonework-face.png`; keep it next to the model. `stone.png` is retained (not referenced).
+
 ## 2026-12-01 – Claude (ancient stonework: 3D mass + projected painting)
 - Did: art library task `prop.ancient-stonework`. TripoSG on the front-view `stonework-master.png` (BiRefNet; its alpha is unusable) made a good slab/ring/hollow but soft carving, so the mesh carries only the mass (1.11 × 0.24 × 1.75 m, 1,500 tris) and the painting is projected straight onto the front; rim faces get rock texture mapped by depth, the back plain stone. Review files in `build/local-ancient-stonework-v1` (nothing live changed). New reusable `tools/triposg/mask.py` (BiRefNet outline + bounding box from ComfyUI) and `tools/triposg/blender/project_front.py`. Doc: "Ancient stonework" in `docs/local-3d-generation.md`.
 - Next: owner review; then a Godot scene that keeps the existing pulse (`pulse.gd`/`pulse.png`) as a separate overlay aligned to the 3D face, a wall-anchor fit check, and the `quest_stonework.tres` prop binding.
