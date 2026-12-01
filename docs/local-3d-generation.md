@@ -176,7 +176,13 @@ and its own triangle budget:**
 Result: niche 1.2 × 1.06 × 1.19 m (1,900 triangles) plus idol 0.39 × 0.40 × 0.55 m
 (1,000 triangles), each with its own material. Because the idol is a separate
 object, a taken, toppled or defiled state can swap just the idol. Review files:
-`build/local-idol-niche-v1/` (review only). The general recipe is: strip loose junk, remesh,
+`build/local-idol-niche-v1/` (review only).
+
+**Small fixes:** a highlight pixel on the painted idol's chest became a little
+bump. `smooth_patch.py MODEL.blend -- idol_niche_idol 0.035,-0.042,0.53 0.03 OUT.blend OUT.glb`
+relaxed the 8 front-facing vertices within 3 cm of that point into the chest,
+leaving everything else untouched. To find the point, a vertex check flagged the
+chin first, so mark the candidates on a render before smoothing. The general recipe is: strip loose junk, remesh,
 cut or replace the noisy parts, simplify to budget, split materials, then render
 to check.
 
