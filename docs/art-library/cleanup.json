@@ -2435,6 +2435,24 @@
       }
     },
     {
+      "sha256": "c4590f42661729681b146ff983322b23c8632a661501d488069922a7a2c769c9",
+      "paths": [
+        "art/source/jail-execution-sharp-v2/15-dragged-stain.png",
+        "art/source/jail-execution-sharp-v2/iterations/15-dragged-stain-c4590f426617.png"
+      ],
+      "decision": "Retain pending purpose/link review",
+      "consumers": {
+        "art/source/jail-execution-sharp-v2/15-dragged-stain.png": [],
+        "art/source/jail-execution-sharp-v2/iterations/15-dragged-stain-c4590f426617.png": [
+          "art/source/jail-execution-sharp-v2/generation.json"
+        ]
+      },
+      "dynamic_prefix_consumers": {
+        "art/source/jail-execution-sharp-v2/15-dragged-stain.png": [],
+        "art/source/jail-execution-sharp-v2/iterations/15-dragged-stain-c4590f426617.png": []
+      }
+    },
+    {
       "sha256": "c53875cbbb6fca0c4b69c5e072456f972d71062505d227bf7b60d1648ec7efec",
       "paths": [
         "art/source/portrait-drawings-v4/warden-a/eyes-half-lash.png",

@@ -59,6 +59,15 @@ Templates > Download and Install; already installed on the owner's PC).
 
 ## Project structure
 
+- #339 adds source-only sharper Jail/Execution art: six character revisions,
+  five modular props, two blood-stained albedo candidates and three alpha decals.
+  Review art/concepts/jail-execution-sharp-v2/inspector.html; immutable built-in
+  image_gen PNGs/prompts/hashes are in art/source/jail-execution-sharp-v2.
+  Owner visual review and Claude's coordinated conversion remain; do not build
+  parallel duplicates. Wall/floor candidates are not certified seamless.
+  No model/runtime/rule changes. Read docs/jail-execution-sharp-art.md.
+  145 source checks, 15 headless gallery checks and 10 catalogue tests pass.
+
 - #334 supplies nine original single-object source paintings for regional
   dressing in `art/source/regional-dressing-v1`: Hollows cup/bole/pendant lobe,
   Jail ration bowl/headrest/blanket, waterworks ceramic elbow/fish trap/mooring

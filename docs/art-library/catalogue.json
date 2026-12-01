@@ -83,7 +83,7 @@
       "regions": [
         "Cavern"
       ],
-      "status": "ready",
+      "status": "current_3d",
       "format": "3D",
       "scene": "art/props/cavern-rest-v1/iron-seam.tscn",
       "models": [
@@ -105,9 +105,9 @@
         "data/events/quest_iron_seam.tres"
       ],
       "active_paths": [
-        "art/props/story-slice-v1/iron-seam.tscn"
+        "art/props/cavern-rest-v1/iron-seam.tscn"
       ],
-      "binding_state": "retained_variant_only",
+      "binding_state": "canonical_referenced",
       "dynamic_evidence": [
         "scripts/cavern_dressing.gd"
       ],
@@ -177,7 +177,6 @@
       "priority": 5,
       "notes": "The territory event still binds the flat closed/used lamp. Existing standing/hanging/held lantern models provide candidates, not a verified drop-in replacement. Match its floor registration and states before integration.",
       "evidence": [
-        "data/events/territory_lamp_eaters.tres",
         "scripts/main.gd"
       ],
       "active_paths": [
@@ -255,8 +254,7 @@
         "scripts/main.gd"
       ],
       "active_paths": [
-        "art/props/opening-bodies-3d-v1/fallen-b.tscn",
-        "art/props/opening-bodies-v1/fallen-b.tscn"
+        "art/props/opening-bodies-3d-v1/fallen-b.tscn"
       ],
       "binding_state": "canonical_referenced",
       "dynamic_evidence": [],
@@ -1434,6 +1432,364 @@
       "action": "none",
       "priority": 40,
       "notes": "#334 source; converted 2026-12-01 to art/dressing/regional-variety-v1/jail-wooden-headrest.tscn (1200 triangles, floor mount). Placement: scripts/static_dressing_variety.gd regional pools."
+    },
+    {
+      "id": "jail.execution.sharp-v2.11-blood-gutter",
+      "name": "Blood-gutter trough · sharp v2 source",
+      "category": "props",
+      "regions": [
+        "Execution Halls"
+      ],
+      "status": "source",
+      "format": "Source painting",
+      "scene": null,
+      "models": [],
+      "aliases": [],
+      "thumbnail": "art/source/jail-execution-sharp-v2/11-blood-gutter.png",
+      "thumbnail_role": "2D source proposal; not a model render",
+      "source": "art/source/jail-execution-sharp-v2/11-blood-gutter.png",
+      "review": "art/concepts/jail-execution-sharp-v2/inspector.html",
+      "manifest": "art/source/jail-execution-sharp-v2/generation.json",
+      "approval": "Owner requested sharper metal/blood-heavy direction; this new source awaits visual review.",
+      "action": "model_from_source",
+      "priority": 42,
+      "notes": "#339 source-only artwork. Coordinate one conversion/rigging pass with Claude after source review. See docs/jail-execution-sharp-art.md."
+    },
+    {
+      "id": "jail.execution.sharp-v2.04-caged-witness",
+      "name": "Caged Witness · sharp v2 source",
+      "category": "enemies",
+      "regions": [
+        "Jail",
+        "Execution Halls"
+      ],
+      "status": "source",
+      "format": "Source painting",
+      "scene": null,
+      "models": [],
+      "aliases": [],
+      "thumbnail": "art/source/jail-execution-sharp-v2/04-caged-witness.png",
+      "thumbnail_role": "2D source proposal; not a model render",
+      "source": "art/source/jail-execution-sharp-v2/04-caged-witness.png",
+      "review": "art/concepts/jail-execution-sharp-v2/inspector.html",
+      "manifest": "art/source/jail-execution-sharp-v2/generation.json",
+      "approval": "Owner requested sharper metal/blood-heavy direction; this new source awaits visual review.",
+      "action": "model_from_source",
+      "priority": 42,
+      "notes": "#339 source-only artwork. Coordinate one conversion/rigging pass with Claude after source review. See docs/jail-execution-sharp-art.md."
+    },
+    {
+      "id": "jail.execution.sharp-v2.15-dragged-stain",
+      "name": "Dragged blood stain decal · sharp v2 source",
+      "category": "textures",
+      "regions": [
+        "Execution Halls"
+      ],
+      "status": "source",
+      "format": "Alpha decal master",
+      "scene": null,
+      "models": [],
+      "aliases": [],
+      "thumbnail": "art/source/jail-execution-sharp-v2/15-dragged-stain-matte.png",
+      "thumbnail_role": "2D source proposal; not a model render",
+      "source": "art/source/jail-execution-sharp-v2/15-dragged-stain-matte.png",
+      "review": "art/concepts/jail-execution-sharp-v2/inspector.html",
+      "manifest": "art/source/jail-execution-sharp-v2/generation.json",
+      "approval": "Owner requested sharper metal/blood-heavy direction; this new source awaits visual review.",
+      "action": "keep_2d",
+      "priority": 42,
+      "notes": "#339 source-only artwork. Texture/material review pending; wall/floor candidates are not certified seamless. No 3D reconstruction required. See docs/jail-execution-sharp-art.md."
+    },
+    {
+      "id": "jail.execution.sharp-v2.07-execution-block",
+      "name": "Execution block · sharp v2 source",
+      "category": "props",
+      "regions": [
+        "Execution Halls"
+      ],
+      "status": "source",
+      "format": "Source painting",
+      "scene": null,
+      "models": [],
+      "aliases": [],
+      "thumbnail": "art/source/jail-execution-sharp-v2/07-execution-block.png",
+      "thumbnail_role": "2D source proposal; not a model render",
+      "source": "art/source/jail-execution-sharp-v2/07-execution-block.png",
+      "review": "art/concepts/jail-execution-sharp-v2/inspector.html",
+      "manifest": "art/source/jail-execution-sharp-v2/generation.json",
+      "approval": "Owner requested sharper metal/blood-heavy direction; this new source awaits visual review.",
+      "action": "model_from_source",
+      "priority": 42,
+      "notes": "#339 source-only artwork. Coordinate one conversion/rigging pass with Claude after source review. See docs/jail-execution-sharp-art.md."
+    },
+    {
+      "id": "jail.execution.sharp-v2.10-tool-rack",
+      "name": "Execution tool rack · sharp v2 source",
+      "category": "props",
+      "regions": [
+        "Execution Halls"
+      ],
+      "status": "source",
+      "format": "Source painting",
+      "scene": null,
+      "models": [],
+      "aliases": [],
+      "thumbnail": "art/source/jail-execution-sharp-v2/10-tool-rack.png",
+      "thumbnail_role": "2D source proposal; not a model render",
+      "source": "art/source/jail-execution-sharp-v2/10-tool-rack.png",
+      "review": "art/concepts/jail-execution-sharp-v2/inspector.html",
+      "manifest": "art/source/jail-execution-sharp-v2/generation.json",
+      "approval": "Owner requested sharper metal/blood-heavy direction; this new source awaits visual review.",
+      "action": "model_from_source",
+      "priority": 42,
+      "notes": "#339 source-only artwork. Coordinate one conversion/rigging pass with Claude after source review. See docs/jail-execution-sharp-art.md."
+    },
+    {
+      "id": "jail.execution.sharp-v2.05-false-king",
+      "name": "False King · sharp v2 source",
+      "category": "enemies",
+      "regions": [
+        "Jail",
+        "Execution Halls"
+      ],
+      "status": "source",
+      "format": "Source painting",
+      "scene": null,
+      "models": [],
+      "aliases": [],
+      "thumbnail": "art/source/jail-execution-sharp-v2/05-false-king.png",
+      "thumbnail_role": "2D source proposal; not a model render",
+      "source": "art/source/jail-execution-sharp-v2/05-false-king.png",
+      "review": "art/concepts/jail-execution-sharp-v2/inspector.html",
+      "manifest": "art/source/jail-execution-sharp-v2/generation.json",
+      "approval": "Owner requested sharper metal/blood-heavy direction; this new source awaits visual review.",
+      "action": "model_from_source",
+      "priority": 42,
+      "notes": "#339 source-only artwork. Coordinate one conversion/rigging pass with Claude after source review. See docs/jail-execution-sharp-art.md."
+    },
+    {
+      "id": "jail.execution.sharp-v2.08-gallows-frame",
+      "name": "Gallows frame · sharp v2 source",
+      "category": "props",
+      "regions": [
+        "Execution Halls"
+      ],
+      "status": "source",
+      "format": "Source painting",
+      "scene": null,
+      "models": [],
+      "aliases": [],
+      "thumbnail": "art/source/jail-execution-sharp-v2/08-gallows-frame.png",
+      "thumbnail_role": "2D source proposal; not a model render",
+      "source": "art/source/jail-execution-sharp-v2/08-gallows-frame.png",
+      "review": "art/concepts/jail-execution-sharp-v2/inspector.html",
+      "manifest": "art/source/jail-execution-sharp-v2/generation.json",
+      "approval": "Owner requested sharper metal/blood-heavy direction; this new source awaits visual review.",
+      "action": "model_from_source",
+      "priority": 42,
+      "notes": "#339 source-only artwork. Coordinate one conversion/rigging pass with Claude after source review. See docs/jail-execution-sharp-art.md."
+    },
+    {
+      "id": "jail.execution.sharp-v2.02-gaoler",
+      "name": "Gaoler · sharp v2 source",
+      "category": "enemies",
+      "regions": [
+        "Jail",
+        "Execution Halls"
+      ],
+      "status": "source",
+      "format": "Source painting",
+      "scene": null,
+      "models": [],
+      "aliases": [],
+      "thumbnail": "art/source/jail-execution-sharp-v2/02-gaoler.png",
+      "thumbnail_role": "2D source proposal; not a model render",
+      "source": "art/source/jail-execution-sharp-v2/02-gaoler.png",
+      "review": "art/concepts/jail-execution-sharp-v2/inspector.html",
+      "manifest": "art/source/jail-execution-sharp-v2/generation.json",
+      "approval": "Owner requested sharper metal/blood-heavy direction; this new source awaits visual review.",
+      "action": "model_from_source",
+      "priority": 42,
+      "notes": "#339 source-only artwork. Coordinate one conversion/rigging pass with Claude after source review. See docs/jail-execution-sharp-art.md."
+    },
+    {
+      "id": "jail.execution.sharp-v2.03-overseer",
+      "name": "Goblin Overseer · sharp v2 source",
+      "category": "enemies",
+      "regions": [
+        "Jail",
+        "Execution Halls"
+      ],
+      "status": "source",
+      "format": "Source painting",
+      "scene": null,
+      "models": [],
+      "aliases": [],
+      "thumbnail": "art/source/jail-execution-sharp-v2/03-overseer.png",
+      "thumbnail_role": "2D source proposal; not a model render",
+      "source": "art/source/jail-execution-sharp-v2/03-overseer.png",
+      "review": "art/concepts/jail-execution-sharp-v2/inspector.html",
+      "manifest": "art/source/jail-execution-sharp-v2/generation.json",
+      "approval": "Owner requested sharper metal/blood-heavy direction; this new source awaits visual review.",
+      "action": "model_from_source",
+      "priority": 42,
+      "notes": "#339 source-only artwork. Coordinate one conversion/rigging pass with Claude after source review. See docs/jail-execution-sharp-art.md."
+    },
+    {
+      "id": "jail.execution.sharp-v2.06-headsman",
+      "name": "Headsman · sharp v2 source",
+      "category": "enemies",
+      "regions": [
+        "Jail",
+        "Execution Halls"
+      ],
+      "status": "source",
+      "format": "Source painting",
+      "scene": null,
+      "models": [],
+      "aliases": [],
+      "thumbnail": "art/source/jail-execution-sharp-v2/06-headsman.png",
+      "thumbnail_role": "2D source proposal; not a model render",
+      "source": "art/source/jail-execution-sharp-v2/06-headsman.png",
+      "review": "art/concepts/jail-execution-sharp-v2/inspector.html",
+      "manifest": "art/source/jail-execution-sharp-v2/generation.json",
+      "approval": "Owner requested sharper metal/blood-heavy direction; this new source awaits visual review.",
+      "action": "model_from_source",
+      "priority": 42,
+      "notes": "#339 source-only artwork. Coordinate one conversion/rigging pass with Claude after source review. See docs/jail-execution-sharp-art.md."
+    },
+    {
+      "id": "jail.execution.sharp-v2.09-pike-fixture",
+      "name": "Pike fixture · sharp v2 source",
+      "category": "props",
+      "regions": [
+        "Execution Halls"
+      ],
+      "status": "source",
+      "format": "Source painting",
+      "scene": null,
+      "models": [],
+      "aliases": [],
+      "thumbnail": "art/source/jail-execution-sharp-v2/09-pike-fixture.png",
+      "thumbnail_role": "2D source proposal; not a model render",
+      "source": "art/source/jail-execution-sharp-v2/09-pike-fixture.png",
+      "review": "art/concepts/jail-execution-sharp-v2/inspector.html",
+      "manifest": "art/source/jail-execution-sharp-v2/generation.json",
+      "approval": "Owner requested sharper metal/blood-heavy direction; this new source awaits visual review.",
+      "action": "model_from_source",
+      "priority": 42,
+      "notes": "#339 source-only artwork. Coordinate one conversion/rigging pass with Claude after source review. See docs/jail-execution-sharp-art.md."
+    },
+    {
+      "id": "jail.execution.sharp-v2.14-pooled-blood",
+      "name": "Pooled blood decal · sharp v2 source",
+      "category": "textures",
+      "regions": [
+        "Execution Halls"
+      ],
+      "status": "source",
+      "format": "Alpha decal master",
+      "scene": null,
+      "models": [],
+      "aliases": [],
+      "thumbnail": "art/source/jail-execution-sharp-v2/14-pooled-blood.png",
+      "thumbnail_role": "2D source proposal; not a model render",
+      "source": "art/source/jail-execution-sharp-v2/14-pooled-blood.png",
+      "review": "art/concepts/jail-execution-sharp-v2/inspector.html",
+      "manifest": "art/source/jail-execution-sharp-v2/generation.json",
+      "approval": "Owner requested sharper metal/blood-heavy direction; this new source awaits visual review.",
+      "action": "keep_2d",
+      "priority": 42,
+      "notes": "#339 source-only artwork. Texture/material review pending; wall/floor candidates are not certified seamless. No 3D reconstruction required. See docs/jail-execution-sharp-art.md."
+    },
+    {
+      "id": "jail.execution.sharp-v2.01-shackled",
+      "name": "Shackled · sharp v2 source",
+      "category": "enemies",
+      "regions": [
+        "Jail",
+        "Execution Halls"
+      ],
+      "status": "source",
+      "format": "Source painting",
+      "scene": null,
+      "models": [],
+      "aliases": [],
+      "thumbnail": "art/source/jail-execution-sharp-v2/01-shackled.png",
+      "thumbnail_role": "2D source proposal; not a model render",
+      "source": "art/source/jail-execution-sharp-v2/01-shackled.png",
+      "review": "art/concepts/jail-execution-sharp-v2/inspector.html",
+      "manifest": "art/source/jail-execution-sharp-v2/generation.json",
+      "approval": "Owner requested sharper metal/blood-heavy direction; this new source awaits visual review.",
+      "action": "model_from_source",
+      "priority": 42,
+      "notes": "#339 source-only artwork. Coordinate one conversion/rigging pass with Claude after source review. See docs/jail-execution-sharp-art.md."
+    },
+    {
+      "id": "jail.execution.sharp-v2.13-stained-flagstones",
+      "name": "Stained flagstone floor · sharp v2 source",
+      "category": "textures",
+      "regions": [
+        "Execution Halls"
+      ],
+      "status": "source",
+      "format": "Albedo candidate",
+      "scene": null,
+      "models": [],
+      "aliases": [],
+      "thumbnail": "art/source/jail-execution-sharp-v2/13-stained-flagstones.png",
+      "thumbnail_role": "2D source proposal; not a model render",
+      "source": "art/source/jail-execution-sharp-v2/13-stained-flagstones.png",
+      "review": "art/concepts/jail-execution-sharp-v2/inspector.html",
+      "manifest": "art/source/jail-execution-sharp-v2/generation.json",
+      "approval": "Owner requested sharper metal/blood-heavy direction; this new source awaits visual review.",
+      "action": "keep_2d",
+      "priority": 42,
+      "notes": "#339 source-only artwork. Texture/material review pending; wall/floor candidates are not certified seamless. No 3D reconstruction required. See docs/jail-execution-sharp-art.md."
+    },
+    {
+      "id": "jail.execution.sharp-v2.12-stained-masonry",
+      "name": "Stained masonry wall · sharp v2 source",
+      "category": "textures",
+      "regions": [
+        "Execution Halls"
+      ],
+      "status": "source",
+      "format": "Albedo candidate",
+      "scene": null,
+      "models": [],
+      "aliases": [],
+      "thumbnail": "art/source/jail-execution-sharp-v2/12-stained-masonry.png",
+      "thumbnail_role": "2D source proposal; not a model render",
+      "source": "art/source/jail-execution-sharp-v2/12-stained-masonry.png",
+      "review": "art/concepts/jail-execution-sharp-v2/inspector.html",
+      "manifest": "art/source/jail-execution-sharp-v2/generation.json",
+      "approval": "Owner requested sharper metal/blood-heavy direction; this new source awaits visual review.",
+      "action": "keep_2d",
+      "priority": 42,
+      "notes": "#339 source-only artwork. Texture/material review pending; wall/floor candidates are not certified seamless. No 3D reconstruction required. See docs/jail-execution-sharp-art.md."
+    },
+    {
+      "id": "jail.execution.sharp-v2.16-wall-smear",
+      "name": "Wall blood smear decal · sharp v2 source",
+      "category": "textures",
+      "regions": [
+        "Execution Halls"
+      ],
+      "status": "source",
+      "format": "Alpha decal master",
+      "scene": null,
+      "models": [],
+      "aliases": [],
+      "thumbnail": "art/source/jail-execution-sharp-v2/16-wall-smear.png",
+      "thumbnail_role": "2D source proposal; not a model render",
+      "source": "art/source/jail-execution-sharp-v2/16-wall-smear.png",
+      "review": "art/concepts/jail-execution-sharp-v2/inspector.html",
+      "manifest": "art/source/jail-execution-sharp-v2/generation.json",
+      "approval": "Owner requested sharper metal/blood-heavy direction; this new source awaits visual review.",
+      "action": "keep_2d",
+      "priority": 42,
+      "notes": "#339 source-only artwork. Texture/material review pending; wall/floor candidates are not certified seamless. No 3D reconstruction required. See docs/jail-execution-sharp-art.md."
     },
     {
       "id": "props/cave-events-v1/abandoned-pack",
@@ -7678,7 +8034,9 @@
         "art/dressing/damp-dressing-v1/lamp-store-fresh.glb",
         "art/dressing/damp-dressing-v1/lamp-store-used.glb"
       ],
-      "aliases": [],
+      "aliases": [
+        "art/props/traps-lamps-v1/lamp-store-3d.tscn"
+      ],
       "manifest": "art/dressing/damp-dressing-v1/catalog.json",
       "thumbnail": null,
       "thumbnail_role": "",
@@ -7688,10 +8046,13 @@
       "priority": 90,
       "notes": "",
       "evidence": [
+        "art/props/traps-lamps-v1/lamp-store-3d.tscn",
+        "data/events/territory_lamp_eaters.tres",
         "scripts/main.gd"
       ],
       "active_paths": [
-        "art/dressing/damp-dressing-v1/lamp-store.tscn"
+        "art/dressing/damp-dressing-v1/lamp-store.tscn",
+        "art/props/traps-lamps-v1/lamp-store-3d.tscn"
       ],
       "binding_state": "canonical_referenced",
       "dynamic_evidence": [
@@ -18398,6 +18759,84 @@
       "retention": "Keep until curated reconciliation."
     },
     {
+      "id": "concepts/jail-execution-v1",
+      "name": "Jail execution",
+      "category": "concepts",
+      "regions": [
+        "Jail"
+      ],
+      "status": "review",
+      "format": "Library",
+      "scene": null,
+      "models": [],
+      "aliases": [],
+      "thumbnail": "art/concepts/jail-execution-v1/01-shackled.png",
+      "thumbnail_role": "Library sample",
+      "source": null,
+      "review": "art/concepts/jail-execution-v1/inspector.html",
+      "manifest": "art/concepts/jail-execution-v1/generation.json",
+      "files": 9,
+      "bytes": 16128931,
+      "action": "none",
+      "priority": 100,
+      "notes": "Browse the existing kit; a reference scan does not establish approval or obsolescence.",
+      "evidence": [],
+      "approval": "See selected concepts and provenance in the linked kit.",
+      "retention": "Keep until curated reconciliation."
+    },
+    {
+      "id": "concepts/jail-execution-sharp-v2",
+      "name": "Jail execution sharp",
+      "category": "concepts",
+      "regions": [
+        "Jail"
+      ],
+      "status": "review",
+      "format": "Library",
+      "scene": null,
+      "models": [],
+      "aliases": [],
+      "thumbnail": null,
+      "thumbnail_role": "Library sample",
+      "source": null,
+      "review": "art/concepts/jail-execution-sharp-v2/inspector.html",
+      "manifest": null,
+      "files": 2,
+      "bytes": 33031,
+      "action": "none",
+      "priority": 100,
+      "notes": "Browse the existing kit; a reference scan does not establish approval or obsolescence.",
+      "evidence": [],
+      "approval": "See selected concepts and provenance in the linked kit.",
+      "retention": "Keep until curated reconciliation."
+    },
+    {
+      "id": "source/jail-execution-sharp-v2",
+      "name": "Jail execution sharp",
+      "category": "source",
+      "regions": [
+        "Jail"
+      ],
+      "status": "source",
+      "format": "Library",
+      "scene": null,
+      "models": [],
+      "aliases": [],
+      "thumbnail": "art/source/jail-execution-sharp-v2/01-shackled.png",
+      "thumbnail_role": "Library sample",
+      "source": "art/source/jail-execution-sharp-v2",
+      "review": null,
+      "manifest": "art/source/jail-execution-sharp-v2/generation.json",
+      "files": 24,
+      "bytes": 39459478,
+      "action": "none",
+      "priority": 100,
+      "notes": "Retained production inputs.",
+      "evidence": [],
+      "approval": "See selected concepts and provenance in the linked kit.",
+      "retention": "Keep until curated reconciliation."
+    },
+    {
       "id": "third-party/kaykit-bones-v1",
       "name": "Kaykit bones",
       "category": "third-party",
@@ -22017,20 +22456,19 @@
     }
   ],
   "summary": {
-    "tracked_art_files": 8610,
-    "tracked_art_bytes": 1450443536,
-    "world_scene_files": 521,
+    "tracked_art_files": 8646,
+    "tracked_art_bytes": 1506064896,
+    "world_scene_files": 522,
     "scene_objects_after_aliases": 454,
     "status_counts": {
       "archive": 1,
       "current_2d": 36,
-      "current_3d": 248,
+      "current_3d": 249,
       "current_art": 69,
-      "ready": 1,
-      "review": 276,
-      "source": 84
+      "review": 278,
+      "source": 101
     },
-    "conversion_queue": 36,
+    "conversion_queue": 47,
     "tracked_3d_exports": 353
   },
   "deliveries": [
@@ -24483,6 +24921,24 @@
         "dynamic_prefix_consumers": {
           "art/concepts/interface/pack-heroes-v3/assets/bag.png": [],
           "art/ui/physical-kit-v1/bag.png": []
+        }
+      },
+      {
+        "sha256": "c4590f42661729681b146ff983322b23c8632a661501d488069922a7a2c769c9",
+        "paths": [
+          "art/source/jail-execution-sharp-v2/15-dragged-stain.png",
+          "art/source/jail-execution-sharp-v2/iterations/15-dragged-stain-c4590f426617.png"
+        ],
+        "decision": "Retain pending purpose/link review",
+        "consumers": {
+          "art/source/jail-execution-sharp-v2/15-dragged-stain.png": [],
+          "art/source/jail-execution-sharp-v2/iterations/15-dragged-stain-c4590f426617.png": [
+            "art/source/jail-execution-sharp-v2/generation.json"
+          ]
+        },
+        "dynamic_prefix_consumers": {
+          "art/source/jail-execution-sharp-v2/15-dragged-stain.png": [],
+          "art/source/jail-execution-sharp-v2/iterations/15-dragged-stain-c4590f426617.png": []
         }
       },
       {

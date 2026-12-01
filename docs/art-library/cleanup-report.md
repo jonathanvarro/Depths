@@ -22,7 +22,7 @@ Hashes and exact checks are retained in [cleanup.json](cleanup.json) and `tools/
 
 ## Visual duplication shortlist
 
-118 groups have byte-identical visuals. None is a confirmed visual deletion candidate: a source, runtime export, build input or linked comparison can legitimately share pixels. The table shows up to twenty groups with the largest duplicated byte count; inspect their recorded consumers before reconciling them.
+119 groups have byte-identical visuals. None is a confirmed visual deletion candidate: a source, runtime export, build input or linked comparison can legitimately share pixels. The table shows up to twenty groups with the largest duplicated byte count; inspect their recorded consumers before reconciling them.
 
 | Same-content copies | Duplicated bytes | Evidence / decision |
 | --- | ---: | --- |
@@ -45,7 +45,7 @@ Hashes and exact checks are retained in [cleanup.json](cleanup.json) and `tools/
 | [art/features/web-silk-v2/silk.png](../../art/features/web-silk-v2/silk.png)<br>[art/source/expedition-v1/web-intact.png](../../art/source/expedition-v1/web-intact.png) | 2,480,209 | 11 exact consumer references; 0 production directory references. Retain until purpose/link review. |
 | [art/concepts/descent-horror-v1/hollow-interval.png](../../art/concepts/descent-horror-v1/hollow-interval.png)<br>[art/source/descent-horror-v1/hollow-interval-master.png](../../art/source/descent-horror-v1/hollow-interval-master.png) | 2,473,832 | 9 exact consumer references; 0 production directory references. Retain until purpose/link review. |
 | [art/concepts/reference-creatures-v1/pale-hollow.png](../../art/concepts/reference-creatures-v1/pale-hollow.png)<br>[art/source/reference-creatures-v1/pale-hollow-master.png](../../art/source/reference-creatures-v1/pale-hollow-master.png) | 2,212,545 | 8 exact consumer references; 0 production directory references. Retain until purpose/link review. |
-| [art/concepts/interface/pack-heroes-v3/assets/bag.png](../../art/concepts/interface/pack-heroes-v3/assets/bag.png)<br>[art/ui/physical-kit-v1/bag.png](../../art/ui/physical-kit-v1/bag.png) | 773,033 | 14 exact consumer references; 0 production directory references. Retain until purpose/link review. |
+| [art/source/jail-execution-sharp-v2/15-dragged-stain.png](../../art/source/jail-execution-sharp-v2/15-dragged-stain.png)<br>[art/source/jail-execution-sharp-v2/iterations/15-dragged-stain-c4590f426617.png](../../art/source/jail-execution-sharp-v2/iterations/15-dragged-stain-c4590f426617.png) | 789,535 | 1 exact consumer references; 0 production directory references. Retain until purpose/link review. |
 
 ## Next reconciliation pass
 
