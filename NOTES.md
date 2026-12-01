@@ -13,6 +13,11 @@ Format:
 
 ---
 
+## 2026-11-30 – Claude (cleaning up a generated firepit)
+- Did: owner's TripoSG firepit (459K faces) cleaned in headless Blender: flames and ember noise removed, 1 m across on the floor, 2,900 tris, stone/wood/ash materials, UVs. Kept for review only (owner) in `build/local-firepit-v1`. Steps and lessons are in `docs/local-3d-generation.md` ("Cleaning up a generated prop"); reusable scripts in `tools/triposg/blender/` (strip, clean, wood, render), checked to reproduce the same result.
+- Next: textures and a scene only if the owner wants it live.
+- Watch out: TripoSG makes flames/glow/mist solid and noisy; cut and replace such parts rather than decimating them.
+
 ## 2026-11-30 – Claude (local 3D shape generation: TripoSG on the owner's AMD PC)
 - Did: owner asked for a local TRELLIS.2; it needs NVIDIA 24 GB + Linux and the PC has an AMD RX 9070 XT (16 GB), so with the owner's OK we set up TripoSG instead: ComfyUI v0.46 Windows portable for AMD (ROCm 7.2.1) + ComfyUI-3D-rocm at `C:\AI\ComfyUI_windows_portable` (outside the repo), TripoSG and BiRefNet weights (both MIT). Shape only. Repo: `docs/local-3d-generation.md`, `tools/triposg/` (shape-only ComfyUI workflow, `start_comfyui.cmd`, headless `generate.py`). Test: goblin-stash painting -> 354K-face mesh in 17 s; renders in `build/local-triposg`.
 - Next: owner tries it on real prop pictures; any generated asset still goes through Blender (scale, decimate to budget, UVs, shared materials) and gets a provenance record.

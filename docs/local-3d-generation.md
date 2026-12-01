@@ -68,6 +68,8 @@ through BiRefNet.
 TripoSG gives about 300K faces, centred, in an arbitrary scale of about 1.7–1.9 units
 across, with no UVs or materials. It's a starting sculpt, not a finished asset.
 
+See the firepit example below for these steps done with scripts.
+
 1. Import the GLB into Blender and scale it to real metres. Put it on the
    Depths floor origin (y=0 floor, +Z front, 2m tile).
 2. Simplify to the budget (Decimate, or retopologise by hand). Current Depths
@@ -80,6 +82,54 @@ across, with no UVs or materials. It's a starting sculpt, not a finished asset.
    and what was changed by hand. MIT needs no credit in the game. Keep the record
    anyway, as `docs/free-3d-assets.md` asks for every asset.
 
+## Cleaning up a generated prop (worked example: the firepit)
+
+The owner generated a stone-ring firepit (459K faces, 2026-11-30). The stones and
+logs came out well, but TripoSG also made the flames a solid spike and the
+glowing embers a noisy, stepped carpet. **Flames, glow, mist and water have no
+real shape, so TripoSG guesses them badly.** Either erase them from the picture
+before generating, or remove them as below, and make them separate effects
+(the live hearth keeps its flames separate too).
+
+Scripts in `tools/triposg/blender/` run in Blender with no window
+(`blender -b`; Blender 5.2 is at `C:\Program Files\Blender Foundation\Blender 5.2\blender.exe`):
+
+1. **Strip unwanted pieces:** `strip.py IN.glb OUT.blend` keeps only the largest
+   connected piece. On the firepit the flame spike was its own piece, so it
+   came off cleanly, along with 433 ember crumbs. Check the renders: anything
+   wanted that was a separate piece must be kept by hand.
+2. **Clean, scale and simplify:** `clean.py OUT.blend OUT.glb 0.06 2900`
+   - Scales it to 1.0 m across, centred, sitting on the floor (y=0).
+   - Voxel remesh at 8 mm turns thin noisy layers into solid shapes.
+   - Cuts away everything below 6 cm: the ember carpet, plus the bottoms of the
+     stones, which then look bedded in.
+   - Deletes leftover crumbs, simplifies to 2,580 triangles and smooths the
+     shading.
+   - Adds a simple 320-triangle ash mound (5 cm high) to replace the floor.
+   - UV-unwraps both.
+
+   **Lesson:** simplifying the noisy carpet directly (first try) shredded it
+   into spiky shards with holes. Cutting it off and replacing it with a clean
+   shape worked. A cut at 3.5 cm still left shards between stones; 6 cm cleared
+   them.
+3. **Separate materials:** `wood.py 0.27 OUT.glb` gives faces within 0.27 m of
+   the centre (the logs) a wood material, so stone, wood and ash can be textured
+   separately. This works because the parts are separated by distance from the
+   centre. Other props need their own rule, or painting materials by hand.
+4. **Check it:** `render.py OUT` renders four clay views (front, side, back,
+   high). Compare them with the original before trusting any step.
+
+Result: 0.99 × 0.95 × 0.24 m and 2,900 triangles, close to the live hearth
+(`art/features/campfire-3d-v1/hearth.glb`: 1.0 × 0.97 × 0.24 m, 2,008 triangles).
+Placeholder stone/wood/ash materials with UVs, no textures yet. It's kept for review
+only (owner, 2026-11-30) in `build/local-firepit-v1/`, with its .blend master,
+before/after renders and a README. Textures and a scene come before any live use.
+
+The ash mound, the 1.0 m size and the wood radius suit a firepit. Change them in
+the scripts for other props. The general recipe is: strip loose junk, remesh,
+cut or replace the noisy parts, simplify to budget, split materials, then render
+to check.
+
 ## Test result (2026-11-30)
 
 `art/source/backlog96-v1/goblin-stash.png` (own alpha, seed 42, 25 steps,
@@ -87,6 +137,10 @@ depth 8): 17 s for the mesh, 24 s in total, 354,428 faces. The rock pile, bundle
 and charm staff read correctly from all sides, and the back was plausibly
 invented. The 3,000-face copy keeps the silhouette. Renders:
 `build/local-triposg/goblin-stash_renders.png`.
+
+`art/items/starter-v1/oil-flask.png`: 24 s in total, 305,396 faces. It became a
+flat leather canteen with the spout, stopper, cord loop and stitched seam. At
+3,000 faces the thin cord and seam get chunky. Renders: `build/local-triposg/oil-flask_renders.png`.
 
 ## Troubleshooting
 
