@@ -1,0 +1,74 @@
+[
+  {
+    "path": "art/source/events-trinkets-v1/bloodstone-master.png.import",
+    "sha256": "ebc9dbc829824622f159ac6787d78b03611035572ebfa14cfcb4b8f2628b55ac",
+    "source_retained": "art/source/events-trinkets-v1/bloodstone-master.png",
+    "ignored_by": "art/source/events-trinkets-v1/.gdignore",
+    "reason": "Generated texture import metadata under tracked .gdignore; no tracked path/name/UID consumer.",
+    "bytes": 985
+  },
+  {
+    "path": "art/source/events-trinkets-v1/buried-cache-master.png.import",
+    "sha256": "33eaf906be404811a70d62946ff482da4108e2588fd66c6f161eb49ffb4ac24c",
+    "source_retained": "art/source/events-trinkets-v1/buried-cache-master.png",
+    "ignored_by": "art/source/events-trinkets-v1/.gdignore",
+    "reason": "Generated texture import metadata under tracked .gdignore; no tracked path/name/UID consumer.",
+    "bytes": 990
+  },
+  {
+    "path": "art/source/events-trinkets-v1/buried-cache-used-master.png.import",
+    "sha256": "4196334e89e0884dca63142634eff6e20a83652a50c93837ea84c95372e64fa5",
+    "source_retained": "art/source/events-trinkets-v1/buried-cache-used-master.png",
+    "ignored_by": "art/source/events-trinkets-v1/.gdignore",
+    "reason": "Generated texture import metadata under tracked .gdignore; no tracked path/name/UID consumer.",
+    "bytes": 1006
+  },
+  {
+    "path": "art/source/events-trinkets-v1/defiled-shrine-master.png.import",
+    "sha256": "51004af8fa552f164b297a09c2ab13b328656236fa55b25c076e425737fe1bce",
+    "source_retained": "art/source/events-trinkets-v1/defiled-shrine-master.png",
+    "ignored_by": "art/source/events-trinkets-v1/.gdignore",
+    "reason": "Generated texture import metadata under tracked .gdignore; no tracked path/name/UID consumer.",
+    "bytes": 997
+  },
+  {
+    "path": "art/source/events-trinkets-v1/defiled-shrine-used-master.png.import",
+    "sha256": "1625f17d2b248a7584a9db097e9cc7675413cdb5bbef12950b3cfaf5a6185c25",
+    "source_retained": "art/source/events-trinkets-v1/defiled-shrine-used-master.png",
+    "ignored_by": "art/source/events-trinkets-v1/.gdignore",
+    "reason": "Generated texture import metadata under tracked .gdignore; no tracked path/name/UID consumer.",
+    "bytes": 1011
+  },
+  {
+    "path": "art/source/events-trinkets-v1/fouled-well-master.png.import",
+    "sha256": "4a3b1dc8d46f308edfdb3b9ae3551781d19f3ee158b10424857d753b24cb2359",
+    "source_retained": "art/source/events-trinkets-v1/fouled-well-master.png",
+    "ignored_by": "art/source/events-trinkets-v1/.gdignore",
+    "reason": "Generated texture import metadata under tracked .gdignore; no tracked path/name/UID consumer.",
+    "bytes": 988
+  },
+  {
+    "path": "art/source/events-trinkets-v1/fouled-well-used-master.png.import",
+    "sha256": "2ff95ecf750db341c66e926c200e2bf44e9ef4d25675825977f0b550545ec15e",
+    "source_retained": "art/source/events-trinkets-v1/fouled-well-used-master.png",
+    "ignored_by": "art/source/events-trinkets-v1/.gdignore",
+    "reason": "Generated texture import metadata under tracked .gdignore; no tracked path/name/UID consumer.",
+    "bytes": 1003
+  },
+  {
+    "path": "art/source/events-trinkets-v1/moth-wing-brooch-master.png.import",
+    "sha256": "8277367a5b3982e8aeb3e990875e69215f09c5b3e7e0d4c83bb14404ca4c6764",
+    "source_retained": "art/source/events-trinkets-v1/moth-wing-brooch-master.png",
+    "ignored_by": "art/source/events-trinkets-v1/.gdignore",
+    "reason": "Generated texture import metadata under tracked .gdignore; no tracked path/name/UID consumer.",
+    "bytes": 1002
+  },
+  {
+    "path": "art/source/events-trinkets-v1/slingers-thumb-ring-master.png.import",
+    "sha256": "3dad445a6815559bc42d6e9351aeb14db9ed912ad2a8903b9973b6d73b5aa459",
+    "source_retained": "art/source/events-trinkets-v1/slingers-thumb-ring-master.png",
+    "ignored_by": "art/source/events-trinkets-v1/.gdignore",
+    "reason": "Generated texture import metadata under tracked .gdignore; no tracked path/name/UID consumer.",
+    "bytes": 1012
+  }
+]

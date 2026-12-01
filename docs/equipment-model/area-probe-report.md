@@ -15,19 +15,20 @@ Floor 2, gear region 1, party level 2. Foes: The Drowned Mother 36 health, 3–4
 | Riveted knife and quilted coat (M0): a weak find | 50% | 14 | 31% |
 | Deep start, level 1: fresh sword and jerkin | 98% | 10 | 53% |
 
-## The Heartrot (the Grove, off the Fungal Hollows)
+## The Flower Knight (the Grove, off the Fungal Hollows), with two Shelfbound (#320, 2026-11-30)
 
-Floor 3, gear region 2, party level 3. Foes: The Heartrot 75 health, 5–9, armour 0; Spider 7 health, 2–3, armour 0; Spider 7 health, 2–3, armour 0. Summons a spider every 3 rounds (up to 3).
+Floor 3, gear region 2, party level 3. Foes: The Flower Knight 51 health, 5–7, armour 1; Shelfbound 15 health, 2–5, armour 0; Shelfbound 15 health, 2–5, armour 0.
 
 | Loadout (both front heroes) | Wins | Rounds (median) | Health left (median, wins) |
 |---|---|---|---|
-| Fresh ordinary iron sword and studded jerkin (M0) | 40% | 16 | 24% |
-| Sword and jerkin, mastered (M3) | 82% | 14 | 34% |
-| Rootwood maul and studded jerkin (M2) | 41% | 17 | 23% |
-| Goblin cleaver, Heavy (M2) | 95% | 12 | 44% |
-| Boar spear and goblin scale (M2) | 80% | 17 | 35% |
-| Exceptional sword, slow growth (M0) | 75% | 14 | 33% |
-| Mines leftovers: axe and leather jerkin (M3) | 56% | 16 | 28% |
+| Fresh ordinary iron sword and studded jerkin (M0) | 32% | 18 | 15% |
+| Sword and jerkin, mastered (M3) | 84% | 16 | 28% |
+| Rootwood maul and studded jerkin (M2) | 92% | 14 | 38% |
+| Goblin cleaver, Heavy (M2) | 97% | 13 | 42% |
+| Boar spear and goblin scale (M2) | 98% | 17 | 42% |
+| Exceptional sword, slow growth (M0) | 80% | 16 | 26% |
+| Mines leftovers: axe and leather jerkin (M3) | 54% | 18 | 20% |
+| Light mace and studded jerkin (M3): blunt for the Shelfbound | 96% | 14 | 38% |
 
 ## The Headsman (Execution Halls, off the Jail): 55 health, 5-8 (owner, 2026-11-29)
 
@@ -35,11 +36,11 @@ Floor 4, gear region 2, party level 3. Foes: The Headsman 63 health, 6–9, armo
 
 | Loadout (both front heroes) | Wins | Rounds (median) | Health left (median, wins) |
 |---|---|---|---|
-| Fresh ordinary iron sword and studded jerkin (M0) | 2% | 22 | 15% |
+| Fresh ordinary iron sword and studded jerkin (M0) | 1% | 23 | 11% |
 | Drowned pick and keeper's mail (region 3, M0) | 38% | 18 | 28% |
-| Sword and jerkin, mastered (M3) | 28% | 17 | 24% |
+| Sword and jerkin, mastered (M3) | 26% | 17 | 24% |
 | Light mace (smash) and goblin scale (M3) | 67% | 16 | 36% |
 | Goblin-bane sword and goblin scale (M3) | 90% | 12 | 46% |
-| Biting cleaver and goblin scale (M3) | 85% | 13 | 42% |
-| Light mace and goblin scale, well mastered (M6) | 96% | 11 | 48% |
-| The Headsman's axe, a trophy for a second visit (M0) | 64% | 15 | 35% |
+| Biting cleaver and goblin scale (M3) | 84% | 13 | 42% |
+| Light mace and goblin scale, well mastered (M6) | 96% | 11 | 50% |
+| The Headsman's axe, a trophy for a second visit (M0) | 64% | 15 | 37% |

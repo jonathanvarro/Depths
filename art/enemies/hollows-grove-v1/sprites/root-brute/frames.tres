@@ -1,0 +1,15 @@
+[gd_resource type="SpriteFrames" load_steps=7 format=3]
+[ext_resource type="Texture2D" path="res://art/enemies/hollows-grove-v1/sprites/root-brute/attack.png" id="attack"]
+[ext_resource type="Texture2D" path="res://art/enemies/hollows-grove-v1/sprites/root-brute/defeated.png" id="defeated"]
+[ext_resource type="Texture2D" path="res://art/enemies/hollows-grove-v1/sprites/root-brute/hurt.png" id="hurt"]
+[ext_resource type="Texture2D" path="res://art/enemies/hollows-grove-v1/sprites/root-brute/idle.png" id="idle"]
+[ext_resource type="Texture2D" path="res://art/enemies/hollows-grove-v1/sprites/root-brute/recover.png" id="recover"]
+[ext_resource type="Texture2D" path="res://art/enemies/hollows-grove-v1/sprites/root-brute/wind-up.png" id="wind-up"]
+
+[resource]
+animations = [{"frames":[{"duration":1.0,"texture":ExtResource("attack")}],"loop":false,"name":&"attack","speed":8.0},
+{"frames":[{"duration":1.0,"texture":ExtResource("defeated")}],"loop":true,"name":&"defeated","speed":8.0},
+{"frames":[{"duration":1.0,"texture":ExtResource("hurt")}],"loop":false,"name":&"hurt","speed":8.0},
+{"frames":[{"duration":1.0,"texture":ExtResource("idle")}],"loop":true,"name":&"idle","speed":8.0},
+{"frames":[{"duration":1.0,"texture":ExtResource("recover")}],"loop":true,"name":&"recover","speed":8.0},
+{"frames":[{"duration":1.0,"texture":ExtResource("wind-up")}],"loop":true,"name":&"wind-up","speed":8.0}]

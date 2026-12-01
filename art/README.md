@@ -1,0 +1,15 @@
+# Depths art library
+
+**[Open the browsable art catalogue](../docs/art-library/index.html)** for
+current objects, source paintings, models, regions and the 3D conversion queue.
+It opens locally without a server. Current assets are shown first; retained
+sources, superseded comparisons and material needing review have separate views.
+
+- [Conversion queue](../docs/art-library/conversion-queue.json)
+- [Cleanup evidence and shortlist](../docs/art-library/cleanup-report.md)
+- [Maintenance and status definitions](../docs/art-library.md)
+- [Source-painting and local 3D generation workflow](../docs/local-3d-generation.md)
+
+Existing game paths remain authoritative. An old version number does not mean
+the asset is unused: sprite fallbacks, state variants, masters and build inputs
+can still be needed. Use the catalogue rather than moving folders by appearance.

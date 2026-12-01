@@ -1,10 +1,19 @@
 extends Node3D
 ## Small wildlife and ceiling dust in the upper mines, using cosmetic time.
+## In the Fungal Hollows and the Grove (#320), fairy lights instead: a small
+## glowing husk drifts across ahead and vanishes. Mood only: no light, no
+## guiding, nothing to fight.
 const Settings := preload("res://scripts/settings.gd")
 const Supplies := preload("res://scripts/supplies.gd")
 const DungeonMap := preload("res://scripts/dungeon_map.gd")
 const BAT := preload("res://art/enemies/creatures-refined-v2/cave-bat.tscn")
 const MOUSE := preload("res://art/enemies/creatures-predatory-v3/rat.tscn")
+const FAIRY := preload("res://art/enemies/hollows-grove-v1/fairy-light.tscn")
+const HOLLOWS := ["hollows", "grove"]
+const HOLLOWS_KINDS := ["fairy", "dust", "fairy"]
+## A fairy light's hover height, and the share of its time spent vanishing.
+const FAIRY_HEIGHT := 1.25
+const FAIRY_VANISH := 0.3
 const GAP := Vector2(12.0, 25.0)
 const KINDS := ["dust", "mouse", "dust", "bat"]
 
@@ -54,11 +63,12 @@ func _process(delta: float) -> void:
 	_until_next -= delta
 	if _until_next <= 0.0:
 		_until_next = _rng.randf_range(GAP.x, GAP.y)
-		show_effect(KINDS[_rng.randi_range(0, KINDS.size() - 1)])
+		var kinds: Array = HOLLOWS_KINDS if main._area in HOLLOWS else KINDS
+		show_effect(kinds[_rng.randi_range(0, kinds.size() - 1)])
 
 
 func allowed() -> bool:
-	return main._map != null and is_instance_valid(main._level) and main._depth in [1, 2] \
+	return main._map != null and is_instance_valid(main._level) and (main._depth in [1, 2] or main._area in HOLLOWS) \
 		and not main._in_opening and not main._in_combat and not main._ending \
 		and not main._party.locked and not main._party.paused and not main._camp.visible \
 		and not main._pack.visible and not main._full_map.visible and not main._chest.visible \
@@ -96,7 +106,7 @@ func target_cells() -> Array[Vector2i]:
 
 
 func show_effect(kind: String) -> bool:
-	if kind not in ["bat", "mouse", "dust"] or not allowed() or is_instance_valid(_effect):
+	if kind not in ["bat", "mouse", "dust", "fairy"] or not allowed() or is_instance_valid(_effect):
 		return false
 	var cells := target_cells()
 	if cells.is_empty():
@@ -108,9 +118,11 @@ func show_effect(kind: String) -> bool:
 	_effect.position = Vector3(cell.x * main.CELL_SIZE, 0, cell.y * main.CELL_SIZE)
 	_kind = kind
 	_elapsed = 0.0
-	_duration = {"bat": 2.1, "mouse": 1.7, "dust": 3.8}[kind]
+	_duration = {"bat": 2.1, "mouse": 1.7, "dust": 3.8, "fairy": 3.4}[kind]
 	if kind == "dust":
 		make_dust()
+	elif kind == "fairy":
+		make_fairy()
 	else:
 		make_animal(kind)
 	animate()
@@ -144,6 +156,23 @@ func make_animal(kind: String) -> void:
 	var half_path := .69 if bat else .50
 	_from = centre - across * half_path * direction
 	_to = centre + across * half_path * direction
+	var travel := (_to - _from).normalized()
+	_actor.rotation.y = atan2(travel.x, travel.z)
+
+
+func make_fairy() -> void:
+	_actor = FAIRY.instantiate()
+	_actor.ambient = true
+	_effect.add_child(_actor)
+	_actor.set_opacity(0.0)
+	_actor.set_glow(true)
+	_actor.set_motion(Settings.get_value("flashes"))
+	var forward: Vector2i = main._party.DIRECTIONS[main._party.facing]
+	var across := Vector3(-forward.y, 0, forward.x)
+	var direction := 1.0 if _rng.randf() > .5 else -1.0
+	var centre := Vector3(0, FAIRY_HEIGHT, 0)
+	_from = centre - across * .55 * direction
+	_to = centre + across * .35 * direction
 	var travel := (_to - _from).normalized()
 	_actor.rotation.y = atan2(travel.x, travel.z)
 
@@ -187,6 +216,20 @@ func animate() -> void:
 			var fade := clampf(age * 3.0, 0, 1) * clampf((y - .45) / .6, 0, 1) * (1.0 - smoothstep(.7, 1.0, t))
 			_dust.multimesh.set_instance_transform(index, Transform3D(Basis.IDENTITY, position))
 			_dust.multimesh.set_instance_color(index, Color(1, 1, 1, fade * .42))
+		return
+	if _kind == "fairy":
+		# Drifts across, bobbing, then curls up and is gone.
+		var drift := clampf(t / (1.0 - FAIRY_VANISH), 0, 1)
+		var at := _from.lerp(_to, drift)
+		at.y += sin(_elapsed * 2.4) * .05
+		_actor.position = at
+		if t < 1.0 - FAIRY_VANISH:
+			var clip: Animation = _actor.player.get_animation("drift")
+			_actor.sample("drift", fmod(_elapsed, clip.length))
+		else:
+			var vanish: Animation = _actor.player.get_animation("vanish")
+			_actor.sample("vanish", (t - (1.0 - FAIRY_VANISH)) / FAIRY_VANISH * vanish.length * .98)
+		_actor.set_opacity(smoothstep(0.0, .18, t) * .9)
 		return
 	var path := _from.lerp(_to, t)
 	if _kind == "bat":

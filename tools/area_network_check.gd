@@ -90,7 +90,7 @@ func _initialize() -> void:
 	main._area_boss_won()
 	check("...won once only", main._map.marks.get("chest_tiers", {}).size() == tiers)
 	main._go_to_area("grove", main.Arrival.FROM_ABOVE)
-	check("the Grove holds the Heartrot (placeholder)", main._map.fight_groups.get(main._map.marks.get("boss"), [null])[0].display_name == "The Heartrot")
+	check("the Grove holds the Flower Knight (#320)", main._map.fight_groups.get(main._map.marks.get("boss"), [null])[0].display_name == "The Flower Knight")
 
 	# Saving keeps the area; saves from before the network still load.
 	main._go_to_area("jail", main.Arrival.FROM_ABOVE)

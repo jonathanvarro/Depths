@@ -540,6 +540,7 @@
   },
   {
    "id": "rootwood_maul",
+   "icon": "res://art/items/area-equipment-v1/rootwood_maul.png",
    "name": "Rootwood maul",
    "slot": "weapon",
    "region": 2,
@@ -567,6 +568,7 @@
   },
   {
    "id": "spore_veil",
+   "icon": "res://art/items/area-equipment-v1/spore_veil.png",
    "name": "Spore veil",
    "slot": "back",
    "kind": "cape",
@@ -587,6 +589,7 @@
   },
   {
    "id": "jailers_cudgel",
+   "icon": "res://art/items/area-equipment-v1/jailers_cudgel.png",
    "name": "Jailer's cudgel",
    "slot": "weapon",
    "region": 2,
@@ -615,6 +618,7 @@
   },
   {
    "id": "headsmans_axe",
+   "icon": "res://art/items/area-equipment-v1/headsmans_axe.png",
    "name": "The Headsman's axe",
    "slot": "weapon",
    "region": 2,
@@ -643,6 +647,7 @@
   },
   {
    "id": "sluice_hammer",
+   "icon": "res://art/items/area-equipment-v1/sluice_hammer.png",
    "name": "Sluice hammer",
    "slot": "weapon",
    "region": 3,

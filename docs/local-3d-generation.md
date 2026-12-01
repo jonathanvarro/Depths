@@ -296,6 +296,110 @@ the head. No rig, animation, texture or replacement gills; it's a starting
 point for modelling and rigging, not a live asset. Review files:
 `build/local-pale-newt-v1/` (review only).
 
+**Tried on the Blind Crawler (2026-11-30):** three-quarter view cropped from
+`art/concepts/damp-creatures-v1/blind-crawler.png` (845 × 372; input in
+`build/local-triposg/inputs/`), 15 s, 236,908 faces. The best creature result so
+far:
+- the head plate, the big toothed crushing claw, the smaller pincer, the
+  jointed legs with pointed tips, the segmented body and the fan tail all came
+  out, with believable legs on the far side and underside;
+- the two long antennae survived as continuous thin rods, unlike flat strips
+  (cords, gills), because they're round tubes;
+- weaker: the back plates on top are lumpy and their segment edges blurred.
+
+At 3,000 faces the silhouette holds, with chunkier antennae. Renders:
+`build/local-triposg/blind-crawler-3q_renders.png` and `_closeup.png`. Armoured,
+hard-shelled creatures suit TripoSG better than ones with frills or membranes.
+
+**Tried on the Drowned Mother (2026-11-30):** three-quarter view cropped from
+`art/concepts/damp-creatures-v1/drowned-mother.png` (867 × 407), 17 s, 244,816
+faces.
+- **Good:** the heavy body with its sagging belly, the four legs with toes, the
+  curled tail, and the raised head with open mouth.
+- **Gills:** they mostly didn't form. All that's left is a cloud of loose crumbs
+  and a dark crater at the neck where they attach. `strip.py` would drop the
+  crumbs; the crater needs closing by hand or with `smooth_patch.py`.
+- **Leeches:** the leeches clinging to her back merged into the skin as low
+  blisters, not separate creatures.
+
+**Small parts lying on a bigger body** (leeches, barnacles, buckles) tend to
+melt into it. Generate them separately and place them by hand, or ask for them
+to stand out clearly in the picture. Renders:
+`build/local-triposg/drowned-mother-3q_renders.png` and `_closeup.png`.
+
+**Tried on the Leech Swarm (2026-11-30):** three-quarter view cropped from
+`art/concepts/damp-creatures-v1/leech-swarm.png` (834 × 380), dark leeches on a
+dark background in a wet puddle. 14 s, 182,096 faces.
+- **Good:** BiRefNet left the puddle out, so there was no ground slab to remove.
+  The pile came out as distinct round tubes, not one lump. The big front leech
+  kept its ringed segments, and the bodies taper to their tails.
+- **Weak:** the mouth openings and some tail tips became the same perforated
+  lattice noise as the old workings' rock, and the middle of the tangle is a
+  bit blobby.
+- **At 3,000 faces** the many tubes turn into flat, angular ribbons, since each
+  leech only gets a few hundred triangles.
+
+The live swarm spreads and regroups in animation, so separate leeches matter.
+A better route is one or two single leeches generated on their own, copied and
+arranged by hand, rather than the whole tangle as one mesh. Renders:
+`build/local-triposg/leech-swarm-3q_renders.png` and `_closeup.png`.
+
+**A single leech, cut from the swarm (2026-11-30):** no single-leech picture
+exists, so the big foreground leech was traced out of the three-quarter view
+by hand (`build/local-triposg/inputs/leech-single.png`). It was only about 290
+pixels across, so it was enlarged three times. 10 s, 99,556 faces.
+- **Kept:** the overall curve and the round sucker mouth.
+- **Lost:** the ringed segments the swarm version kept; the result is a
+  smooth-sided, blocky tube with flat facets.
+- **Rear end:** where the leech had been cut off from the pile, the end became
+  an odd bent knob.
+
+**Lesson:** small, enlarged crops give TripoSG too little detail, and it falls
+back on a plain, generic shape. Crops should be large and sharp at their
+original size. For a single leech, paint a new picture to the source standard
+(one leech, whole, transparent background, three-quarter view). Renders:
+`build/local-triposg/leech-single_renders.png` and `_closeup.png`.
+
+**The Pale Newt's front view vs its three-quarter view (2026-11-30):** the front
+view crop (445 × 257, original size) took 15 s and made 256,786 faces.
+- **Different animal:** head-on, the body and tail are hidden behind the head,
+  so TripoSG invented a short, barrel-shaped body ending in a rounded rump,
+  with no tail.
+- **Better gills:** seen face-on, they came out as distinct, chunky stalks on
+  each side instead of shreds.
+- **Same:** the legs with toes and the head with its open mouth are as good as
+  in the three-quarter version.
+
+**Lesson:** TripoSG can only guess what the picture hides, and it guesses
+short. Use a view that shows the full length (three-quarter), and take hard
+details from a view that shows them best. For example, model the gills from the
+front view and attach them to the three-quarter body by hand. Comparison:
+`build/local-triposg/pale-newt-front_vs_3q.png` (top: front, bottom: three-quarter).
+
+**Done for the newt (2026-11-30):** the front view's gills were moved onto the
+cleaned three-quarter newt.
+1. **Cut:** after `strip.py`, everything sticking out past the neck's width
+   (more than 0.29 units from the midline), behind the snout and above the body
+   was kept: two clusters of three curved, serrated stalks.
+2. **Fit:** they were scaled by head length (gill roots to snout tip, × 0.44)
+   and turned so that line and the left-to-right root line matched the cleaned
+   newt's raised, slightly turned head, then placed at the old gill seams.
+3. **Snap:** they floated about 4 cm off the neck, so each cluster's root was
+   moved onto the nearest neck surface, sunk 1.5 cm in, and enlarged × 1.4 to
+   match the concept's longer fronds.
+4. **Budget:** gills simplified to 400 triangles and the body to 1,650, for
+   2,048 in total (the live newt has 2,064). The gills are a separate object
+   with their own red material, so they can sway in animation.
+
+The gills are chunky and solid at 400 triangles; fine filaments would need a
+texture or flat cards. The newt-specific scripts (`gills_cut.py`,
+`gills_attach.py`, `gills_snap.py`) and renders are in `build/local-pale-newt-v1/`
+(review only). The same cut → fit by a matching line → snap-to-surface method
+works for moving any part between two generated models of the same creature.
+
+Review folders under `build/` made for these tests contain a `.gdignore`, so
+the Godot editor doesn't import their GLBs and renders.
+
 ## Test result (2026-11-30)
 
 `art/source/backlog96-v1/goblin-stash.png` (own alpha, seed 42, 25 steps,

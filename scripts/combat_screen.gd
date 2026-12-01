@@ -485,7 +485,9 @@ func _show_attack(hero: Companion, target, outcome: Dictionary) -> void:
 			_fx.icon(at + Vector2(-50, -20), MARKS["guard"], 34.0)
 		# The slash lands, then the number follows it (#105).
 		_fx.number(at + Vector2(70, -50), str(outcome["damage"]), CombatFx.COLOR_DAMAGE, 72 if outcome["killed"] else CombatFx.NUMBER_SIZE, 0.12)
-		await _play(target, "hurt", 0.35)
+		if outcome.get("spores", false):
+			_fx.icon(_card_point(hero), MARKS["venom"], 44.0)
+		await _play(target, "spore_puff" if outcome.get("spores", false) and FoeView.has_pose(target.node, "spore_puff") else "hurt", 0.35)
 		if outcome["killed"]:
 			await _fade_out(target)
 
@@ -561,6 +563,8 @@ func _show_enemy_outcome(foe, intent: int, outcome: Dictionary, was_webbed: Dict
 		_show_health_changes()
 		return
 	var card_at := _card_point(target)
+	for other: Companion in outcome.get("also", []):
+		_fx.claw(_card_point(other))  # the Sentinel's sweep (#320)
 	if outcome.get("hit", false):
 		Sounds.play(self, "hit", -2.0)
 		_fx.claw(card_at)
@@ -599,7 +603,8 @@ func _action_pose(foe, intent: int, outcome: Dictionary) -> String:
 			CombatState.Intent.BRACE: "brace", CombatState.Intent.SHOOT: "draw", CombatState.Intent.HEAVY: "heavy",
 			CombatState.Intent.RALLY: "horn", CombatState.Intent.RECOVER: "recover", CombatState.Intent.SWOOP: "swoop",
 			CombatState.Intent.CURL: "curled", CombatState.Intent.GRAB: "grab", CombatState.Intent.DRAIN: "drain",
-			CombatState.Intent.LUNGE: "lunge"}.get(intent, "")
+			CombatState.Intent.LUNGE: "lunge", CombatState.Intent.RISE: "rise", CombatState.Intent.SWEEP: "sweep",
+			CombatState.Intent.THRUST: "thrust", CombatState.Intent.BLOOM: "bloom"}.get(intent, "")
 	if gesture != "" and FoeView.is_model(foe.node) and FoeView.has_pose(foe.node, gesture):
 		return gesture
 	# The Goblin King (#257) plants his staff to call his guards or bellow.
@@ -675,6 +680,13 @@ func _rest_pose(foe, node: Node) -> String:
 			pose = "off-balance" if foe.staggered else "idle"
 		EnemyType.Tactic.SHEPHERD:
 			pose = "birthing" if foe.intent == CombatState.Intent.BIRTH else "tending"
+		# The Fungal Hollows' own (#320).
+		EnemyType.Tactic.RISER:
+			pose = "fall" if foe.downed else "idle"
+		EnemyType.Tactic.SENTINEL:
+			pose = "brace" if foe.shielded else "idle"
+		EnemyType.Tactic.KNIGHT:
+			pose = "guard" if foe.shielded else "idle"
 	return pose if FoeView.has_pose(node, pose) else "idle"
 
 
@@ -842,6 +854,11 @@ func _intent_icon(intent: int) -> Texture2D:
 		CombatState.Intent.BITES: return Glyphs.intention(CombatState.Intent.BITE)
 		CombatState.Intent.BIRTH: return BIRTHING
 		CombatState.Intent.KEEN: return Glyphs.intention(CombatState.Intent.SCREECH)  # until its own mark
+		# The Fungal Hollows' own (#320), with borrowed marks.
+		CombatState.Intent.RISE: return MARKS["recover"]
+		CombatState.Intent.SWEEP: return Glyphs.intention(CombatState.Intent.HEAVY)
+		CombatState.Intent.THRUST: return LONG_LUNGE
+		CombatState.Intent.BLOOM: return Glyphs.intention(CombatState.Intent.SCREECH)
 	return Glyphs.intention(intent)
 
 

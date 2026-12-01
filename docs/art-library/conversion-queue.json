@@ -1,0 +1,1330 @@
+[
+  {
+    "id": "prop.goblin-stash",
+    "name": "Goblin stash",
+    "category": "props",
+    "regions": [
+      "Abandoned Mines",
+      "Goblin Fortress"
+    ],
+    "status": "current_2d",
+    "format": "2D",
+    "scene": "art/props/cave-events-v1/goblin-stash.tscn",
+    "models": [],
+    "aliases": [],
+    "manifest": "art/props/cave-events-v1/catalog.json",
+    "thumbnail": "art/props/cave-events-v1/goblin-stash.png",
+    "thumbnail_role": "Painting / texture reference",
+    "source": "art/source/backlog96-v1/goblin-stash.png",
+    "approval": "Current binding is not a separate concept approval",
+    "action": "repaint_then_model",
+    "priority": 1,
+    "notes": "Live closed/empty container. Local TripoSG foundation exists in build/local-goblin-stash-v1; review only. Simplify bundle cords/frayed flaps before another generation, or hand-clean the existing mesh. Preserve searched state. See docs/local-3d-generation.md.",
+    "evidence": [
+      "data/events/chest_goblin_stash.tres",
+      "scripts/main.gd"
+    ],
+    "active_paths": [
+      "art/props/cave-events-v1/goblin-stash.tscn"
+    ],
+    "binding_state": "canonical_referenced",
+    "dynamic_evidence": [],
+    "retention": "Keep source, state variants and build inputs; alias does not authorize deletion."
+  },
+  {
+    "id": "prop.ancient-stonework",
+    "name": "Ancient stonework",
+    "category": "props",
+    "regions": [
+      "Drowned Galleries"
+    ],
+    "status": "current_2d",
+    "format": "2D",
+    "scene": "art/props/ancient-stonework-v1/scene.tscn",
+    "models": [],
+    "aliases": [],
+    "manifest": null,
+    "thumbnail": "art/props/ancient-stonework-v1/stone.png",
+    "thumbnail_role": "Painting / texture reference",
+    "source": "art/source/descent-production-v1/stonework-master.png",
+    "approval": "Current binding is not a separate concept approval",
+    "action": "repaint_then_model",
+    "priority": 2,
+    "notes": "Stone mass is still a sprite. Paint one whole three-quarter stone structure without glow; preserve the separate pulse/effects behaviour after modelling. Current painting is the production reference, not a new concept approval.",
+    "evidence": [
+      "data/events/quest_stonework.tres"
+    ],
+    "active_paths": [
+      "art/props/ancient-stonework-v1/scene.tscn"
+    ],
+    "binding_state": "canonical_referenced",
+    "dynamic_evidence": [],
+    "retention": "Keep source, state variants and build inputs; alias does not authorize deletion."
+  },
+  {
+    "id": "prop.iron-seam",
+    "name": "Iron seam",
+    "category": "props",
+    "regions": [
+      "Cavern"
+    ],
+    "status": "ready",
+    "format": "3D",
+    "scene": "art/props/cavern-rest-v1/iron-seam.tscn",
+    "models": [
+      "art/props/cavern-rest-v1/iron-seam-fresh.glb",
+      "art/props/cavern-rest-v1/iron-seam-worked.glb"
+    ],
+    "aliases": [
+      "art/props/story-slice-v1/iron-seam.tscn"
+    ],
+    "manifest": "art/props/cavern-rest-v1/catalog.json",
+    "thumbnail": "art/props/story-slice-v1/iron-seam.png",
+    "thumbnail_role": "Painting / texture reference",
+    "source": "art/source/story-slice-v1/iron-seam-master.png",
+    "approval": "Current binding is not a separate concept approval",
+    "action": "hookup_review",
+    "priority": 3,
+    "notes": "Existing fresh/worked 3D seam in the Cavern/Rest kit. The older quest resource still points to the painted scene; check actual runtime dispatch and saved worked state before changing a binding. Do not commission a duplicate model.",
+    "evidence": [
+      "data/events/quest_iron_seam.tres"
+    ],
+    "active_paths": [
+      "art/props/story-slice-v1/iron-seam.tscn"
+    ],
+    "binding_state": "retained_variant_only",
+    "dynamic_evidence": [
+      "scripts/cavern_dressing.gd"
+    ],
+    "retention": "Keep source, state variants and build inputs; alias does not authorize deletion."
+  },
+  {
+    "id": "prop.lower-water-gate",
+    "name": "Lower water gate",
+    "category": "props",
+    "regions": [
+      "Goblin Fortress",
+      "Drowned Galleries"
+    ],
+    "status": "current_3d",
+    "format": "3D",
+    "scene": "art/props/fortress-waterworks-3d-v1/flow-gate.tscn",
+    "models": [
+      "art/props/fortress-waterworks-3d-v1/flow-drum.glb",
+      "art/props/fortress-waterworks-3d-v1/flow-frame.glb",
+      "art/props/fortress-waterworks-3d-v1/flow-shutter.glb"
+    ],
+    "aliases": [
+      "art/props/story-slice-v1/lower-water-gate.tscn"
+    ],
+    "manifest": "art/props/fortress-waterworks-3d-v1/catalog.json",
+    "thumbnail": "art/props/story-slice-v1/lower-water-gate.png",
+    "thumbnail_role": "Painting / texture reference",
+    "source": null,
+    "approval": "Current binding is not a separate concept approval",
+    "action": "hookup_review",
+    "priority": 4,
+    "notes": "A live 3D flow-gate fitting already exists; the lower-gate quest also retains a painted scene. Audit its puzzle dispatch, opening states and replacement stair before treating it as new modelling work.",
+    "evidence": [
+      "data/events/quest_flow_gate.tres",
+      "data/events/quest_lower_gate.tres",
+      "scripts/puzzle_props.gd"
+    ],
+    "active_paths": [
+      "art/props/fortress-waterworks-3d-v1/flow-gate.tscn",
+      "art/props/story-slice-v1/lower-water-gate.tscn"
+    ],
+    "binding_state": "canonical_referenced",
+    "dynamic_evidence": [
+      "scripts/fortress_dressing.gd",
+      "scripts/landmarks.gd"
+    ],
+    "retention": "Keep source, state variants and build inputs; alias does not authorize deletion."
+  },
+  {
+    "id": "prop.lamp-eaters-lamp",
+    "name": "Lamp-eaters' lamp",
+    "category": "props",
+    "regions": [
+      "Shared / review"
+    ],
+    "status": "current_2d",
+    "format": "2D",
+    "scene": "art/props/traps-lamps-v1/lamp.tscn",
+    "models": [],
+    "aliases": [],
+    "manifest": "art/props/traps-lamps-v1/catalog.json",
+    "thumbnail": "art/props/traps-lamps-v1/lamp-closed.png",
+    "thumbnail_role": "Painting / texture reference",
+    "source": null,
+    "approval": "Current binding is not a separate concept approval",
+    "action": "adapt_existing_model",
+    "priority": 5,
+    "notes": "The territory event still binds the flat closed/used lamp. Existing standing/hanging/held lantern models provide candidates, not a verified drop-in replacement. Match its floor registration and states before integration.",
+    "evidence": [
+      "data/events/territory_lamp_eaters.tres",
+      "scripts/main.gd"
+    ],
+    "active_paths": [
+      "art/props/traps-lamps-v1/lamp.tscn"
+    ],
+    "binding_state": "canonical_referenced",
+    "dynamic_evidence": [],
+    "retention": "Keep source, state variants and build inputs; alias does not authorize deletion."
+  },
+  {
+    "id": "prop.fallen-traveller-a",
+    "name": "Fallen traveller A",
+    "category": "props",
+    "regions": [
+      "Tutorial",
+      "Shared / review"
+    ],
+    "status": "current_3d",
+    "format": "3D",
+    "scene": "art/props/opening-bodies-3d-v1/fallen-a.tscn",
+    "models": [
+      "art/props/opening-bodies-3d-v1/fallen-a.glb"
+    ],
+    "aliases": [
+      "art/props/opening-bodies-v1/fallen-a.tscn"
+    ],
+    "manifest": "art/props/opening-bodies-3d-v1/catalog.json",
+    "thumbnail": "art/props/opening-bodies-v1/fallen-a.png",
+    "thumbnail_role": "Painting / texture reference",
+    "source": null,
+    "approval": "Current binding is not a separate concept approval",
+    "action": "hookup_review",
+    "priority": 6,
+    "notes": "Main's tutorial/recovery bodies already use the anonymous clothed 3D version. Keeper/left-behind quest resources retain the older picture. Review those contexts and identity before reusing the anonymous model; no new corpse model requested.",
+    "evidence": [
+      "data/events/quest_keeper.tres",
+      "data/events/quest_left_behind_fallen.tres",
+      "scripts/main.gd"
+    ],
+    "active_paths": [
+      "art/props/opening-bodies-3d-v1/fallen-a.tscn",
+      "art/props/opening-bodies-v1/fallen-a.tscn"
+    ],
+    "binding_state": "canonical_referenced",
+    "dynamic_evidence": [],
+    "retention": "Keep source, state variants and build inputs; alias does not authorize deletion."
+  },
+  {
+    "id": "prop.fallen-traveller-b",
+    "name": "Fallen traveller B",
+    "category": "props",
+    "regions": [
+      "Tutorial",
+      "Shared / review"
+    ],
+    "status": "current_3d",
+    "format": "3D",
+    "scene": "art/props/opening-bodies-3d-v1/fallen-b.tscn",
+    "models": [
+      "art/props/opening-bodies-3d-v1/fallen-b.glb"
+    ],
+    "aliases": [
+      "art/props/opening-bodies-v1/fallen-b.tscn"
+    ],
+    "manifest": "art/props/opening-bodies-3d-v1/catalog.json",
+    "thumbnail": "art/props/opening-bodies-v1/fallen-b.png",
+    "thumbnail_role": "Painting / texture reference",
+    "source": null,
+    "approval": "Current binding is not a separate concept approval",
+    "action": "hookup_review",
+    "priority": 7,
+    "notes": "Main already binds the 3D version. The left-behind packs event retains a painted body binding; confirm intended prop and saved search state rather than generating another body.",
+    "evidence": [
+      "data/events/quest_left_behind_packs.tres",
+      "scripts/main.gd"
+    ],
+    "active_paths": [
+      "art/props/opening-bodies-3d-v1/fallen-b.tscn",
+      "art/props/opening-bodies-v1/fallen-b.tscn"
+    ],
+    "binding_state": "canonical_referenced",
+    "dynamic_evidence": [],
+    "retention": "Keep source, state variants and build inputs; alias does not authorize deletion."
+  },
+  {
+    "id": "hollows.fairy-light",
+    "name": "Fairy light",
+    "category": "enemies",
+    "regions": [
+      "Fungal Hollows"
+    ],
+    "status": "ready",
+    "format": "3D delivery",
+    "thumbnail": "art/concepts/fungal-hollows-grove-v1/01-fairy-light.png",
+    "thumbnail_role": "Approved concept, not a model render",
+    "source": "art/concepts/fungal-hollows-grove-v1/01-fairy-light.png",
+    "approval": "Owner accepted the concept and turnaround proportions; docs/fungal-hollows-grove-concepts.md, PR #324.",
+    "action": "pending_integration",
+    "priority": 20,
+    "notes": "Neutral/curious role; no hostile encounter or useful-light mechanic implied. Rigged model delivered in open PR #324; not in this checkout.",
+    "delivery": "https://github.com/jonathanvarro/Depths/pull/324"
+  },
+  {
+    "id": "hollows.shelfbound",
+    "name": "Shelfbound",
+    "category": "enemies",
+    "regions": [
+      "Fungal Hollows"
+    ],
+    "status": "ready",
+    "format": "3D delivery",
+    "thumbnail": "art/concepts/fungal-hollows-grove-v1/02-shelf-fungus-hollow.png",
+    "thumbnail_role": "Approved concept, not a model render",
+    "source": "art/concepts/fungal-hollows-grove-v1/02-shelf-fungus-hollow.png",
+    "approval": "Owner accepted concept and proportions; PR #324.",
+    "action": "pending_integration",
+    "priority": 21,
+    "notes": "Original rigged ordinary-creature model delivered in open PR #324. Live assignment remains separate.",
+    "delivery": "https://github.com/jonathanvarro/Depths/pull/324"
+  },
+  {
+    "id": "hollows.root-brute",
+    "name": "Root Brute",
+    "category": "enemies",
+    "regions": [
+      "Fungal Hollows"
+    ],
+    "status": "ready",
+    "format": "3D delivery",
+    "thumbnail": "art/concepts/fungal-hollows-grove-v1/03-hollows-brute.png",
+    "thumbnail_role": "Approved concept, not a model render",
+    "source": "art/concepts/fungal-hollows-grove-v1/03-hollows-brute.png",
+    "approval": "Owner accepted concept and proportions; PR #324.",
+    "action": "pending_integration",
+    "priority": 22,
+    "notes": "Rigged aggressive elite delivered in open PR #324; do not generate again.",
+    "delivery": "https://github.com/jonathanvarro/Depths/pull/324"
+  },
+  {
+    "id": "hollows.hollow-sentinel",
+    "name": "Hollow Sentinel",
+    "category": "enemies",
+    "regions": [
+      "Fungal Hollows"
+    ],
+    "status": "ready",
+    "format": "3D delivery",
+    "thumbnail": "art/concepts/fungal-hollows-grove-v1/06-armoured-elite.png",
+    "thumbnail_role": "Approved concept, not a model render",
+    "source": "art/concepts/fungal-hollows-grove-v1/06-armoured-elite.png",
+    "approval": "Owner accepted concept and proportions; PR #324.",
+    "action": "pending_integration",
+    "priority": 23,
+    "notes": "Rigged armoured elite delivered in open PR #324, with separate hand-bound poleaxe.",
+    "delivery": "https://github.com/jonathanvarro/Depths/pull/324"
+  },
+  {
+    "id": "hollows.fallen-explorer",
+    "name": "Fallen Explorer",
+    "category": "enemies",
+    "regions": [
+      "Fungal Hollows"
+    ],
+    "status": "ready",
+    "format": "3D delivery",
+    "thumbnail": "art/concepts/fungal-hollows-grove-v1/07-fallen-hollow.png",
+    "thumbnail_role": "Approved concept, not a model render",
+    "source": "art/concepts/fungal-hollows-grove-v1/07-fallen-hollow.png",
+    "approval": "Owner accepted concept and proportions; PR #324.",
+    "action": "pending_integration",
+    "priority": 24,
+    "notes": "Rigged creature delivered in open PR #324; distinct from anonymous static bodies.",
+    "delivery": "https://github.com/jonathanvarro/Depths/pull/324"
+  },
+  {
+    "id": "grove.flower-knight",
+    "name": "Flower Knight · masculine v2",
+    "category": "enemies",
+    "regions": [
+      "Grove"
+    ],
+    "status": "ready",
+    "format": "3D delivery",
+    "thumbnail": "art/concepts/fungal-hollows-grove-v1/08-grove-secret-boss-v2.png",
+    "thumbnail_role": "Approved concept, not a model render",
+    "source": "art/concepts/fungal-hollows-grove-v1/08-grove-secret-boss-v2.png",
+    "approval": "Owner explicitly accepted masculine v2 and turnaround proportions; PR #324.",
+    "action": "pending_integration",
+    "priority": 25,
+    "notes": "Rigged secret boss delivered in open PR #324. Existing Heartrot gameplay/arena reconciliation remains separate.",
+    "delivery": "https://github.com/jonathanvarro/Depths/pull/324"
+  },
+  {
+    "id": "hollows.rooted-remains",
+    "name": "Rooted Remains · three props",
+    "category": "props",
+    "regions": [
+      "Fungal Hollows",
+      "Grove"
+    ],
+    "status": "ready",
+    "format": "3D delivery",
+    "thumbnail": "art/concepts/fungal-hollows-grove-v1/05-rooted-remains-decor.png",
+    "thumbnail_role": "Approved concept, not a model render",
+    "source": "art/concepts/fungal-hollows-grove-v1/05-rooted-remains-decor.png",
+    "approval": "Owner accepted this decor direction; PR #324.",
+    "action": "pending_integration",
+    "priority": 26,
+    "notes": "Three grounded anonymous static props delivered in open PR #324; dressing placement pending.",
+    "delivery": "https://github.com/jonathanvarro/Depths/pull/324"
+  },
+  {
+    "id": "enemies/borrowed-pack-v1/scene",
+    "name": "Borrowed pack",
+    "category": "enemies",
+    "regions": [
+      "Shared / review"
+    ],
+    "status": "current_2d",
+    "format": "2D",
+    "scene": "art/enemies/borrowed-pack-v1/scene.tscn",
+    "models": [],
+    "aliases": [],
+    "manifest": null,
+    "thumbnail": "art/enemies/borrowed-pack-v1/attack.png",
+    "thumbnail_role": "Painting / texture reference",
+    "source": null,
+    "approval": "Current binding is not a separate concept approval",
+    "action": "review",
+    "priority": 90,
+    "notes": "",
+    "evidence": [
+      "data/enemies/borrowed_pack.tres"
+    ],
+    "active_paths": [
+      "art/enemies/borrowed-pack-v1/scene.tscn"
+    ],
+    "binding_state": "canonical_referenced",
+    "dynamic_evidence": [],
+    "retention": "Keep source, state variants and build inputs; alias does not authorize deletion."
+  },
+  {
+    "id": "dressing/landmarks-v1/cache-rubble-planks",
+    "name": "Cache rubble planks",
+    "category": "dressing",
+    "regions": [
+      "Shared / review"
+    ],
+    "status": "current_2d",
+    "format": "2D",
+    "scene": "art/dressing/landmarks-v1/cache-rubble-planks.tscn",
+    "models": [],
+    "aliases": [],
+    "manifest": "art/dressing/landmarks-v1/catalog.json",
+    "thumbnail": "art/dressing/landmarks-v1/cache-rubble-planks.png",
+    "thumbnail_role": "Painting / texture reference",
+    "source": null,
+    "approval": "Current binding is not a separate concept approval",
+    "action": "review",
+    "priority": 90,
+    "notes": "",
+    "evidence": [
+      "scripts/landmarks.gd"
+    ],
+    "active_paths": [
+      "art/dressing/landmarks-v1/cache-rubble-planks.tscn"
+    ],
+    "binding_state": "canonical_referenced",
+    "dynamic_evidence": [
+      "scripts/fungal_dressing.gd",
+      "scripts/landmarks.gd"
+    ],
+    "retention": "Keep source, state variants and build inputs; alias does not authorize deletion."
+  },
+  {
+    "id": "dressing/landmarks-v1/cache-spilled-grain",
+    "name": "Cache spilled grain",
+    "category": "dressing",
+    "regions": [
+      "Shared / review"
+    ],
+    "status": "current_2d",
+    "format": "2D",
+    "scene": "art/dressing/landmarks-v1/cache-spilled-grain.tscn",
+    "models": [],
+    "aliases": [],
+    "manifest": "art/dressing/landmarks-v1/catalog.json",
+    "thumbnail": "art/dressing/landmarks-v1/cache-spilled-grain.png",
+    "thumbnail_role": "Painting / texture reference",
+    "source": null,
+    "approval": "Current binding is not a separate concept approval",
+    "action": "review",
+    "priority": 90,
+    "notes": "",
+    "evidence": [
+      "scripts/landmarks.gd"
+    ],
+    "active_paths": [
+      "art/dressing/landmarks-v1/cache-spilled-grain.tscn"
+    ],
+    "binding_state": "canonical_referenced",
+    "dynamic_evidence": [
+      "scripts/fungal_dressing.gd",
+      "scripts/landmarks.gd"
+    ],
+    "retention": "Keep source, state variants and build inputs; alias does not authorize deletion."
+  },
+  {
+    "id": "dressing/landmarks-v1/collapsed-crates",
+    "name": "Collapsed crates",
+    "category": "dressing",
+    "regions": [
+      "Shared / review"
+    ],
+    "status": "current_2d",
+    "format": "2D",
+    "scene": "art/dressing/landmarks-v1/collapsed-crates.tscn",
+    "models": [],
+    "aliases": [],
+    "manifest": "art/dressing/landmarks-v1/catalog.json",
+    "thumbnail": "art/dressing/landmarks-v1/collapsed-crates.png",
+    "thumbnail_role": "Painting / texture reference",
+    "source": null,
+    "approval": "Current binding is not a separate concept approval",
+    "action": "review",
+    "priority": 90,
+    "notes": "",
+    "evidence": [
+      "scripts/landmarks.gd"
+    ],
+    "active_paths": [
+      "art/dressing/landmarks-v1/collapsed-crates.tscn"
+    ],
+    "binding_state": "canonical_referenced",
+    "dynamic_evidence": [
+      "scripts/fungal_dressing.gd",
+      "scripts/landmarks.gd"
+    ],
+    "retention": "Keep source, state variants and build inputs; alias does not authorize deletion."
+  },
+  {
+    "id": "dressing/waterworks-v1/dripping-channel",
+    "name": "Dripping channel",
+    "category": "dressing",
+    "regions": [
+      "Drowned Galleries",
+      "Black Reservoir"
+    ],
+    "status": "current_2d",
+    "format": "2D",
+    "scene": "art/dressing/waterworks-v1/dripping-channel.tscn",
+    "models": [],
+    "aliases": [],
+    "manifest": null,
+    "thumbnail": "art/dressing/waterworks-v1/dripping-channel.png",
+    "thumbnail_role": "Painting / texture reference",
+    "source": null,
+    "approval": "Current binding is not a separate concept approval",
+    "action": "review",
+    "priority": 90,
+    "notes": "",
+    "evidence": [
+      "scripts/galleries.gd"
+    ],
+    "active_paths": [
+      "art/dressing/waterworks-v1/dripping-channel.tscn"
+    ],
+    "binding_state": "canonical_referenced",
+    "dynamic_evidence": [
+      "scripts/fungal_dressing.gd"
+    ],
+    "retention": "Keep source, state variants and build inputs; alias does not authorize deletion."
+  },
+  {
+    "id": "dressing/cave-v2/empty-lamp-niche",
+    "name": "Empty lamp niche",
+    "category": "dressing",
+    "regions": [
+      "Shared / review"
+    ],
+    "status": "current_2d",
+    "format": "2D",
+    "scene": "art/dressing/cave-v2/empty-lamp-niche.tscn",
+    "models": [],
+    "aliases": [],
+    "manifest": "art/dressing/cave-v2/catalog.json",
+    "thumbnail": "art/dressing/cave-v2/empty-lamp-niche.png",
+    "thumbnail_role": "Painting / texture reference",
+    "source": null,
+    "approval": "Current binding is not a separate concept approval",
+    "action": "review",
+    "priority": 90,
+    "notes": "",
+    "evidence": [
+      "scripts/city_dressing.gd"
+    ],
+    "active_paths": [
+      "art/dressing/cave-v2/empty-lamp-niche.tscn"
+    ],
+    "binding_state": "canonical_referenced",
+    "dynamic_evidence": [
+      "scripts/city_dressing.gd",
+      "scripts/fungal_dressing.gd"
+    ],
+    "retention": "Keep source, state variants and build inputs; alias does not authorize deletion."
+  },
+  {
+    "id": "dressing/landmarks-v1/fallen-banner",
+    "name": "Fallen banner",
+    "category": "dressing",
+    "regions": [
+      "Shared / review"
+    ],
+    "status": "current_2d",
+    "format": "2D",
+    "scene": "art/dressing/landmarks-v1/fallen-banner.tscn",
+    "models": [],
+    "aliases": [],
+    "manifest": "art/dressing/landmarks-v1/catalog.json",
+    "thumbnail": "art/dressing/landmarks-v1/banner-seal.png",
+    "thumbnail_role": "Painting / texture reference",
+    "source": null,
+    "approval": "Current binding is not a separate concept approval",
+    "action": "review",
+    "priority": 90,
+    "notes": "",
+    "evidence": [
+      "scripts/landmarks.gd"
+    ],
+    "active_paths": [
+      "art/dressing/landmarks-v1/fallen-banner.tscn"
+    ],
+    "binding_state": "canonical_referenced",
+    "dynamic_evidence": [
+      "scripts/fungal_dressing.gd",
+      "scripts/landmarks.gd"
+    ],
+    "retention": "Keep source, state variants and build inputs; alias does not authorize deletion."
+  },
+  {
+    "id": "dressing/landmarks-v1/floor-crossing-root",
+    "name": "Floor crossing root",
+    "category": "dressing",
+    "regions": [
+      "Shared / review"
+    ],
+    "status": "current_2d",
+    "format": "2D",
+    "scene": "art/dressing/landmarks-v1/floor-crossing-root.tscn",
+    "models": [],
+    "aliases": [],
+    "manifest": "art/dressing/landmarks-v1/catalog.json",
+    "thumbnail": "art/dressing/landmarks-v1/floor-crossing-root.png",
+    "thumbnail_role": "Painting / texture reference",
+    "source": null,
+    "approval": "Current binding is not a separate concept approval",
+    "action": "review",
+    "priority": 90,
+    "notes": "",
+    "evidence": [
+      "scripts/landmarks.gd"
+    ],
+    "active_paths": [
+      "art/dressing/landmarks-v1/floor-crossing-root.tscn"
+    ],
+    "binding_state": "canonical_referenced",
+    "dynamic_evidence": [
+      "scripts/fungal_dressing.gd",
+      "scripts/landmarks.gd"
+    ],
+    "retention": "Keep source, state variants and build inputs; alias does not authorize deletion."
+  },
+  {
+    "id": "dressing/cave-v1/goblin-daubs",
+    "name": "Goblin daubs",
+    "category": "dressing",
+    "regions": [
+      "Shared / review"
+    ],
+    "status": "current_2d",
+    "format": "2D",
+    "scene": "art/dressing/cave-v1/goblin-daubs.tscn",
+    "models": [],
+    "aliases": [],
+    "manifest": "art/dressing/cave-v1/catalog.json",
+    "thumbnail": "art/dressing/cave-v1/goblin-daubs.png",
+    "thumbnail_role": "Painting / texture reference",
+    "source": null,
+    "approval": "Current binding is not a separate concept approval",
+    "action": "review",
+    "priority": 90,
+    "notes": "",
+    "evidence": [
+      "scripts/dressing.gd"
+    ],
+    "active_paths": [
+      "art/dressing/cave-v1/goblin-daubs.tscn"
+    ],
+    "binding_state": "canonical_referenced",
+    "dynamic_evidence": [
+      "scripts/dressing.gd",
+      "scripts/fungal_dressing.gd"
+    ],
+    "retention": "Keep source, state variants and build inputs; alias does not authorize deletion."
+  },
+  {
+    "id": "dressing/cave-v1/goblin-litter",
+    "name": "Goblin litter",
+    "category": "dressing",
+    "regions": [
+      "Shared / review"
+    ],
+    "status": "current_2d",
+    "format": "2D",
+    "scene": "art/dressing/cave-v1/goblin-litter.tscn",
+    "models": [],
+    "aliases": [],
+    "manifest": "art/dressing/cave-v1/catalog.json",
+    "thumbnail": "art/dressing/cave-v1/goblin-litter.png",
+    "thumbnail_role": "Painting / texture reference",
+    "source": null,
+    "approval": "Current binding is not a separate concept approval",
+    "action": "review",
+    "priority": 90,
+    "notes": "",
+    "evidence": [
+      "scripts/dressing.gd"
+    ],
+    "active_paths": [
+      "art/dressing/cave-v1/goblin-litter.tscn"
+    ],
+    "binding_state": "canonical_referenced",
+    "dynamic_evidence": [
+      "scripts/dressing.gd",
+      "scripts/fungal_dressing.gd"
+    ],
+    "retention": "Keep source, state variants and build inputs; alias does not authorize deletion."
+  },
+  {
+    "id": "props/fortress-v1/goblin-mark",
+    "name": "Goblin mark",
+    "category": "props",
+    "regions": [
+      "Goblin Fortress"
+    ],
+    "status": "current_2d",
+    "format": "2D",
+    "scene": "art/props/fortress-v1/goblin-mark.tscn",
+    "models": [],
+    "aliases": [],
+    "manifest": null,
+    "thumbnail": "art/props/fortress-v1/goblin-mark.png",
+    "thumbnail_role": "Painting / texture reference",
+    "source": null,
+    "approval": "Current binding is not a separate concept approval",
+    "action": "review",
+    "priority": 90,
+    "notes": "",
+    "evidence": [
+      "scripts/landmarks.gd",
+      "scripts/main.gd"
+    ],
+    "active_paths": [
+      "art/props/fortress-v1/goblin-mark.tscn"
+    ],
+    "binding_state": "canonical_referenced",
+    "dynamic_evidence": [],
+    "retention": "Keep source, state variants and build inputs; alias does not authorize deletion."
+  },
+  {
+    "id": "dressing/cave-v1/hanging-trophies",
+    "name": "Hanging trophies",
+    "category": "dressing",
+    "regions": [
+      "Shared / review"
+    ],
+    "status": "current_2d",
+    "format": "2D",
+    "scene": "art/dressing/cave-v1/hanging-trophies.tscn",
+    "models": [],
+    "aliases": [],
+    "manifest": "art/dressing/cave-v1/catalog.json",
+    "thumbnail": "art/dressing/cave-v1/hanging-trophies.png",
+    "thumbnail_role": "Painting / texture reference",
+    "source": null,
+    "approval": "Current binding is not a separate concept approval",
+    "action": "review",
+    "priority": 90,
+    "notes": "",
+    "evidence": [
+      "scripts/dressing.gd"
+    ],
+    "active_paths": [
+      "art/dressing/cave-v1/hanging-trophies.tscn"
+    ],
+    "binding_state": "canonical_referenced",
+    "dynamic_evidence": [
+      "scripts/dressing.gd",
+      "scripts/fungal_dressing.gd"
+    ],
+    "retention": "Keep source, state variants and build inputs; alias does not authorize deletion."
+  },
+  {
+    "id": "dressing/cave-v2/inscription-band",
+    "name": "Inscription band",
+    "category": "dressing",
+    "regions": [
+      "Shared / review"
+    ],
+    "status": "current_2d",
+    "format": "2D",
+    "scene": "art/dressing/cave-v2/inscription-band.tscn",
+    "models": [],
+    "aliases": [],
+    "manifest": "art/dressing/cave-v2/catalog.json",
+    "thumbnail": "art/dressing/cave-v2/inscription-band.png",
+    "thumbnail_role": "Painting / texture reference",
+    "source": null,
+    "approval": "Current binding is not a separate concept approval",
+    "action": "review",
+    "priority": 90,
+    "notes": "",
+    "evidence": [
+      "scripts/city_dressing.gd"
+    ],
+    "active_paths": [
+      "art/dressing/cave-v2/inscription-band.tscn"
+    ],
+    "binding_state": "canonical_referenced",
+    "dynamic_evidence": [
+      "scripts/city_dressing.gd",
+      "scripts/fungal_dressing.gd"
+    ],
+    "retention": "Keep source, state variants and build inputs; alias does not authorize deletion."
+  },
+  {
+    "id": "enemies/marrow-shepherd-v1/scene",
+    "name": "Marrow shepherd",
+    "category": "enemies",
+    "regions": [
+      "Shared / review"
+    ],
+    "status": "current_2d",
+    "format": "2D",
+    "scene": "art/enemies/marrow-shepherd-v1/scene.tscn",
+    "models": [],
+    "aliases": [],
+    "manifest": null,
+    "thumbnail": "art/enemies/marrow-shepherd-v1/attack.png",
+    "thumbnail_role": "Painting / texture reference",
+    "source": null,
+    "approval": "Current binding is not a separate concept approval",
+    "action": "review",
+    "priority": 90,
+    "notes": "",
+    "evidence": [
+      "data/enemies/marrow_shepherd.tres"
+    ],
+    "active_paths": [
+      "art/enemies/marrow-shepherd-v1/scene.tscn"
+    ],
+    "binding_state": "canonical_referenced",
+    "dynamic_evidence": [],
+    "retention": "Keep source, state variants and build inputs; alias does not authorize deletion."
+  },
+  {
+    "id": "props/fortress-v1/palisade",
+    "name": "Palisade",
+    "category": "props",
+    "regions": [
+      "Goblin Fortress"
+    ],
+    "status": "current_2d",
+    "format": "2D",
+    "scene": "art/props/fortress-v1/palisade.tscn",
+    "models": [],
+    "aliases": [],
+    "manifest": null,
+    "thumbnail": "art/props/fortress-v1/palisade.png",
+    "thumbnail_role": "Painting / texture reference",
+    "source": null,
+    "approval": "Current binding is not a separate concept approval",
+    "action": "review",
+    "priority": 90,
+    "notes": "",
+    "evidence": [
+      "scripts/main.gd"
+    ],
+    "active_paths": [
+      "art/props/fortress-v1/palisade.tscn"
+    ],
+    "binding_state": "canonical_referenced",
+    "dynamic_evidence": [],
+    "retention": "Keep source, state variants and build inputs; alias does not authorize deletion."
+  },
+  {
+    "id": "enemies/campaign-v1/queen/scene",
+    "name": "Queen",
+    "category": "enemies",
+    "regions": [
+      "Camp"
+    ],
+    "status": "current_2d",
+    "format": "2D",
+    "scene": "art/enemies/campaign-v1/queen/scene.tscn",
+    "models": [],
+    "aliases": [],
+    "manifest": null,
+    "thumbnail": "art/enemies/campaign-v1/queen/attack.png",
+    "thumbnail_role": "Painting / texture reference",
+    "source": null,
+    "approval": "Current binding is not a separate concept approval",
+    "action": "review",
+    "priority": 90,
+    "notes": "",
+    "evidence": [
+      "data/enemies/goblin_queen.tres"
+    ],
+    "active_paths": [
+      "art/enemies/campaign-v1/queen/scene.tscn"
+    ],
+    "binding_state": "canonical_referenced",
+    "dynamic_evidence": [],
+    "retention": "Keep source, state variants and build inputs; alias does not authorize deletion."
+  },
+  {
+    "id": "dressing/cave-v2/relief-fragment",
+    "name": "Relief fragment",
+    "category": "dressing",
+    "regions": [
+      "Shared / review"
+    ],
+    "status": "current_2d",
+    "format": "2D",
+    "scene": "art/dressing/cave-v2/relief-fragment.tscn",
+    "models": [],
+    "aliases": [],
+    "manifest": "art/dressing/cave-v2/catalog.json",
+    "thumbnail": "art/dressing/cave-v2/relief-fragment.png",
+    "thumbnail_role": "Painting / texture reference",
+    "source": null,
+    "approval": "Current binding is not a separate concept approval",
+    "action": "review",
+    "priority": 90,
+    "notes": "",
+    "evidence": [
+      "scripts/city_dressing.gd"
+    ],
+    "active_paths": [
+      "art/dressing/cave-v2/relief-fragment.tscn"
+    ],
+    "binding_state": "canonical_referenced",
+    "dynamic_evidence": [
+      "scripts/city_dressing.gd",
+      "scripts/fungal_dressing.gd"
+    ],
+    "retention": "Keep source, state variants and build inputs; alias does not authorize deletion."
+  },
+  {
+    "id": "dressing/landmarks-v1/root-curtain-a",
+    "name": "Root curtain a",
+    "category": "dressing",
+    "regions": [
+      "Shared / review"
+    ],
+    "status": "current_2d",
+    "format": "2D",
+    "scene": "art/dressing/landmarks-v1/root-curtain-a.tscn",
+    "models": [],
+    "aliases": [],
+    "manifest": "art/dressing/landmarks-v1/catalog.json",
+    "thumbnail": "art/dressing/landmarks-v1/root-curtain-a.png",
+    "thumbnail_role": "Painting / texture reference",
+    "source": null,
+    "approval": "Current binding is not a separate concept approval",
+    "action": "review",
+    "priority": 90,
+    "notes": "",
+    "evidence": [
+      "scripts/landmarks.gd"
+    ],
+    "active_paths": [
+      "art/dressing/landmarks-v1/root-curtain-a.tscn"
+    ],
+    "binding_state": "canonical_referenced",
+    "dynamic_evidence": [
+      "scripts/fungal_dressing.gd",
+      "scripts/landmarks.gd"
+    ],
+    "retention": "Keep source, state variants and build inputs; alias does not authorize deletion."
+  },
+  {
+    "id": "dressing/landmarks-v1/root-foot-tangle",
+    "name": "Root foot tangle",
+    "category": "dressing",
+    "regions": [
+      "Shared / review"
+    ],
+    "status": "current_2d",
+    "format": "2D",
+    "scene": "art/dressing/landmarks-v1/root-foot-tangle.tscn",
+    "models": [],
+    "aliases": [],
+    "manifest": "art/dressing/landmarks-v1/catalog.json",
+    "thumbnail": "art/dressing/landmarks-v1/root-foot-tangle.png",
+    "thumbnail_role": "Painting / texture reference",
+    "source": null,
+    "approval": "Current binding is not a separate concept approval",
+    "action": "review",
+    "priority": 90,
+    "notes": "",
+    "evidence": [
+      "scripts/landmarks.gd"
+    ],
+    "active_paths": [
+      "art/dressing/landmarks-v1/root-foot-tangle.tscn"
+    ],
+    "binding_state": "canonical_referenced",
+    "dynamic_evidence": [
+      "scripts/fungal_dressing.gd",
+      "scripts/landmarks.gd"
+    ],
+    "retention": "Keep source, state variants and build inputs; alias does not authorize deletion."
+  },
+  {
+    "id": "dressing/waterworks-v1/silted-lamp",
+    "name": "Silted lamp",
+    "category": "dressing",
+    "regions": [
+      "Drowned Galleries",
+      "Black Reservoir"
+    ],
+    "status": "current_2d",
+    "format": "2D",
+    "scene": "art/dressing/waterworks-v1/silted-lamp.tscn",
+    "models": [],
+    "aliases": [],
+    "manifest": null,
+    "thumbnail": "art/dressing/waterworks-v1/silted-lamp.png",
+    "thumbnail_role": "Painting / texture reference",
+    "source": null,
+    "approval": "Current binding is not a separate concept approval",
+    "action": "review",
+    "priority": 90,
+    "notes": "",
+    "evidence": [
+      "scripts/galleries.gd"
+    ],
+    "active_paths": [
+      "art/dressing/waterworks-v1/silted-lamp.tscn"
+    ],
+    "binding_state": "canonical_referenced",
+    "dynamic_evidence": [
+      "scripts/fungal_dressing.gd"
+    ],
+    "retention": "Keep source, state variants and build inputs; alias does not authorize deletion."
+  },
+  {
+    "id": "enemies/tutorial-v1/small-spider/scene",
+    "name": "Small spider",
+    "category": "enemies",
+    "regions": [
+      "Shared / review"
+    ],
+    "status": "current_2d",
+    "format": "2D",
+    "scene": "art/enemies/tutorial-v1/small-spider/scene.tscn",
+    "models": [],
+    "aliases": [],
+    "manifest": null,
+    "thumbnail": "art/enemies/tutorial-v1/small-spider/attack.png",
+    "thumbnail_role": "Painting / texture reference",
+    "source": null,
+    "approval": "Current binding is not a separate concept approval",
+    "action": "review",
+    "priority": 90,
+    "notes": "",
+    "evidence": [
+      "data/enemies/small_spider.tres"
+    ],
+    "active_paths": [
+      "art/enemies/tutorial-v1/small-spider/scene.tscn"
+    ],
+    "binding_state": "canonical_referenced",
+    "dynamic_evidence": [],
+    "retention": "Keep source, state variants and build inputs; alias does not authorize deletion."
+  },
+  {
+    "id": "dressing/landmarks-v1/split-barrel",
+    "name": "Split barrel",
+    "category": "dressing",
+    "regions": [
+      "Shared / review"
+    ],
+    "status": "current_2d",
+    "format": "2D",
+    "scene": "art/dressing/landmarks-v1/split-barrel.tscn",
+    "models": [],
+    "aliases": [],
+    "manifest": "art/dressing/landmarks-v1/catalog.json",
+    "thumbnail": "art/dressing/landmarks-v1/split-barrel.png",
+    "thumbnail_role": "Painting / texture reference",
+    "source": null,
+    "approval": "Current binding is not a separate concept approval",
+    "action": "review",
+    "priority": 90,
+    "notes": "",
+    "evidence": [
+      "scripts/landmarks.gd"
+    ],
+    "active_paths": [
+      "art/dressing/landmarks-v1/split-barrel.tscn"
+    ],
+    "binding_state": "canonical_referenced",
+    "dynamic_evidence": [
+      "scripts/fungal_dressing.gd",
+      "scripts/landmarks.gd"
+    ],
+    "retention": "Keep source, state variants and build inputs; alias does not authorize deletion."
+  },
+  {
+    "id": "props/reservoir-finish-v1/stairs",
+    "name": "Stairs",
+    "category": "props",
+    "regions": [
+      "Black Reservoir"
+    ],
+    "status": "current_2d",
+    "format": "2D",
+    "scene": "art/props/reservoir-finish-v1/stairs.tscn",
+    "models": [],
+    "aliases": [],
+    "manifest": null,
+    "thumbnail": "art/props/reservoir-finish-v1/stairs.png",
+    "thumbnail_role": "Painting / texture reference",
+    "source": null,
+    "approval": "Current binding is not a separate concept approval",
+    "action": "review",
+    "priority": 90,
+    "notes": "",
+    "evidence": [
+      "scripts/galleries.gd"
+    ],
+    "active_paths": [
+      "art/props/reservoir-finish-v1/stairs.tscn"
+    ],
+    "binding_state": "canonical_referenced",
+    "dynamic_evidence": [],
+    "retention": "Keep source, state variants and build inputs; alias does not authorize deletion."
+  },
+  {
+    "id": "enemies/tutorial-v1/starved-rat/scene",
+    "name": "Starved rat",
+    "category": "enemies",
+    "regions": [
+      "Shared / review"
+    ],
+    "status": "current_2d",
+    "format": "2D",
+    "scene": "art/enemies/tutorial-v1/starved-rat/scene.tscn",
+    "models": [],
+    "aliases": [],
+    "manifest": null,
+    "thumbnail": "art/enemies/tutorial-v1/starved-rat/attack.png",
+    "thumbnail_role": "Painting / texture reference",
+    "source": null,
+    "approval": "Current binding is not a separate concept approval",
+    "action": "review",
+    "priority": 90,
+    "notes": "",
+    "evidence": [
+      "data/enemies/starved_rat.tres"
+    ],
+    "active_paths": [
+      "art/enemies/tutorial-v1/starved-rat/scene.tscn"
+    ],
+    "binding_state": "canonical_referenced",
+    "dynamic_evidence": [],
+    "retention": "Keep source, state variants and build inputs; alias does not authorize deletion."
+  },
+  {
+    "id": "props/fortress-v1/trophies",
+    "name": "Trophies",
+    "category": "props",
+    "regions": [
+      "Goblin Fortress"
+    ],
+    "status": "current_2d",
+    "format": "2D",
+    "scene": "art/props/fortress-v1/trophies.tscn",
+    "models": [],
+    "aliases": [],
+    "manifest": null,
+    "thumbnail": "art/props/fortress-v1/trophies.png",
+    "thumbnail_role": "Painting / texture reference",
+    "source": null,
+    "approval": "Current binding is not a separate concept approval",
+    "action": "review",
+    "priority": 90,
+    "notes": "",
+    "evidence": [
+      "scripts/main.gd"
+    ],
+    "active_paths": [
+      "art/props/fortress-v1/trophies.tscn"
+    ],
+    "binding_state": "canonical_referenced",
+    "dynamic_evidence": [],
+    "retention": "Keep source, state variants and build inputs; alias does not authorize deletion."
+  },
+  {
+    "id": "props/tutorial-chest-v1/scene",
+    "name": "Tutorial chest",
+    "category": "props",
+    "regions": [
+      "Shared / review"
+    ],
+    "status": "current_2d",
+    "format": "2D",
+    "scene": "art/props/tutorial-chest-v1/scene.tscn",
+    "models": [],
+    "aliases": [
+      "art/props/tutorial-chest-v1/closed.tscn",
+      "art/props/tutorial-chest-v1/empty.tscn",
+      "art/props/tutorial-chest-v1/open.tscn"
+    ],
+    "manifest": null,
+    "thumbnail": "art/props/tutorial-chest-v1/closed.png",
+    "thumbnail_role": "Painting / texture reference",
+    "source": null,
+    "approval": "Current binding is not a separate concept approval",
+    "action": "review",
+    "priority": 90,
+    "notes": "",
+    "evidence": [
+      "scripts/main.gd"
+    ],
+    "active_paths": [
+      "art/props/tutorial-chest-v1/scene.tscn"
+    ],
+    "binding_state": "canonical_referenced",
+    "dynamic_evidence": [],
+    "retention": "Keep source, state variants and build inputs; alias does not authorize deletion."
+  },
+  {
+    "id": "enemies/underhound-v2/scene",
+    "name": "Underhound",
+    "category": "enemies",
+    "regions": [
+      "Shared / review"
+    ],
+    "status": "current_2d",
+    "format": "2D",
+    "scene": "art/enemies/underhound-v2/scene.tscn",
+    "models": [],
+    "aliases": [],
+    "manifest": null,
+    "thumbnail": "art/enemies/underhound-v2/attack.png",
+    "thumbnail_role": "Painting / texture reference",
+    "source": null,
+    "approval": "Current binding is not a separate concept approval",
+    "action": "review",
+    "priority": 90,
+    "notes": "",
+    "evidence": [
+      "data/enemies/underhound.tres"
+    ],
+    "active_paths": [
+      "art/enemies/underhound-v2/scene.tscn"
+    ],
+    "binding_state": "canonical_referenced",
+    "dynamic_evidence": [],
+    "retention": "Keep source, state variants and build inputs; alias does not authorize deletion."
+  },
+  {
+    "id": "enemies/unfinished-hound-v1/scene",
+    "name": "Unfinished hound",
+    "category": "enemies",
+    "regions": [
+      "Shared / review"
+    ],
+    "status": "current_2d",
+    "format": "2D",
+    "scene": "art/enemies/unfinished-hound-v1/scene.tscn",
+    "models": [],
+    "aliases": [],
+    "manifest": null,
+    "thumbnail": "art/enemies/unfinished-hound-v1/attack.png",
+    "thumbnail_role": "Painting / texture reference",
+    "source": null,
+    "approval": "Current binding is not a separate concept approval",
+    "action": "review",
+    "priority": 90,
+    "notes": "",
+    "evidence": [
+      "data/enemies/unfinished_hound.tres"
+    ],
+    "active_paths": [
+      "art/enemies/unfinished-hound-v1/scene.tscn"
+    ],
+    "binding_state": "canonical_referenced",
+    "dynamic_evidence": [],
+    "retention": "Keep source, state variants and build inputs; alias does not authorize deletion."
+  },
+  {
+    "id": "props/fortress-v1/watch-post",
+    "name": "Watch post",
+    "category": "props",
+    "regions": [
+      "Goblin Fortress"
+    ],
+    "status": "current_2d",
+    "format": "2D",
+    "scene": "art/props/fortress-v1/watch-post.tscn",
+    "models": [],
+    "aliases": [],
+    "manifest": null,
+    "thumbnail": "art/props/fortress-v1/watch-post.png",
+    "thumbnail_role": "Painting / texture reference",
+    "source": null,
+    "approval": "Current binding is not a separate concept approval",
+    "action": "review",
+    "priority": 90,
+    "notes": "",
+    "evidence": [
+      "scripts/main.gd"
+    ],
+    "active_paths": [
+      "art/props/fortress-v1/watch-post.tscn"
+    ],
+    "binding_state": "canonical_referenced",
+    "dynamic_evidence": [],
+    "retention": "Keep source, state variants and build inputs; alias does not authorize deletion."
+  },
+  {
+    "id": "props/reservoir-finish-v1/water-edge",
+    "name": "Water edge",
+    "category": "props",
+    "regions": [
+      "Black Reservoir"
+    ],
+    "status": "current_2d",
+    "format": "2D",
+    "scene": "art/props/reservoir-finish-v1/water-edge.tscn",
+    "models": [],
+    "aliases": [],
+    "manifest": null,
+    "thumbnail": "art/props/reservoir-finish-v1/water-edge.png",
+    "thumbnail_role": "Painting / texture reference",
+    "source": null,
+    "approval": "Current binding is not a separate concept approval",
+    "action": "review",
+    "priority": 90,
+    "notes": "",
+    "evidence": [
+      "scripts/galleries.gd"
+    ],
+    "active_paths": [
+      "art/props/reservoir-finish-v1/water-edge.tscn"
+    ],
+    "binding_state": "canonical_referenced",
+    "dynamic_evidence": [],
+    "retention": "Keep source, state variants and build inputs; alias does not authorize deletion."
+  }
+]

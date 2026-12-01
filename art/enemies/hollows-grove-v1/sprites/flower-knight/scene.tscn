@@ -1,0 +1,22 @@
+[gd_scene load_steps=3 format=3]
+[ext_resource type="SpriteFrames" path="res://art/enemies/hollows-grove-v1/sprites/flower-knight/frames.tres" id="frames"]
+[ext_resource type="Script" path="res://art/enemies/monsters-v1/pose_bounds.gd" id="mount"]
+
+[node name="flower-knight" type="Node3D"]
+script = ExtResource("mount")
+pose_tops = {"attack": [24], "defeated": [113], "guard": [8], "hurt": [8], "idle": [8]}
+metadata/visual_height = 2.4857
+metadata/pivot = Vector2(98, 182)
+metadata/hover_metres = 0.0
+
+[node name="Sprite" type="AnimatedSprite3D" parent="."]
+position = Vector3(0, 1.2429, 0)
+pixel_size = 0.014285714285714285
+billboard = 1
+shaded = true
+texture_filter = 0
+alpha_cut = 1
+alpha_scissor_threshold = 0.5
+cast_shadow = 0
+sprite_frames = ExtResource("frames")
+animation = &"idle"

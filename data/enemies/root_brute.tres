@@ -1,0 +1,30 @@
+[gd_resource type="Resource" script_class="EnemyType" format=3]
+
+[ext_resource type="Script" path="res://scripts/injury.gd" id="1_inj"]
+[ext_resource type="Resource" path="res://data/injuries/deep_wound.tres" id="2_deep"]
+[ext_resource type="Resource" path="res://data/injuries/limp.tres" id="3_limp"]
+[ext_resource type="PackedScene" path="res://art/enemies/hollows-grove-v1/sprites/root-brute/scene.tscn" id="4_sprite"]
+[ext_resource type="PackedScene" path="res://art/enemies/hollows-grove-v1/root-brute.tscn" id="model"]
+[ext_resource type="Script" path="res://scripts/enemy_type.gd" id="5_type"]
+
+[resource]
+script = ExtResource("5_type")
+display_name = "Root brute"
+scene = ExtResource("4_sprite")
+model = ExtResource("model")
+max_health = 22
+damage_min = 3
+damage_max = 5
+accuracy = 0.65
+initiative = 6
+injury_chance = 0.15
+injuries = Array[ExtResource("1_inj")]([ExtResource("2_deep"), ExtResource("3_limp")])
+attack_verb = "clubs"
+armour = 0
+tactic = 10
+intro = "A root brute: knotted roots and one great striking limb. It winds up a crushing blow - brace for it - then stands wide open while it recovers."
+loot_line = "Knotted into the brute's roots: %s."
+threat = 5
+slow = false
+fears_fire = true
+family = "beast"

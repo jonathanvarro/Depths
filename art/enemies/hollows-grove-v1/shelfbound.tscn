@@ -1,0 +1,10 @@
+[gd_scene load_steps=3 format=3]
+[ext_resource type="Script" path="res://art/enemies/hollows-grove-v1/actor.gd" id="script"]
+[ext_resource type="PackedScene" path="res://art/enemies/hollows-grove-v1/shelfbound.glb" id="model"]
+[node name="HollowsCreature" type="Node3D"]
+script=ExtResource("script")
+pose_bounds={"attack": AABB(-0.451731, 0.008000, -0.812417, 0.886463, 1.929821, 1.792417), "fall": AABB(-0.428205, 0.008000, -0.953927, 0.856409, 1.929821, 1.907854), "hurt": AABB(-0.452641, 0.008000, -0.203027, 0.869376, 1.941945, 0.582067), "idle": AABB(-0.449943, 0.008000, -0.203027, 0.859595, 1.931517, 0.531480), "rise": AABB(-0.428205, 0.008000, -0.953927, 0.856409, 1.929821, 1.907854), "run": AABB(-0.451675, 0.008000, -0.310029, 0.863379, 1.925958, 0.893658), "walk": AABB(-0.451292, 0.008000, -0.203027, 0.863823, 1.926909, 0.646550)}
+ambient=false
+metadata/asset_id="shelfbound"
+metadata/visual_height=1.939517
+[node name="Model" parent="." instance=ExtResource("model")]

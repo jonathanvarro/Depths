@@ -59,6 +59,45 @@ Templates > Download and Install; already installed on the owner's PC).
 
 ## Project structure
 
+- #325 supplies five original painted regional equipment pictures in
+  `art/items/area-equipment-v1`: rootwood_maul, spore_veil, jailers_cudgel,
+  sluice_hammer and headsmans_axe. Exact built-in imagegen prompts/immutable
+  masters are in `art/source/area-equipment-v1`; fitted 128/direct64 exports
+  follow the existing hard-alpha/padding/64-colour contract. Claude's new
+  base definitions landed in 52e6370b during delivery; PR #327 now binds the
+  five icon fields directly, preserving all nonvisual fields. `bindings.json`
+  and `tools/art/build_area_equipment.py --wire <bases.json>` reproduce the
+  icon-only change. Native private gear snapshot: 113 checks/22 captures,
+  plus 91 headless checks, all pass. Docs: `docs/area-equipment-art.md`;
+  local evidence: `build/local-area-equipment-v1/inspector.html`.
+- #320 supplies six proportion-review sheets in
+  `art/concepts/hollows-grove-turnarounds-v1/inspector.html`, derived from
+  #306's approved plates, including masculine Flower Knight v2. Prompts,
+  reference/output hashes and proposed heights are retained. Painted scale
+  markers remain approximate; the separate metric diagram/table governs
+  proposed size. Owner approved the proportions on 2026-11-29. Six original
+  rigged actors in `art/enemies/hollows-grove-v1` and three static anonymous
+  props in `art/dressing/hollows-remains-v1` follow the brief. 24fps authored
+  clips, separate bound weapons/shield, cached explicit fades, exact still,
+  mood-only glow, union framing and +Z metric floor. Ordinary animation
+  envelopes fit 2m; Knight declares 3.2m lair envelope. Twelve native SVGs
+  and ten original sound candidates remain unbound. Native Mobile/phone-size
+  captures, separate local masters and gallery: `build/local-hollows-grove-v1`.
+  No live bindings/rules/saves changed; Claude integrates. Physical iPhone
+  and owner model/style/listening review remain. Read
+  `docs/hollows-grove-models.md` and the library READMEs/catalogues.
+- #328's art entry point is `art/README.md` -> `docs/art-library/index.html`.
+  Offline Current/Conversion/Ready/Concepts/Archive views link canonical scenes,
+  known source paintings, model references and retained variants. Rebuild with
+  `tools/art_library/build_catalogue.py`; curated IDs/approvals/aliases/next
+  steps are in its `registry.json`. Static bindings and directory references
+  are evidence, not proof of placement or obsolescence. Keep enemy sprite
+  fallbacks, masters and provenance. Only nine stale source `.png.import`
+  sidecars were removed under an existing `.gdignore`; hashes/retained-source
+  ledger and 118 retained duplicate groups are in the cleanup report. Pending
+  deliveries #324/#327 are merged and live (2026-11-30); not commissioned again.
+  Read `docs/art-library.md` before reorganising or deleting art.
+
 - #304 playable completion keeps the owner's confirmed **Glow and toll** rules
   (2026-11-29), including hidden health while sick; the alternative 20-relief /
   4-damage draft PR #321 is superseded. `PartyState.effective_light_band/fraction`
@@ -989,8 +1028,18 @@ Templates > Download and Install; already installed on the owner's PC).
   threshold, camp); `EventOutcome.sickness`;
   `hollows_calming_caps.tres`, `trap_puffball.tres`, props `art/props/hollows-v1`;
   Challenges `calm` replaces `spores`). `tools/hollows_check.gd`.
-  The Hollows/Grove production art
-  (creatures, fairy light, Flower Knight) is concept-only in PR #307.
+  Hollows creatures live (#320, 2026-11-30): `data/enemies/shelfbound`,
+  `fallen_explorer`, `root_brute`, `hollow_sentinel`, `flower_knight` with
+  `art/enemies/hollows-grove-v1` models and cries. Tactics RISER (downed at 1
+  health once, `Intent.RISE` next turn to 40%; blunt/fire kill for good),
+  SPORER (struck up close, 34%: `SPORE_SICKNESS`), BRUTE, SENTINEL (SWEEP the
+  front row, BRACE every third turn), KNIGHT (shield after the first blow,
+  THRUST at the back row, BLOOM once at half: everyone spore sick). Enum
+  values appended (saves store numbers). Grove: `LAIRS["heartrot"]` keeps its
+  id, boss is the Knight; `"groups": "hollows"`, `"wall_height": 3.2`
+  (Main `_wall_height()`). Fairy lights in `mine_life.gd`; rooted remains in
+  `fungal_dressing._dress_remains`; `FoeView.model_pose` tries "wind_up"
+  spellings and `MODEL_ALIASES`. `tools/hollows_creatures_check.gd`.
 - Quest sites (2026-11-24): `marks["sites"]` (every package's Rect2i),
   `DungeonMap.in_story_site()` keeps other placements out; `_missing_quest_site`
   checks the package events too and `_restore` rebuilds a floor missing one;

@@ -18,6 +18,13 @@ living front hero. Venomous blows add `venom_per_hit` (venom ticks 1 for 2
 turns and refreshes). A coin (`coin`) is the Headsman's/Queen's heavy blow:
 a miss or double damage. Summons join every few rounds. No Brace, Flare,
 stepping, back-row attacks or prayers: real play has more tools.
+
+The Hollows' own (#320): a foe with `rises` (the Shelfbound) is downed at 1
+health the first time a non-blunt blow fells it and comes back up with 40%
+on its next turn; a leader with `shield_after_first` (the Flower Knight)
+takes half from every blow after the first in a round. The Knight's thrust
+at the back row and its bloom (spore sickness, health hidden) aren't
+modelled: the thrust lands on a front hero here, which is harsher.
 """
 
 import argparse
@@ -53,7 +60,9 @@ def foe_numbers(f, floor):
         hp = EP.roundi(hp * f.get("leader_health", 1.0))
     return {"name": f.get("name", e["name"]), "hp": hp, "max": hp, "lo": lo, "hi": hi, "accuracy": e["accuracy"],
             "armour": f.get("armour", int(_armour(f["id"]))), "family": f.get("family", ""), "row": f.get("row", "front"),
-            "leader": f.get("leader", False), "venom": "Venomous" in marks}
+            "leader": f.get("leader", False), "venom": "Venomous" in marks,
+            "rises": f.get("rises", False), "risen": False, "downed": False,
+            "shield": f.get("shield_after_first", False), "struck": 0}
 
 
 def _armour(enemy_id):
@@ -92,6 +101,8 @@ def fight(rng, fdef, loadout):
     called = 0
     draughts = model["draughts"]
     for rnd in range(1, 100):
+        for f in foes:
+            f["struck"] = 0
         low = [h for h in heroes if 0 < h["hp"] < h["max"] * 0.3]
         if low and draughts > 0:
             draughts -= 1
@@ -110,7 +121,13 @@ def fight(rng, fdef, loadout):
                 hero = h["hero"]
                 if rng.random() < EP.hit_chance(hero["accuracy"], ws["accuracy"]):
                     strength = hero["strength_bonus"] if (base["force"] or (base["light"] and hero["strength_bonus"] > 0)) else 0
-                    target["hp"] -= EP.blow(rng.randint(ws["damage"][0], ws["damage"][1]), ws, base, target, True, strength)
+                    dmg = EP.blow(rng.randint(ws["damage"][0], ws["damage"][1]), ws, base, target, True, strength)
+                    if target["shield"] and target["struck"] > 0:
+                        dmg = max(1, dmg // 2)
+                    target["struck"] += 1
+                    target["hp"] -= dmg
+                    if target["rises"] and target["hp"] <= 0 and not target["risen"] and not target["downed"] and base["strike"] != "smash":
+                        target["hp"], target["downed"], target["risen"] = 1, True, True
         if not any(f["hp"] > 0 and f["leader"] for f in foes):
             return True, rnd, sum(max(0, h["hp"]) for h in heroes) / sum(h["max"] for h in heroes)
         if summon and rnd % summon["every_rounds"] == 0 and called < summon["max"]:
@@ -121,6 +138,10 @@ def fight(rng, fdef, loadout):
             if not living:
                 break
             if f["hp"] <= 0:
+                continue
+            if f["downed"]:
+                f["downed"] = False
+                f["hp"] = -(-f["max"] * 2 // 5)  # its cords drag it up with 40%
                 continue
             h = rng.choice(living)
             if rng.random() < f["accuracy"]:

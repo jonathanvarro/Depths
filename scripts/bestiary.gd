@@ -51,6 +51,8 @@ static func thumbnail(camp, key: String) -> Texture2D:
 			if file.ends_with(".tres") and load("res://data/enemies/" + file).display_name == key:
 				id = file.get_basename()
 	var path := ART + "thumbnails/%s.png" % id
+	if id != "" and not ResourceLoader.exists(path):
+		path = "res://art/ui/hollows-grove-v1/%s-bestiary.svg" % id.replace("_", "-")  # the Hollows' own (#320)
 	return load(path) if id != "" and ResourceLoader.exists(path) else null
 
 

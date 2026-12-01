@@ -1,0 +1,64 @@
+{
+  "issue": 320,
+  "approved": "Owner approved six turnaround proportions in chat: Yes, these proportions are great (2026-11-29).",
+  "source": "Original authored geometry/clips from accepted #306 plates and #320 turnarounds; existing Mesh/armature/export helpers only. No private bodies, external anatomy, animation or third-party mesh.",
+  "masters": "build/local-hollows-grove-v1/masters",
+  "live_bindings_changed": false,
+  "builder_sha256": "6b13c26956c545122273dc40f9f0f3293310964ef816553aa69c0e2fe0ec2f1d",
+  "assets": [
+    {
+      "id": "seated-husk",
+      "model": "res://art/dressing/hollows-remains-v1/seated-husk.glb",
+      "triangles": 628,
+      "draws": 1,
+      "bounds": [
+        -0.2625773847103119,
+        0.015418466180562973,
+        -0.17589758336544037,
+        0.5251547694206238,
+        0.7145815528929234,
+        0.5644742101430893
+      ],
+      "sha256": "861710e50a605ffea34f383d2c5ed71908ff4eb657a302988f47c6b14df48c16",
+      "mount": "floor y=0, +Z front; room edge/wall",
+      "searchable": false,
+      "scene": "res://art/dressing/hollows-remains-v1/seated-husk.tscn"
+    },
+    {
+      "id": "cloak-helmet-mound",
+      "model": "res://art/dressing/hollows-remains-v1/cloak-helmet-mound.glb",
+      "triangles": 292,
+      "draws": 1,
+      "bounds": [
+        -0.3442021906375885,
+        0.0,
+        -0.22807537019252777,
+        0.6531412899494171,
+        0.36000001430511475,
+        0.46129512786865234
+      ],
+      "sha256": "ade325b79532a723dc4367dabaf3f08107a1f3381c50eaeae156acd38677c6d6",
+      "mount": "floor y=0, +Z front; room edge/wall",
+      "searchable": false,
+      "scene": "res://art/dressing/hollows-remains-v1/cloak-helmet-mound.tscn"
+    },
+    {
+      "id": "buried-ribs",
+      "model": "res://art/dressing/hollows-remains-v1/buried-ribs.glb",
+      "triangles": 508,
+      "draws": 1,
+      "bounds": [
+        -0.25054651498794556,
+        -0.003378717228770256,
+        -0.29745596647262573,
+        0.4898570477962494,
+        0.20617385022342205,
+        0.5534274280071259
+      ],
+      "sha256": "fb9f3081e4630a7afa74278d60ce74e4c4f09de533b5c44c12eda13e6256fce6",
+      "mount": "floor y=0, +Z front; room edge/wall",
+      "searchable": false,
+      "scene": "res://art/dressing/hollows-remains-v1/buried-ribs.tscn"
+    }
+  ]
+}

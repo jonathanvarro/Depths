@@ -29,7 +29,7 @@ const AREAS := {
 	# The Buried City (2026-11-26, #305): over the Sappers' bridge from the
 	# Black Reservoir, not down a stair. Its own street layout (city_generator.gd).
 	"city": {"name": "Buried City", "depth": 7, "parent": "reservoir", "main": "", "side": [], "theme": "city", "groups": "city", "gate": "bridge"},
-	"grove": {"name": "Grove", "depth": 3, "parent": "hollows", "main": "", "side": [], "theme": "fungal", "lair": "heartrot"},
+	"grove": {"name": "Grove", "depth": 3, "parent": "hollows", "main": "", "side": [], "theme": "fungal", "lair": "heartrot", "groups": "hollows", "wall_height": 3.2},
 }
 
 ## Ways between areas with art of their own (#302): the way down from an
@@ -55,8 +55,10 @@ const RETURN_ART := {
 const LAIRS := {
 	"headsman": {"boss": "res://data/enemies/headsman.tres", "followers": ["res://data/enemies/goblin_guard.tres", "res://data/enemies/goblin.tres"], "trophy": "headsmans_axe",
 		"warning": "The stair down reeks of old blood. Chains rattle below, and something heavy is dragged across stone. Whatever waits in the Execution Halls has killed everyone sent down. Go in?"},
-	"heartrot": {"boss": "res://data/enemies/heartrot.tres", "followers": ["res://data/enemies/spider.tres", "res://data/enemies/spider.tres"],
-		"warning": "The way into the grove is thick with spores, and the growth there moves when nothing touches it. Those who went in are still in there, somewhere in the rot. Go in?"},
+	# The Grove's boss is the Flower Knight (#320, owner 2026-11-30); the lair
+	# keeps its old id so saves and maps still find it (heartrot.tres stays).
+	"heartrot": {"boss": "res://data/enemies/flower_knight.tres", "followers": ["res://data/enemies/shelfbound.tres", "res://data/enemies/shelfbound.tres"],
+		"warning": "The way into the grove is thick with spores and the air smells of flowers. Something stands guard at its heart, perfectly still, in green armour that grew there. The bones of those it stopped lie round it. Go in?"},
 }
 
 
