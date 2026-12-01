@@ -267,16 +267,30 @@
       "regions": [
         "Fungal Hollows"
       ],
-      "status": "ready",
-      "format": "3D delivery",
+      "status": "current_3d",
+      "format": "3D",
+      "scene": "art/enemies/hollows-grove-v1/fairy-light.tscn",
+      "models": [
+        "art/enemies/hollows-grove-v1/fairy-light.glb"
+      ],
+      "aliases": [],
+      "manifest": "art/enemies/hollows-grove-v1/catalog.json",
       "thumbnail": "art/concepts/fungal-hollows-grove-v1/01-fairy-light.png",
       "thumbnail_role": "Approved concept, not a model render",
       "source": "art/concepts/fungal-hollows-grove-v1/01-fairy-light.png",
       "approval": "Owner accepted the concept and turnaround proportions; docs/fungal-hollows-grove-concepts.md, PR #324.",
-      "action": "pending_integration",
+      "action": "none",
       "priority": 20,
-      "notes": "Neutral/curious role; no hostile encounter or useful-light mechanic implied. Rigged model delivered in open PR #324; not in this checkout.",
-      "delivery": "https://github.com/jonathanvarro/Depths/pull/324"
+      "notes": "PR #324 merged and live; keep sprite fallbacks. Local review: build/local-hollows-grove-v1/inspector.html.",
+      "evidence": [
+        "scripts/mine_life.gd"
+      ],
+      "active_paths": [
+        "art/enemies/hollows-grove-v1/fairy-light.tscn"
+      ],
+      "binding_state": "canonical_referenced",
+      "dynamic_evidence": [],
+      "retention": "Keep source, state variants and build inputs; alias does not authorize deletion."
     },
     {
       "id": "hollows.shelfbound",
@@ -285,16 +299,36 @@
       "regions": [
         "Fungal Hollows"
       ],
-      "status": "ready",
-      "format": "3D delivery",
+      "status": "current_3d",
+      "format": "3D",
+      "scene": "art/enemies/hollows-grove-v1/shelfbound.tscn",
+      "models": [
+        "art/enemies/hollows-grove-v1/shelfbound.glb"
+      ],
+      "aliases": [
+        "art/enemies/hollows-grove-v1/sprites/shelfbound/scene.tscn"
+      ],
+      "manifest": "art/enemies/hollows-grove-v1/catalog.json",
       "thumbnail": "art/concepts/fungal-hollows-grove-v1/02-shelf-fungus-hollow.png",
       "thumbnail_role": "Approved concept, not a model render",
       "source": "art/concepts/fungal-hollows-grove-v1/02-shelf-fungus-hollow.png",
       "approval": "Owner accepted concept and proportions; PR #324.",
-      "action": "pending_integration",
+      "action": "none",
       "priority": 21,
-      "notes": "Original rigged ordinary-creature model delivered in open PR #324. Live assignment remains separate.",
-      "delivery": "https://github.com/jonathanvarro/Depths/pull/324"
+      "notes": "Already has a model binding. The retained sprite is required when enemy_models is off; it is not a missing conversion or obsolete artwork.",
+      "evidence": [
+        "data/enemies/shelfbound.tres"
+      ],
+      "active_paths": [
+        "art/enemies/hollows-grove-v1/shelfbound.tscn",
+        "art/enemies/hollows-grove-v1/sprites/shelfbound/scene.tscn"
+      ],
+      "binding_state": "canonical_referenced",
+      "dynamic_evidence": [],
+      "retention": "Keep source, state variants and build inputs; alias does not authorize deletion.",
+      "fallback_models": [
+        "art/enemies/hollows-grove-v1/shelfbound.tscn"
+      ]
     },
     {
       "id": "hollows.root-brute",
@@ -303,16 +337,36 @@
       "regions": [
         "Fungal Hollows"
       ],
-      "status": "ready",
-      "format": "3D delivery",
+      "status": "current_3d",
+      "format": "3D",
+      "scene": "art/enemies/hollows-grove-v1/root-brute.tscn",
+      "models": [
+        "art/enemies/hollows-grove-v1/root-brute.glb"
+      ],
+      "aliases": [
+        "art/enemies/hollows-grove-v1/sprites/root-brute/scene.tscn"
+      ],
+      "manifest": "art/enemies/hollows-grove-v1/catalog.json",
       "thumbnail": "art/concepts/fungal-hollows-grove-v1/03-hollows-brute.png",
       "thumbnail_role": "Approved concept, not a model render",
       "source": "art/concepts/fungal-hollows-grove-v1/03-hollows-brute.png",
       "approval": "Owner accepted concept and proportions; PR #324.",
-      "action": "pending_integration",
+      "action": "none",
       "priority": 22,
-      "notes": "Rigged aggressive elite delivered in open PR #324; do not generate again.",
-      "delivery": "https://github.com/jonathanvarro/Depths/pull/324"
+      "notes": "Already has a model binding. The retained sprite is required when enemy_models is off; it is not a missing conversion or obsolete artwork.",
+      "evidence": [
+        "data/enemies/root_brute.tres"
+      ],
+      "active_paths": [
+        "art/enemies/hollows-grove-v1/root-brute.tscn",
+        "art/enemies/hollows-grove-v1/sprites/root-brute/scene.tscn"
+      ],
+      "binding_state": "canonical_referenced",
+      "dynamic_evidence": [],
+      "retention": "Keep source, state variants and build inputs; alias does not authorize deletion.",
+      "fallback_models": [
+        "art/enemies/hollows-grove-v1/root-brute.tscn"
+      ]
     },
     {
       "id": "hollows.hollow-sentinel",
@@ -321,16 +375,36 @@
       "regions": [
         "Fungal Hollows"
       ],
-      "status": "ready",
-      "format": "3D delivery",
+      "status": "current_3d",
+      "format": "3D",
+      "scene": "art/enemies/hollows-grove-v1/hollow-sentinel.tscn",
+      "models": [
+        "art/enemies/hollows-grove-v1/hollow-sentinel.glb"
+      ],
+      "aliases": [
+        "art/enemies/hollows-grove-v1/sprites/hollow-sentinel/scene.tscn"
+      ],
+      "manifest": "art/enemies/hollows-grove-v1/catalog.json",
       "thumbnail": "art/concepts/fungal-hollows-grove-v1/06-armoured-elite.png",
       "thumbnail_role": "Approved concept, not a model render",
       "source": "art/concepts/fungal-hollows-grove-v1/06-armoured-elite.png",
       "approval": "Owner accepted concept and proportions; PR #324.",
-      "action": "pending_integration",
+      "action": "none",
       "priority": 23,
-      "notes": "Rigged armoured elite delivered in open PR #324, with separate hand-bound poleaxe.",
-      "delivery": "https://github.com/jonathanvarro/Depths/pull/324"
+      "notes": "Already has a model binding. The retained sprite is required when enemy_models is off; it is not a missing conversion or obsolete artwork.",
+      "evidence": [
+        "data/enemies/hollow_sentinel.tres"
+      ],
+      "active_paths": [
+        "art/enemies/hollows-grove-v1/hollow-sentinel.tscn",
+        "art/enemies/hollows-grove-v1/sprites/hollow-sentinel/scene.tscn"
+      ],
+      "binding_state": "canonical_referenced",
+      "dynamic_evidence": [],
+      "retention": "Keep source, state variants and build inputs; alias does not authorize deletion.",
+      "fallback_models": [
+        "art/enemies/hollows-grove-v1/hollow-sentinel.tscn"
+      ]
     },
     {
       "id": "hollows.fallen-explorer",
@@ -339,52 +413,92 @@
       "regions": [
         "Fungal Hollows"
       ],
-      "status": "ready",
-      "format": "3D delivery",
+      "status": "current_3d",
+      "format": "3D",
+      "scene": "art/enemies/hollows-grove-v1/fallen-explorer.tscn",
+      "models": [
+        "art/enemies/hollows-grove-v1/fallen-explorer.glb"
+      ],
+      "aliases": [
+        "art/enemies/hollows-grove-v1/sprites/fallen-explorer/scene.tscn"
+      ],
+      "manifest": "art/enemies/hollows-grove-v1/catalog.json",
       "thumbnail": "art/concepts/fungal-hollows-grove-v1/07-fallen-hollow.png",
       "thumbnail_role": "Approved concept, not a model render",
       "source": "art/concepts/fungal-hollows-grove-v1/07-fallen-hollow.png",
       "approval": "Owner accepted concept and proportions; PR #324.",
-      "action": "pending_integration",
+      "action": "none",
       "priority": 24,
-      "notes": "Rigged creature delivered in open PR #324; distinct from anonymous static bodies.",
-      "delivery": "https://github.com/jonathanvarro/Depths/pull/324"
+      "notes": "Already has a model binding. The retained sprite is required when enemy_models is off; it is not a missing conversion or obsolete artwork.",
+      "evidence": [
+        "data/enemies/fallen_explorer.tres"
+      ],
+      "active_paths": [
+        "art/enemies/hollows-grove-v1/fallen-explorer.tscn",
+        "art/enemies/hollows-grove-v1/sprites/fallen-explorer/scene.tscn"
+      ],
+      "binding_state": "canonical_referenced",
+      "dynamic_evidence": [],
+      "retention": "Keep source, state variants and build inputs; alias does not authorize deletion.",
+      "fallback_models": [
+        "art/enemies/hollows-grove-v1/fallen-explorer.tscn"
+      ]
     },
     {
       "id": "grove.flower-knight",
-      "name": "Flower Knight · masculine v2",
+      "name": "Flower Knight Â· masculine v2",
       "category": "enemies",
       "regions": [
         "Grove"
       ],
-      "status": "ready",
-      "format": "3D delivery",
+      "status": "current_3d",
+      "format": "3D",
+      "scene": "art/enemies/hollows-grove-v1/flower-knight.tscn",
+      "models": [
+        "art/enemies/hollows-grove-v1/flower-knight.glb"
+      ],
+      "aliases": [
+        "art/enemies/hollows-grove-v1/sprites/flower-knight/scene.tscn"
+      ],
+      "manifest": "art/enemies/hollows-grove-v1/catalog.json",
       "thumbnail": "art/concepts/fungal-hollows-grove-v1/08-grove-secret-boss-v2.png",
       "thumbnail_role": "Approved concept, not a model render",
       "source": "art/concepts/fungal-hollows-grove-v1/08-grove-secret-boss-v2.png",
       "approval": "Owner explicitly accepted masculine v2 and turnaround proportions; PR #324.",
-      "action": "pending_integration",
+      "action": "none",
       "priority": 25,
-      "notes": "Rigged secret boss delivered in open PR #324. Existing Heartrot gameplay/arena reconciliation remains separate.",
-      "delivery": "https://github.com/jonathanvarro/Depths/pull/324"
+      "notes": "Already has a model binding. The retained sprite is required when enemy_models is off; it is not a missing conversion or obsolete artwork.",
+      "evidence": [
+        "data/enemies/flower_knight.tres"
+      ],
+      "active_paths": [
+        "art/enemies/hollows-grove-v1/flower-knight.tscn",
+        "art/enemies/hollows-grove-v1/sprites/flower-knight/scene.tscn"
+      ],
+      "binding_state": "canonical_referenced",
+      "dynamic_evidence": [],
+      "retention": "Keep source, state variants and build inputs; alias does not authorize deletion.",
+      "fallback_models": [
+        "art/enemies/hollows-grove-v1/flower-knight.tscn"
+      ]
     },
     {
       "id": "hollows.rooted-remains",
-      "name": "Rooted Remains · three props",
+      "name": "Rooted Remains Â· three props",
       "category": "props",
       "regions": [
         "Fungal Hollows",
         "Grove"
       ],
-      "status": "ready",
-      "format": "3D delivery",
+      "status": "current_art",
+      "format": "3D library",
       "thumbnail": "art/concepts/fungal-hollows-grove-v1/05-rooted-remains-decor.png",
       "thumbnail_role": "Approved concept, not a model render",
       "source": "art/concepts/fungal-hollows-grove-v1/05-rooted-remains-decor.png",
       "approval": "Owner accepted this decor direction; PR #324.",
-      "action": "pending_integration",
+      "action": "none",
       "priority": 26,
-      "notes": "Three grounded anonymous static props delivered in open PR #324; dressing placement pending.",
+      "notes": "PR #324 merged; three anonymous grounded props placed by scripts/fungal_dressing.gd. Local review: build/local-hollows-grove-v1/inspector.html.",
       "delivery": "https://github.com/jonathanvarro/Depths/pull/324"
     },
     {
@@ -395,14 +509,14 @@
         "Goblin Fortress",
         "Jail"
       ],
-      "status": "ready",
+      "status": "current_art",
       "format": "Inventory picture",
       "thumbnail": null,
       "thumbnail_role": "",
       "approval": "Artwork delivered; owner style review remains.",
       "action": "none",
       "priority": 30,
-      "notes": "Finished 128px/direct 64px inventory art with base-icon bindings in PR #327. No 3D conversion requested for this icon. Local review: build/local-area-equipment-v1/inspector.html.",
+      "notes": "PR #327 merged; icon bound in data/gear/bases.json. Inventory picture, not a 3D conversion request. Local review: build/local-area-equipment-v1/inspector.html.",
       "delivery": "https://github.com/jonathanvarro/Depths/pull/327"
     },
     {
@@ -413,14 +527,14 @@
         "Fungal Hollows",
         "Grove"
       ],
-      "status": "ready",
+      "status": "current_art",
       "format": "Inventory picture",
       "thumbnail": null,
       "thumbnail_role": "",
       "approval": "Artwork delivered; owner style review remains.",
       "action": "none",
       "priority": 30,
-      "notes": "Finished 128px/direct 64px inventory art with base-icon bindings in PR #327. No 3D conversion requested for this icon. Local review: build/local-area-equipment-v1/inspector.html.",
+      "notes": "PR #327 merged; icon bound in data/gear/bases.json. Inventory picture, not a 3D conversion request. Local review: build/local-area-equipment-v1/inspector.html.",
       "delivery": "https://github.com/jonathanvarro/Depths/pull/327"
     },
     {
@@ -431,14 +545,14 @@
         "Drowned Galleries",
         "Black Reservoir"
       ],
-      "status": "ready",
+      "status": "current_art",
       "format": "Inventory picture",
       "thumbnail": null,
       "thumbnail_role": "",
       "approval": "Artwork delivered; owner style review remains.",
       "action": "none",
       "priority": 30,
-      "notes": "Finished 128px/direct 64px inventory art with base-icon bindings in PR #327. No 3D conversion requested for this icon. Local review: build/local-area-equipment-v1/inspector.html.",
+      "notes": "PR #327 merged; icon bound in data/gear/bases.json. Inventory picture, not a 3D conversion request. Local review: build/local-area-equipment-v1/inspector.html.",
       "delivery": "https://github.com/jonathanvarro/Depths/pull/327"
     },
     {
@@ -449,14 +563,14 @@
         "Fungal Hollows",
         "Grove"
       ],
-      "status": "ready",
+      "status": "current_art",
       "format": "Inventory picture",
       "thumbnail": null,
       "thumbnail_role": "",
       "approval": "Artwork delivered; owner style review remains.",
       "action": "none",
       "priority": 30,
-      "notes": "Finished 128px/direct 64px inventory art with base-icon bindings in PR #327. No 3D conversion requested for this icon. Local review: build/local-area-equipment-v1/inspector.html.",
+      "notes": "PR #327 merged; icon bound in data/gear/bases.json. Inventory picture, not a 3D conversion request. Local review: build/local-area-equipment-v1/inspector.html.",
       "delivery": "https://github.com/jonathanvarro/Depths/pull/327"
     },
     {
@@ -466,15 +580,339 @@
       "regions": [
         "Execution Halls"
       ],
-      "status": "ready",
+      "status": "current_art",
       "format": "Inventory picture",
       "thumbnail": null,
       "thumbnail_role": "",
       "approval": "Artwork delivered; owner style review remains.",
       "action": "none",
       "priority": 30,
-      "notes": "Finished 128px/direct 64px inventory art with base-icon bindings in PR #327. No 3D conversion requested for this icon. Local review: build/local-area-equipment-v1/inspector.html.",
+      "notes": "PR #327 merged; icon bound in data/gear/bases.json. Inventory picture, not a 3D conversion request. Local review: build/local-area-equipment-v1/inspector.html.",
       "delivery": "https://github.com/jonathanvarro/Depths/pull/327"
+    },
+    {
+      "id": "dressing.static-variety.barrel-split",
+      "name": "Barrel Split",
+      "category": "dressing",
+      "regions": [
+        "Shared / review"
+      ],
+      "status": "current_3d",
+      "format": "3D",
+      "scene": "art/dressing/static-variety-v1/barrel-split.tscn",
+      "models": [
+        "art/dressing/static-variety-v1/barrel-split.glb"
+      ],
+      "aliases": [],
+      "manifest": "art/dressing/static-variety-v1/catalog.json",
+      "thumbnail": "art/source/static-dressing-v1/barrel-split-master.png",
+      "thumbnail_role": "Source painting, not a model render",
+      "source": "art/source/static-dressing-v1/barrel-split-master.png",
+      "approval": "Current binding is not a separate concept approval",
+      "action": "none",
+      "priority": 35,
+      "notes": "Nine-prop static variety batch (#332). Sparse seeded wall-edge dressing; no loot or interaction. Native review: build/local-static-dressing-v1/inspector.html.",
+      "evidence": [
+        "art/dressing/static-variety-v1/catalog.json",
+        "scripts/static_dressing_variety.gd"
+      ],
+      "active_paths": [
+        "art/dressing/static-variety-v1/barrel-split.tscn"
+      ],
+      "binding_state": "canonical_referenced",
+      "dynamic_evidence": [
+        "scripts/fungal_dressing.gd",
+        "scripts/static_dressing_variety.gd"
+      ],
+      "retention": "Keep source, state variants and build inputs; alias does not authorize deletion."
+    },
+    {
+      "id": "dressing.static-variety.boulder-rounded",
+      "name": "Boulder Rounded",
+      "category": "dressing",
+      "regions": [
+        "Shared / review"
+      ],
+      "status": "current_3d",
+      "format": "3D",
+      "scene": "art/dressing/static-variety-v1/boulder-rounded.tscn",
+      "models": [
+        "art/dressing/static-variety-v1/boulder-rounded.glb"
+      ],
+      "aliases": [],
+      "manifest": "art/dressing/static-variety-v1/catalog.json",
+      "thumbnail": "art/source/static-dressing-v1/boulder-rounded-master.png",
+      "thumbnail_role": "Source painting, not a model render",
+      "source": "art/source/static-dressing-v1/boulder-rounded-master.png",
+      "approval": "Current binding is not a separate concept approval",
+      "action": "none",
+      "priority": 35,
+      "notes": "Nine-prop static variety batch (#332). Sparse seeded wall-edge dressing; no loot or interaction. Native review: build/local-static-dressing-v1/inspector.html.",
+      "evidence": [
+        "art/dressing/static-variety-v1/catalog.json",
+        "scripts/static_dressing_variety.gd"
+      ],
+      "active_paths": [
+        "art/dressing/static-variety-v1/boulder-rounded.tscn"
+      ],
+      "binding_state": "canonical_referenced",
+      "dynamic_evidence": [
+        "scripts/fungal_dressing.gd",
+        "scripts/static_dressing_variety.gd"
+      ],
+      "retention": "Keep source, state variants and build inputs; alias does not authorize deletion."
+    },
+    {
+      "id": "dressing.static-variety.crate-collapsed",
+      "name": "Crate Collapsed",
+      "category": "dressing",
+      "regions": [
+        "Shared / review"
+      ],
+      "status": "current_3d",
+      "format": "3D",
+      "scene": "art/dressing/static-variety-v1/crate-collapsed.tscn",
+      "models": [
+        "art/dressing/static-variety-v1/crate-collapsed.glb"
+      ],
+      "aliases": [],
+      "manifest": "art/dressing/static-variety-v1/catalog.json",
+      "thumbnail": "art/source/static-dressing-v1/crate-collapsed-master.png",
+      "thumbnail_role": "Source painting, not a model render",
+      "source": "art/source/static-dressing-v1/crate-collapsed-master.png",
+      "approval": "Current binding is not a separate concept approval",
+      "action": "none",
+      "priority": 35,
+      "notes": "Nine-prop static variety batch (#332). Sparse seeded wall-edge dressing; no loot or interaction. Native review: build/local-static-dressing-v1/inspector.html.",
+      "evidence": [
+        "art/dressing/static-variety-v1/catalog.json",
+        "scripts/static_dressing_variety.gd"
+      ],
+      "active_paths": [
+        "art/dressing/static-variety-v1/crate-collapsed.tscn"
+      ],
+      "binding_state": "canonical_referenced",
+      "dynamic_evidence": [
+        "scripts/fungal_dressing.gd",
+        "scripts/static_dressing_variety.gd"
+      ],
+      "retention": "Keep source, state variants and build inputs; alias does not authorize deletion."
+    },
+    {
+      "id": "dressing.static-variety.fallen-log-knotted",
+      "name": "Fallen Log Knotted",
+      "category": "dressing",
+      "regions": [
+        "Shared / review"
+      ],
+      "status": "current_3d",
+      "format": "3D",
+      "scene": "art/dressing/static-variety-v1/fallen-log-knotted.tscn",
+      "models": [
+        "art/dressing/static-variety-v1/fallen-log-knotted.glb"
+      ],
+      "aliases": [],
+      "manifest": "art/dressing/static-variety-v1/catalog.json",
+      "thumbnail": "art/source/static-dressing-v1/fallen-log-knotted-master.png",
+      "thumbnail_role": "Source painting, not a model render",
+      "source": "art/source/static-dressing-v1/fallen-log-knotted-master.png",
+      "approval": "Current binding is not a separate concept approval",
+      "action": "none",
+      "priority": 35,
+      "notes": "Nine-prop static variety batch (#332). Sparse seeded wall-edge dressing; no loot or interaction. Native review: build/local-static-dressing-v1/inspector.html.",
+      "evidence": [
+        "art/dressing/static-variety-v1/catalog.json",
+        "scripts/static_dressing_variety.gd"
+      ],
+      "active_paths": [
+        "art/dressing/static-variety-v1/fallen-log-knotted.tscn"
+      ],
+      "binding_state": "canonical_referenced",
+      "dynamic_evidence": [
+        "scripts/fungal_dressing.gd",
+        "scripts/static_dressing_variety.gd"
+      ],
+      "retention": "Keep source, state variants and build inputs; alias does not authorize deletion."
+    },
+    {
+      "id": "dressing.static-variety.fallen-log-long",
+      "name": "Fallen Log Long",
+      "category": "dressing",
+      "regions": [
+        "Shared / review"
+      ],
+      "status": "current_3d",
+      "format": "3D",
+      "scene": "art/dressing/static-variety-v1/fallen-log-long.tscn",
+      "models": [
+        "art/dressing/static-variety-v1/fallen-log-long.glb"
+      ],
+      "aliases": [],
+      "manifest": "art/dressing/static-variety-v1/catalog.json",
+      "thumbnail": "art/source/static-dressing-v1/fallen-log-long-master.png",
+      "thumbnail_role": "Source painting, not a model render",
+      "source": "art/source/static-dressing-v1/fallen-log-long-master.png",
+      "approval": "Current binding is not a separate concept approval",
+      "action": "none",
+      "priority": 35,
+      "notes": "Nine-prop static variety batch (#332). Sparse seeded wall-edge dressing; no loot or interaction. Native review: build/local-static-dressing-v1/inspector.html.",
+      "evidence": [
+        "art/dressing/static-variety-v1/catalog.json",
+        "scripts/static_dressing_variety.gd"
+      ],
+      "active_paths": [
+        "art/dressing/static-variety-v1/fallen-log-long.tscn"
+      ],
+      "binding_state": "canonical_referenced",
+      "dynamic_evidence": [
+        "scripts/fungal_dressing.gd",
+        "scripts/static_dressing_variety.gd"
+      ],
+      "retention": "Keep source, state variants and build inputs; alias does not authorize deletion."
+    },
+    {
+      "id": "dressing.static-variety.ore-bucket-dented",
+      "name": "Ore Bucket Dented",
+      "category": "dressing",
+      "regions": [
+        "Shared / review"
+      ],
+      "status": "current_3d",
+      "format": "3D",
+      "scene": "art/dressing/static-variety-v1/ore-bucket-dented.tscn",
+      "models": [
+        "art/dressing/static-variety-v1/ore-bucket-dented.glb"
+      ],
+      "aliases": [],
+      "manifest": "art/dressing/static-variety-v1/catalog.json",
+      "thumbnail": "art/source/static-dressing-v1/ore-bucket-dented-master.png",
+      "thumbnail_role": "Source painting, not a model render",
+      "source": "art/source/static-dressing-v1/ore-bucket-dented-master.png",
+      "approval": "Current binding is not a separate concept approval",
+      "action": "none",
+      "priority": 35,
+      "notes": "Nine-prop static variety batch (#332). Sparse seeded wall-edge dressing; no loot or interaction. Native review: build/local-static-dressing-v1/inspector.html.",
+      "evidence": [
+        "art/dressing/static-variety-v1/catalog.json",
+        "scripts/static_dressing_variety.gd"
+      ],
+      "active_paths": [
+        "art/dressing/static-variety-v1/ore-bucket-dented.tscn"
+      ],
+      "binding_state": "canonical_referenced",
+      "dynamic_evidence": [
+        "scripts/fungal_dressing.gd",
+        "scripts/static_dressing_variety.gd"
+      ],
+      "retention": "Keep source, state variants and build inputs; alias does not authorize deletion."
+    },
+    {
+      "id": "dressing.static-variety.rock-upright",
+      "name": "Rock Upright",
+      "category": "dressing",
+      "regions": [
+        "Shared / review"
+      ],
+      "status": "current_3d",
+      "format": "3D",
+      "scene": "art/dressing/static-variety-v1/rock-upright.tscn",
+      "models": [
+        "art/dressing/static-variety-v1/rock-upright.glb"
+      ],
+      "aliases": [],
+      "manifest": "art/dressing/static-variety-v1/catalog.json",
+      "thumbnail": "art/source/static-dressing-v1/rock-upright-master.png",
+      "thumbnail_role": "Source painting, not a model render",
+      "source": "art/source/static-dressing-v1/rock-upright-master.png",
+      "approval": "Current binding is not a separate concept approval",
+      "action": "none",
+      "priority": 35,
+      "notes": "Nine-prop static variety batch (#332). Sparse seeded wall-edge dressing; no loot or interaction. Native review: build/local-static-dressing-v1/inspector.html.",
+      "evidence": [
+        "art/dressing/static-variety-v1/catalog.json",
+        "scripts/static_dressing_variety.gd"
+      ],
+      "active_paths": [
+        "art/dressing/static-variety-v1/rock-upright.tscn"
+      ],
+      "binding_state": "canonical_referenced",
+      "dynamic_evidence": [
+        "scripts/fungal_dressing.gd",
+        "scripts/static_dressing_variety.gd"
+      ],
+      "retention": "Keep source, state variants and build inputs; alias does not authorize deletion."
+    },
+    {
+      "id": "dressing.static-variety.sawn-stump",
+      "name": "Sawn Stump",
+      "category": "dressing",
+      "regions": [
+        "Shared / review"
+      ],
+      "status": "current_3d",
+      "format": "3D",
+      "scene": "art/dressing/static-variety-v1/sawn-stump.tscn",
+      "models": [
+        "art/dressing/static-variety-v1/sawn-stump.glb"
+      ],
+      "aliases": [],
+      "manifest": "art/dressing/static-variety-v1/catalog.json",
+      "thumbnail": "art/source/static-dressing-v1/sawn-stump-master.png",
+      "thumbnail_role": "Source painting, not a model render",
+      "source": "art/source/static-dressing-v1/sawn-stump-master.png",
+      "approval": "Current binding is not a separate concept approval",
+      "action": "none",
+      "priority": 35,
+      "notes": "Nine-prop static variety batch (#332). Sparse seeded wall-edge dressing; no loot or interaction. Native review: build/local-static-dressing-v1/inspector.html.",
+      "evidence": [
+        "art/dressing/static-variety-v1/catalog.json",
+        "scripts/static_dressing_variety.gd"
+      ],
+      "active_paths": [
+        "art/dressing/static-variety-v1/sawn-stump.tscn"
+      ],
+      "binding_state": "canonical_referenced",
+      "dynamic_evidence": [
+        "scripts/fungal_dressing.gd",
+        "scripts/static_dressing_variety.gd"
+      ],
+      "retention": "Keep source, state variants and build inputs; alias does not authorize deletion."
+    },
+    {
+      "id": "dressing.static-variety.slab-low",
+      "name": "Slab Low",
+      "category": "dressing",
+      "regions": [
+        "Shared / review"
+      ],
+      "status": "current_3d",
+      "format": "3D",
+      "scene": "art/dressing/static-variety-v1/slab-low.tscn",
+      "models": [
+        "art/dressing/static-variety-v1/slab-low.glb"
+      ],
+      "aliases": [],
+      "manifest": "art/dressing/static-variety-v1/catalog.json",
+      "thumbnail": "art/source/static-dressing-v1/slab-low-master.png",
+      "thumbnail_role": "Source painting, not a model render",
+      "source": "art/source/static-dressing-v1/slab-low-master.png",
+      "approval": "Current binding is not a separate concept approval",
+      "action": "none",
+      "priority": 35,
+      "notes": "Nine-prop static variety batch (#332). Sparse seeded wall-edge dressing; no loot or interaction. Native review: build/local-static-dressing-v1/inspector.html.",
+      "evidence": [
+        "art/dressing/static-variety-v1/catalog.json",
+        "scripts/static_dressing_variety.gd"
+      ],
+      "active_paths": [
+        "art/dressing/static-variety-v1/slab-low.tscn"
+      ],
+      "binding_state": "canonical_referenced",
+      "dynamic_evidence": [
+        "scripts/fungal_dressing.gd",
+        "scripts/static_dressing_variety.gd"
+      ],
+      "retention": "Keep source, state variants and build inputs; alias does not authorize deletion."
     },
     {
       "id": "props/cave-events-v1/abandoned-pack",
@@ -1335,6 +1773,40 @@
       "active_paths": [],
       "binding_state": "unresolved",
       "dynamic_evidence": [],
+      "retention": "Keep source, state variants and build inputs; alias does not authorize deletion."
+    },
+    {
+      "id": "dressing/hollows-remains-v1/buried-ribs",
+      "name": "Buried ribs",
+      "category": "dressing",
+      "regions": [
+        "Fungal Hollows"
+      ],
+      "status": "current_3d",
+      "format": "3D",
+      "scene": "art/dressing/hollows-remains-v1/buried-ribs.tscn",
+      "models": [
+        "art/dressing/hollows-remains-v1/buried-ribs.glb"
+      ],
+      "aliases": [],
+      "manifest": "art/dressing/hollows-remains-v1/catalog.json",
+      "thumbnail": null,
+      "thumbnail_role": "",
+      "source": null,
+      "approval": "Current binding is not a separate concept approval",
+      "action": "none",
+      "priority": 90,
+      "notes": "",
+      "evidence": [
+        "scripts/fungal_dressing.gd"
+      ],
+      "active_paths": [
+        "art/dressing/hollows-remains-v1/buried-ribs.tscn"
+      ],
+      "binding_state": "canonical_referenced",
+      "dynamic_evidence": [
+        "scripts/fungal_dressing.gd"
+      ],
       "retention": "Keep source, state variants and build inputs; alias does not authorize deletion."
     },
     {
@@ -2353,6 +2825,40 @@
       "binding_state": "unresolved",
       "dynamic_evidence": [
         "scripts/cavern_dressing.gd"
+      ],
+      "retention": "Keep source, state variants and build inputs; alias does not authorize deletion."
+    },
+    {
+      "id": "dressing/hollows-remains-v1/cloak-helmet-mound",
+      "name": "Cloak helmet mound",
+      "category": "dressing",
+      "regions": [
+        "Fungal Hollows"
+      ],
+      "status": "current_3d",
+      "format": "3D",
+      "scene": "art/dressing/hollows-remains-v1/cloak-helmet-mound.tscn",
+      "models": [
+        "art/dressing/hollows-remains-v1/cloak-helmet-mound.glb"
+      ],
+      "aliases": [],
+      "manifest": "art/dressing/hollows-remains-v1/catalog.json",
+      "thumbnail": null,
+      "thumbnail_role": "",
+      "source": null,
+      "approval": "Current binding is not a separate concept approval",
+      "action": "none",
+      "priority": 90,
+      "notes": "",
+      "evidence": [
+        "scripts/fungal_dressing.gd"
+      ],
+      "active_paths": [
+        "art/dressing/hollows-remains-v1/cloak-helmet-mound.tscn"
+      ],
+      "binding_state": "canonical_referenced",
+      "dynamic_evidence": [
+        "scripts/fungal_dressing.gd"
       ],
       "retention": "Keep source, state variants and build inputs; alias does not authorize deletion."
     },
@@ -10713,6 +11219,40 @@
       "retention": "Keep source, state variants and build inputs; alias does not authorize deletion."
     },
     {
+      "id": "dressing/hollows-remains-v1/seated-husk",
+      "name": "Seated husk",
+      "category": "dressing",
+      "regions": [
+        "Fungal Hollows"
+      ],
+      "status": "current_3d",
+      "format": "3D",
+      "scene": "art/dressing/hollows-remains-v1/seated-husk.tscn",
+      "models": [
+        "art/dressing/hollows-remains-v1/seated-husk.glb"
+      ],
+      "aliases": [],
+      "manifest": "art/dressing/hollows-remains-v1/catalog.json",
+      "thumbnail": null,
+      "thumbnail_role": "",
+      "source": null,
+      "approval": "Current binding is not a separate concept approval",
+      "action": "none",
+      "priority": 90,
+      "notes": "",
+      "evidence": [
+        "scripts/fungal_dressing.gd"
+      ],
+      "active_paths": [
+        "art/dressing/hollows-remains-v1/seated-husk.tscn"
+      ],
+      "binding_state": "canonical_referenced",
+      "dynamic_evidence": [
+        "scripts/fungal_dressing.gd"
+      ],
+      "retention": "Keep source, state variants and build inputs; alias does not authorize deletion."
+    },
+    {
       "id": "dressing/bone-decor-v1/seated-skeleton",
       "name": "Seated skeleton",
       "category": "dressing",
@@ -14203,6 +14743,86 @@
       "retention": "Keep until curated reconciliation."
     },
     {
+      "id": "concepts/area-equipment-v1",
+      "name": "Area equipment",
+      "category": "concepts",
+      "regions": [
+        "Shared / review"
+      ],
+      "status": "review",
+      "format": "Library",
+      "scene": null,
+      "models": [],
+      "aliases": [],
+      "thumbnail": null,
+      "thumbnail_role": "Library sample",
+      "source": null,
+      "review": "art/concepts/area-equipment-v1/inspector.html",
+      "manifest": null,
+      "files": 2,
+      "bytes": 5326,
+      "action": "none",
+      "priority": 100,
+      "notes": "Browse the existing kit; a reference scan does not establish approval or obsolescence.",
+      "evidence": [],
+      "approval": "See selected concepts and provenance in the linked kit.",
+      "retention": "Keep until curated reconciliation."
+    },
+    {
+      "id": "items/area-equipment-v1",
+      "name": "Area equipment",
+      "category": "items",
+      "regions": [
+        "Shared / review"
+      ],
+      "status": "current_art",
+      "format": "Library",
+      "scene": null,
+      "models": [],
+      "aliases": [],
+      "thumbnail": "art/items/area-equipment-v1/compact64/headsmans_axe.png",
+      "thumbnail_role": "Library sample",
+      "source": null,
+      "review": null,
+      "manifest": "art/items/area-equipment-v1/catalog.json",
+      "files": 23,
+      "bytes": 69252,
+      "action": "none",
+      "priority": 100,
+      "notes": "Browse the existing kit; a reference scan does not establish approval or obsolescence.",
+      "evidence": [
+        "data/equipment/bases.json"
+      ],
+      "approval": "See selected concepts and provenance in the linked kit.",
+      "retention": "Keep until curated reconciliation."
+    },
+    {
+      "id": "source/area-equipment-v1",
+      "name": "Area equipment",
+      "category": "source",
+      "regions": [
+        "Shared / review"
+      ],
+      "status": "source",
+      "format": "Library",
+      "scene": null,
+      "models": [],
+      "aliases": [],
+      "thumbnail": "art/source/area-equipment-v1/headsmans_axe-master.png",
+      "thumbnail_role": "Library sample",
+      "source": "art/source/area-equipment-v1",
+      "review": null,
+      "manifest": "art/source/area-equipment-v1/generation.json",
+      "files": 7,
+      "bytes": 4740104,
+      "action": "none",
+      "priority": 100,
+      "notes": "Retained production inputs.",
+      "evidence": [],
+      "approval": "See selected concepts and provenance in the linked kit.",
+      "retention": "Keep until curated reconciliation."
+    },
+    {
       "id": "ui/area-routes-v1",
       "name": "Area routes",
       "category": "ui",
@@ -16789,7 +17409,7 @@
     },
     {
       "id": "archive.flower-knight-v1",
-      "name": "Flower Knight · superseded v1",
+      "name": "Flower Knight Â· superseded v1",
       "category": "concepts",
       "regions": [
         "Grove"
@@ -17070,6 +17690,58 @@
       "action": "none",
       "priority": 100,
       "notes": "Retained production inputs.",
+      "evidence": [],
+      "approval": "See selected concepts and provenance in the linked kit.",
+      "retention": "Keep until curated reconciliation."
+    },
+    {
+      "id": "ui/hollows-grove-v1",
+      "name": "Hollows grove",
+      "category": "ui",
+      "regions": [
+        "Fungal Hollows"
+      ],
+      "status": "review",
+      "format": "Library",
+      "scene": null,
+      "models": [],
+      "aliases": [],
+      "thumbnail": "art/ui/hollows-grove-v1/fairy-light-bestiary.svg",
+      "thumbnail_role": "Library sample",
+      "source": null,
+      "review": null,
+      "manifest": null,
+      "files": 24,
+      "bytes": 16654,
+      "action": "none",
+      "priority": 100,
+      "notes": "Browse the existing kit; a reference scan does not establish approval or obsolescence.",
+      "evidence": [],
+      "approval": "See selected concepts and provenance in the linked kit.",
+      "retention": "Keep until curated reconciliation."
+    },
+    {
+      "id": "concepts/hollows-grove-turnarounds-v1",
+      "name": "Hollows grove turnarounds",
+      "category": "concepts",
+      "regions": [
+        "Fungal Hollows"
+      ],
+      "status": "review",
+      "format": "Library",
+      "scene": null,
+      "models": [],
+      "aliases": [],
+      "thumbnail": "art/concepts/hollows-grove-turnarounds-v1/h1-shelfbound.png",
+      "thumbnail_role": "Library sample",
+      "source": null,
+      "review": "art/concepts/hollows-grove-turnarounds-v1/inspector.html",
+      "manifest": "art/concepts/hollows-grove-turnarounds-v1/generation.json",
+      "files": 10,
+      "bytes": 12571158,
+      "action": "none",
+      "priority": 100,
+      "notes": "Browse the existing kit; a reference scan does not establish approval or obsolescence.",
       "evidence": [],
       "approval": "See selected concepts and provenance in the linked kit.",
       "retention": "Keep until curated reconciliation."
@@ -19816,6 +20488,60 @@
       "retention": "Keep until curated reconciliation."
     },
     {
+      "id": "concepts/static-dressing-v1",
+      "name": "Static dressing",
+      "category": "concepts",
+      "regions": [
+        "Shared / review"
+      ],
+      "status": "review",
+      "format": "Library",
+      "scene": null,
+      "models": [],
+      "aliases": [],
+      "thumbnail": null,
+      "thumbnail_role": "Library sample",
+      "source": null,
+      "review": "art/concepts/static-dressing-v1/inspector.html",
+      "manifest": null,
+      "files": 2,
+      "bytes": 3216,
+      "action": "none",
+      "priority": 100,
+      "notes": "Browse the existing kit; a reference scan does not establish approval or obsolescence.",
+      "evidence": [],
+      "approval": "See selected concepts and provenance in the linked kit.",
+      "retention": "Keep until curated reconciliation."
+    },
+    {
+      "id": "source/static-dressing-v1",
+      "name": "Static dressing",
+      "category": "source",
+      "regions": [
+        "Shared / review"
+      ],
+      "status": "source",
+      "format": "Library",
+      "scene": null,
+      "models": [],
+      "aliases": [],
+      "thumbnail": "art/source/static-dressing-v1/barrel-split-master.png",
+      "thumbnail_role": "Library sample",
+      "source": "art/source/static-dressing-v1",
+      "review": null,
+      "manifest": "art/source/static-dressing-v1/generation.json",
+      "files": 11,
+      "bytes": 15313863,
+      "action": "none",
+      "priority": 100,
+      "notes": "Retained production inputs.",
+      "evidence": [
+        "art/dressing/static-variety-v1/catalog.json"
+      ],
+      "approval": "See selected concepts and provenance in the linked kit.",
+      "retention": "Keep until curated reconciliation."
+    },
+    {
       "id": "textures/stone-v1",
       "name": "Stone",
       "category": "textures",
@@ -20619,6 +21345,7 @@
       "notes": "Browse the existing kit; a reference scan does not establish approval or obsolescence.",
       "evidence": [
         "art/dressing/mine-refined-v2/prop.gd",
+        "art/dressing/static-variety-v1/presentation.gd",
         "art/dressing/wall-torch-3d-v1/torch.gd",
         "art/features/campfire-3d-v1/fire.gd",
         "art/materials/worked-props-v2/wood.tres",
@@ -20718,34 +21445,34 @@
     }
   ],
   "summary": {
-    "tracked_art_files": 8336,
-    "tracked_art_bytes": 1392873807,
-    "world_scene_files": 489,
-    "scene_objects_after_aliases": 427,
+    "tracked_art_files": 8553,
+    "tracked_art_bytes": 1428650104,
+    "world_scene_files": 512,
+    "scene_objects_after_aliases": 445,
     "status_counts": {
       "archive": 1,
       "current_2d": 37,
-      "current_3d": 220,
-      "current_art": 62,
-      "ready": 13,
-      "review": 271,
-      "source": 72
+      "current_3d": 238,
+      "current_art": 69,
+      "ready": 1,
+      "review": 275,
+      "source": 74
     },
-    "conversion_queue": 44,
-    "tracked_3d_exports": 325
+    "conversion_queue": 37,
+    "tracked_3d_exports": 343
   },
   "deliveries": [
     {
       "name": "Hollows / Grove models",
       "url": "https://github.com/jonathanvarro/Depths/pull/324",
-      "status": "Open PR; not merged in catalogue basis",
+      "status": "Merged and live (2026-11-30)",
       "head": "25b2207d39b4c836c715a7f15b4b53acea663847",
       "contents": "Six rigged creatures and three rooted-remains props. Local review: build/local-hollows-grove-v1/inspector.html."
     },
     {
       "name": "Five regional equipment pictures",
       "url": "https://github.com/jonathanvarro/Depths/pull/327",
-      "status": "Open PR; not merged in catalogue basis",
+      "status": "Merged and live (2026-11-30)",
       "head": "10c98e2c6671aaf90283ad9ba42915ae3d7a302d",
       "contents": "Rootwood maul, Spore veil, Jailer's cudgel, Sluice hammer and The Headsman's axe. Painted inventory art, not missing 3D models. Local review: build/local-area-equipment-v1/inspector.html."
     }

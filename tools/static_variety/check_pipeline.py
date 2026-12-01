@@ -39,4 +39,7 @@ for row in catalogue['assets']:
     for mesh in header['meshes']:
         for p in mesh['primitives']:
             check({'COLOR_0','TEXCOORD_0','TEXCOORD_1'}<=p['attributes'].keys(),'Physical paint channels '+row['id'])
+receipt=json.loads((ROOT/'art/dressing/static-variety-v1/provenance.json').read_text())
+for path,digest in dict(receipt['recipe_hashes'],**{'art/source/static-dressing-v1/generation.json':receipt['source_manifest_sha256']}).items():
+    check(hashlib.sha256((ROOT/path).read_bytes().replace(b'\r\n',b'\n')).hexdigest()==digest,'Portable text provenance '+path)
 print('STATIC_PIPELINE',checks,'checks passed')

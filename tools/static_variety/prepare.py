@@ -3,6 +3,9 @@ import json,hashlib,html
 from pathlib import Path
 ROOT=Path(__file__).resolve().parents[2]
 ART=ROOT/'art/dressing/static-variety-v1'
+def text_hash(path):
+    # Git normalises tracked text to LF; provenance survives Windows checkouts.
+    return hashlib.sha256(path.read_bytes().replace(b'\r\n',b'\n')).hexdigest()
 data=json.loads((ART/'catalog.json').read_text())
 for row in data['assets']:
     ident=row['id'];assert hashlib.sha256((ROOT/row['source']).read_bytes()).hexdigest()==row['source_sha256']
@@ -14,10 +17,10 @@ for row in data['assets']:
         f'metadata/asset_id="{ident}"',f'metadata/family="{row["family"]}"','metadata/floor_origin=true',
         '[node name="Model" parent="." instance=ExtResource("model")]',''])
     (ART/(ident+'.tscn')).write_text(text)
-receipt={'issue':332,'source_manifest_sha256':hashlib.sha256((ROOT/'art/source/static-dressing-v1/generation.json').read_bytes()).hexdigest(),
+receipt={'issue':332,'text_hash_normalization':'LF','source_manifest_sha256':text_hash(ROOT/'art/source/static-dressing-v1/generation.json'),
          'tools':{'image':'Built-in image_gen, one original transparent source per prop','shape':'TripoSG / ComfyUI 0.46.0, local shape-only workflow','cleanup':'Blender 5.2.3 LTS','runtime':'Godot 4.7.2 Mobile'},
          'shape_recipe':{'seed':42,'steps':25,'guidance':7.0,'octree_depth':8,'precision':'fp16','mask':'LoadImage background mask -> InvertMask -> explicit object alpha','texturing':'No AI texturer used'},
-         'recipe_hashes':{p:hashlib.sha256((ROOT/p).read_bytes()).hexdigest() for p in ['tools/triposg/generate.py','tools/static_variety/finish_meshes.py','art/dressing/static-variety-v1/bark.gdshader','art/dressing/static-variety-v1/barrel.gdshader']},
+         'recipe_hashes':{p:text_hash(ROOT/p) for p in ['tools/triposg/generate.py','tools/static_variety/finish_meshes.py','art/dressing/static-variety-v1/bark.gdshader','art/dressing/static-variety-v1/barrel.gdshader']},
          'local_raw':'build/local-static-dressing-v1/raw-explicit-alpha','retained_initial_trials':'build/local-static-dressing-v1/raw','editable_masters':'build/local-static-dressing-v1/masters',
          'materials':'Shared worked-props-v2 Wood/Stone/Iron plus shared Bark and Barrel shaders; physical UVs, opaque vertex colours, no texture atlases.',
          'assets':[{k:r[k] for k in ['id','source_sha256','raw_file','raw_sha256','sha256']} for r in data['assets']]}

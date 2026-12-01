@@ -398,7 +398,7 @@ def write(root, out, data):
                '- Keep enemy sprite fallbacks while `enemy_models` remains an option.',
                '- Update known aliases and the callers, review galleries and build recipes together before removing a visual file.',
                '- Keep approved source paintings, editable masters, licences, generation prompts and provenance.',
-               '- Refresh pending-delivery records when PRs #324/#327 merge; their absence from this checkout does not mean those assets need recreating.',
+               '- PRs #324/#327 are merged and live; retain their source concepts and enemy sprite fallbacks rather than commissioning duplicates.',
                '- No other art deletion is justified by this static audit alone.', '']
     (out/'cleanup-report.md').write_text('\n'.join(report),encoding='utf-8')
     print(json.dumps(data['summary'],indent=2))

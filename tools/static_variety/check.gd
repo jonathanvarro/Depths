@@ -147,6 +147,8 @@ func live_checks() -> void:
 	var main=load("res://scenes/main.tscn").instantiate();main.play_opening=false;main.wandering=false;main.floor_seed=31;root.add_child(main);await settle(10)
 	for area in ["mines","damp","hollows","grove","fortress","jail","galleries","reservoir","cavern"]:
 		main._go_to_area(area,main.Arrival.FROM_ABOVE);await settle(8)
+		# Inspect dressing without the transient area-arrival caption over it.
+		main._message_label.hide()
 		verify_placement(main._level,main._map,area,31)
 		var branch=main._level.get_node_or_null("StaticVariety")
 		check(branch!=null,"Main invokes variety "+area)
@@ -154,8 +156,8 @@ func live_checks() -> void:
 			var subject: Node3D=branch.get_child(0)
 			var cell: Vector2i=subject.get_meta("variety_cell")
 			for side: Vector2i in Variety.SIDES:
-				var from:=cell-side*2
-				if main._map.is_passable(from) and main._map.linked(from,from+side) and main._map.linked(from+side,cell) and not main._map.encounter_zones.has(from):
+				var from:=cell-side
+				if main._map.is_passable(from) and main._map.linked(from,cell) and not main._map.encounter_zones.has(from):
 					main._party.place(main._map,from);main._party.facing=main.Party.DIRECTIONS.find(side);main._party.rotation.y=-main._party.facing*PI/2
 					for dimensions in [Vector2i(1278,590),Vector2i(844,390)]:
 						root.size=dimensions;main.simulate_phone_safe_area=true;await settle(8);await shot("live-"+area+"-"+str(dimensions.x))

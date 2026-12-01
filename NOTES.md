@@ -13,6 +13,12 @@ Format:
 
 ---
 
+## 2026-12-01 – ChatGPT (static dressing variety, #332)
+- Did: nine original transparent three-quarter source paintings and cleaned local TripoSG props: two logs, stump, rounded/upright/slab rocks, collapsed crate, split barrel and dented bucket. Sources/prompts/hashes retained in `art/source/static-dressing-v1`; solid floor-registered GLBs/scenes under `art/dressing/static-variety-v1`. Shared physical-grain materials, 1300–2000 triangles, 1–2 draws. Raw trials and editable masters stay local.
+- Integration: sparse seeded wall-edge variety after existing dressers, at most six per supported area. Keeps interactions, sites, fights, floor cuts, water, slopes and furniture/machinery footprints clear; Main's Cavern grounding runs once. No gameplay RNG/map/save schema changes. Synced main including live Hollows models. Refreshed library and removed stale pending labels for merged #324/#327.
+- Validation: 4,624 headless checks before sync; 4,677 native checks / 53 captures after sync, 73 pipeline checks and 10 catalogue regressions pass. Private desktop never displayed and test never foreground; owner saves/settings untouched. Review: `build/local-static-dressing-v1/inspector.html`; contract: `docs/static-dressing-variety.md`.
+- Watch out: LoadImage's background mask made over-half-canvas subjects reconstruct negative mass; terminal generator now explicitly inverts it before TripoSG. BiRefNet unchanged; whole batch regenerated, original raw trials retained. Physical iPhone and owner style/play review remain. Next art: Goblin stash, ancient stonework, adapt Lamp-eaters' lamp; existing seam/gate need binding review, not duplicate models.
+
 ## 2026-11-30 – Claude (art catalogue merged; Hollows sprite fallbacks)
 - Did: merged ChatGPT's PR #329 (art library catalogue; it removed only nine .png.import files under a .gdignore). Gave the five Hollows creatures their own sprite fallbacks, rendered from their models (`art/enemies/hollows-grove-v1/sprites`, `tools/art/render_hollows_fallbacks.gd` + `build_hollows_fallbacks.py`), in place of the borrowed hollow-miner/brute/guard sprites.
 - Not done: creature outlines on the map. The owner's 2026-11-23 playtest rule is that monster spawns have no map mark, so the `-map.svg` contours (Damp and Hollows) stay unused unless the owner changes that.

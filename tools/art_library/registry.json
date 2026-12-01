@@ -112,139 +112,220 @@
       ],
       "action": "keep_2d",
       "notes": "Thin silk dressing is intentionally a surface treatment; do not put it through automatic solid-object generation. Passage webs have their own authored bowed meshes."
-    }
-  ],
-  "concepts": [
+    },
     {
       "id": "hollows.fairy-light",
       "name": "Fairy light",
-      "category": "enemies",
       "regions": [
         "Fungal Hollows"
       ],
-      "status": "ready",
-      "format": "3D delivery",
       "thumbnail": "art/concepts/fungal-hollows-grove-v1/01-fairy-light.png",
       "thumbnail_role": "Approved concept, not a model render",
       "source": "art/concepts/fungal-hollows-grove-v1/01-fairy-light.png",
       "approval": "Owner accepted the concept and turnaround proportions; docs/fungal-hollows-grove-concepts.md, PR #324.",
-      "action": "pending_integration",
+      "action": "none",
       "priority": 20,
-      "notes": "Neutral/curious role; no hostile encounter or useful-light mechanic implied. Rigged model delivered in open PR #324; not in this checkout.",
-      "delivery": "https://github.com/jonathanvarro/Depths/pull/324"
+      "notes": "PR #324 merged and live; keep sprite fallbacks. Local review: build/local-hollows-grove-v1/inspector.html.",
+      "scene": "art/enemies/hollows-grove-v1/fairy-light.tscn"
     },
     {
       "id": "hollows.shelfbound",
       "name": "Shelfbound",
-      "category": "enemies",
       "regions": [
         "Fungal Hollows"
       ],
-      "status": "ready",
-      "format": "3D delivery",
       "thumbnail": "art/concepts/fungal-hollows-grove-v1/02-shelf-fungus-hollow.png",
       "thumbnail_role": "Approved concept, not a model render",
       "source": "art/concepts/fungal-hollows-grove-v1/02-shelf-fungus-hollow.png",
       "approval": "Owner accepted concept and proportions; PR #324.",
-      "action": "pending_integration",
+      "action": "none",
       "priority": 21,
-      "notes": "Original rigged ordinary-creature model delivered in open PR #324. Live assignment remains separate.",
-      "delivery": "https://github.com/jonathanvarro/Depths/pull/324"
+      "notes": "PR #324 merged and live; keep sprite fallbacks. Local review: build/local-hollows-grove-v1/inspector.html.",
+      "scene": "art/enemies/hollows-grove-v1/shelfbound.tscn"
     },
     {
       "id": "hollows.root-brute",
       "name": "Root Brute",
-      "category": "enemies",
       "regions": [
         "Fungal Hollows"
       ],
-      "status": "ready",
-      "format": "3D delivery",
       "thumbnail": "art/concepts/fungal-hollows-grove-v1/03-hollows-brute.png",
       "thumbnail_role": "Approved concept, not a model render",
       "source": "art/concepts/fungal-hollows-grove-v1/03-hollows-brute.png",
       "approval": "Owner accepted concept and proportions; PR #324.",
-      "action": "pending_integration",
+      "action": "none",
       "priority": 22,
-      "notes": "Rigged aggressive elite delivered in open PR #324; do not generate again.",
-      "delivery": "https://github.com/jonathanvarro/Depths/pull/324"
+      "notes": "PR #324 merged and live; keep sprite fallbacks. Local review: build/local-hollows-grove-v1/inspector.html.",
+      "scene": "art/enemies/hollows-grove-v1/root-brute.tscn"
     },
     {
       "id": "hollows.hollow-sentinel",
       "name": "Hollow Sentinel",
-      "category": "enemies",
       "regions": [
         "Fungal Hollows"
       ],
-      "status": "ready",
-      "format": "3D delivery",
       "thumbnail": "art/concepts/fungal-hollows-grove-v1/06-armoured-elite.png",
       "thumbnail_role": "Approved concept, not a model render",
       "source": "art/concepts/fungal-hollows-grove-v1/06-armoured-elite.png",
       "approval": "Owner accepted concept and proportions; PR #324.",
-      "action": "pending_integration",
+      "action": "none",
       "priority": 23,
-      "notes": "Rigged armoured elite delivered in open PR #324, with separate hand-bound poleaxe.",
-      "delivery": "https://github.com/jonathanvarro/Depths/pull/324"
+      "notes": "PR #324 merged and live; keep sprite fallbacks. Local review: build/local-hollows-grove-v1/inspector.html.",
+      "scene": "art/enemies/hollows-grove-v1/hollow-sentinel.tscn"
     },
     {
       "id": "hollows.fallen-explorer",
       "name": "Fallen Explorer",
-      "category": "enemies",
       "regions": [
         "Fungal Hollows"
       ],
-      "status": "ready",
-      "format": "3D delivery",
       "thumbnail": "art/concepts/fungal-hollows-grove-v1/07-fallen-hollow.png",
       "thumbnail_role": "Approved concept, not a model render",
       "source": "art/concepts/fungal-hollows-grove-v1/07-fallen-hollow.png",
       "approval": "Owner accepted concept and proportions; PR #324.",
-      "action": "pending_integration",
+      "action": "none",
       "priority": 24,
-      "notes": "Rigged creature delivered in open PR #324; distinct from anonymous static bodies.",
-      "delivery": "https://github.com/jonathanvarro/Depths/pull/324"
+      "notes": "PR #324 merged and live; keep sprite fallbacks. Local review: build/local-hollows-grove-v1/inspector.html.",
+      "scene": "art/enemies/hollows-grove-v1/fallen-explorer.tscn"
     },
     {
       "id": "grove.flower-knight",
-      "name": "Flower Knight · masculine v2",
-      "category": "enemies",
+      "name": "Flower Knight Â· masculine v2",
       "regions": [
         "Grove"
       ],
-      "status": "ready",
-      "format": "3D delivery",
       "thumbnail": "art/concepts/fungal-hollows-grove-v1/08-grove-secret-boss-v2.png",
       "thumbnail_role": "Approved concept, not a model render",
       "source": "art/concepts/fungal-hollows-grove-v1/08-grove-secret-boss-v2.png",
       "approval": "Owner explicitly accepted masculine v2 and turnaround proportions; PR #324.",
-      "action": "pending_integration",
+      "action": "none",
       "priority": 25,
-      "notes": "Rigged secret boss delivered in open PR #324. Existing Heartrot gameplay/arena reconciliation remains separate.",
-      "delivery": "https://github.com/jonathanvarro/Depths/pull/324"
+      "notes": "PR #324 merged and live; keep sprite fallbacks. Local review: build/local-hollows-grove-v1/inspector.html.",
+      "scene": "art/enemies/hollows-grove-v1/flower-knight.tscn"
     },
     {
+      "id": "dressing.static-variety.fallen-log-long",
+      "name": "Fallen Log Long",
+      "scene": "art/dressing/static-variety-v1/fallen-log-long.tscn",
+      "source": "art/source/static-dressing-v1/fallen-log-long-master.png",
+      "thumbnail": "art/source/static-dressing-v1/fallen-log-long-master.png",
+      "thumbnail_role": "Source painting, not a model render",
+      "action": "none",
+      "priority": 35,
+      "notes": "Nine-prop static variety batch (#332). Sparse seeded wall-edge dressing; no loot or interaction. Native review: build/local-static-dressing-v1/inspector.html."
+    },
+    {
+      "id": "dressing.static-variety.fallen-log-knotted",
+      "name": "Fallen Log Knotted",
+      "scene": "art/dressing/static-variety-v1/fallen-log-knotted.tscn",
+      "source": "art/source/static-dressing-v1/fallen-log-knotted-master.png",
+      "thumbnail": "art/source/static-dressing-v1/fallen-log-knotted-master.png",
+      "thumbnail_role": "Source painting, not a model render",
+      "action": "none",
+      "priority": 35,
+      "notes": "Nine-prop static variety batch (#332). Sparse seeded wall-edge dressing; no loot or interaction. Native review: build/local-static-dressing-v1/inspector.html."
+    },
+    {
+      "id": "dressing.static-variety.sawn-stump",
+      "name": "Sawn Stump",
+      "scene": "art/dressing/static-variety-v1/sawn-stump.tscn",
+      "source": "art/source/static-dressing-v1/sawn-stump-master.png",
+      "thumbnail": "art/source/static-dressing-v1/sawn-stump-master.png",
+      "thumbnail_role": "Source painting, not a model render",
+      "action": "none",
+      "priority": 35,
+      "notes": "Nine-prop static variety batch (#332). Sparse seeded wall-edge dressing; no loot or interaction. Native review: build/local-static-dressing-v1/inspector.html."
+    },
+    {
+      "id": "dressing.static-variety.boulder-rounded",
+      "name": "Boulder Rounded",
+      "scene": "art/dressing/static-variety-v1/boulder-rounded.tscn",
+      "source": "art/source/static-dressing-v1/boulder-rounded-master.png",
+      "thumbnail": "art/source/static-dressing-v1/boulder-rounded-master.png",
+      "thumbnail_role": "Source painting, not a model render",
+      "action": "none",
+      "priority": 35,
+      "notes": "Nine-prop static variety batch (#332). Sparse seeded wall-edge dressing; no loot or interaction. Native review: build/local-static-dressing-v1/inspector.html."
+    },
+    {
+      "id": "dressing.static-variety.rock-upright",
+      "name": "Rock Upright",
+      "scene": "art/dressing/static-variety-v1/rock-upright.tscn",
+      "source": "art/source/static-dressing-v1/rock-upright-master.png",
+      "thumbnail": "art/source/static-dressing-v1/rock-upright-master.png",
+      "thumbnail_role": "Source painting, not a model render",
+      "action": "none",
+      "priority": 35,
+      "notes": "Nine-prop static variety batch (#332). Sparse seeded wall-edge dressing; no loot or interaction. Native review: build/local-static-dressing-v1/inspector.html."
+    },
+    {
+      "id": "dressing.static-variety.slab-low",
+      "name": "Slab Low",
+      "scene": "art/dressing/static-variety-v1/slab-low.tscn",
+      "source": "art/source/static-dressing-v1/slab-low-master.png",
+      "thumbnail": "art/source/static-dressing-v1/slab-low-master.png",
+      "thumbnail_role": "Source painting, not a model render",
+      "action": "none",
+      "priority": 35,
+      "notes": "Nine-prop static variety batch (#332). Sparse seeded wall-edge dressing; no loot or interaction. Native review: build/local-static-dressing-v1/inspector.html."
+    },
+    {
+      "id": "dressing.static-variety.crate-collapsed",
+      "name": "Crate Collapsed",
+      "scene": "art/dressing/static-variety-v1/crate-collapsed.tscn",
+      "source": "art/source/static-dressing-v1/crate-collapsed-master.png",
+      "thumbnail": "art/source/static-dressing-v1/crate-collapsed-master.png",
+      "thumbnail_role": "Source painting, not a model render",
+      "action": "none",
+      "priority": 35,
+      "notes": "Nine-prop static variety batch (#332). Sparse seeded wall-edge dressing; no loot or interaction. Native review: build/local-static-dressing-v1/inspector.html."
+    },
+    {
+      "id": "dressing.static-variety.barrel-split",
+      "name": "Barrel Split",
+      "scene": "art/dressing/static-variety-v1/barrel-split.tscn",
+      "source": "art/source/static-dressing-v1/barrel-split-master.png",
+      "thumbnail": "art/source/static-dressing-v1/barrel-split-master.png",
+      "thumbnail_role": "Source painting, not a model render",
+      "action": "none",
+      "priority": 35,
+      "notes": "Nine-prop static variety batch (#332). Sparse seeded wall-edge dressing; no loot or interaction. Native review: build/local-static-dressing-v1/inspector.html."
+    },
+    {
+      "id": "dressing.static-variety.ore-bucket-dented",
+      "name": "Ore Bucket Dented",
+      "scene": "art/dressing/static-variety-v1/ore-bucket-dented.tscn",
+      "source": "art/source/static-dressing-v1/ore-bucket-dented-master.png",
+      "thumbnail": "art/source/static-dressing-v1/ore-bucket-dented-master.png",
+      "thumbnail_role": "Source painting, not a model render",
+      "action": "none",
+      "priority": 35,
+      "notes": "Nine-prop static variety batch (#332). Sparse seeded wall-edge dressing; no loot or interaction. Native review: build/local-static-dressing-v1/inspector.html."
+    }
+  ],
+  "concepts": [
+    {
       "id": "hollows.rooted-remains",
-      "name": "Rooted Remains · three props",
+      "name": "Rooted Remains Â· three props",
       "category": "props",
       "regions": [
         "Fungal Hollows",
         "Grove"
       ],
-      "status": "ready",
-      "format": "3D delivery",
+      "status": "current_art",
+      "format": "3D library",
       "thumbnail": "art/concepts/fungal-hollows-grove-v1/05-rooted-remains-decor.png",
       "thumbnail_role": "Approved concept, not a model render",
       "source": "art/concepts/fungal-hollows-grove-v1/05-rooted-remains-decor.png",
       "approval": "Owner accepted this decor direction; PR #324.",
-      "action": "pending_integration",
+      "action": "none",
       "priority": 26,
-      "notes": "Three grounded anonymous static props delivered in open PR #324; dressing placement pending.",
+      "notes": "PR #324 merged; three anonymous grounded props placed by scripts/fungal_dressing.gd. Local review: build/local-hollows-grove-v1/inspector.html.",
       "delivery": "https://github.com/jonathanvarro/Depths/pull/324"
     },
     {
       "id": "archive.flower-knight-v1",
-      "name": "Flower Knight · superseded v1",
+      "name": "Flower Knight Â· superseded v1",
       "category": "concepts",
       "regions": [
         "Grove"
@@ -267,14 +348,14 @@
         "Fungal Hollows",
         "Grove"
       ],
-      "status": "ready",
+      "status": "current_art",
       "format": "Inventory picture",
       "thumbnail": null,
       "thumbnail_role": "",
       "approval": "Artwork delivered; owner style review remains.",
       "action": "none",
       "priority": 30,
-      "notes": "Finished 128px/direct 64px inventory art with base-icon bindings in PR #327. No 3D conversion requested for this icon. Local review: build/local-area-equipment-v1/inspector.html.",
+      "notes": "PR #327 merged; icon bound in data/gear/bases.json. Inventory picture, not a 3D conversion request. Local review: build/local-area-equipment-v1/inspector.html.",
       "delivery": "https://github.com/jonathanvarro/Depths/pull/327"
     },
     {
@@ -285,14 +366,14 @@
         "Fungal Hollows",
         "Grove"
       ],
-      "status": "ready",
+      "status": "current_art",
       "format": "Inventory picture",
       "thumbnail": null,
       "thumbnail_role": "",
       "approval": "Artwork delivered; owner style review remains.",
       "action": "none",
       "priority": 30,
-      "notes": "Finished 128px/direct 64px inventory art with base-icon bindings in PR #327. No 3D conversion requested for this icon. Local review: build/local-area-equipment-v1/inspector.html.",
+      "notes": "PR #327 merged; icon bound in data/gear/bases.json. Inventory picture, not a 3D conversion request. Local review: build/local-area-equipment-v1/inspector.html.",
       "delivery": "https://github.com/jonathanvarro/Depths/pull/327"
     },
     {
@@ -303,14 +384,14 @@
         "Goblin Fortress",
         "Jail"
       ],
-      "status": "ready",
+      "status": "current_art",
       "format": "Inventory picture",
       "thumbnail": null,
       "thumbnail_role": "",
       "approval": "Artwork delivered; owner style review remains.",
       "action": "none",
       "priority": 30,
-      "notes": "Finished 128px/direct 64px inventory art with base-icon bindings in PR #327. No 3D conversion requested for this icon. Local review: build/local-area-equipment-v1/inspector.html.",
+      "notes": "PR #327 merged; icon bound in data/gear/bases.json. Inventory picture, not a 3D conversion request. Local review: build/local-area-equipment-v1/inspector.html.",
       "delivery": "https://github.com/jonathanvarro/Depths/pull/327"
     },
     {
@@ -321,14 +402,14 @@
         "Drowned Galleries",
         "Black Reservoir"
       ],
-      "status": "ready",
+      "status": "current_art",
       "format": "Inventory picture",
       "thumbnail": null,
       "thumbnail_role": "",
       "approval": "Artwork delivered; owner style review remains.",
       "action": "none",
       "priority": 30,
-      "notes": "Finished 128px/direct 64px inventory art with base-icon bindings in PR #327. No 3D conversion requested for this icon. Local review: build/local-area-equipment-v1/inspector.html.",
+      "notes": "PR #327 merged; icon bound in data/gear/bases.json. Inventory picture, not a 3D conversion request. Local review: build/local-area-equipment-v1/inspector.html.",
       "delivery": "https://github.com/jonathanvarro/Depths/pull/327"
     },
     {
@@ -338,14 +419,14 @@
       "regions": [
         "Execution Halls"
       ],
-      "status": "ready",
+      "status": "current_art",
       "format": "Inventory picture",
       "thumbnail": null,
       "thumbnail_role": "",
       "approval": "Artwork delivered; owner style review remains.",
       "action": "none",
       "priority": 30,
-      "notes": "Finished 128px/direct 64px inventory art with base-icon bindings in PR #327. No 3D conversion requested for this icon. Local review: build/local-area-equipment-v1/inspector.html.",
+      "notes": "PR #327 merged; icon bound in data/gear/bases.json. Inventory picture, not a 3D conversion request. Local review: build/local-area-equipment-v1/inspector.html.",
       "delivery": "https://github.com/jonathanvarro/Depths/pull/327"
     }
   ],
@@ -353,14 +434,14 @@
     {
       "name": "Hollows / Grove models",
       "url": "https://github.com/jonathanvarro/Depths/pull/324",
-      "status": "Open PR; not merged in catalogue basis",
+      "status": "Merged and live (2026-11-30)",
       "head": "25b2207d39b4c836c715a7f15b4b53acea663847",
       "contents": "Six rigged creatures and three rooted-remains props. Local review: build/local-hollows-grove-v1/inspector.html."
     },
     {
       "name": "Five regional equipment pictures",
       "url": "https://github.com/jonathanvarro/Depths/pull/327",
-      "status": "Open PR; not merged in catalogue basis",
+      "status": "Merged and live (2026-11-30)",
       "head": "10c98e2c6671aaf90283ad9ba42915ae3d7a302d",
       "contents": "Rootwood maul, Spore veil, Jailer's cudgel, Sluice hammer and The Headsman's axe. Painted inventory art, not missing 3D models. Local review: build/local-area-equipment-v1/inspector.html."
     }

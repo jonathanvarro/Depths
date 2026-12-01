@@ -93,6 +93,10 @@ is `art/concepts/static-dressing-v1/inspector.html`.
 
 ## Verification
 
+After syncing the live Hollows integration: 4,677 native checks / 53 captures,
+73 source/pipeline checks and ten catalogue regressions pass. Earlier headless
+placement/model checks passed 4,624 assertions. No physical iPhone run yet.
+
 `tools/static_variety/check_pipeline.py` checks source hashes/alpha, model hashes,
 static opaque GLB data and physical paint channels, plus the alpha regression.
 Run it with Python/Pillow. `tools/static_variety/check.gd` verifies the native

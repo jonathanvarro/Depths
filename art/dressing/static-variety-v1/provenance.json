@@ -1,6 +1,7 @@
 {
   "issue": 332,
-  "source_manifest_sha256": "11f91f4e8c5c0ad6bcf368e0c12787810f272ee11ef4c2cc63b87b8f3a8968f5",
+  "text_hash_normalization": "LF",
+  "source_manifest_sha256": "a11c70c9adef335db77c32adb73f9c5a278615cb79c8b53676aa30dae8e9b612",
   "tools": {
     "image": "Built-in image_gen, one original transparent source per prop",
     "shape": "TripoSG / ComfyUI 0.46.0, local shape-only workflow",
