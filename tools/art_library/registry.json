@@ -191,6 +191,7 @@
     {
       "id": "grove.flower-knight",
       "name": "Flower Knight Â· masculine v2",
+      "category": "enemies",
       "regions": [
         "Grove"
       ],
@@ -301,6 +302,105 @@
       "action": "none",
       "priority": 35,
       "notes": "Nine-prop static variety batch (#332). Sparse seeded wall-edge dressing; no loot or interaction. Native review: build/local-static-dressing-v1/inspector.html."
+    },
+    {
+      "id": "dressing.regional-variety.hollows-cup-fungus",
+      "name": "Veined cup fungus",
+      "scene": "art/dressing/regional-variety-v1/hollows-cup-fungus.tscn",
+      "source": "art/source/regional-dressing-v1/hollows-cup-fungus-master.png",
+      "thumbnail": "art/source/regional-dressing-v1/hollows-cup-fungus-master.png",
+      "thumbnail_role": "Source painting, not a model render",
+      "action": "none",
+      "priority": 36,
+      "notes": "Regional dressing (#334), Fungal Hollows. Sparse seeded wall-edge dressing with the #332 pool; no loot or interaction. Native review: build/local-regional-dressing-3d-v1."
+    },
+    {
+      "id": "dressing.regional-variety.hollows-split-bole",
+      "name": "Hollow fungal bole",
+      "scene": "art/dressing/regional-variety-v1/hollows-split-bole.tscn",
+      "source": "art/source/regional-dressing-v1/hollows-split-bole-master.png",
+      "thumbnail": "art/source/regional-dressing-v1/hollows-split-bole-master.png",
+      "thumbnail_role": "Source painting, not a model render",
+      "action": "none",
+      "priority": 36,
+      "notes": "Regional dressing (#334), Fungal Hollows. Sparse seeded wall-edge dressing with the #332 pool; no loot or interaction. Native review: build/local-regional-dressing-3d-v1."
+    },
+    {
+      "id": "dressing.regional-variety.hollows-hanging-lobe",
+      "name": "Pendant fungal lobe",
+      "scene": "art/dressing/regional-variety-v1/hollows-hanging-lobe.tscn",
+      "source": "art/source/regional-dressing-v1/hollows-hanging-lobe-master.png",
+      "thumbnail": "art/source/regional-dressing-v1/hollows-hanging-lobe-master.png",
+      "thumbnail_role": "Source painting, not a model render",
+      "action": "none",
+      "priority": 36,
+      "notes": "Regional dressing (#334), Fungal Hollows. Sparse seeded wall-edge dressing with the #332 pool; no loot or interaction. Native review: build/local-regional-dressing-3d-v1."
+    },
+    {
+      "id": "dressing.regional-variety.jail-ration-bowl",
+      "name": "Dented ration bowl",
+      "scene": "art/dressing/regional-variety-v1/jail-ration-bowl.tscn",
+      "source": "art/source/regional-dressing-v1/jail-ration-bowl-master.png",
+      "thumbnail": "art/source/regional-dressing-v1/jail-ration-bowl-master.png",
+      "thumbnail_role": "Source painting, not a model render",
+      "action": "none",
+      "priority": 36,
+      "notes": "Regional dressing (#334), Jail. Sparse seeded wall-edge dressing with the #332 pool; no loot or interaction. Native review: build/local-regional-dressing-3d-v1."
+    },
+    {
+      "id": "dressing.regional-variety.jail-wooden-headrest",
+      "name": "Worn wooden headrest",
+      "scene": "art/dressing/regional-variety-v1/jail-wooden-headrest.tscn",
+      "source": "art/source/regional-dressing-v1/jail-wooden-headrest-master.png",
+      "thumbnail": "art/source/regional-dressing-v1/jail-wooden-headrest-master.png",
+      "thumbnail_role": "Source painting, not a model render",
+      "action": "none",
+      "priority": 36,
+      "notes": "Regional dressing (#334), Jail. Sparse seeded wall-edge dressing with the #332 pool; no loot or interaction. Native review: build/local-regional-dressing-3d-v1."
+    },
+    {
+      "id": "dressing.regional-variety.jail-folded-blanket",
+      "name": "Coarse folded blanket",
+      "scene": "art/dressing/regional-variety-v1/jail-folded-blanket.tscn",
+      "source": "art/source/regional-dressing-v1/jail-folded-blanket-master.png",
+      "thumbnail": "art/source/regional-dressing-v1/jail-folded-blanket-master.png",
+      "thumbnail_role": "Source painting, not a model render",
+      "action": "none",
+      "priority": 36,
+      "notes": "Regional dressing (#334), Jail. Sparse seeded wall-edge dressing with the #332 pool; no loot or interaction. Native review: build/local-regional-dressing-3d-v1."
+    },
+    {
+      "id": "dressing.regional-variety.waterworks-drain-elbow",
+      "name": "Silted ceramic drain elbow",
+      "scene": "art/dressing/regional-variety-v1/waterworks-drain-elbow.tscn",
+      "source": "art/source/regional-dressing-v1/waterworks-drain-elbow-master.png",
+      "thumbnail": "art/source/regional-dressing-v1/waterworks-drain-elbow-master.png",
+      "thumbnail_role": "Source painting, not a model render",
+      "action": "none",
+      "priority": 36,
+      "notes": "Regional dressing (#334), Drowned Galleries / Black Reservoir. Sparse seeded wall-edge dressing with the #332 pool; no loot or interaction. Native review: build/local-regional-dressing-3d-v1."
+    },
+    {
+      "id": "dressing.regional-variety.waterworks-fish-trap",
+      "name": "Worn wicker fish trap",
+      "scene": "art/dressing/regional-variety-v1/waterworks-fish-trap.tscn",
+      "source": "art/source/regional-dressing-v1/waterworks-fish-trap-master.png",
+      "thumbnail": "art/source/regional-dressing-v1/waterworks-fish-trap-master.png",
+      "thumbnail_role": "Source painting, not a model render",
+      "action": "none",
+      "priority": 36,
+      "notes": "Regional dressing (#334), Drowned Galleries / Black Reservoir. Sparse seeded wall-edge dressing with the #332 pool; no loot or interaction. Native review: build/local-regional-dressing-3d-v1."
+    },
+    {
+      "id": "dressing.regional-variety.waterworks-mooring-post",
+      "name": "Waterlogged mooring post",
+      "scene": "art/dressing/regional-variety-v1/waterworks-mooring-post.tscn",
+      "source": "art/source/regional-dressing-v1/waterworks-mooring-post-master.png",
+      "thumbnail": "art/source/regional-dressing-v1/waterworks-mooring-post-master.png",
+      "thumbnail_role": "Source painting, not a model render",
+      "action": "none",
+      "priority": 36,
+      "notes": "Regional dressing (#334), Drowned Galleries / Black Reservoir. Sparse seeded wall-edge dressing with the #332 pool; no loot or interaction. Native review: build/local-regional-dressing-3d-v1."
     }
   ],
   "concepts": [
@@ -428,6 +528,207 @@
       "priority": 30,
       "notes": "PR #327 merged; icon bound in data/gear/bases.json. Inventory picture, not a 3D conversion request. Local review: build/local-area-equipment-v1/inspector.html.",
       "delivery": "https://github.com/jonathanvarro/Depths/pull/327"
+    },
+    {
+      "id": "regional.dressing.hollows-cup-fungus",
+      "name": "Veined cup fungus",
+      "category": "dressing",
+      "regions": [
+        "Fungal Hollows"
+      ],
+      "status": "source",
+      "format": "Source painting",
+      "scene": null,
+      "models": [],
+      "aliases": [],
+      "thumbnail": "art/source/regional-dressing-v1/hollows-cup-fungus-master.png",
+      "thumbnail_role": "New source proposal, not a model render",
+      "source": "art/source/regional-dressing-v1/hollows-cup-fungus-master.png",
+      "review": "art/concepts/regional-dressing-v1/inspector.html",
+      "manifest": "art/source/regional-dressing-v1/generation.json",
+      "approval": "New source proposal; owner model/style review remains.",
+      "action": "none",
+      "priority": 40,
+      "notes": "#334 source; converted 2026-12-01 to art/dressing/regional-variety-v1/hollows-cup-fungus.tscn (1400 triangles, floor mount). Placement: scripts/static_dressing_variety.gd regional pools."
+    },
+    {
+      "id": "regional.dressing.hollows-split-bole",
+      "name": "Hollow fungal bole",
+      "category": "dressing",
+      "regions": [
+        "Fungal Hollows"
+      ],
+      "status": "source",
+      "format": "Source painting",
+      "scene": null,
+      "models": [],
+      "aliases": [],
+      "thumbnail": "art/source/regional-dressing-v1/hollows-split-bole-master.png",
+      "thumbnail_role": "New source proposal, not a model render",
+      "source": "art/source/regional-dressing-v1/hollows-split-bole-master.png",
+      "review": "art/concepts/regional-dressing-v1/inspector.html",
+      "manifest": "art/source/regional-dressing-v1/generation.json",
+      "approval": "New source proposal; owner model/style review remains.",
+      "action": "none",
+      "priority": 40,
+      "notes": "#334 source; converted 2026-12-01 to art/dressing/regional-variety-v1/hollows-split-bole.tscn (1800 triangles, floor mount). Placement: scripts/static_dressing_variety.gd regional pools."
+    },
+    {
+      "id": "regional.dressing.hollows-hanging-lobe",
+      "name": "Pendant fungal lobe",
+      "category": "dressing",
+      "regions": [
+        "Fungal Hollows"
+      ],
+      "status": "source",
+      "format": "Source painting",
+      "scene": null,
+      "models": [],
+      "aliases": [],
+      "thumbnail": "art/source/regional-dressing-v1/hollows-hanging-lobe-master.png",
+      "thumbnail_role": "New source proposal, not a model render",
+      "source": "art/source/regional-dressing-v1/hollows-hanging-lobe-master.png",
+      "review": "art/concepts/regional-dressing-v1/inspector.html",
+      "manifest": "art/source/regional-dressing-v1/generation.json",
+      "approval": "New source proposal; owner model/style review remains.",
+      "action": "none",
+      "priority": 40,
+      "notes": "#334 source; converted 2026-12-01 to art/dressing/regional-variety-v1/hollows-hanging-lobe.tscn (1600 triangles, ceiling mount). Placement: scripts/static_dressing_variety.gd regional pools."
+    },
+    {
+      "id": "regional.dressing.jail-ration-bowl",
+      "name": "Dented ration bowl",
+      "category": "dressing",
+      "regions": [
+        "Jail"
+      ],
+      "status": "source",
+      "format": "Source painting",
+      "scene": null,
+      "models": [],
+      "aliases": [],
+      "thumbnail": "art/source/regional-dressing-v1/jail-ration-bowl-master.png",
+      "thumbnail_role": "New source proposal, not a model render",
+      "source": "art/source/regional-dressing-v1/jail-ration-bowl-master.png",
+      "review": "art/concepts/regional-dressing-v1/inspector.html",
+      "manifest": "art/source/regional-dressing-v1/generation.json",
+      "approval": "New source proposal; owner model/style review remains.",
+      "action": "none",
+      "priority": 40,
+      "notes": "#334 source; converted 2026-12-01 to art/dressing/regional-variety-v1/jail-ration-bowl.tscn (1100 triangles, floor mount). Placement: scripts/static_dressing_variety.gd regional pools."
+    },
+    {
+      "id": "regional.dressing.jail-wooden-headrest",
+      "name": "Worn wooden headrest",
+      "category": "dressing",
+      "regions": [
+        "Jail"
+      ],
+      "status": "source",
+      "format": "Source painting",
+      "scene": null,
+      "models": [],
+      "aliases": [],
+      "thumbnail": "art/source/regional-dressing-v1/jail-wooden-headrest-master.png",
+      "thumbnail_role": "New source proposal, not a model render",
+      "source": "art/source/regional-dressing-v1/jail-wooden-headrest-master.png",
+      "review": "art/concepts/regional-dressing-v1/inspector.html",
+      "manifest": "art/source/regional-dressing-v1/generation.json",
+      "approval": "New source proposal; owner model/style review remains.",
+      "action": "none",
+      "priority": 40,
+      "notes": "#334 source; converted 2026-12-01 to art/dressing/regional-variety-v1/jail-wooden-headrest.tscn (1200 triangles, floor mount). Placement: scripts/static_dressing_variety.gd regional pools."
+    },
+    {
+      "id": "regional.dressing.jail-folded-blanket",
+      "name": "Coarse folded blanket",
+      "category": "dressing",
+      "regions": [
+        "Jail"
+      ],
+      "status": "source",
+      "format": "Source painting",
+      "scene": null,
+      "models": [],
+      "aliases": [],
+      "thumbnail": "art/source/regional-dressing-v1/jail-folded-blanket-master.png",
+      "thumbnail_role": "New source proposal, not a model render",
+      "source": "art/source/regional-dressing-v1/jail-folded-blanket-master.png",
+      "review": "art/concepts/regional-dressing-v1/inspector.html",
+      "manifest": "art/source/regional-dressing-v1/generation.json",
+      "approval": "New source proposal; owner model/style review remains.",
+      "action": "none",
+      "priority": 40,
+      "notes": "#334 source; converted 2026-12-01 to art/dressing/regional-variety-v1/jail-folded-blanket.tscn (1400 triangles, floor mount). Placement: scripts/static_dressing_variety.gd regional pools."
+    },
+    {
+      "id": "regional.dressing.waterworks-drain-elbow",
+      "name": "Silted ceramic drain elbow",
+      "category": "dressing",
+      "regions": [
+        "Drowned Galleries",
+        "Black Reservoir"
+      ],
+      "status": "source",
+      "format": "Source painting",
+      "scene": null,
+      "models": [],
+      "aliases": [],
+      "thumbnail": "art/source/regional-dressing-v1/waterworks-drain-elbow-master.png",
+      "thumbnail_role": "New source proposal, not a model render",
+      "source": "art/source/regional-dressing-v1/waterworks-drain-elbow-master.png",
+      "review": "art/concepts/regional-dressing-v1/inspector.html",
+      "manifest": "art/source/regional-dressing-v1/generation.json",
+      "approval": "New source proposal; owner model/style review remains.",
+      "action": "none",
+      "priority": 40,
+      "notes": "#334 source; converted 2026-12-01 to art/dressing/regional-variety-v1/waterworks-drain-elbow.tscn (1600 triangles, floor mount). Placement: scripts/static_dressing_variety.gd regional pools."
+    },
+    {
+      "id": "regional.dressing.waterworks-fish-trap",
+      "name": "Worn wicker fish trap",
+      "category": "dressing",
+      "regions": [
+        "Drowned Galleries",
+        "Black Reservoir"
+      ],
+      "status": "source",
+      "format": "Source painting",
+      "scene": null,
+      "models": [],
+      "aliases": [],
+      "thumbnail": "art/source/regional-dressing-v1/waterworks-fish-trap-master.png",
+      "thumbnail_role": "New source proposal, not a model render",
+      "source": "art/source/regional-dressing-v1/waterworks-fish-trap-master.png",
+      "review": "art/concepts/regional-dressing-v1/inspector.html",
+      "manifest": "art/source/regional-dressing-v1/generation.json",
+      "approval": "New source proposal; owner model/style review remains.",
+      "action": "none",
+      "priority": 40,
+      "notes": "#334 source; converted 2026-12-01 to art/dressing/regional-variety-v1/waterworks-fish-trap.tscn (1798 triangles, floor mount). Placement: scripts/static_dressing_variety.gd regional pools."
+    },
+    {
+      "id": "regional.dressing.waterworks-mooring-post",
+      "name": "Waterlogged mooring post",
+      "category": "dressing",
+      "regions": [
+        "Drowned Galleries",
+        "Black Reservoir"
+      ],
+      "status": "source",
+      "format": "Source painting",
+      "scene": null,
+      "models": [],
+      "aliases": [],
+      "thumbnail": "art/source/regional-dressing-v1/waterworks-mooring-post-master.png",
+      "thumbnail_role": "New source proposal, not a model render",
+      "source": "art/source/regional-dressing-v1/waterworks-mooring-post-master.png",
+      "review": "art/concepts/regional-dressing-v1/inspector.html",
+      "manifest": "art/source/regional-dressing-v1/generation.json",
+      "approval": "New source proposal; owner model/style review remains.",
+      "action": "none",
+      "priority": 40,
+      "notes": "#334 source; converted 2026-12-01 to art/dressing/regional-variety-v1/waterworks-mooring-post.tscn (1200 triangles, floor mount). Placement: scripts/static_dressing_variety.gd regional pools."
     }
   ],
   "deliveries": [

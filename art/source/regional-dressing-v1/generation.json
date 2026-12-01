@@ -1,0 +1,317 @@
+{
+  "schema": 1,
+  "issue": 334,
+  "generated_date": "2026-12-01",
+  "tool": "built-in image_gen",
+  "transparent_background": true,
+  "delivery": "Source paintings only; not 3D models or live placements",
+  "units": "Proposed dimensions in metres: width, height, depth; not painted scale markers",
+  "assets": [
+    {
+      "id": "hollows-cup-fungus",
+      "name": "Veined cup fungus",
+      "region": "Fungal Hollows",
+      "mount": "floor",
+      "size_m": [
+        0.58,
+        0.38,
+        0.46
+      ],
+      "budget": 1400,
+      "subject": "A single large asymmetrical cup-shaped fungus, low and broad, fleshy folded rim around a shallow hollow interior, thick short stalk with an integral fleshy foot. Matte muted ivory-grey exterior, dusky mauve and olive inner folds, subtle dark branching veins. The rim is thick and continuous, the hollow readable, no spores or slime. It is one connected fungus, not a clump of mushrooms, not a generic capped toadstool.",
+      "prompt": "Use case: stylized-concept. Paint a production source picture for Depths, a dark grounded first-person dungeon crawler. Exactly ONE whole, uncropped object, centered in ONE clear three-quarter view with generous transparent margin around the entire silhouette. Genuine alpha-transparent background. A finely painted game prop with muted natural colors, substantial readable volumes, worn surfaces, soft smooth material shading and crisp silhouette; no pixel dithering, no exaggerated bevels, no cartoon gloss. Clear even neutral lighting explains depth and underside. No scenery, floor, ground plane, added base/plinth, cast shadow, atmospheric background, scale figures, characters, labels, writing, watermark, extra objects, detached fragments, additional views or panels. No flames, glow, emitted light, smoke, mist or water. Keep all thin details thick, blunt and connected, no dangling cords, strands, fringe or splinters. Subject: A single large asymmetrical cup-shaped fungus, low and broad, fleshy folded rim around a shallow hollow interior, thick short stalk with an integral fleshy foot. Matte muted ivory-grey exterior, dusky mauve and olive inner folds, subtle dark branching veins. The rim is thick and continuous, the hollow readable, no spores or slime. It is one connected fungus, not a clump of mushrooms, not a generic capped toadstool.",
+      "generated_original": "C:\\Users\\jonat\\.codex\\generated_images\\01a14858-bf41-7241-a1a3-335ffc204971\\exec-b5d6759d-8e63-4473-ad8d-9b69513de93c.png",
+      "source": "art/source/regional-dressing-v1/hollows-cup-fungus-master.png",
+      "status": "source_ready_for_conversion",
+      "approval": "New source proposal; no owner model/style approval implied",
+      "target_dimensions_are_proposals": true,
+      "sha256": "fa1267d845bd2cc8bece7cbad1c24c6aab067d4d771897f7d65b7040eeaa0b7f",
+      "image_size": [
+        1536,
+        1024
+      ],
+      "alpha_bbox_gt8": [
+        59,
+        15,
+        1478,
+        1012
+      ],
+      "alpha_range": [
+        0,
+        254
+      ]
+    },
+    {
+      "id": "hollows-split-bole",
+      "name": "Hollow fungal bole",
+      "region": "Fungal Hollows",
+      "mount": "floor",
+      "size_m": [
+        0.42,
+        0.75,
+        0.4
+      ],
+      "budget": 1800,
+      "subject": "A single squat dead fungal bole: an irregular upright woody column of dense dark mycelium with one broad vertical split exposing pale layered fungal flesh. Top blunt and uneven, base naturally flared, attached thick lobed skin rather than tree branches. Deep umber, ashen olive and bone-grey, small muted plum bruises. Clearly a swollen fungal trunk, no tree rings, no mushroom caps, no thin roots, no faces, no bones.",
+      "prompt": "Use case: stylized-concept. Paint a production source picture for Depths, a dark grounded first-person dungeon crawler. Exactly ONE whole, uncropped object, centered in ONE clear three-quarter view with generous transparent margin around the entire silhouette. Genuine alpha-transparent background. A finely painted game prop with muted natural colors, substantial readable volumes, worn surfaces, soft smooth material shading and crisp silhouette; no pixel dithering, no exaggerated bevels, no cartoon gloss. Clear even neutral lighting explains depth and underside. No scenery, floor, ground plane, added base/plinth, cast shadow, atmospheric background, scale figures, characters, labels, writing, watermark, extra objects, detached fragments, additional views or panels. No flames, glow, emitted light, smoke, mist or water. Keep all thin details thick, blunt and connected, no dangling cords, strands, fringe or splinters. Subject: A single squat dead fungal bole: an irregular upright woody column of dense dark mycelium with one broad vertical split exposing pale layered fungal flesh. Top blunt and uneven, base naturally flared, attached thick lobed skin rather than tree branches. Deep umber, ashen olive and bone-grey, small muted plum bruises. Clearly a swollen fungal trunk, no tree rings, no mushroom caps, no thin roots, no faces, no bones.",
+      "generated_original": "C:\\Users\\jonat\\.codex\\generated_images\\01a14858-bf41-7241-a1a3-335ffc204971\\exec-34b398b0-ca90-4955-8e5a-dc679972dead.png",
+      "source": "art/source/regional-dressing-v1/hollows-split-bole-master.png",
+      "status": "source_ready_for_conversion",
+      "approval": "New source proposal; no owner model/style approval implied",
+      "target_dimensions_are_proposals": true,
+      "sha256": "2f067d95ff636efd542616bdd7c0d8ab0fdfe3e3c98e3f671451f855b1d36914",
+      "image_size": [
+        1312,
+        1199
+      ],
+      "alpha_bbox_gt8": [
+        101,
+        24,
+        1210,
+        1181
+      ],
+      "alpha_range": [
+        0,
+        255
+      ]
+    },
+    {
+      "id": "hollows-hanging-lobe",
+      "name": "Pendant fungal lobe",
+      "region": "Fungal Hollows",
+      "mount": "ceiling",
+      "size_m": [
+        0.38,
+        0.66,
+        0.32
+      ],
+      "budget": 1600,
+      "subject": "A single pendant fungal growth meant to hang from a cave ceiling: thick short upper neck ending in a blunt attachment pad, broad heavy pear-shaped lobed body below, a few large fused folds and shallow pore dimples. Desaturated grey-green skin shading into dusty mauve undersides and pale buff ridges. Organic and slightly unsettling but not a creature, no face, no teeth, no tentacles, no dangling filaments. Show the whole attachment pad and the blunt bottom; no cave rock is attached.",
+      "prompt": "Use case: stylized-concept. Paint a production source picture for Depths, a dark grounded first-person dungeon crawler. Exactly ONE whole, uncropped object, centered in ONE clear three-quarter view with generous transparent margin around the entire silhouette. Genuine alpha-transparent background. A finely painted game prop with muted natural colors, substantial readable volumes, worn surfaces, soft smooth material shading and crisp silhouette; no pixel dithering, no exaggerated bevels, no cartoon gloss. Clear even neutral lighting explains depth and underside. No scenery, floor, ground plane, added base/plinth, cast shadow, atmospheric background, scale figures, characters, labels, writing, watermark, extra objects, detached fragments, additional views or panels. No flames, glow, emitted light, smoke, mist or water. Keep all thin details thick, blunt and connected, no dangling cords, strands, fringe or splinters. Subject: A single pendant fungal growth meant to hang from a cave ceiling: thick short upper neck ending in a blunt attachment pad, broad heavy pear-shaped lobed body below, a few large fused folds and shallow pore dimples. Desaturated grey-green skin shading into dusty mauve undersides and pale buff ridges. Organic and slightly unsettling but not a creature, no face, no teeth, no tentacles, no dangling filaments. Show the whole attachment pad and the blunt bottom; no cave rock is attached.",
+      "generated_original": "C:\\Users\\jonat\\.codex\\generated_images\\01a14858-bf41-7241-a1a3-335ffc204971\\exec-2b24e2ae-e87f-4d15-84f8-2bfdea1caac3.png",
+      "source": "art/source/regional-dressing-v1/hollows-hanging-lobe-master.png",
+      "status": "source_ready_for_conversion",
+      "approval": "New source proposal; no owner model/style approval implied",
+      "target_dimensions_are_proposals": true,
+      "sha256": "b0435dec134d545f4fa4739536e26106448419e6fb2bab3ccbfcd222e9e5afb9",
+      "image_size": [
+        1312,
+        1199
+      ],
+      "alpha_bbox_gt8": [
+        122,
+        23,
+        1192,
+        1186
+      ],
+      "alpha_range": [
+        0,
+        255
+      ]
+    },
+    {
+      "id": "jail-ration-bowl",
+      "name": "Dented ration bowl",
+      "region": "Jail",
+      "mount": "floor",
+      "size_m": [
+        0.28,
+        0.09,
+        0.25
+      ],
+      "budget": 1100,
+      "subject": "A single empty shallow beaten-iron prison ration bowl, oval due to rough denting, uneven rolled lip, thick battered metal, one flattened side and small hammer marks. Interior plainly visible from above at three-quarter angle. Dark charcoal iron with dull rusty brown patches and worn pewter edges, no polished shine. No handle, spoon, food, liquid, chain or emblem; one simple low bowl with a continuous intact bottom.",
+      "prompt": "Use case: stylized-concept. Paint a production source picture for Depths, a dark grounded first-person dungeon crawler. Exactly ONE whole, uncropped object, centered in ONE clear three-quarter view with generous transparent margin around the entire silhouette. Genuine alpha-transparent background. A finely painted game prop with muted natural colors, substantial readable volumes, worn surfaces, soft smooth material shading and crisp silhouette; no pixel dithering, no exaggerated bevels, no cartoon gloss. Clear even neutral lighting explains depth and underside. No scenery, floor, ground plane, added base/plinth, cast shadow, atmospheric background, scale figures, characters, labels, writing, watermark, extra objects, detached fragments, additional views or panels. No flames, glow, emitted light, smoke, mist or water. Keep all thin details thick, blunt and connected, no dangling cords, strands, fringe or splinters. Subject: A single empty shallow beaten-iron prison ration bowl, oval due to rough denting, uneven rolled lip, thick battered metal, one flattened side and small hammer marks. Interior plainly visible from above at three-quarter angle. Dark charcoal iron with dull rusty brown patches and worn pewter edges, no polished shine. No handle, spoon, food, liquid, chain or emblem; one simple low bowl with a continuous intact bottom.",
+      "generated_original": "C:\\Users\\jonat\\.codex\\generated_images\\01a14858-bf41-7241-a1a3-335ffc204971\\exec-dbf240b5-6269-46af-b375-ba7cf41be26d.png",
+      "source": "art/source/regional-dressing-v1/jail-ration-bowl-master.png",
+      "status": "source_ready_for_conversion",
+      "approval": "New source proposal; no owner model/style approval implied",
+      "target_dimensions_are_proposals": true,
+      "sha256": "fcf78d4860710e74ded694958b3e8c63f04c4e6d96eff29c0c1d5bcdc8bec6cd",
+      "image_size": [
+        1536,
+        1024
+      ],
+      "alpha_bbox_gt8": [
+        70,
+        116,
+        1465,
+        935
+      ],
+      "alpha_range": [
+        0,
+        254
+      ]
+    },
+    {
+      "id": "jail-wooden-headrest",
+      "name": "Worn wooden headrest",
+      "region": "Jail",
+      "mount": "floor",
+      "size_m": [
+        0.42,
+        0.16,
+        0.21
+      ],
+      "budget": 1200,
+      "subject": "A single crude wooden sleeping headrest for an underground prison: one thick shallow concave rectangular upper block with softened rounded ends, two short squat feet firmly joined underneath. Broad simple mortise joints, splinter-free blunt edges, compressed wear at the centre. Very dark smoke-brown timber, pale abraded grain on the saddle, small dirty marks. Humble utilitarian construction, not a chair, no cushion, straw, rope, iron fittings or surrounding bedding.",
+      "prompt": "Use case: stylized-concept. Paint a production source picture for Depths, a dark grounded first-person dungeon crawler. Exactly ONE whole, uncropped object, centered in ONE clear three-quarter view with generous transparent margin around the entire silhouette. Genuine alpha-transparent background. A finely painted game prop with muted natural colors, substantial readable volumes, worn surfaces, soft smooth material shading and crisp silhouette; no pixel dithering, no exaggerated bevels, no cartoon gloss. Clear even neutral lighting explains depth and underside. No scenery, floor, ground plane, added base/plinth, cast shadow, atmospheric background, scale figures, characters, labels, writing, watermark, extra objects, detached fragments, additional views or panels. No flames, glow, emitted light, smoke, mist or water. Keep all thin details thick, blunt and connected, no dangling cords, strands, fringe or splinters. Subject: A single crude wooden sleeping headrest for an underground prison: one thick shallow concave rectangular upper block with softened rounded ends, two short squat feet firmly joined underneath. Broad simple mortise joints, splinter-free blunt edges, compressed wear at the centre. Very dark smoke-brown timber, pale abraded grain on the saddle, small dirty marks. Humble utilitarian construction, not a chair, no cushion, straw, rope, iron fittings or surrounding bedding.",
+      "generated_original": "C:\\Users\\jonat\\.codex\\generated_images\\01a14858-bf41-7241-a1a3-335ffc204971\\exec-1480ef36-c4eb-49e7-b305-6ec644c61048.png",
+      "source": "art/source/regional-dressing-v1/jail-wooden-headrest-master.png",
+      "status": "source_ready_for_conversion",
+      "approval": "New source proposal; no owner model/style approval implied",
+      "target_dimensions_are_proposals": true,
+      "sha256": "13be7b0bb2a6ccbbfa5753452a207707dd08e911bf0ace6e522c007f417c867f",
+      "image_size": [
+        1536,
+        1024
+      ],
+      "alpha_bbox_gt8": [
+        106,
+        173,
+        1425,
+        913
+      ],
+      "alpha_range": [
+        0,
+        254
+      ]
+    },
+    {
+      "id": "jail-folded-blanket",
+      "name": "Coarse folded blanket",
+      "region": "Jail",
+      "mount": "floor",
+      "size_m": [
+        0.48,
+        0.14,
+        0.34
+      ],
+      "budget": 1400,
+      "subject": "A single thick coarse prison blanket folded twice into a squat uneven rectangular bundle with broad heavy creases and slightly curled blunt corners. Two or three solid overlapping fabric layers, the front fold readable. Dirty muted flax-grey and faded brown wool, one broad darker sewn repair patch lying flush on the top, subtle woven surface. Dense solid cloth, no fringe, threads, tassels, rope, rolled straps, markings, other garments or bedding.",
+      "prompt": "Use case: stylized-concept. Paint a production source picture for Depths, a dark grounded first-person dungeon crawler. Exactly ONE whole, uncropped object, centered in ONE clear three-quarter view with generous transparent margin around the entire silhouette. Genuine alpha-transparent background. A finely painted game prop with muted natural colors, substantial readable volumes, worn surfaces, soft smooth material shading and crisp silhouette; no pixel dithering, no exaggerated bevels, no cartoon gloss. Clear even neutral lighting explains depth and underside. No scenery, floor, ground plane, added base/plinth, cast shadow, atmospheric background, scale figures, characters, labels, writing, watermark, extra objects, detached fragments, additional views or panels. No flames, glow, emitted light, smoke, mist or water. Keep all thin details thick, blunt and connected, no dangling cords, strands, fringe or splinters. Subject: A single thick coarse prison blanket folded twice into a squat uneven rectangular bundle with broad heavy creases and slightly curled blunt corners. Two or three solid overlapping fabric layers, the front fold readable. Dirty muted flax-grey and faded brown wool, one broad darker sewn repair patch lying flush on the top, subtle woven surface. Dense solid cloth, no fringe, threads, tassels, rope, rolled straps, markings, other garments or bedding.",
+      "generated_original": "C:\\Users\\jonat\\.codex\\generated_images\\01a14858-bf41-7241-a1a3-335ffc204971\\exec-e94c8b92-124e-413c-a60e-c2234a63f158.png",
+      "source": "art/source/regional-dressing-v1/jail-folded-blanket-master.png",
+      "status": "source_ready_for_conversion",
+      "approval": "New source proposal; no owner model/style approval implied",
+      "target_dimensions_are_proposals": true,
+      "sha256": "30b8a8e32c94df1f9583b623f42c1e0530c8ebad0547a1e1166d2e07f050dd05",
+      "image_size": [
+        1536,
+        1024
+      ],
+      "alpha_bbox_gt8": [
+        60,
+        113,
+        1488,
+        940
+      ],
+      "alpha_range": [
+        0,
+        254
+      ]
+    },
+    {
+      "id": "waterworks-drain-elbow",
+      "name": "Silted ceramic drain elbow",
+      "region": "Drowned Galleries / Black Reservoir",
+      "mount": "floor",
+      "size_m": [
+        0.52,
+        0.35,
+        0.37
+      ],
+      "budget": 1600,
+      "subject": "A single discarded thick-walled ceramic drainage elbow, a short bent L-shaped pipe laid on its side. One wide open circular mouth faces the viewer at a three-quarter angle, a short second mouth turns away; both rims broad and intact except one blunt shallow chip. Dark faded terracotta beneath grey mineral encrustation and olive-black silt staining, no shine. Hollow interior has substantial dark inner walls and clear thickness, not a sealed tube. No water, puddle, rubble, greenery, separate fragments, bolts or machinery.",
+      "prompt": "Use case: stylized-concept. Paint a production source picture for Depths, a dark grounded first-person dungeon crawler. Exactly ONE whole, uncropped object, centered in ONE clear three-quarter view with generous transparent margin around the entire silhouette. Genuine alpha-transparent background. A finely painted game prop with muted natural colors, substantial readable volumes, worn surfaces, soft smooth material shading and crisp silhouette; no pixel dithering, no exaggerated bevels, no cartoon gloss. Clear even neutral lighting explains depth and underside. No scenery, floor, ground plane, added base/plinth, cast shadow, atmospheric background, scale figures, characters, labels, writing, watermark, extra objects, detached fragments, additional views or panels. No flames, glow, emitted light, smoke, mist or water. Keep all thin details thick, blunt and connected, no dangling cords, strands, fringe or splinters. Subject: A single discarded thick-walled ceramic drainage elbow, a short bent L-shaped pipe laid on its side. One wide open circular mouth faces the viewer at a three-quarter angle, a short second mouth turns away; both rims broad and intact except one blunt shallow chip. Dark faded terracotta beneath grey mineral encrustation and olive-black silt staining, no shine. Hollow interior has substantial dark inner walls and clear thickness, not a sealed tube. No water, puddle, rubble, greenery, separate fragments, bolts or machinery.",
+      "generated_original": "C:\\Users\\jonat\\.codex\\generated_images\\01a14858-bf41-7241-a1a3-335ffc204971\\exec-40c9722d-5bff-4fd6-8013-c549748fb578.png",
+      "source": "art/source/regional-dressing-v1/waterworks-drain-elbow-master.png",
+      "status": "source_ready_for_conversion",
+      "approval": "New source proposal; no owner model/style approval implied",
+      "target_dimensions_are_proposals": true,
+      "sha256": "bcf4f1242eb674801d16ac00169cc1e1629f77653b3dc8d4fd950bca077ed4fa",
+      "image_size": [
+        1536,
+        1024
+      ],
+      "alpha_bbox_gt8": [
+        80,
+        32,
+        1417,
+        1018
+      ],
+      "alpha_range": [
+        0,
+        254
+      ]
+    },
+    {
+      "id": "waterworks-fish-trap",
+      "name": "Worn wicker fish trap",
+      "region": "Drowned Galleries / Black Reservoir",
+      "mount": "floor",
+      "size_m": [
+        0.64,
+        0.33,
+        0.36
+      ],
+      "budget": 1800,
+      "subject": "A single abandoned short barrel-shaped wicker fish trap lying on its side, partially crushed in one broad section. The round entrance shows a stout inward-tapering woven funnel with a readable dark central hole. Dense tightly woven dark brown reed surface, weave indicated as shallow relief not open lattice. Thick integral wicker ribs, broad blunt bands, rounded closed rear end. Silt-stained olive-grey lower side, no dangling reeds, loose strings, separate fragments, fish, rope, vegetation or water.",
+      "prompt": "Use case: stylized-concept. Paint a production source picture for Depths, a dark grounded first-person dungeon crawler. Exactly ONE whole, uncropped object, centered in ONE clear three-quarter view with generous transparent margin around the entire silhouette. Genuine alpha-transparent background. A finely painted game prop with muted natural colors, substantial readable volumes, worn surfaces, soft smooth material shading and crisp silhouette; no pixel dithering, no exaggerated bevels, no cartoon gloss. Clear even neutral lighting explains depth and underside. No scenery, floor, ground plane, added base/plinth, cast shadow, atmospheric background, scale figures, characters, labels, writing, watermark, extra objects, detached fragments, additional views or panels. No flames, glow, emitted light, smoke, mist or water. Keep all thin details thick, blunt and connected, no dangling cords, strands, fringe or splinters. Subject: A single abandoned short barrel-shaped wicker fish trap lying on its side, partially crushed in one broad section. The round entrance shows a stout inward-tapering woven funnel with a readable dark central hole. Dense tightly woven dark brown reed surface, weave indicated as shallow relief not open lattice. Thick integral wicker ribs, broad blunt bands, rounded closed rear end. Silt-stained olive-grey lower side, no dangling reeds, loose strings, separate fragments, fish, rope, vegetation or water.",
+      "generated_original": "C:\\Users\\jonat\\.codex\\generated_images\\01a14858-bf41-7241-a1a3-335ffc204971\\exec-60e1ab26-3c5e-4cc1-b204-d3fcfa1a1796.png",
+      "source": "art/source/regional-dressing-v1/waterworks-fish-trap-master.png",
+      "status": "source_ready_for_conversion",
+      "approval": "New source proposal; no owner model/style approval implied",
+      "target_dimensions_are_proposals": true,
+      "sha256": "4cf760bdd97f99fcfe2ed1778ab6cc0aff12f06041fc11ab952d0c5321aba9d4",
+      "image_size": [
+        1536,
+        1024
+      ],
+      "alpha_bbox_gt8": [
+        80,
+        66,
+        1452,
+        975
+      ],
+      "alpha_range": [
+        0,
+        254
+      ]
+    },
+    {
+      "id": "waterworks-mooring-post",
+      "name": "Waterlogged mooring post",
+      "region": "Drowned Galleries / Black Reservoir",
+      "mount": "floor",
+      "size_m": [
+        0.26,
+        0.62,
+        0.24
+      ],
+      "budget": 1200,
+      "subject": "A single short old squared wooden mooring post with a rounded worn top and a broad rusted iron collar just below the top. Bottom cut flat, not attached to a dock or floor. One shallow rectangular notch in the wood below the collar, heavy softened end-grain cracks but no spikes or splinters. Near-black waterlogged timber, desaturated brown grain, a distinct dark olive silt tide stain low on the post and dull orange iron corrosion. No rope, chain, ring, hook, moss strands, barnacles, water, stone foundation or other objects.",
+      "prompt": "Use case: stylized-concept. Paint a production source picture for Depths, a dark grounded first-person dungeon crawler. Exactly ONE whole, uncropped object, centered in ONE clear three-quarter view with generous transparent margin around the entire silhouette. Genuine alpha-transparent background. A finely painted game prop with muted natural colors, substantial readable volumes, worn surfaces, soft smooth material shading and crisp silhouette; no pixel dithering, no exaggerated bevels, no cartoon gloss. Clear even neutral lighting explains depth and underside. No scenery, floor, ground plane, added base/plinth, cast shadow, atmospheric background, scale figures, characters, labels, writing, watermark, extra objects, detached fragments, additional views or panels. No flames, glow, emitted light, smoke, mist or water. Keep all thin details thick, blunt and connected, no dangling cords, strands, fringe or splinters. Subject: A single short old squared wooden mooring post with a rounded worn top and a broad rusted iron collar just below the top. Bottom cut flat, not attached to a dock or floor. One shallow rectangular notch in the wood below the collar, heavy softened end-grain cracks but no spikes or splinters. Near-black waterlogged timber, desaturated brown grain, a distinct dark olive silt tide stain low on the post and dull orange iron corrosion. No rope, chain, ring, hook, moss strands, barnacles, water, stone foundation or other objects.",
+      "generated_original": "C:\\Users\\jonat\\.codex\\generated_images\\01a14858-bf41-7241-a1a3-335ffc204971\\exec-01eb5761-480b-44d3-9d9e-120728c6d36a.png",
+      "source": "art/source/regional-dressing-v1/waterworks-mooring-post-master.png",
+      "status": "source_ready_for_conversion",
+      "approval": "New source proposal; no owner model/style approval implied",
+      "target_dimensions_are_proposals": true,
+      "sha256": "9d1a8516e1a3d4f3c3cf062104b67cd08e96ab7ab52fa7bff276d386503e936f",
+      "image_size": [
+        1024,
+        1536
+      ],
+      "alpha_bbox_gt8": [
+        143,
+        67,
+        860,
+        1495
+      ],
+      "alpha_range": [
+        0,
+        254
+      ]
+    }
+  ]
+}
