@@ -56,6 +56,12 @@ It writes `<name>_raw.glb` and a simplified `<name>_3000.glb` to
 Pictures with a transparent background use their own outline; others go
 through BiRefNet.
 
+For images with their own alpha, the terminal generator explicitly inverts
+ComfyUI's background mask before passing it to TripoSG (#332). The node's
+automatic polarity guess otherwise reconstructs background mass when the object
+covers over half the canvas. BiRefNet's route is unchanged. Retained original
+and corrected raw trials are in `build/local-static-dressing-v1`.
+
 ## Good input pictures
 
 **Owner's standard for newly generated source concepts (2026-11-30, #330):**
@@ -428,8 +434,15 @@ for a wall piece whose back is never seen. Renders:
 Straight on it looks like the painting, and under side light the rim and
 boulders show real depth. This route suits any **front-view** painting of a
 wall piece or relief: the painting supplies the detail, the mesh only the
-mass. Still to do: a Godot scene with the pulse overlay re-aligned, a wall fit
-check and owner review.
+mass.
+
+**Live (2026-12-01):** `art/props/ancient-stonework-v1/scene.tscn` now uses the
+model as `Stone`, with the existing pulse sprite moved to the model's centre and
+just in front of its face. The "Old stonework" quest on floor 6 shows it with
+no other change. Checks: `check_descent_library.gd` (49, now including floor,
+height, opaque surfaces, budget and pulse-in-front), `galleries_check.gd`
+(placement and vision), and `check_ancient_stonework.gd` on the hidden desktop
+(14 render checks; captures in `art/concepts/descent-production-v1/stone-*.png`).
 
 Review folders under `build/` made for these tests contain a `.gdignore`, so
 the Godot editor doesn't import their GLBs and renders.
