@@ -13,12 +13,16 @@ Format:
 
 ---
 
-<<<<<<< HEAD
 ## 2026-11-30 – Claude (Pale Newt: gills removed, cleaned)
 - Did: new `tools/triposg/blender/remove_thin.py` (deletes faces thinner than a threshold inside a box, untangles and closes the holes, relaxes the seam); `smooth_patch.py` gained `facing=all` and `iters`. Newt: gills removed, closed mesh, 1.8 m, 1,999 tris in `build/local-pale-newt-v1` (review only). Steps and lessons in `docs/local-3d-generation.md`.
 - Next: owner review; if used, it's a sculpt to rig/model from (the live newt has 24 bones and separate gills).
 - Watch out: a small dip on top of the back of the head.
 - Then tried the Blind Crawler (three-quarter view cropped from its sheet): best creature yet; armour, both claws, legs, fan tail and even the thin round antennae came out. Top plates a bit lumpy. Recorded in the doc; not cleaned up.
+
+## 2026-11-30 – ChatGPT (five regional equipment pictures, #325)
+- Did: original Rootwood maul, Spore veil, Jailer's cudgel, Sluice hammer and The Headsman's axe drawings; immutable masters/exact prompts/hashes in `art/source/area-equipment-v1`, fitted 128px and direct 64px exports in `art/items/area-equipment-v1`. Distinct weapon heads and empty silk shoulder wrap follow the pending descriptions. Portable gallery in `art/concepts/area-equipment-v1`; docs: `docs/area-equipment-art.md`.
+- Validation: 91 headless checks, 113 native checks / 22 actual Pack/loot/slot captures at 1278x590 and 844x390; zero failures, clean logs. Private copied gear scripts/data, icon-only serialized/RNG comparisons across every quality, old-instance icon recovery and source-base hash assertion. Private desktop stayed undisplayed; owner saves/settings untouched. Local review: `build/local-area-equipment-v1/inspector.html`.
+- Integration: Claude committed the five bases in 52e6370b during art delivery. Synced that committed change, retained both assistants' notes and applied exactly five icon fields to `bases.json` on this branch. No shared working-copy edits. The applier refuses missing IDs and preserves all nonvisual fields. Refs #193; physical iPhone and owner style review remain. PR #327 contains the art and direct bindings; merge is separate.
 
 ## 2026-11-30 – ChatGPT (single-object source-concept contract, #330)
 - Decision: owner requires newly generated 3D-source concepts to show exactly one whole uncropped object/character, one three-quarter view, no background and no scale figures. AGENTS.md now requires genuine alpha transparency (`transparent_background=true`), complete silhouette/margins, and no scenery, ground plane, added plinth, cast shadow, reference silhouettes, extra characters, labels/measurements or additional view panels.
@@ -41,12 +45,6 @@ Format:
 - Did: owner's TripoSG firepit (459K faces) cleaned in headless Blender: flames and ember noise removed, 1 m across on the floor, 2,900 tris, stone/wood/ash materials, UVs. Kept for review only (owner) in `build/local-firepit-v1`. Steps and lessons are in `docs/local-3d-generation.md` ("Cleaning up a generated prop"); reusable scripts in `tools/triposg/blender/` (strip, clean, wood, render), checked to reproduce the same result.
 - Next: textures and a scene only if the owner wants it live.
 - Watch out: TripoSG makes flames/glow/mist solid and noisy; cut and replace such parts rather than decimating them.
-=======
-## 2026-11-30 – ChatGPT (five regional equipment pictures, #325)
-- Did: original Rootwood maul, Spore veil, Jailer's cudgel, Sluice hammer and The Headsman's axe drawings; immutable masters/exact prompts/hashes in `art/source/area-equipment-v1`, fitted 128px and direct 64px exports in `art/items/area-equipment-v1`. Distinct weapon heads and empty silk shoulder wrap follow the pending descriptions. Portable gallery in `art/concepts/area-equipment-v1`; docs: `docs/area-equipment-art.md`.
-- Validation: 91 headless checks, 113 native checks / 22 actual Pack/loot/slot captures at 1278x590 and 844x390; zero failures, clean logs. Private copied gear scripts/data, icon-only serialized/RNG comparisons across every quality, old-instance icon recovery and source-base hash assertion. Private desktop stayed undisplayed; owner saves/settings untouched. Local review: `build/local-area-equipment-v1/inspector.html`.
-- Integration: Claude committed the five bases in 52e6370b during art delivery. Synced that committed change, retained both assistants' notes and applied exactly five icon fields to `bases.json` on this branch. No shared working-copy edits. The applier refuses missing IDs and preserves all nonvisual fields. Refs #193; physical iPhone and owner style review remain. PR #327 contains the art and direct bindings; merge is separate.
->>>>>>> origin/codex/regional-five-icons
 
 ## 2026-11-30 – Claude (local 3D shape generation: TripoSG on the owner's AMD PC)
 - Did: owner asked for a local TRELLIS.2; it needs NVIDIA 24 GB + Linux and the PC has an AMD RX 9070 XT (16 GB), so with the owner's OK we set up TripoSG instead: ComfyUI v0.46 Windows portable for AMD (ROCm 7.2.1) + ComfyUI-3D-rocm at `C:\AI\ComfyUI_windows_portable` (outside the repo), TripoSG and BiRefNet weights (both MIT). Shape only. Repo: `docs/local-3d-generation.md`, `tools/triposg/` (shape-only ComfyUI workflow, `start_comfyui.cmd`, headless `generate.py`). Test: goblin-stash painting -> 354K-face mesh in 17 s; renders in `build/local-triposg`.
