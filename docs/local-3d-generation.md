@@ -370,6 +370,30 @@ details from a view that shows them best. For example, model the gills from the
 front view and attach them to the three-quarter body by hand. Comparison:
 `build/local-triposg/pale-newt-front_vs_3q.png` (top: front, bottom: three-quarter).
 
+**Done for the newt (2026-11-30):** the front view's gills were moved onto the
+cleaned three-quarter newt.
+1. **Cut:** after `strip.py`, everything sticking out past the neck's width
+   (more than 0.29 units from the midline), behind the snout and above the body
+   was kept: two clusters of three curved, serrated stalks.
+2. **Fit:** they were scaled by head length (gill roots to snout tip, × 0.44)
+   and turned so that line and the left-to-right root line matched the cleaned
+   newt's raised, slightly turned head, then placed at the old gill seams.
+3. **Snap:** they floated about 4 cm off the neck, so each cluster's root was
+   moved onto the nearest neck surface, sunk 1.5 cm in, and enlarged × 1.4 to
+   match the concept's longer fronds.
+4. **Budget:** gills simplified to 400 triangles and the body to 1,650, for
+   2,048 in total (the live newt has 2,064). The gills are a separate object
+   with their own red material, so they can sway in animation.
+
+The gills are chunky and solid at 400 triangles; fine filaments would need a
+texture or flat cards. The newt-specific scripts (`gills_cut.py`,
+`gills_attach.py`, `gills_snap.py`) and renders are in `build/local-pale-newt-v1/`
+(review only). The same cut → fit by a matching line → snap-to-surface method
+works for moving any part between two generated models of the same creature.
+
+Review folders under `build/` made for these tests contain a `.gdignore`, so
+the Godot editor doesn't import their GLBs and renders.
+
 ## Test result (2026-11-30)
 
 `art/source/backlog96-v1/goblin-stash.png` (own alpha, seed 42, 25 steps,
