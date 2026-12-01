@@ -321,6 +321,23 @@ melt into it. Generate them separately and place them by hand, or ask for them
 to stand out clearly in the picture. Renders:
 `build/local-triposg/drowned-mother-3q_renders.png` and `_closeup.png`.
 
+**Tried on the Leech Swarm (2026-11-30):** three-quarter view cropped from
+`art/concepts/damp-creatures-v1/leech-swarm.png` (834 × 380), dark leeches on a
+dark background in a wet puddle. 14 s, 182,096 faces.
+- **Good:** BiRefNet left the puddle out, so there was no ground slab to remove.
+  The pile came out as distinct round tubes, not one lump. The big front leech
+  kept its ringed segments, and the bodies taper to their tails.
+- **Weak:** the mouth openings and some tail tips became the same perforated
+  lattice noise as the old workings' rock, and the middle of the tangle is a
+  bit blobby.
+- **At 3,000 faces** the many tubes turn into flat, angular ribbons, since each
+  leech only gets a few hundred triangles.
+
+The live swarm spreads and regroups in animation, so separate leeches matter.
+A better route is one or two single leeches generated on their own, copied and
+arranged by hand, rather than the whole tangle as one mesh. Renders:
+`build/local-triposg/leech-swarm-3q_renders.png` and `_closeup.png`.
+
 ## Test result (2026-11-30)
 
 `art/source/backlog96-v1/goblin-stash.png` (own alpha, seed 42, 25 steps,
