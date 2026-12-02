@@ -12,7 +12,7 @@ brief's restrained "dark and implied" blood gutters.
 
 The owner's references and accepted role concepts have now led to #339's
 [sharper character revisions and modular dressing/blood sources](jail-execution-sharp-art.md).
-These new paintings await visual review; final arena composition remains separate.
+The owner approved these paintings on 2026-12-01; final arena composition remains separate.
 Jail environment/prop work can proceed independently. New living-prisoner quests,
 recruits, torture mechanics and boss identity remain separate design decisions.
 
