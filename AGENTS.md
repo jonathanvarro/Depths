@@ -59,6 +59,18 @@ Templates > Download and Install; already installed on the owner's PC).
 
 ## Project structure
 
+- #350 Batch 2 supplies fifteen unchanged square surface paintings in
+  `art/textures/painted-batch2-v1`, 512px mipmapped imports and opaque smooth
+  material candidates. Review `art/concepts/painted-batch2-v1/inspector.html`;
+  exact built-in prompts/hashes are in `art/source/painted-batch2-v1`.
+  Hollows/Grove, Galleries (paired channelled wall), Reservoir, City and water.
+  Additional water materials reuse the unchanged existing shader/motion defaults;
+  its nearest sampling remains. No themes/live scenes changed. Claude repairs
+  seams on derived siblings, jointly matches Galleries borders and preserves
+  Reservoir tide-line height, then integrates. See `docs/painted-surfaces-batch2.md`.
+  62 source, 98 headless, 128 native/30 captures, 13 browser and 10 catalogue
+  checks pass. Physical iPhone and owner art review remain.
+
 - **Approved story, 2026-12-02:** `docs/approved-relic-story.md` is the current
   narrative handoff (#305/#122); it supersedes conflicting earlier portal/relic
   proposals. Connected relic, donor amplification/corruption, three flawed factions,

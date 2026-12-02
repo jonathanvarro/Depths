@@ -13,6 +13,11 @@ Format:
 
 ---
 
+## 2026-12-02 – ChatGPT (painted surfaces Batch 2, #350)
+- Did: fifteen original square paintings, 512px import/material candidates and a raw-repeat gallery for Hollows/Grove, Galleries, Reservoir, City and deep/shallow water. Exact built-in prompts, unchanged output/reference hashes retained. Water candidates reuse the unchanged existing shader and motion defaults. No live bindings or older art changed.
+- Checks: 62 source, 98 headless, 128 native Mobile/30 captures, 13 browser and 10 catalogue checks pass. Private desktop remained off foreground; native stderr clean.
+- Next: Claude repairs derived seams (City vertical joins strongest), matches Galleries base/variant edges jointly and verifies Reservoir tide-line joins; integrate themes/full-face UVs, review water sampling and run final density audit. Owner art and physical iPhone review remain. Read `docs/painted-surfaces-batch2.md`.
+
 ## 2026-12-02 – ChatGPT (compact portal rules and opening chapter, #305/#122)
 - Did: wrote `docs/past-city-expedition-rules.md` and `docs/past-city-opening-chapter.md`, linked from Claude's crossing proposal and the approved story. Builds on the recorded carried-out rescue choice; recommends finite one-per-story-mission-cycle renewal, no rescue stat bonus, entry-gear retention, incapacitation in past-city combat, surface roster changes and normal surface level resets. All new details are proposals.
 - Opening: four overview sites, attendant/mother-and-baby/civic worker, optional first renewal, one lower-channels rescue mission, and success/withdrawal/defeat outcomes. It establishes benefit and relationships before later donor discovery. Defers repeatable patrols, new market economy and later chapters.

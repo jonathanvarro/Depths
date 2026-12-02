@@ -1,0 +1,403 @@
+{
+  "tool": "built-in image_gen",
+  "issue": 350,
+  "batch": 2,
+  "status": "source candidates; seam repair and live integration pending",
+  "assets": [
+    {
+      "id": "hollows-wall",
+      "area": "hollows",
+      "role": "wall",
+      "reference": "art/textures/descent-walls-v1/fungal-stone.png",
+      "prompt": "Create ONE SQUARE 1:1 full resolution tileable painted game surface albedo for Depths, dark grounded fantasy. Reference image is existing low-resolution palette/material reference, repaint with fine hand painted detail and smooth natural texture, not pixel art. Olive charcoal irregular stone masonry, shallow moss and minute fungal crusts in the joints. Muted earthy fungal underground identity; no mushrooms projecting out, no glow. Exactly one flat front-on surface filling square canvas, orthographic, no perspective, no borders, no objects, no figures, no labels, no vignette. Even diffuse illumination without baked directional shadow, specular flare or ambient glow. Make opposite edges join seamlessly in both axes, distribute details evenly. Scale depicts a two metre wide wall face; later UV mapping supplies 2.4 metre height, KEEP OUTPUT SQUARE. Rich readable stone detail under warm lantern lighting, restrained contrast.",
+      "generated_path": "C:\\Users\\jonat\\.codex\\generated_images\\01a14858-bf41-7241-a1a3-335ffc204971\\exec-1ac5b75e-595c-46a0-9dae-1f2cd93cb2b6.png",
+      "source": "art/textures/painted-batch2-v1/hollows/hollows-wall.png",
+      "roughness": 0.94,
+      "specular": 0.13,
+      "sha256": "4d6304ec9bf8374bc703b521c2267fc7c7e44c14e3abff95dc66944b8771337f",
+      "reference_sha256": "761d0c6597d50d048852f06142d8fb0e45c042ff1f13737d00aea436da7bb4e0",
+      "size": [
+        1254,
+        1254
+      ],
+      "seams": {
+        "left_right_mae": 6.8992557150451885,
+        "top_bottom_mae": 6.8413078149920254,
+        "status": "Claude minimum-error-cut repair/repeat approval pending"
+      },
+      "mapping_metres": [
+        2,
+        2.4
+      ]
+    },
+    {
+      "id": "hollows-floor",
+      "area": "hollows",
+      "role": "floor",
+      "reference": "art/textures/descent-surfaces-v1/fungal-stone-floor.png",
+      "prompt": "Create ONE SQUARE 1:1 full resolution tileable painted game surface albedo for Depths, dark grounded fantasy. Reference image is existing low-resolution palette/material reference, repaint with fine hand painted detail and smooth natural texture, not pixel art. Uneven olive grey cave stone floor, compacted earth in cracks and fine fungal mottling, subtle patches of moss. Walkable and subdued, no separate objects. Exactly one flat front-on surface filling square canvas, orthographic, no perspective, no borders, no objects, no figures, no labels, no vignette. Even diffuse illumination without baked directional shadow, specular flare or ambient glow. Make opposite edges join seamlessly in both axes, distribute details evenly. Scale depicts a two metre square surface. Rich readable stone detail under warm lantern lighting, restrained contrast.",
+      "generated_path": "C:\\Users\\jonat\\.codex\\generated_images\\01a14858-bf41-7241-a1a3-335ffc204971\\exec-00949df4-ad04-4b17-bf26-309d951c2a7f.png",
+      "source": "art/textures/painted-batch2-v1/hollows/hollows-floor.png",
+      "roughness": 0.96,
+      "specular": 0.12,
+      "sha256": "ece13b21119009eb8965f78c9b8dfb5f524b71b1cc566f0a260440355b5809c1",
+      "reference_sha256": "9e96cd3589a09bcceda0637360d1db2c2f02c2d7c22911296e8467431fc8b65a",
+      "size": [
+        1254,
+        1254
+      ],
+      "seams": {
+        "left_right_mae": 7.029239766081871,
+        "top_bottom_mae": 6.932748538011696,
+        "status": "Claude minimum-error-cut repair/repeat approval pending"
+      },
+      "mapping_metres": [
+        2,
+        2
+      ]
+    },
+    {
+      "id": "hollows-ceiling",
+      "area": "hollows",
+      "role": "ceiling",
+      "reference": "art/textures/descent-surfaces-v1/fungal-stone-ceiling.png",
+      "prompt": "Create ONE SQUARE 1:1 full resolution tileable painted game surface albedo for Depths, dark grounded fantasy. Reference image is existing low-resolution palette/material reference, repaint with fine hand painted detail and smooth natural texture, not pixel art. Olive charcoal rock ceiling with irregular fissures and damp fungal staining, small pale mineral flecks. No stalactites or projecting objects. Exactly one flat front-on surface filling square canvas, orthographic, no perspective, no borders, no objects, no figures, no labels, no vignette. Even diffuse illumination without baked directional shadow, specular flare or ambient glow. Make opposite edges join seamlessly in both axes, distribute details evenly. Scale depicts a two metre square surface. Rich readable stone detail under warm lantern lighting, restrained contrast.",
+      "generated_path": "C:\\Users\\jonat\\.codex\\generated_images\\01a14858-bf41-7241-a1a3-335ffc204971\\exec-f615fc41-1f8d-4fc3-aee1-8c7755f405a7.png",
+      "source": "art/textures/painted-batch2-v1/hollows/hollows-ceiling.png",
+      "roughness": 0.95,
+      "specular": 0.13,
+      "sha256": "0b80b89087b689295f6b2656f9e45689ee22540a70d55462074d51ea44a8c6f9",
+      "reference_sha256": "50af22fc2f2cef1e59682f04334ae4d21aad6c1a40f9b837f4d42feba3d318e9",
+      "size": [
+        1254,
+        1254
+      ],
+      "seams": {
+        "left_right_mae": 5.743487506645401,
+        "top_bottom_mae": 6.528442317916002,
+        "status": "Claude minimum-error-cut repair/repeat approval pending"
+      },
+      "mapping_metres": [
+        2,
+        2
+      ]
+    },
+    {
+      "id": "galleries-wall",
+      "area": "galleries",
+      "role": "wall",
+      "reference": "art/textures/waterworks-v1/wet-plain.png",
+      "prompt": "ONE SQUARE 1:1 seamless painted game albedo for dark fantasy Depths. Reference is palette/material guide; upgrade small pixel art to finely detailed painted natural texture. Cold desaturated blue slate squared masonry courses, wet mottled stone faces and worn pale mortar. Ancient water engineering, regular large blocks. One flat front-on surface filling entire square, no perspective, objects, figures, labels, border, vignette, strong directional lighting or shiny hotspots. Opposite edges should tile seamlessly in both directions. Wall depicts two metre wide stone courses with 2.4m height supplied later by UV stretch; OUTPUT MUST BE SQUARE. Floor/ceiling depicts a two metre square. Balanced detail readable in warm torchlight.",
+      "generated_path": "C:\\Users\\jonat\\.codex\\generated_images\\01a14858-bf41-7241-a1a3-335ffc204971\\exec-2d9fb6e0-b61d-4c2d-b60e-ec11f9b65b6c.png",
+      "source": "art/textures/painted-batch2-v1/galleries/galleries-wall.png",
+      "roughness": 0.78,
+      "specular": 0.22,
+      "sha256": "84f4e23e542725c33d45cfead647aad674d9b62886b2c66146b587924f7da2cd",
+      "reference_sha256": "c6ad3bdceed4a58aec11d1b6b1a3e29763b24c15c5a2ca81019f9eef569e2957",
+      "size": [
+        1254,
+        1254
+      ],
+      "seams": {
+        "left_right_mae": 7.181286549707602,
+        "top_bottom_mae": 8.465975544922914,
+        "status": "Claude minimum-error-cut repair/repeat approval pending"
+      },
+      "mapping_metres": [
+        2,
+        2.4
+      ]
+    },
+    {
+      "id": "galleries-channelled",
+      "area": "galleries",
+      "role": "variant",
+      "reference": "art/textures/waterworks-v1/wet-channelled.png",
+      "prompt": "Edit the first image, the new Galleries base wall, into ONE SQUARE 1:1 channelled masonry albedo variant. Second image is the old low resolution design reference only. Keep the new base painting colour, fine detail, block courses, and every edge stone and mortar joint in the OUTER QUARTER on all four sides unchanged as closely as possible. In central half add a shallow worn narrow vertical stone-cut drainage groove with a small branching notch, no water or objects. Do not change outer edges or light. Flat orthographic surface, no perspective, room, text, borders, glow. Square canvas, tileable in both axes.",
+      "generated_path": "C:\\Users\\jonat\\.codex\\generated_images\\01a14858-bf41-7241-a1a3-335ffc204971\\exec-13d4ba5b-d118-4eb0-9dc1-514a7838239d.png",
+      "source": "art/textures/painted-batch2-v1/galleries/galleries-channelled.png",
+      "roughness": 0.78,
+      "specular": 0.22,
+      "base_reference": "art/textures/painted-batch2-v1/galleries/galleries-wall.png",
+      "sha256": "01bb43fa6df9305d51ea8c05dade86403d6fea08cf843f678acc1977ccd6a722",
+      "reference_sha256": "1b29ae5825a6660c976815389f17d2cceba84293a1d0699c2129762f64e06acd",
+      "base_reference_sha256": "84f4e23e542725c33d45cfead647aad674d9b62886b2c66146b587924f7da2cd",
+      "size": [
+        1254,
+        1254
+      ],
+      "seams": {
+        "left_right_mae": 8.131047315257842,
+        "top_bottom_mae": 9.915204678362572,
+        "status": "Claude minimum-error-cut repair/repeat approval pending"
+      },
+      "base_edge_mae": 4.47188995215311,
+      "mapping_metres": [
+        2,
+        2.4
+      ]
+    },
+    {
+      "id": "galleries-floor",
+      "area": "galleries",
+      "role": "floor",
+      "reference": "art/textures/descent-surfaces-v1/drowned-masonry-floor.png",
+      "prompt": "ONE SQUARE 1:1 seamless painted game albedo for dark fantasy Depths. Reference is palette/material guide; upgrade small pixel art to finely detailed painted natural texture. Cold grey blue worn masonry paving floor, silt packed joints, damp irregular mottling. Flat walkable slabs, no water plane. One flat front-on surface filling entire square, no perspective, objects, figures, labels, border, vignette, strong directional lighting or shiny hotspots. Opposite edges should tile seamlessly in both directions. Wall depicts two metre wide stone courses with 2.4m height supplied later by UV stretch; OUTPUT MUST BE SQUARE. Floor/ceiling depicts a two metre square. Balanced detail readable in warm torchlight.",
+      "generated_path": "C:\\Users\\jonat\\.codex\\generated_images\\01a14858-bf41-7241-a1a3-335ffc204971\\exec-04a0a156-c07d-406e-b210-17b8b8788e29.png",
+      "source": "art/textures/painted-batch2-v1/galleries/galleries-floor.png",
+      "roughness": 0.85,
+      "specular": 0.2,
+      "sha256": "a420abbe718a9c214fa671c07d0c52d282dc40bbbc5f624a6af46ce0264efe34",
+      "reference_sha256": "14a49d59d66dc5bd9e8ac454f8f7df2d60551740dd648bbfbd84a9db2c1faa0c",
+      "size": [
+        1254,
+        1254
+      ],
+      "seams": {
+        "left_right_mae": 7.3729399255715045,
+        "top_bottom_mae": 6.077884104199894,
+        "status": "Claude minimum-error-cut repair/repeat approval pending"
+      },
+      "mapping_metres": [
+        2,
+        2
+      ]
+    },
+    {
+      "id": "galleries-ceiling",
+      "area": "galleries",
+      "role": "ceiling",
+      "reference": "art/textures/descent-surfaces-v1/drowned-masonry-ceiling.png",
+      "prompt": "ONE SQUARE 1:1 seamless painted game albedo for dark fantasy Depths. Reference is palette/material guide; upgrade small pixel art to finely detailed painted natural texture. Cold grey blue ancient overhead masonry surface, weathered mortar, damp mineral marks. Flat frontal surface only, no view of a vault or room. One flat front-on surface filling entire square, no perspective, objects, figures, labels, border, vignette, strong directional lighting or shiny hotspots. Opposite edges should tile seamlessly in both directions. Wall depicts two metre wide stone courses with 2.4m height supplied later by UV stretch; OUTPUT MUST BE SQUARE. Floor/ceiling depicts a two metre square. Balanced detail readable in warm torchlight.",
+      "generated_path": "C:\\Users\\jonat\\.codex\\generated_images\\01a14858-bf41-7241-a1a3-335ffc204971\\exec-c18d8c14-6593-4672-93dc-46a1ad673b8e.png",
+      "source": "art/textures/painted-batch2-v1/galleries/galleries-ceiling.png",
+      "roughness": 0.88,
+      "specular": 0.18,
+      "sha256": "345c40e3a4cc62dd873510e41fd3f02cbe3109e3910db6ffa54d0966ba7ff02f",
+      "reference_sha256": "ee3a9497dc04af0aa066614945aa38c8ceddf996d45fbd3ddb342538889bf384",
+      "size": [
+        1254,
+        1254
+      ],
+      "seams": {
+        "left_right_mae": 8.494417862838915,
+        "top_bottom_mae": 7.591174906964381,
+        "status": "Claude minimum-error-cut repair/repeat approval pending"
+      },
+      "mapping_metres": [
+        2,
+        2
+      ]
+    },
+    {
+      "id": "reservoir-wall",
+      "area": "reservoir",
+      "role": "wall",
+      "reference": "art/textures/reservoir-v1/reservoir-wall.png",
+      "prompt": "ONE SQUARE 1:1 tileable painted game albedo for Depths. Reference image guides material and palette, replace pixel art with high quality fine painted stone detail. Very dark charcoal grey ancient masonry, damp mineral crust, a clearly horizontal subdued old tide stain at exactly 65 percent canvas height from the top. Waterline must meet left and right edges at precisely same height and colour; not a sloped line. Stone continues below it; no actual water plane. Exactly one flat orthographic surface filling the canvas. No perspective, room, separate objects, figures, text, border or vignette. Even diffuse illumination, no strong baked light, no specular glints. Seamless opposite edges both axes; keep detail evenly distributed. Wall face later maps to 2m wide and 2.4m tall via UV stretch; painting itself MUST STAY SQUARE. Floor/ceiling maps 2m square.",
+      "generated_path": "C:\\Users\\jonat\\.codex\\generated_images\\01a14858-bf41-7241-a1a3-335ffc204971\\exec-d9d3dd82-8941-42d8-90d7-cc6c868b0fd4.png",
+      "source": "art/textures/painted-batch2-v1/reservoir/reservoir-wall.png",
+      "roughness": 0.82,
+      "specular": 0.21,
+      "sha256": "1d9b8c0517eca8ffa266e4b7967322757ec80339c42998980d56ed218c754a16",
+      "reference_sha256": "2e3b1745f064e91b5751cb83dcfcc580db8054c721feee85136dce234afa167f",
+      "size": [
+        1254,
+        1254
+      ],
+      "seams": {
+        "left_right_mae": 6.639287612971824,
+        "top_bottom_mae": 6.238171185539606,
+        "status": "Claude minimum-error-cut repair/repeat approval pending"
+      },
+      "mapping_metres": [
+        2,
+        2.4
+      ]
+    },
+    {
+      "id": "reservoir-floor",
+      "area": "reservoir",
+      "role": "floor",
+      "reference": "art/textures/reservoir-v1/reservoir-floor.png",
+      "prompt": "ONE SQUARE 1:1 tileable painted game albedo for Depths. Reference image guides material and palette, replace pixel art with high quality fine painted stone detail. Charcoal black grey weathered paving with sediment and worn mortar, subtle mineral stains, heavy subterranean reservoir character. No standing water. Exactly one flat orthographic surface filling the canvas. No perspective, room, separate objects, figures, text, border or vignette. Even diffuse illumination, no strong baked light, no specular glints. Seamless opposite edges both axes; keep detail evenly distributed. Wall face later maps to 2m wide and 2.4m tall via UV stretch; painting itself MUST STAY SQUARE. Floor/ceiling maps 2m square.",
+      "generated_path": "C:\\Users\\jonat\\.codex\\generated_images\\01a14858-bf41-7241-a1a3-335ffc204971\\exec-7917a04d-0b58-4851-bdf2-0bd80ba1abf8.png",
+      "source": "art/textures/painted-batch2-v1/reservoir/reservoir-floor.png",
+      "roughness": 0.9,
+      "specular": 0.16,
+      "sha256": "f3fa2b2f628734e1c98b79ad83df02947cdfb0b0fb7576f859eea457fcbc6b90",
+      "reference_sha256": "89b6adbbd1ca3b43677c6bc4c0a5cfc5442f011460354df42d1ad3a5a7e9652d",
+      "size": [
+        1254,
+        1254
+      ],
+      "seams": {
+        "left_right_mae": 7.27511961722488,
+        "top_bottom_mae": 6.486443381180223,
+        "status": "Claude minimum-error-cut repair/repeat approval pending"
+      },
+      "mapping_metres": [
+        2,
+        2
+      ]
+    },
+    {
+      "id": "reservoir-ceiling",
+      "area": "reservoir",
+      "role": "ceiling",
+      "reference": "art/textures/reservoir-v1/reservoir-ceiling.png",
+      "prompt": "ONE SQUARE 1:1 tileable painted game albedo for Depths. Reference image guides material and palette, replace pixel art with high quality fine painted stone detail. Dark charcoal grey fractured overhead masonry, damp mineral staining, worn joints. Restrained coarse stone detail, no room or projecting formations. Exactly one flat orthographic surface filling the canvas. No perspective, room, separate objects, figures, text, border or vignette. Even diffuse illumination, no strong baked light, no specular glints. Seamless opposite edges both axes; keep detail evenly distributed. Wall face later maps to 2m wide and 2.4m tall via UV stretch; painting itself MUST STAY SQUARE. Floor/ceiling maps 2m square.",
+      "generated_path": "C:\\Users\\jonat\\.codex\\generated_images\\01a14858-bf41-7241-a1a3-335ffc204971\\exec-7242e866-8572-4e64-992c-35e2bc413b0c.png",
+      "source": "art/textures/painted-batch2-v1/reservoir/reservoir-ceiling.png",
+      "roughness": 0.92,
+      "specular": 0.15,
+      "sha256": "2ec717debabf595d294cca0b791668e68268bffaa5aad063dc3a7b361f8c7f96",
+      "reference_sha256": "7ad73528755575f149a24f217d8ad3d8d314e0bfcaf16becac61a90767a50386",
+      "size": [
+        1254,
+        1254
+      ],
+      "seams": {
+        "left_right_mae": 4.976342371079213,
+        "top_bottom_mae": 4.691121743753323,
+        "status": "Claude minimum-error-cut repair/repeat approval pending"
+      },
+      "mapping_metres": [
+        2,
+        2
+      ]
+    },
+    {
+      "id": "city-wall",
+      "area": "city",
+      "role": "wall",
+      "reference": "art/textures/descent-walls-v1/buried-city.png",
+      "prompt": "ONE SQUARE 1:1 tileable painted game albedo for Depths. Use reference as colour/material guide, upgrade pixel art to fine hand painted surface. Pale grey buff limestone ashlar, broad worn courses, dusty recessed mortar, hairline cracks, occasional chipped edges. Ancient buried city, restrained pale limestone matching ruined structures. One flat orthographic surface filling square, no perspective, room, objects, figures, text, border, vignette or directional baked shadows. Even diffuse lighting. Opposite edges tile seamlessly horizontally and vertically. Wall shows large courses covering 2m wide; later UV stretch adds 2.4m height, OUTPUT IS SQUARE. Floor/ceiling covers 2m square. Pale chalky restrained tones, aged and usable under torchlight.",
+      "generated_path": "C:\\Users\\jonat\\.codex\\generated_images\\01a14858-bf41-7241-a1a3-335ffc204971\\exec-7ebd9476-6d24-432c-853f-df22900fa218.png",
+      "source": "art/textures/painted-batch2-v1/city/city-wall.png",
+      "roughness": 0.95,
+      "specular": 0.12,
+      "sha256": "1661dacd927180f1941c1e9350f12809f9652c8f5a33b981ac290d88fbbb9e8b",
+      "reference_sha256": "98801cbaaaa2f8d857e0dcdd4f9063c76e8120c496d89c35da28df725cb8dffd",
+      "size": [
+        1254,
+        1254
+      ],
+      "seams": {
+        "left_right_mae": 7.623604465709729,
+        "top_bottom_mae": 20.741360978203083,
+        "status": "Claude minimum-error-cut repair/repeat approval pending"
+      },
+      "mapping_metres": [
+        2,
+        2.4
+      ]
+    },
+    {
+      "id": "city-floor",
+      "area": "city",
+      "role": "floor",
+      "reference": "art/textures/descent-surfaces-v1/buried-city-floor.png",
+      "prompt": "ONE SQUARE 1:1 tileable painted game albedo for Depths. Use reference as colour/material guide, upgrade pixel art to fine hand painted surface. Pale buff grey limestone paving slabs, worn and cracked, fine dust and sand accumulated in joints. Ancient buried city. Flat paving, no separate rubble objects. One flat orthographic surface filling square, no perspective, room, objects, figures, text, border, vignette or directional baked shadows. Even diffuse lighting. Opposite edges tile seamlessly horizontally and vertically. Wall shows large courses covering 2m wide; later UV stretch adds 2.4m height, OUTPUT IS SQUARE. Floor/ceiling covers 2m square. Pale chalky restrained tones, aged and usable under torchlight.",
+      "generated_path": "C:\\Users\\jonat\\.codex\\generated_images\\01a14858-bf41-7241-a1a3-335ffc204971\\exec-7663a77d-f890-4aa2-bcf3-f8452dbfde78.png",
+      "source": "art/textures/painted-batch2-v1/city/city-floor.png",
+      "roughness": 0.96,
+      "specular": 0.1,
+      "sha256": "f4929bff98235be77755eda6017f42d2cab66c54b0bc75a33e7717feb90ef5bd",
+      "reference_sha256": "63bdbd392fc6c672e7010eb972aea0b015c123a3c46daaafcb691f5da62c5f22",
+      "size": [
+        1254,
+        1254
+      ],
+      "seams": {
+        "left_right_mae": 6.7905369484316855,
+        "top_bottom_mae": 14.850611376927166,
+        "status": "Claude minimum-error-cut repair/repeat approval pending"
+      },
+      "mapping_metres": [
+        2,
+        2
+      ]
+    },
+    {
+      "id": "city-ceiling",
+      "area": "city",
+      "role": "ceiling",
+      "reference": "art/textures/descent-surfaces-v1/buried-city-ceiling.png",
+      "prompt": "ONE SQUARE 1:1 tileable painted game albedo for Depths. Use reference as colour/material guide, upgrade pixel art to fine hand painted surface. Pale grey buff ancient limestone overhead masonry, chalky mineral erosion, dusty joints and fine cracking. Flat surface only, no actual arch or room. One flat orthographic surface filling square, no perspective, room, objects, figures, text, border, vignette or directional baked shadows. Even diffuse lighting. Opposite edges tile seamlessly horizontally and vertically. Wall shows large courses covering 2m wide; later UV stretch adds 2.4m height, OUTPUT IS SQUARE. Floor/ceiling covers 2m square. Pale chalky restrained tones, aged and usable under torchlight.",
+      "generated_path": "C:\\Users\\jonat\\.codex\\generated_images\\01a14858-bf41-7241-a1a3-335ffc204971\\exec-a1adf62f-fbc0-4a66-ba4a-aa649479aefd.png",
+      "source": "art/textures/painted-batch2-v1/city/city-ceiling.png",
+      "roughness": 0.95,
+      "specular": 0.12,
+      "sha256": "e53d230e83516f34b9db8afd119fd89f0b516d777a4600e39c05c5deda5fdf1b",
+      "reference_sha256": "98fe4b7dfd9f70b1bc351c77b9f26d07bf2c11382c722bbcbd95b7499e954ed8",
+      "size": [
+        1254,
+        1254
+      ],
+      "seams": {
+        "left_right_mae": 7.548378522062732,
+        "top_bottom_mae": 7.895002658160553,
+        "status": "Claude minimum-error-cut repair/repeat approval pending"
+      },
+      "mapping_metres": [
+        2,
+        2
+      ]
+    },
+    {
+      "id": "water-deep",
+      "area": "water",
+      "role": "water",
+      "reference": "art/textures/drowned-water-v1/deep.png",
+      "prompt": "Paint ONE SQUARE 1:1 seamlessly tileable game water ALBEDO for Depths. Reference is existing small colour/material guide; upgrade to fine smooth hand painted detail. Top down deep water ALBEDO, near black muted green charcoal, soft subdued overlapping ripples. No white highlights, no reflections of objects, no horizon, no foam. Flat diffuse colour texture only. Entire square is a flat overhead water surface, even diffuse colour with low contrast, no perspective, scene, figures, text, border, vignette, strong directional light or baked specular shine. Repeat seamlessly across both pairs of edges. Covers two metre square. Existing game shader will supply movement and specular response, so keep this diffuse colour only.",
+      "generated_path": "C:\\Users\\jonat\\.codex\\generated_images\\01a14858-bf41-7241-a1a3-335ffc204971\\exec-a71b456a-c3cc-4c59-885d-27dc66464f91.png",
+      "source": "art/textures/painted-batch2-v1/water/water-deep.png",
+      "roughness": 0.2,
+      "specular": 0.3,
+      "sha256": "15fe1fa1f0f2d6eb19d2ea256939a29e82bbb2c787d59656e5f1e77400502e3b",
+      "reference_sha256": "fd3427af3646e27cff90f4600d68655ae5e43cb85938b99b8709cd88167b4c6a",
+      "size": [
+        1254,
+        1254
+      ],
+      "seams": {
+        "left_right_mae": 1.2687400318979267,
+        "top_bottom_mae": 1.46943115364168,
+        "status": "Claude minimum-error-cut repair/repeat approval pending"
+      },
+      "mapping_metres": [
+        2,
+        2
+      ],
+      "water_shader_sha256": "76dd522e8359a5f33947b1c3b7badb8ae29f8a8e25281a45663bf5150b04bbea"
+    },
+    {
+      "id": "water-shallow",
+      "area": "water",
+      "role": "water",
+      "reference": "art/textures/drowned-water-v1/shallow.png",
+      "prompt": "Paint ONE SQUARE 1:1 seamlessly tileable game water ALBEDO for Depths. Reference is existing small colour/material guide; upgrade to fine smooth hand painted detail. Top down shallow water ALBEDO, muted grey brown green stone bed faintly visible through gentle small ripples, subdued mineral pebbly detail part of flat texture. No white highlights, no objects, no horizon or foam. Entire square is a flat overhead water surface, even diffuse colour with low contrast, no perspective, scene, figures, text, border, vignette, strong directional light or baked specular shine. Repeat seamlessly across both pairs of edges. Covers two metre square. Existing game shader will supply movement and specular response, so keep this diffuse colour only.",
+      "generated_path": "C:\\Users\\jonat\\.codex\\generated_images\\01a14858-bf41-7241-a1a3-335ffc204971\\exec-83aa8b69-4ece-4e6b-bb1e-5b593cfea730.png",
+      "source": "art/textures/painted-batch2-v1/water/water-shallow.png",
+      "roughness": 0.2,
+      "specular": 0.3,
+      "sha256": "78284a9bf9851969c58f37a79426b506f4e0608fea1159a43357a923f8812324",
+      "reference_sha256": "63d3ce39f5fbd5c0b50b90904169b6b491fc09396654e0f0cabf374f33127add",
+      "size": [
+        1254,
+        1254
+      ],
+      "seams": {
+        "left_right_mae": 3.1640085061137695,
+        "top_bottom_mae": 4.152046783625731,
+        "status": "Claude minimum-error-cut repair/repeat approval pending"
+      },
+      "mapping_metres": [
+        2,
+        2
+      ],
+      "water_shader_sha256": "76dd522e8359a5f33947b1c3b7badb8ae29f8a8e25281a45663bf5150b04bbea"
+    }
+  ]
+}
