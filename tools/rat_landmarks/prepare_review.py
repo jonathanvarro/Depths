@@ -22,7 +22,7 @@ for name,parts in catalog['recipes'].items():
     (ART/(name+'.tscn')).write_text(text)
 for folder in ['art/enemies/rat-3d-v1','art/props/shrine-events-3d-v1']:
     shutil.copytree(ROOT/folder,OUT/folder,dirs_exist_ok=True)
-for relative in ['art/third-party/kaykit-dungeon-remastered/grain-floor1.png','art/textures/cave-v1/floor.png','art/textures/cave-v1/wall.png']:
+for relative in ['art/third-party/kaykit-dungeon-remastered/grain-floor1.png','art/materials/painted-grain-v1/grain.png','art/textures/cave-v1/floor.png','art/textures/cave-v1/wall.png']:
     target=OUT/relative;target.parent.mkdir(parents=True,exist_ok=True);shutil.copy2(ROOT/relative,target)
 for name in ['review.gd','check.gd']:
     source=Path(__file__).with_name(name)

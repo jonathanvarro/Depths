@@ -17,12 +17,12 @@ DIR = "res://art/dressing/bone-decor-v1/"
 for family in ["halloween", "skeletons"]:
     text = f'''[gd_resource type="StandardMaterial3D" load_steps=3 format=3]
 [ext_resource type="Texture2D" path="{DIR}texture-{family}.png" id="1"]
-[ext_resource type="Texture2D" path="res://art/third-party/kaykit-dungeon-remastered/grain-floor1.png" id="2"]
+[ext_resource type="Texture2D" path="res://art/materials/painted-grain-v1/grain.png" id="2"]
 [resource]
 albedo_texture = ExtResource("1")
 roughness = 1.0
 metallic_specular = 0.1
-texture_filter = 2
+texture_filter = 3
 detail_enabled = true
 detail_albedo = ExtResource("2")
 detail_blend_mode = 3
@@ -66,7 +66,7 @@ target.mkdir(parents=True, exist_ok=True)
 for path in ART.iterdir():
     if path.is_file():
         shutil.copy2(path, target / path.name)
-dependencies = ["art/third-party/kaykit-dungeon-remastered/grain-floor1.png",
+dependencies = ["art/third-party/kaykit-dungeon-remastered/grain-floor1.png","art/materials/painted-grain-v1/grain.png",
                 "art/textures/cave-v1/floor.png", "art/textures/cave-v1/wall.png"]
 for relative in dependencies:
     target = OUTPUT / relative

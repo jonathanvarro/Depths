@@ -157,9 +157,9 @@ func dry_material() -> StandardMaterial3D:
 	material.albedo_texture=load("res://art/third-party/kaykit-dungeon-remastered/texture-floor1.png")
 	material.roughness=1
 	material.metallic_specular=.1
-	material.texture_filter=BaseMaterial3D.TEXTURE_FILTER_NEAREST_WITH_MIPMAPS
+	material.texture_filter=BaseMaterial3D.TEXTURE_FILTER_LINEAR_WITH_MIPMAPS
 	material.detail_enabled=true
-	material.detail_albedo=load("res://art/third-party/kaykit-dungeon-remastered/grain-floor1.png")
+	material.detail_albedo=load("res://art/materials/painted-grain-v1/grain.png")
 	material.detail_blend_mode=BaseMaterial3D.BLEND_MODE_MUL
 	material.detail_uv_layer=BaseMaterial3D.DETAIL_UV_2
 	material.uv2_triplanar=true

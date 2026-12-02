@@ -15,7 +15,7 @@ for path in ("art/enemies/combat-roster-3d-v1","art/enemies/field-creatures-3d-v
     shutil.copytree(ROOT/path,out/path,dirs_exist_ok=True)
 rat = "art/enemies/rat-3d-v1"
 shutil.copytree(args.workspace/"build/rat-landmarks-3d-checkout"/rat,out/rat,dirs_exist_ok=True)
-for path in ("art/textures/cave-v1/floor.png","art/third-party/kaykit-dungeon-remastered/grain-floor1.png"):
+for path in ("art/textures/cave-v1/floor.png","art/third-party/kaykit-dungeon-remastered/grain-floor1.png","art/materials/painted-grain-v1/grain.png"):
     target = out/path
     target.parent.mkdir(parents=True,exist_ok=True)
     shutil.copy2(ROOT/path,target)

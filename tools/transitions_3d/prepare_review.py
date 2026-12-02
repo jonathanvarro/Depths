@@ -42,7 +42,7 @@ for folder in ['art/features/transitions-3d-v1','art/materials/regional-props-v1
             target=OUT/folder/path.name
             target.parent.mkdir(parents=True,exist_ok=True)
             shutil.copy2(path,target)
-files=['art/third-party/kaykit-dungeon-remastered/grain-floor1.png','art/third-party/kaykit-dungeon-remastered/texture-floor1.png',
+files=['art/third-party/kaykit-dungeon-remastered/grain-floor1.png','art/materials/painted-grain-v1/grain.png','art/third-party/kaykit-dungeon-remastered/texture-floor1.png',
        'art/textures/descent-walls-v1/fungal-stone.png','art/textures/descent-surfaces-v1/fungal-stone-floor.png',
        'art/textures/descent-surfaces-v1/fungal-stone-ceiling.png','art/textures/waterworks-v1/wet-plain.png',
        'art/textures/descent-surfaces-v1/drowned-masonry-floor.png','art/textures/descent-surfaces-v1/drowned-masonry-ceiling.png']

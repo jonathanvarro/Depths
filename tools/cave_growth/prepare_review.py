@@ -40,7 +40,7 @@ for path in ART.iterdir():
         target=OUTPUT/'art/dressing/cave-growth-3d-v1'/path.name
         target.parent.mkdir(parents=True,exist_ok=True)
         shutil.copy2(path,target)
-for relative in ['art/third-party/kaykit-dungeon-remastered/grain-floor1.png',
+for relative in ['art/third-party/kaykit-dungeon-remastered/grain-floor1.png','art/materials/painted-grain-v1/grain.png',
                  'art/textures/cave-v1/floor.png','art/textures/cave-v1/wall.png','art/textures/cave-v1/ceiling.png']:
     target=OUTPUT/relative
     target.parent.mkdir(parents=True,exist_ok=True)

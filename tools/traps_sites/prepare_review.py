@@ -37,7 +37,7 @@ for folder in ['art/props/traps-sites-3d-v1','art/effects/exploration-mist-v1']:
             target=OUT/folder/path.name
             target.parent.mkdir(parents=True,exist_ok=True)
             shutil.copy2(path,target)
-files=['art/third-party/kaykit-dungeon-remastered/grain-floor1.png',
+files=['art/third-party/kaykit-dungeon-remastered/grain-floor1.png','art/materials/painted-grain-v1/grain.png',
        'art/effects/ambient-v1/fog-strip.png','art/textures/drowned-water-v1/shallow.png',
        'art/items/field-kit-v1/calming-herbs.png','art/items/field-kit-v1/compact64/calming-herbs.png']
 files.extend('art/textures/cave-v1/'+name+'.png' for name in ['wall','floor','ceiling'])

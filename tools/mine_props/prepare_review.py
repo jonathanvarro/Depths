@@ -58,7 +58,7 @@ for name in ['support','support-damaged','lantern-standing','lantern-hanging','m
     text=f'[gd_scene load_steps={len(resources)+1} format=3]\n'+'\n'.join(resources)+'\n\n'+'\n'.join(nodes)+'\n'
     (ART/(name+'.tscn')).write_text(text,encoding='utf-8')
 
-dependencies=['art/third-party/kaykit-dungeon-remastered/grain-floor1.png',
+dependencies=['art/third-party/kaykit-dungeon-remastered/grain-floor1.png','art/materials/painted-grain-v1/grain.png',
               'art/textures/cave-v1/floor.png','art/textures/cave-v1/wall.png',
               'art/textures/cave-v1/ceiling.png']
 for path in ART.iterdir():

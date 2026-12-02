@@ -28,7 +28,7 @@ metadata/visual_height={height}
 [node name="Model" parent="." instance=ExtResource("3")]
 ''',encoding='utf-8')
 shutil.copytree(ART,OUT/'art/enemies/field-creatures-3d-v1',dirs_exist_ok=True)
-for relative in ['art/third-party/kaykit-dungeon-remastered/grain-floor1.png','art/textures/cave-v1/floor.png','art/textures/cave-v1/wall.png']:
+for relative in ['art/third-party/kaykit-dungeon-remastered/grain-floor1.png','art/materials/painted-grain-v1/grain.png','art/textures/cave-v1/floor.png','art/textures/cave-v1/wall.png']:
     target=OUT/relative;target.parent.mkdir(parents=True,exist_ok=True);shutil.copy2(ROOT/relative,target)
 rat=args.workspace/'build/rat-landmarks-3d-checkout/art/enemies/rat-3d-v1'
 if rat.exists():shutil.copytree(rat,OUT/'art/enemies/rat-3d-v1',dirs_exist_ok=True)

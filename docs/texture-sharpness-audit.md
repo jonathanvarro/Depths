@@ -98,5 +98,8 @@ mipmaps, about **256 px/m**. Made by `tools/art/build_painted_grain.py` (seeded,
 Swapped in the shared materials of cave-growth-3d-v1, mine-3d-v1, fortress-waterworks-3d-v1,
 traps-sites-3d-v1, shrine-events-3d-v1, expedition-3d-v1, transitions-3d-v1, bone-decor-v1 (both
 materials) and the KayKit pilot (`scripts/kaykit_pilot.gd`). No models, scenes, colours or hashes
-changed. The audit now records `grain_px_per_m` for these rows. Enemy palettes (combat roster,
-field creatures, named leaders, rat) still use the old grain; they move with a later enemy pass.
+changed. The audit now records `grain_px_per_m` for these rows. Enemy palettes (combat roster
+including the party figures, field creatures, named leaders, rat) moved to the same grain in a
+follow-up the same day; `enemy_models_check`, `named_elites_check` and `named_cast_check` pass.
+The `tools/*/prepare_review.py` builders now copy the painted grain into their review projects.
+The old `grain-floor1.png` is no longer used by any live material; it stays as the record.
