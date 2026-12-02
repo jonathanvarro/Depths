@@ -1991,7 +1991,7 @@
       "approval": "Owner approved source artwork; production model/material review remains",
       "action": "keep_2d",
       "priority": 42,
-      "notes": "#339 source-only artwork. Texture/material review pending; wall/floor candidates are not certified seamless. No 3D reconstruction required. See docs/jail-execution-sharp-art.md."
+      "notes": "#339 source-only artwork. Texture/material review pending; wall/floor candidates are not certified seamless. No 3D reconstruction required. See docs/jail-execution-sharp-art.md. Seamless runtime tile made (Claude, 2026-12-02): art/textures/execution-blood-v1/stained-flagstones.png/.tres (minimum-error seam cut, 1024 px, 512 px import). Not yet bound to a theme. See docs/execution-blood-tiles.md."
     },
     {
       "id": "jail.execution.sharp-v2.12-stained-masonry",
@@ -2013,7 +2013,7 @@
       "approval": "Owner approved source artwork; production model/material review remains",
       "action": "keep_2d",
       "priority": 42,
-      "notes": "#339 source-only artwork. Texture/material review pending; wall/floor candidates are not certified seamless. No 3D reconstruction required. See docs/jail-execution-sharp-art.md."
+      "notes": "#339 source-only artwork. Texture/material review pending; wall/floor candidates are not certified seamless. No 3D reconstruction required. See docs/jail-execution-sharp-art.md. Seamless runtime tile made (Claude, 2026-12-02): art/textures/execution-blood-v1/stained-masonry.png/.tres (minimum-error seam cut, 1024 px, 512 px import). Not yet bound to a theme. See docs/execution-blood-tiles.md."
     },
     {
       "id": "jail.execution.sharp-v2.04-caged-witness",
@@ -18629,6 +18629,32 @@
       "retention": "Keep until curated reconciliation."
     },
     {
+      "id": "textures/execution-blood-v1",
+      "name": "Execution blood",
+      "category": "textures",
+      "regions": [
+        "Shared / review"
+      ],
+      "status": "review",
+      "format": "Library",
+      "scene": null,
+      "models": [],
+      "aliases": [],
+      "thumbnail": "art/textures/execution-blood-v1/stained-flagstones.png",
+      "thumbnail_role": "Library sample",
+      "source": null,
+      "review": null,
+      "manifest": null,
+      "files": 7,
+      "bytes": 3850327,
+      "action": "none",
+      "priority": 100,
+      "notes": "Browse the existing kit; a reference scan does not establish approval or obsolescence.",
+      "evidence": [],
+      "approval": "See selected concepts and provenance in the linked kit.",
+      "retention": "Keep until curated reconciliation."
+    },
+    {
       "id": "source/expedition-v1",
       "name": "Expedition",
       "category": "source",
@@ -23355,8 +23381,8 @@
     }
   ],
   "summary": {
-    "tracked_art_files": 8765,
-    "tracked_art_bytes": 1560611379,
+    "tracked_art_files": 8772,
+    "tracked_art_bytes": 1564461706,
     "world_scene_files": 539,
     "scene_objects_after_aliases": 470,
     "status_counts": {
@@ -23365,7 +23391,7 @@
       "current_2d": 35,
       "current_3d": 260,
       "current_art": 69,
-      "review": 288,
+      "review": 289,
       "source": 97
     },
     "conversion_queue": 42,

@@ -13,6 +13,12 @@ Format:
 
 ---
 
+## 2026-12-02 – Claude (seamless Execution Halls blood tiles, #339)
+- Did: made seamless runtime tiles of #339's blood-stained masonry and flagstones in `art/textures/execution-blood-v1` (PNG + opaque repeating materials). `tools/execution_blood/make_seamless.py` joins each edge pair along a minimum-error cut (mostly along mortar joints) and evens out the edge brightness. Seam steps went from 1.5–2.2 to 0.8–1.1. Sources unchanged. Doc `docs/execution-blood-tiles.md`; registry notes updated.
+- Validation: `tools/execution_blood/check.gd` 14/0 headless; native Mobile tiled wall/floor captures on the hidden desktop (`build/local-execution-blood-v1/native`).
+- Next: an Execution Halls theme using them (they still borrow the Fortress look); decals need a Mobile-safe overlay approach. Arena layout still waits for the owner.
+- Watch out: not bound anywhere yet.
+
 ## 2026-12-02 – ChatGPT (approved relic and past-city story, #305/#122)
 - Did: recorded the owner's approved direction in `docs/approved-relic-story.md`, linked it from DESIGN/AGENTS and marked the earlier `portal-and-past-city.md` proposal superseded where different. Preserved faction motives, donor amplification/corruption, Keeper longevity, Vael/wizard contrast, recovery-before-reveal, fixed burial/individual survivors, inner-sanctuary temporal prison and present finale.
 - Next: weave revelations into playable quests, recovery, NPC relationships and changing city overview states; scope implementation separately.

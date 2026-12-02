@@ -1,0 +1,58 @@
+{
+  "issue": 339,
+  "method": "#339: seamless runtime tiles from the two blood-stained albedo candidates.",
+  "tiles": {
+    "stained-masonry": {
+      "source": "art/source/jail-execution-sharp-v2/12-stained-masonry.png",
+      "source_sha256": "2cc2f45a475a455948405f3ece9089b490beedcd28e7b432be12a56442092bbd",
+      "overlap_px": {
+        "vertical": 342,
+        "horizontal": 288
+      },
+      "cut_mean_error": {
+        "vertical": 0.00724,
+        "horizontal": 0.00631
+      },
+      "tile_before_resize_px": [
+        966,
+        912
+      ],
+      "size_px": 1024,
+      "seam_ratio_before_xy": [
+        1.597,
+        2.238
+      ],
+      "seam_ratio_after_xy": [
+        0.829,
+        0.994
+      ],
+      "sha256": "009339068f1a8c075607c1628f02218772a612fc95d89bcf870e7cfecec9c78f"
+    },
+    "stained-flagstones": {
+      "source": "art/source/jail-execution-sharp-v2/13-stained-flagstones.png",
+      "source_sha256": "fd0358044fe3aabd678cb7d693ea623c5eddfdba379d1a5999adb5177f2f1080",
+      "overlap_px": {
+        "vertical": 276,
+        "horizontal": 306
+      },
+      "cut_mean_error": {
+        "vertical": 0.00345,
+        "horizontal": 0.00374
+      },
+      "tile_before_resize_px": [
+        948,
+        978
+      ],
+      "size_px": 1024,
+      "seam_ratio_before_xy": [
+        1.828,
+        1.532
+      ],
+      "seam_ratio_after_xy": [
+        1.095,
+        0.883
+      ],
+      "sha256": "5a0e3a7c0a4c3845e9c2fc86b316121547e6fdd590fe4345a464a3d5ad43c629"
+    }
+  }
+}
