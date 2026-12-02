@@ -1,0 +1,13 @@
+[gd_resource type="StandardMaterial3D" load_steps=2 format=3]
+
+[ext_resource type="Texture2D" path="res://art/textures/execution-blood-v1/decal-drag.png" id="albedo"]
+
+[resource]
+resource_name = "Execution Halls - dragged blood decal"
+render_priority = 1
+transparency = 1
+cull_mode = 0
+texture_filter = 3
+albedo_texture = ExtResource("albedo")
+metallic_specular = 0.25
+roughness = 0.78

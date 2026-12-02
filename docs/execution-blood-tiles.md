@@ -67,3 +67,29 @@ desktop (`build/local-execution-blood-v1/live`).
 - **Decals not placed.** The three decals (pool, dragged stain, wall smear) aren't used yet; they need a
   Mobile-safe overlay approach.
 - No physical iPhone check.
+
+## Blood decals (2026-12-02, #339/#350)
+
+The three approved alpha decals are now live in the Execution Halls, for the owner's heavy,
+butcher's-hall blood. `tools/execution_blood/make_decals.py` makes runtime copies from the
+untouched sources: cropped to the painted area, 1024 px on the long side, with fully clear pixels
+filled with nearby blood colour so mipmaps don't grow dark rims (`decals.json` records crops).
+
+| Decal | Material | Use |
+| --- | --- | --- |
+| `decal-pool.png` | `decal-pool.tres` (wet: roughness 0.34) | pools: about half the arena's cells, a few in the halls |
+| `decal-drag.png` | `decal-drag.tres` (matte) | trails on straight hall cells; heavy end away from the arena, tail pointing in |
+| `decal-smear.png` | `decal-smear.tres` | smears on about 40% of the arena's walls and a few hall walls |
+
+`scripts/execution_dressing.gd` is the theme's dresser: the ordinary dressing, then a `Blood`
+layer of alpha quads (Godot Mobile: plain quads, not Forward+ Decal nodes). Floor quads lie
+6 mm up, each a hair higher than the last so overlaps never flicker; smears sit 12 mm off the
+wall. Caps: 30 pools, 12 trails, 24 smears per floor. No shadows, collision, rules or saved state;
+seeded from the layout, so the blood is the same on every visit. Stairs, doors, events and quest
+sites stay clean, and a smear never sits behind a wall light.
+
+The floor decals draw after the low exploration mist (`render_priority = 1`); under the mist they
+were nearly invisible. The arena's props (block, gallows, racks) still wait for the owner's layout.
+
+Check: `tools/execution_blood/live_check.gd` (143 checks, captures on the hidden desktop; seed
+339 gives 16 pools, 7 trails, 8 smears).

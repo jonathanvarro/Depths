@@ -1281,7 +1281,7 @@
       "approval": "Owner approved source artwork; production model/material review remains",
       "action": "keep_2d",
       "priority": 42,
-      "notes": "#339 source-only artwork. Texture/material review pending; wall/floor candidates are not certified seamless. No 3D reconstruction required. See docs/jail-execution-sharp-art.md. Seamless runtime tile made (Claude, 2026-12-02): art/textures/execution-blood-v1/stained-masonry.png/.tres (minimum-error seam cut, 1024 px, 512 px import). Not yet bound to a theme. See docs/execution-blood-tiles.md."
+      "notes": "#339 source-only artwork. Texture/material review pending; wall/floor candidates are not certified seamless. No 3D reconstruction required. See docs/jail-execution-sharp-art.md. Seamless runtime tile made (Claude, 2026-12-02): art/textures/execution-blood-v1/stained-masonry.png/.tres (minimum-error seam cut, 1024 px, 512 px import). Live as the Execution Halls walls (themes/execution-halls.tres). See docs/execution-blood-tiles.md."
     },
     {
       "id": "jail.execution.sharp-v2.13-stained-flagstones",
@@ -1303,7 +1303,7 @@
       "approval": "Owner approved source artwork; production model/material review remains",
       "action": "keep_2d",
       "priority": 42,
-      "notes": "#339 source-only artwork. Texture/material review pending; wall/floor candidates are not certified seamless. No 3D reconstruction required. See docs/jail-execution-sharp-art.md. Seamless runtime tile made (Claude, 2026-12-02): art/textures/execution-blood-v1/stained-flagstones.png/.tres (minimum-error seam cut, 1024 px, 512 px import). Not yet bound to a theme. See docs/execution-blood-tiles.md."
+      "notes": "#339 source-only artwork. Texture/material review pending; wall/floor candidates are not certified seamless. No 3D reconstruction required. See docs/jail-execution-sharp-art.md. Seamless runtime tile made (Claude, 2026-12-02): art/textures/execution-blood-v1/stained-flagstones.png/.tres (minimum-error seam cut, 1024 px, 512 px import). Live as the Execution Halls floor (themes/execution-halls.tres). See docs/execution-blood-tiles.md."
     },
     {
       "id": "jail.execution.sharp-v2.14-pooled-blood",
@@ -1325,7 +1325,7 @@
       "approval": "Owner approved source artwork; production model/material review remains",
       "action": "keep_2d",
       "priority": 42,
-      "notes": "#339 source-only artwork. Texture/material review pending; wall/floor candidates are not certified seamless. No 3D reconstruction required. See docs/jail-execution-sharp-art.md."
+      "notes": "#339 source-only artwork. Texture/material review pending; wall/floor candidates are not certified seamless. No 3D reconstruction required. See docs/jail-execution-sharp-art.md. Live (Claude, 2026-12-02): runtime copy art/textures/execution-blood-v1/decal-pool.png/.tres, placed by scripts/execution_dressing.gd as arena and hall floor pools. See docs/execution-blood-tiles.md."
     },
     {
       "id": "jail.execution.sharp-v2.15-dragged-stain",
@@ -1347,7 +1347,7 @@
       "approval": "Owner approved source artwork; production model/material review remains",
       "action": "keep_2d",
       "priority": 42,
-      "notes": "#339 source-only artwork. Texture/material review pending; wall/floor candidates are not certified seamless. No 3D reconstruction required. See docs/jail-execution-sharp-art.md."
+      "notes": "#339 source-only artwork. Texture/material review pending; wall/floor candidates are not certified seamless. No 3D reconstruction required. See docs/jail-execution-sharp-art.md. Live (Claude, 2026-12-02): runtime copy art/textures/execution-blood-v1/decal-drag.png/.tres, placed by scripts/execution_dressing.gd as drag trails on the approach, tails into the arena. See docs/execution-blood-tiles.md."
     },
     {
       "id": "jail.execution.sharp-v2.16-wall-smear",
@@ -1369,7 +1369,7 @@
       "approval": "Owner approved source artwork; production model/material review remains",
       "action": "keep_2d",
       "priority": 42,
-      "notes": "#339 source-only artwork. Texture/material review pending; wall/floor candidates are not certified seamless. No 3D reconstruction required. See docs/jail-execution-sharp-art.md."
+      "notes": "#339 source-only artwork. Texture/material review pending; wall/floor candidates are not certified seamless. No 3D reconstruction required. See docs/jail-execution-sharp-art.md. Live (Claude, 2026-12-02): runtime copy art/textures/execution-blood-v1/decal-smear.png/.tres, placed by scripts/execution_dressing.gd as wall smears. See docs/execution-blood-tiles.md."
     },
     {
       "id": "story.source.wounded-keeper-seated",

@@ -19,11 +19,13 @@
 
 [ext_resource type="PackedScene" path="res://art/features/transitions-3d-v1/stone-up.tscn" id="stairs_up"]
 [ext_resource type="PackedScene" path="res://art/features/transitions-3d-v1/stone-down.tscn" id="stairs_down"]
+[ext_resource type="Script" path="res://scripts/execution_dressing.gd" id="dresser"]
 
 [resource]
 script = ExtResource("1")
 display_name = "Execution Halls"
 wall_face_uv = true
+dressing_script = ExtResource("dresser")
 wall_material = ExtResource("2")
 floor_material = ExtResource("4")
 ceiling_material = ExtResource("5")

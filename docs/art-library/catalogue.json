@@ -446,7 +446,10 @@
       "priority": 24,
       "notes": "Already has a model binding. The retained sprite is required when enemy_models is off; it is not a missing conversion or obsolete artwork.",
       "evidence": [
-        "data/enemies/fallen_explorer.tres"
+        "data/enemies/blood_noble.tres",
+        "data/enemies/court_thrall.tres",
+        "data/enemies/fallen_explorer.tres",
+        "data/enemies/pale_warden.tres"
       ],
       "active_paths": [
         "art/enemies/hollows-grove-v1/fallen-explorer.tscn",
@@ -1406,6 +1409,7 @@
       "priority": 36,
       "notes": "Converted to 3D (Claude, 2026-12-02): local TripoSG shape, painting-sampled vertex colour. Wall-foot piece in Galleries rooms (galleries.gd ROOM_WALL_PIECES). Looks only; the sluice and flow gate remain the working machinery. docs/buried-city-props-3d.md",
       "evidence": [
+        "data/events/quest_keepers_controls.tres",
         "scripts/galleries.gd"
       ],
       "active_paths": [
@@ -1513,6 +1517,7 @@
       "priority": 37,
       "notes": "Converted to 3D (Claude, 2026-12-02): local TripoSG shape, painting-sampled vertex colour. Wall-foot culvert mouth in Galleries rooms only (1 m deep would crowd a corridor). Looks only: no passage, dig or blockage rule. docs/buried-city-props-3d.md",
       "evidence": [
+        "data/events/quest_infirmary_routing.tres",
         "scripts/galleries.gd"
       ],
       "active_paths": [
@@ -1767,7 +1772,7 @@
       "approval": "Owner approved source artwork; production model/material review remains",
       "action": "keep_2d",
       "priority": 42,
-      "notes": "#339 source-only artwork. Texture/material review pending; wall/floor candidates are not certified seamless. No 3D reconstruction required. See docs/jail-execution-sharp-art.md."
+      "notes": "#339 source-only artwork. Texture/material review pending; wall/floor candidates are not certified seamless. No 3D reconstruction required. See docs/jail-execution-sharp-art.md. Live (Claude, 2026-12-02): runtime copy art/textures/execution-blood-v1/decal-drag.png/.tres, placed by scripts/execution_dressing.gd as drag trails on the approach, tails into the arena. See docs/execution-blood-tiles.md."
     },
     {
       "id": "jail.execution.sharp-v2.07-execution-block",
@@ -1946,7 +1951,7 @@
       "approval": "Owner approved source artwork; production model/material review remains",
       "action": "keep_2d",
       "priority": 42,
-      "notes": "#339 source-only artwork. Texture/material review pending; wall/floor candidates are not certified seamless. No 3D reconstruction required. See docs/jail-execution-sharp-art.md."
+      "notes": "#339 source-only artwork. Texture/material review pending; wall/floor candidates are not certified seamless. No 3D reconstruction required. See docs/jail-execution-sharp-art.md. Live (Claude, 2026-12-02): runtime copy art/textures/execution-blood-v1/decal-pool.png/.tres, placed by scripts/execution_dressing.gd as arena and hall floor pools. See docs/execution-blood-tiles.md."
     },
     {
       "id": "jail.execution.sharp-v2.01-shackled",
@@ -1991,7 +1996,7 @@
       "approval": "Owner approved source artwork; production model/material review remains",
       "action": "keep_2d",
       "priority": 42,
-      "notes": "#339 source-only artwork. Texture/material review pending; wall/floor candidates are not certified seamless. No 3D reconstruction required. See docs/jail-execution-sharp-art.md. Seamless runtime tile made (Claude, 2026-12-02): art/textures/execution-blood-v1/stained-flagstones.png/.tres (minimum-error seam cut, 1024 px, 512 px import). Not yet bound to a theme. See docs/execution-blood-tiles.md."
+      "notes": "#339 source-only artwork. Texture/material review pending; wall/floor candidates are not certified seamless. No 3D reconstruction required. See docs/jail-execution-sharp-art.md. Seamless runtime tile made (Claude, 2026-12-02): art/textures/execution-blood-v1/stained-flagstones.png/.tres (minimum-error seam cut, 1024 px, 512 px import). Live as the Execution Halls floor (themes/execution-halls.tres). See docs/execution-blood-tiles.md."
     },
     {
       "id": "jail.execution.sharp-v2.12-stained-masonry",
@@ -2013,7 +2018,7 @@
       "approval": "Owner approved source artwork; production model/material review remains",
       "action": "keep_2d",
       "priority": 42,
-      "notes": "#339 source-only artwork. Texture/material review pending; wall/floor candidates are not certified seamless. No 3D reconstruction required. See docs/jail-execution-sharp-art.md. Seamless runtime tile made (Claude, 2026-12-02): art/textures/execution-blood-v1/stained-masonry.png/.tres (minimum-error seam cut, 1024 px, 512 px import). Not yet bound to a theme. See docs/execution-blood-tiles.md."
+      "notes": "#339 source-only artwork. Texture/material review pending; wall/floor candidates are not certified seamless. No 3D reconstruction required. See docs/jail-execution-sharp-art.md. Seamless runtime tile made (Claude, 2026-12-02): art/textures/execution-blood-v1/stained-masonry.png/.tres (minimum-error seam cut, 1024 px, 512 px import). Live as the Execution Halls walls (themes/execution-halls.tres). See docs/execution-blood-tiles.md."
     },
     {
       "id": "jail.execution.sharp-v2.04-caged-witness",
@@ -2081,7 +2086,7 @@
       "approval": "Owner approved source artwork; production model/material review remains",
       "action": "keep_2d",
       "priority": 42,
-      "notes": "#339 source-only artwork. Texture/material review pending; wall/floor candidates are not certified seamless. No 3D reconstruction required. See docs/jail-execution-sharp-art.md."
+      "notes": "#339 source-only artwork. Texture/material review pending; wall/floor candidates are not certified seamless. No 3D reconstruction required. See docs/jail-execution-sharp-art.md. Live (Claude, 2026-12-02): runtime copy art/textures/execution-blood-v1/decal-smear.png/.tres, placed by scripts/execution_dressing.gd as wall smears. See docs/execution-blood-tiles.md."
     },
     {
       "id": "prop.execution.blood-gutter",
@@ -15755,6 +15760,7 @@
       "priority": 90,
       "notes": "",
       "evidence": [
+        "data/events/quest_undercroft_ledgers.tres",
         "scripts/puzzle_props.gd"
       ],
       "active_paths": [
@@ -18651,14 +18657,15 @@
       "source": null,
       "review": null,
       "manifest": null,
-      "files": 7,
-      "bytes": 3850327,
+      "files": 8,
+      "bytes": 3850744,
       "action": "none",
       "priority": 100,
       "notes": "Browse the existing kit; a reference scan does not establish approval or obsolescence.",
       "evidence": [
         "art/textures/execution-blood-v1/stained-flagstones.tres",
         "art/textures/execution-blood-v1/stained-masonry.tres",
+        "art/textures/execution-blood-v1/vault-ceiling.tres",
         "themes/execution-halls.tres"
       ],
       "approval": "See selected concepts and provenance in the linked kit.",
@@ -19688,18 +19695,7 @@
       "priority": 100,
       "notes": "Browse the existing kit; a reference scan does not establish approval or obsolescence.",
       "evidence": [
-        "art/dressing/bone-decor-v1/material-halloween.tres",
-        "art/dressing/bone-decor-v1/material-skeletons.tres",
-        "art/dressing/cave-growth-3d-v1/palette.tres",
-        "art/dressing/mine-3d-v1/palette.tres",
-        "art/enemies/combat-roster-3d-v1/palette.tres",
-        "art/enemies/combat-roster-3d-v1/party-palette.tres",
-        "art/enemies/field-creatures-3d-v1/palette.tres",
-        "art/enemies/named-leaders-v1/foreman.tres",
-        "art/enemies/named-leaders-v1/gristle.tres",
-        "art/enemies/named-leaders-v1/skarn.tres",
-        "art/enemies/named-leaders-v1/spinner.tres",
-        "art/enemies/named-leaders-v1/whisker.tres"
+        "scripts/kaykit_pilot.gd"
       ],
       "approval": "See selected concepts and provenance in the linked kit.",
       "retention": "Keep until curated reconciliation."
@@ -20691,6 +20687,45 @@
       "priority": 100,
       "notes": "Retained production inputs.",
       "evidence": [],
+      "approval": "See selected concepts and provenance in the linked kit.",
+      "retention": "Keep until curated reconciliation."
+    },
+    {
+      "id": "materials/painted-grain-v1",
+      "name": "Painted grain",
+      "category": "materials",
+      "regions": [
+        "Shared / review"
+      ],
+      "status": "current_art",
+      "format": "Library",
+      "scene": null,
+      "models": [],
+      "aliases": [],
+      "thumbnail": "art/materials/painted-grain-v1/grain.png",
+      "thumbnail_role": "Library sample",
+      "source": null,
+      "review": null,
+      "manifest": null,
+      "files": 2,
+      "bytes": 178831,
+      "action": "none",
+      "priority": 100,
+      "notes": "Browse the existing kit; a reference scan does not establish approval or obsolescence.",
+      "evidence": [
+        "art/dressing/bone-decor-v1/material-halloween.tres",
+        "art/dressing/bone-decor-v1/material-skeletons.tres",
+        "art/dressing/cave-growth-3d-v1/palette.tres",
+        "art/dressing/mine-3d-v1/palette.tres",
+        "art/enemies/combat-roster-3d-v1/palette.tres",
+        "art/enemies/combat-roster-3d-v1/party-palette.tres",
+        "art/enemies/field-creatures-3d-v1/palette.tres",
+        "art/enemies/named-leaders-v1/foreman.tres",
+        "art/enemies/named-leaders-v1/gristle.tres",
+        "art/enemies/named-leaders-v1/skarn.tres",
+        "art/enemies/named-leaders-v1/spinner.tres",
+        "art/enemies/named-leaders-v1/whisker.tres"
+      ],
       "approval": "See selected concepts and provenance in the linked kit.",
       "retention": "Keep until curated reconciliation."
     },
@@ -23391,8 +23426,8 @@
     }
   ],
   "summary": {
-    "tracked_art_files": 8772,
-    "tracked_art_bytes": 1564461706,
+    "tracked_art_files": 8775,
+    "tracked_art_bytes": 1564640630,
     "world_scene_files": 539,
     "scene_objects_after_aliases": 470,
     "status_counts": {
@@ -23400,7 +23435,7 @@
       "concept": 16,
       "current_2d": 35,
       "current_3d": 260,
-      "current_art": 70,
+      "current_art": 71,
       "review": 288,
       "source": 97
     },

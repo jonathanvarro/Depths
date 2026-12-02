@@ -13,6 +13,12 @@ Format:
 
 ---
 
+## 2026-12-02 – Claude (Execution Halls blood decals; enemy painted grain, #339/#350)
+- Did: the three approved blood decals are live in the Execution Halls: `scripts/execution_dressing.gd` (theme dresser) lays pools across the arena, drag trails down the approach (tails into the arena) and wall smears, as alpha quads (runtime copies by `tools/execution_blood/make_decals.py`). Floor blood draws after the low mist. Looks only. Also: enemy, leader, rat and party-figure palettes now use the 512 px painted grain (062b5e4b). Docs: `docs/execution-blood-tiles.md`, `docs/texture-sharpness-audit.md`.
+- Checks: `tools/execution_blood/live_check.gd` 143 checks with native captures; area_network, enemy_models, named_elites, named_cast pass.
+- Next: arena props (block, gallows, racks) still wait for the owner's layout. Please add to AGENTS.md: "Flat-colour props and creatures use `art/materials/painted-grain-v1/grain.png` (512 px, smooth) as detail grain; Execution blood decals: `scripts/execution_dressing.gd`."
+- Watch out: decals are plain quads, not Godot Decal nodes (Mobile renderer). Old `grain-floor1.png` is unused by live materials but kept.
+
 ## 2026-12-02 – Claude (the ruined city's quest: The Sealed Temple, beat map R02–R05)
 - Did: arriving in the Buried City starts "The Sealed Temple" (its line is added under the arrival card). Four new City side areas: the Court's Undercroft (vampires), the Keepers' Watch and the Public Infirmary each hold one guarded find (preservation ledgers, boundary controls, routing records; `QuestPackage.area` places them). With all three, the Temple Precinct unseals: a lair with the Pale Warden, and the existing three-Acolyte portal gate, now placed there. Opening it resolves the quest; the portal shows the living city but can't be entered yet. New Court vampires (tactic VAMPIRE: bites that land heal it, light dazzles it, the Warden calls a thrall when badly hurt). An Acolyte always waits by the fire while the quest is open (DESIGN promised it). New `tools/city_temple_check.gd`.
 - Next: owner playtest; art for the districts, the vampires (fallen-explorer stand-in for all three) and the temple; the past-city rules before the portal can be crossed; Vael/wizard camp reactions to the finds.

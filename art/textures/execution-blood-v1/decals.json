@@ -1,0 +1,44 @@
+{
+  "decal-pool": {
+    "source": "art/source/jail-execution-sharp-v2/14-pooled-blood.png",
+    "crop": [
+      4,
+      3,
+      1532,
+      1023
+    ],
+    "size": [
+      1024,
+      684
+    ],
+    "aspect": 1.4971
+  },
+  "decal-drag": {
+    "source": "art/source/jail-execution-sharp-v2/15-dragged-stain-matte.png",
+    "crop": [
+      214,
+      99,
+      1520,
+      791
+    ],
+    "size": [
+      1024,
+      543
+    ],
+    "aspect": 1.8858
+  },
+  "decal-smear": {
+    "source": "art/source/jail-execution-sharp-v2/16-wall-smear.png",
+    "crop": [
+      48,
+      4,
+      1500,
+      1021
+    ],
+    "size": [
+      1024,
+      717
+    ],
+    "aspect": 1.4282
+  }
+}
