@@ -13,6 +13,12 @@ Format:
 
 ---
 
+## 2026-12-02 – Claude (Buried City ruins and waterworks pieces in 3D, #343/#345)
+- Did: converted the six ruined City paintings (#343) and #345's roof, valve and culvert into `art/props/buried-city-v1` (local TripoSG, Blender finisher `tools/city_props_3d/finish_meshes.py`, scenes from `write_scenes.py`). Bound them: Buried City shut/opened doors and fallen-stone streets (`themes/buried-city.tres`); boundary stones, doorsteps, fallen roofs and one plaza fountain per floor (`scripts/city_dressing.gd`); valve and culvert against Galleries room walls (`scripts/galleries.gd` `ROOM_WALL_PIECES`). The doorway frame fills the 2 m cell and the door leaf is fitted to its ray-measured aperture on one hinge line (`doorway.gd`, `state` closed/open). Registry updated (8 new prop rows, 9 sources marked converted); doc `docs/buried-city-props-3d.md`.
+- Validation: `tools/city_props_3d/check.gd` headless 703/0; native Mobile on the hidden desktop 731/0, 29 captures (`build/local-city-v1/native`). `city_check`, `city_creatures_check`, `descent_finish_check` pass.
+- Next: owner review of the models and placement. Cleaner City sources stay unconverted for later story use. City equipment icons still wait for the owner's list (#343).
+- Watch out: looks only; door, blockage and travel rules are unchanged, and the painted silt doesn't narrow passages. city_check's "resources still in use at exit" is music still playing when the test quits.
+
 ## 2026-12-02 – Claude (owner review of the story props)
 - Did: recorded the owner's review: the lower water gate and goblin stash 3D models are approved; the seated keeper stays as an interim static figure. Registry approvals and `docs/story-props-3d.md` updated.
 - Next: #346: if the keeper ever moves around, make a rigged keeper model animated into the seated/lying pose (keep the sculpt as fallback).

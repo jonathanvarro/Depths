@@ -1,0 +1,4 @@
+[gd_scene load_steps=2 format=3]
+[ext_resource type="PackedScene" path="res://art/props/buried-city-v1/city-doorway.tscn" id="door"]
+[node name="CityDoorwayOpen" instance=ExtResource("door")]
+state="open"

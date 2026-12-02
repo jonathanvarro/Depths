@@ -517,9 +517,9 @@
       "review": "art/concepts/regional-architecture-v1/inspector.html",
       "manifest": "art/source/regional-architecture-v1/generation.json",
       "approval": "Owner approved all three selected 2D paintings on 2026-12-01; model/gameplay review remains.",
-      "action": "model_from_source",
+      "action": "none",
       "priority": 48,
-      "notes": "Roof/wall-edge mount; proposed compact nonwalkable module. Author continuous load-bearing support, separate major slab fractures from texture. Actual roof height, collision and cavern-rock overlap need measured production fitting. Coordinated Claude conversion only. See docs/regional-architecture-sources.md."
+      "notes": "Roof/wall-edge mount; proposed compact nonwalkable module. Author continuous load-bearing support, separate major slab fractures from texture. Actual roof height, collision and cavern-rock overlap need measured production fitting. Coordinated Claude conversion only. See docs/regional-architecture-sources.md. Converted (Claude, 2026-12-02): art/props/buried-city-v1/city-collapsed-roof.tscn; see docs/buried-city-props-3d.md."
     },
     {
       "id": "architecture.source.waterworks-valve",
@@ -539,9 +539,9 @@
       "review": "art/concepts/regional-architecture-v1/inspector.html",
       "manifest": "art/source/regional-architecture-v1/generation.json",
       "approval": "Owner approved all three selected 2D paintings on 2026-12-01; model/gameplay review remains.",
-      "action": "model_from_source",
+      "action": "none",
       "priority": 48,
-      "notes": "Pipe-axis mount; appearance candidate only. Reconstruct hollow flanges and open wheel spokes, keep valve chamber opaque. No new interaction or water-control rule. Do not replace the existing sluice/flow gate. Coordinated Claude conversion only. See docs/regional-architecture-sources.md."
+      "notes": "Pipe-axis mount; appearance candidate only. Reconstruct hollow flanges and open wheel spokes, keep valve chamber opaque. No new interaction or water-control rule. Do not replace the existing sluice/flow gate. Coordinated Claude conversion only. See docs/regional-architecture-sources.md. Converted (Claude, 2026-12-02): art/props/buried-city-v1/waterworks-valve.tscn; see docs/buried-city-props-3d.md."
     },
     {
       "id": "architecture.source.waterworks-silt-culvert",
@@ -561,9 +561,129 @@
       "review": "art/concepts/regional-architecture-v1/inspector.html",
       "manifest": "art/source/regional-architecture-v1/generation.json",
       "approval": "Owner approved all three selected 2D paintings on 2026-12-01; model/gameplay review remains.",
-      "action": "model_from_source",
+      "action": "none",
       "priority": 48,
-      "notes": "Wall/floor-edge mount; blocked appearance candidate. Connected silt wedge and invert. No automatic clearing/traversal rule; caller selects actual passage state. Existing 3D gate machinery remains. Coordinated Claude conversion only. See docs/regional-architecture-sources.md."
+      "notes": "Wall/floor-edge mount; blocked appearance candidate. Connected silt wedge and invert. No automatic clearing/traversal rule; caller selects actual passage state. Existing 3D gate machinery remains. Coordinated Claude conversion only. See docs/regional-architecture-sources.md. Converted (Claude, 2026-12-02): art/props/buried-city-v1/waterworks-silt-culvert.tscn; see docs/buried-city-props-3d.md."
+    },
+    {
+      "id": "prop.city-doorway",
+      "name": "City doorway (shut / opened)",
+      "scene": "art/props/buried-city-v1/city-doorway.tscn",
+      "regions": [
+        "Buried City"
+      ],
+      "source": "art/source/city-ruined-v2/city-doorway-frame.png",
+      "thumbnail": "art/source/city-ruined-v2/city-doorway-frame.png",
+      "thumbnail_role": "Source painting, not a model render",
+      "priority": 30,
+      "action": "none",
+      "notes": "Converted to 3D (Claude, 2026-12-02): local TripoSG shape, painting-sampled vertex colour. Ruined frame fitted exactly to the 2 m passage cell and 2.4 m walls; the door leaf is fitted to the frame's ray-measured aperture and hangs on one hinge line (state closed/open). Live as the Buried City theme's closed_scene and opened_scene (city-doorway-open.tscn). docs/buried-city-props-3d.md",
+      "approval": "Source painting approved; 3D model awaits owner review (2026-12-02)"
+    },
+    {
+      "id": "prop.city-fallen-masonry",
+      "name": "City fallen masonry",
+      "scene": "art/props/buried-city-v1/city-fallen-masonry.tscn",
+      "regions": [
+        "Buried City"
+      ],
+      "source": "art/source/city-ruined-v2/city-fallen-masonry.png",
+      "thumbnail": "art/source/city-ruined-v2/city-fallen-masonry.png",
+      "thumbnail_role": "Source painting, not a model render",
+      "priority": 31,
+      "action": "none",
+      "notes": "Converted to 3D (Claude, 2026-12-02): local TripoSG shape, painting-sampled vertex colour. Heap filling the 2 m passage (1.14 m tall). Live as the Buried City theme's blocked_scene (\"Fallen stone\"); cleared blockages still show nothing. docs/buried-city-props-3d.md",
+      "approval": "Source painting approved; 3D model awaits owner review (2026-12-02)"
+    },
+    {
+      "id": "prop.city-dry-fountain",
+      "name": "City dry fountain",
+      "scene": "art/props/buried-city-v1/city-dry-fountain.tscn",
+      "regions": [
+        "Buried City"
+      ],
+      "source": "art/source/city-ruined-v2/city-dry-fountain.png",
+      "thumbnail": "art/source/city-ruined-v2/city-dry-fountain.png",
+      "thumbnail_role": "Source painting, not a model render",
+      "priority": 32,
+      "action": "none",
+      "notes": "Converted to 3D (Claude, 2026-12-02): local TripoSG shape, painting-sampled vertex colour. At most one per City floor, in a plaza cell whose eight neighbours are clear floor (city_dressing.gd). docs/buried-city-props-3d.md",
+      "approval": "Source painting approved; 3D model awaits owner review (2026-12-02)"
+    },
+    {
+      "id": "prop.city-boundary-stone",
+      "name": "City boundary stone",
+      "scene": "art/props/buried-city-v1/city-boundary-stone.tscn",
+      "regions": [
+        "Buried City"
+      ],
+      "source": "art/source/city-ruined-v2/city-boundary-stone.png",
+      "thumbnail": "art/source/city-ruined-v2/city-boundary-stone.png",
+      "thumbnail_role": "Source painting, not a model render",
+      "priority": 33,
+      "action": "none",
+      "notes": "Converted to 3D (Claude, 2026-12-02): local TripoSG shape, painting-sampled vertex colour. Street-edge stone, carved face toward the street (city_dressing.gd). docs/buried-city-props-3d.md",
+      "approval": "Source painting approved; 3D model awaits owner review (2026-12-02)"
+    },
+    {
+      "id": "prop.city-doorstep",
+      "name": "City doorstep",
+      "scene": "art/props/buried-city-v1/city-doorstep.tscn",
+      "regions": [
+        "Buried City"
+      ],
+      "source": "art/source/city-ruined-v2/city-doorstep.png",
+      "thumbnail": "art/source/city-ruined-v2/city-doorstep.png",
+      "thumbnail_role": "Source painting, not a model render",
+      "priority": 34,
+      "action": "none",
+      "notes": "Converted to 3D (Claude, 2026-12-02): local TripoSG shape, painting-sampled vertex colour. House-wall foot piece, back face on the wall (city_dressing.gd). Dressing only: no step height or travel change. docs/buried-city-props-3d.md",
+      "approval": "Source painting approved; 3D model awaits owner review (2026-12-02)"
+    },
+    {
+      "id": "prop.city-collapsed-roof",
+      "name": "City collapsed roof section",
+      "scene": "art/props/buried-city-v1/city-collapsed-roof.tscn",
+      "regions": [
+        "Buried City"
+      ],
+      "source": "art/source/regional-architecture-v1/city-collapsed-roof.png",
+      "thumbnail": "art/source/regional-architecture-v1/city-collapsed-roof.png",
+      "thumbnail_role": "Source painting, not a model render",
+      "priority": 35,
+      "action": "none",
+      "notes": "Converted to 3D (Claude, 2026-12-02): local TripoSG shape, painting-sampled vertex colour. Fallen roof section against a house wall, back face on the wall (city_dressing.gd). TripoSG held its slabs and beams together. docs/buried-city-props-3d.md",
+      "approval": "Source painting approved; 3D model awaits owner review (2026-12-02)"
+    },
+    {
+      "id": "prop.waterworks-valve",
+      "name": "Waterworks valve",
+      "scene": "art/props/buried-city-v1/waterworks-valve.tscn",
+      "regions": [
+        "Drowned Galleries"
+      ],
+      "source": "art/source/regional-architecture-v1/waterworks-valve.png",
+      "thumbnail": "art/source/regional-architecture-v1/waterworks-valve.png",
+      "thumbnail_role": "Source painting, not a model render",
+      "priority": 36,
+      "action": "none",
+      "notes": "Converted to 3D (Claude, 2026-12-02): local TripoSG shape, painting-sampled vertex colour. Wall-foot piece in Galleries rooms (galleries.gd ROOM_WALL_PIECES). Looks only; the sluice and flow gate remain the working machinery. docs/buried-city-props-3d.md",
+      "approval": "Source painting approved; 3D model awaits owner review (2026-12-02)"
+    },
+    {
+      "id": "prop.waterworks-silt-culvert",
+      "name": "Silt-choked culvert",
+      "scene": "art/props/buried-city-v1/waterworks-silt-culvert.tscn",
+      "regions": [
+        "Drowned Galleries"
+      ],
+      "source": "art/source/regional-architecture-v1/waterworks-silt-culvert.png",
+      "thumbnail": "art/source/regional-architecture-v1/waterworks-silt-culvert.png",
+      "thumbnail_role": "Source painting, not a model render",
+      "priority": 37,
+      "action": "none",
+      "notes": "Converted to 3D (Claude, 2026-12-02): local TripoSG shape, painting-sampled vertex colour. Wall-foot culvert mouth in Galleries rooms only (1 m deep would crowd a corridor). Looks only: no passage, dig or blockage rule. docs/buried-city-props-3d.md",
+      "approval": "Source painting approved; 3D model awaits owner review (2026-12-02)"
     }
   ],
   "concepts": [
@@ -1291,9 +1411,9 @@
       "review": "art/concepts/city-ruined-v2/inspector.html",
       "manifest": "art/source/city-ruined-v2/generation.json",
       "approval": "Owner requested ruined/buried siblings and retention of cleaner art; new painting/model review remains.",
-      "action": "model_from_source",
+      "action": "none",
       "priority": 44,
-      "notes": "#343 current ruined-City source direction. Cleaner source retained unchanged at art/source/stash-city-v1/city-doorway-frame.png. Compare both in the linked gallery; possible later-story reuse is unassigned. No runtime binding. See docs/city-ruined-variants.md."
+      "notes": "#343 current ruined-City source direction. Cleaner source retained unchanged at art/source/stash-city-v1/city-doorway-frame.png. Compare both in the linked gallery; possible later-story reuse is unassigned. No runtime binding. See docs/city-ruined-variants.md. Converted (Claude, 2026-12-02): art/props/buried-city-v1/city-doorway.tscn; see docs/buried-city-props-3d.md."
     },
     {
       "id": "city.structure.source.city-door-leaf",
@@ -1313,9 +1433,9 @@
       "review": "art/concepts/city-ruined-v2/inspector.html",
       "manifest": "art/source/city-ruined-v2/generation.json",
       "approval": "Owner requested ruined/buried siblings and retention of cleaner art; new painting/model review remains.",
-      "action": "model_from_source",
+      "action": "none",
       "priority": 44,
-      "notes": "#343 current ruined-City source direction. Cleaner source retained unchanged at art/source/stash-city-v1/city-door-leaf.png. Compare both in the linked gallery; possible later-story reuse is unassigned. No runtime binding. See docs/city-ruined-variants.md."
+      "notes": "#343 current ruined-City source direction. Cleaner source retained unchanged at art/source/stash-city-v1/city-door-leaf.png. Compare both in the linked gallery; possible later-story reuse is unassigned. No runtime binding. See docs/city-ruined-variants.md. Converted (Claude, 2026-12-02): art/props/buried-city-v1/city-doorway.tscn; see docs/buried-city-props-3d.md."
     },
     {
       "id": "city.structure.source.city-doorstep",
@@ -1335,9 +1455,9 @@
       "review": "art/concepts/city-ruined-v2/inspector.html",
       "manifest": "art/source/city-ruined-v2/generation.json",
       "approval": "Owner requested ruined/buried siblings and retention of cleaner art; new painting/model review remains.",
-      "action": "model_from_source",
+      "action": "none",
       "priority": 44,
-      "notes": "#343 current ruined-City source direction. Cleaner source retained unchanged at art/source/stash-city-v1/city-doorstep.png. Compare both in the linked gallery; possible later-story reuse is unassigned. No runtime binding. See docs/city-ruined-variants.md."
+      "notes": "#343 current ruined-City source direction. Cleaner source retained unchanged at art/source/stash-city-v1/city-doorstep.png. Compare both in the linked gallery; possible later-story reuse is unassigned. No runtime binding. See docs/city-ruined-variants.md. Converted (Claude, 2026-12-02): art/props/buried-city-v1/city-doorstep.tscn; see docs/buried-city-props-3d.md."
     },
     {
       "id": "city.structure.source.city-fallen-masonry",
@@ -1357,9 +1477,9 @@
       "review": "art/concepts/city-ruined-v2/inspector.html",
       "manifest": "art/source/city-ruined-v2/generation.json",
       "approval": "Owner requested ruined/buried siblings and retention of cleaner art; new painting/model review remains.",
-      "action": "model_from_source",
+      "action": "none",
       "priority": 44,
-      "notes": "#343 current ruined-City source direction. Cleaner source retained unchanged at art/source/stash-city-v1/city-fallen-masonry.png. Compare both in the linked gallery; possible later-story reuse is unassigned. No runtime binding. See docs/city-ruined-variants.md."
+      "notes": "#343 current ruined-City source direction. Cleaner source retained unchanged at art/source/stash-city-v1/city-fallen-masonry.png. Compare both in the linked gallery; possible later-story reuse is unassigned. No runtime binding. See docs/city-ruined-variants.md. Converted (Claude, 2026-12-02): art/props/buried-city-v1/city-fallen-masonry.tscn; see docs/buried-city-props-3d.md."
     },
     {
       "id": "city.structure.source.city-dry-fountain",
@@ -1379,9 +1499,9 @@
       "review": "art/concepts/city-ruined-v2/inspector.html",
       "manifest": "art/source/city-ruined-v2/generation.json",
       "approval": "Owner requested ruined/buried siblings and retention of cleaner art; new painting/model review remains.",
-      "action": "model_from_source",
+      "action": "none",
       "priority": 44,
-      "notes": "#343 current ruined-City source direction. Cleaner source retained unchanged at art/source/stash-city-v1/city-dry-fountain.png. Compare both in the linked gallery; possible later-story reuse is unassigned. No runtime binding. See docs/city-ruined-variants.md."
+      "notes": "#343 current ruined-City source direction. Cleaner source retained unchanged at art/source/stash-city-v1/city-dry-fountain.png. Compare both in the linked gallery; possible later-story reuse is unassigned. No runtime binding. See docs/city-ruined-variants.md. Converted (Claude, 2026-12-02): art/props/buried-city-v1/city-dry-fountain.tscn; see docs/buried-city-props-3d.md."
     },
     {
       "id": "city.structure.source.city-boundary-stone",
@@ -1401,9 +1521,9 @@
       "review": "art/concepts/city-ruined-v2/inspector.html",
       "manifest": "art/source/city-ruined-v2/generation.json",
       "approval": "Owner requested ruined/buried siblings and retention of cleaner art; new painting/model review remains.",
-      "action": "model_from_source",
+      "action": "none",
       "priority": 44,
-      "notes": "#343 current ruined-City source direction. Cleaner source retained unchanged at art/source/stash-city-v1/city-boundary-stone.png. Compare both in the linked gallery; possible later-story reuse is unassigned. No runtime binding. See docs/city-ruined-variants.md."
+      "notes": "#343 current ruined-City source direction. Cleaner source retained unchanged at art/source/stash-city-v1/city-boundary-stone.png. Compare both in the linked gallery; possible later-story reuse is unassigned. No runtime binding. See docs/city-ruined-variants.md. Converted (Claude, 2026-12-02): art/props/buried-city-v1/city-boundary-stone.tscn; see docs/buried-city-props-3d.md."
     }
   ],
   "deliveries": [

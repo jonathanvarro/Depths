@@ -16,6 +16,9 @@
 [ext_resource type="PackedScene" path="res://art/features/transitions-3d-v1/stone-up.tscn" id="stairs_up"]
 [ext_resource type="PackedScene" path="res://art/features/transitions-3d-v1/stone-down.tscn" id="stairs_down"]
 [ext_resource type="Script" path="res://scripts/city_dressing.gd" id="dressing"]
+[ext_resource type="PackedScene" path="res://art/props/buried-city-v1/city-doorway.tscn" id="closed_scene"]
+[ext_resource type="PackedScene" path="res://art/props/buried-city-v1/city-doorway-open.tscn" id="opened_scene"]
+[ext_resource type="PackedScene" path="res://art/props/buried-city-v1/city-fallen-masonry.tscn" id="blocked_scene"]
 
 [resource]
 script = ExtResource("1")
@@ -29,9 +32,12 @@ ceiling_material = ExtResource("5")
 closed_name = "Stone door"
 closed_open_message = "The old door grinds aside on its stone pivot."
 closed_color = Color(0.42, 0.29, 0.18, 1)
+closed_scene = ExtResource("closed_scene")
+opened_scene = ExtResource("opened_scene")
 blocked_name = "Fallen stone"
 blocked_message = "Fallen masonry chokes the street."
 blocked_color = Color(0.25, 0.25, 0.27, 1)
+blocked_scene = ExtResource("blocked_scene")
 descent_name = "Steps down"
 descent_prompt = "Descend the stairs?"
 descent_color = Color(0.02, 0.02, 0.02, 1)

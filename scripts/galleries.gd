@@ -46,6 +46,14 @@ const WATERWORKS := {
 	"wall-gutter": [preload("res://art/props/fortress-waterworks-3d-v1/wall-gutter.tscn"), 1.2],
 }
 const SILTED_LAMP := preload("res://art/dressing/waterworks-v1/silted-lamp.tscn")
+## Bigger waterworks pieces standing against a room wall (#345, art/props/buried-city-v1): a seized
+## shutoff valve and a silt-choked culvert mouth. Rooms only: a 1 m deep culvert would crowd a
+## corridor. Looks only; the sluice and flow gate stay the working machinery.
+const ROOM_WALL_PIECES: Array[PackedScene] = [
+	preload("res://art/props/buried-city-v1/waterworks-valve.tscn"),
+	preload("res://art/props/buried-city-v1/waterworks-silt-culvert.tscn"),
+]
+const ROOM_PIECE_ODDS := 16  # one room cell against a wall in this many
 const WALL_PIECE_ODDS := 7  # one wall-side cell in this many
 const LAMP_ODDS := 14  # one dry room cell against a wall in this many
 
@@ -177,6 +185,9 @@ static func dress_galleries(level: Node3D, map, cell_size: float, seed: int) -> 
 				lamp.position = Vector3(cell.x, 0, cell.y) * cell_size + Vector3(side.x, 0, side.y) * cell_size * 0.32
 				lamp.rotation.y = atan2(float(-side.x), float(-side.y))
 				root.add_child(lamp)
+			elif map._is_room_cell(cell) and rng.randi() % ROOM_PIECE_ODDS == 0:
+				var piece: Node3D = ROOM_WALL_PIECES[rng.randi() % ROOM_WALL_PIECES.size()].instantiate()
+				_mount(root, piece, cell, side, cell_size)
 	return root.get_child_count()
 
 

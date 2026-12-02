@@ -1,0 +1,10 @@
+[gd_scene load_steps=3 format=3]
+[ext_resource type="Script" path="res://art/props/buried-city-v1/presentation.gd" id="script"]
+[ext_resource type="PackedScene" path="res://art/props/buried-city-v1/city-fallen-masonry.glb" id="model"]
+[node name="FallenMasonry" type="Node3D"]
+script=ExtResource("script")
+metadata/asset_id="city-fallen-masonry"
+metadata/mount="passage"
+metadata/forward="+Z front"
+[node name="Model" parent="." instance=ExtResource("model")]
+transform=Transform3D(1,0,0,0,1,0,0,0,1,0,0,0.0000)

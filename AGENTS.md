@@ -66,9 +66,19 @@ Templates > Download and Install; already installed on the owner's PC).
   unselected valve framing trial are recorded. Review
   `art/concepts/regional-architecture-v1/inspector.html`; handoff
   `docs/regional-architecture-sources.md`. Owner approved all three selected
-  2D sources on 2026-12-01; coordinated Claude conversion remains. The unselected
+  2D sources on 2026-12-01; converted with #343's ruined City set (below). The unselected
   valve trial is not approved. No model, placement, interaction,
   lore, save or equipment changes. City equipment icons still wait for a list.
+
+- Buried City ruins in 3D (Claude, 2026-12-02): `art/props/buried-city-v1` has
+  nine TripoSG props from #343's ruined City and #345's roof/valve/culvert
+  paintings. City shut/opened doors (`city-doorway.tscn`: the frame fills the
+  2 m cell, the leaf is fitted to its measured aperture on one hinge, `state`)
+  and fallen-stone streets use them via `themes/buried-city.tres`;
+  `city_dressing.gd` adds boundary stones, doorsteps, fallen roofs and one
+  plaza fountain; Galleries rooms get the valve/culvert (`galleries.gd`
+  `ROOM_WALL_PIECES`). Looks only. Finisher/scenes/check:
+  `tools/city_props_3d/`; see `docs/buried-city-props-3d.md`.
 
 - #339 adds source-only sharper Jail/Execution art: six character revisions,
   five modular props, two blood-stained albedo candidates and three alpha decals.

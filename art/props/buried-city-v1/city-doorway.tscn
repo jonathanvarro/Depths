@@ -1,0 +1,14 @@
+[gd_scene load_steps=4 format=3]
+[ext_resource type="Script" path="res://art/props/buried-city-v1/doorway.gd" id="script"]
+[ext_resource type="PackedScene" path="res://art/props/buried-city-v1/city-doorway-frame.glb" id="frame"]
+[ext_resource type="PackedScene" path="res://art/props/buried-city-v1/city-door-leaf.glb" id="leaf"]
+[node name="CityDoorway" type="Node3D"]
+script=ExtResource("script")
+state="closed"
+metadata/asset_id="city-doorway"
+metadata/forward="passage along Z; frame spans the 2 m cell"
+[node name="Frame" parent="." instance=ExtResource("frame")]
+[node name="Hinge" type="Node3D" parent="."]
+transform=Transform3D(1,0,0,0,1,0,0,0,1,-0.6300,0,-0.0040)
+[node name="Leaf" parent="Hinge" instance=ExtResource("leaf")]
+transform=Transform3D(1,0,0,0,1,0,0,0,1,0.5904,0,0)
