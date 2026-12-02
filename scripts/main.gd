@@ -3051,7 +3051,9 @@ func _work_gate(cell: Vector2i) -> bool:
 	var gate: Dictionary = Gates.info(id)
 	_camp_state.gates_seen[id] = true
 	if _camp_state.gates_open.has(id):
-		if Gates.leads(id) != "":
+		if gate.get("home", false):  # the surveyors' climb: a way home (#305)
+			_ask(gate["beyond"], _end_expedition.bind(Expedition.Ending.RETURNED), Callable(), ["Climb home", "Stay"])
+		elif Gates.leads(id) != "":
 			_ask(gate["beyond"], func(): _go_to_area(Gates.leads(id), Arrival.FROM_ABOVE), Callable(), ["Cross", "Stay"])
 		else:
 			_show_message(gate["beyond"])
@@ -3074,6 +3076,8 @@ func _open_gate(id: String, cell: Vector2i) -> void:
 	_level.add_child(Gates.build_prop(_map, cell, true, CELL_SIZE))
 	Sounds.play(self, "level_up", -5.0, 0.0)
 	_show_message(Gates.info(id)["opened"])
+	if Gates.info(id).has("cache"):  # what waited at the top, once
+		_open_tiered(Gates.info(id)["cache"])
 	_save_now()
 
 

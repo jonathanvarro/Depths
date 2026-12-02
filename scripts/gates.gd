@@ -36,6 +36,22 @@ const GATES := {
 		"leads": "city",
 		"time": 30,
 	},
+	# The Pathfinders' gate (owner, 2026-12-01): an old surveyors' climb up a
+	# crack in the Cavern's wall. Its cache once, then a way home for good.
+	"climb": {
+		"formation": "pure:Scout",
+		"area": "cavern",
+		"name": "the surveyors' climb",
+		"party": "Pathfinders (three Scouts)",
+		"seen": "Old iron pegs climb a crack in the wall, most rusted through, with scratched marks beside them. Someone surveyed up there once. Three Scouts could read the way.",
+		"shut": "The pegs that are left won't hold anyone who can't read which ones to trust. Three Scouts could find the way up.",
+		"ask": "Your Pathfinders read the old survey marks peg by peg. Climb the crack? (%d)",
+		"opened": "Up the crack, peg by peg, to a ledge: the surveyors' cache, untouched. Their marks lead on, up through the rock toward the mine's own workings: a way home, now roped for good.",
+		"beyond": "The surveyors' rope leads up through the rock to the mine's workings, and out. Climb back to camp? This ends the expedition.",
+		"home": true,
+		"cache": "silver",
+		"time": 20,
+	},
 	"portal": {
 		"formation": "pure:Mage",
 		"area": "",  # not placed yet (owner, 2026-11-26)
@@ -154,16 +170,59 @@ static func approach(map, cell: Vector2i) -> Vector2i:
 	return Vector2i.DOWN
 
 
+## The surveyors' climb (stand-in look): a dark crack up the far wall with
+## iron pegs; once climbed, a rope hangs down it.
+static func _climb_prop(root: Node3D, cell_size: float, open: bool) -> Node3D:
+	var dark := StandardMaterial3D.new()
+	dark.albedo_color = Color("0b0a0c")
+	var crack := MeshInstance3D.new()
+	var box := BoxMesh.new()
+	box.size = Vector3(0.55, 3.0, 0.12)
+	box.material = dark
+	crack.mesh = box
+	crack.name = "Crack"
+	crack.position = Vector3(0.0, 1.5, -cell_size * 0.47)
+	root.add_child(crack)
+	var iron := StandardMaterial3D.new()
+	iron.albedo_color = Color("5a3a26")
+	iron.roughness = 0.8
+	for i in 6:
+		var peg := MeshInstance3D.new()
+		var stub := BoxMesh.new()
+		stub.size = Vector3(0.05, 0.05, 0.22)
+		stub.material = iron
+		peg.mesh = stub
+		peg.position = Vector3(-0.14 if i % 2 == 0 else 0.14, 0.35 + i * 0.42, -cell_size * 0.4)
+		root.add_child(peg)
+	if open:
+		var hemp := StandardMaterial3D.new()
+		hemp.albedo_color = Color("9a8458")
+		var rope := MeshInstance3D.new()
+		var line := CylinderMesh.new()
+		line.top_radius = 0.025
+		line.bottom_radius = 0.025
+		line.height = 3.0
+		line.material = hemp
+		rope.mesh = line
+		rope.name = "Rope"
+		rope.position = Vector3(0.0, 1.5, -cell_size * 0.38)
+		root.add_child(rope)
+	return root
+
+
 ## The stand-in look: a black shaft in the floor, bridged with planks once
 ## open. The bridge runs from the side the party comes from toward the far
 ## wall. `cell_size` metres per cell.
 static func build_prop(map, cell: Vector2i, open: bool, cell_size: float) -> Node3D:
 	var root := Node3D.new()
 	root.name = "Gate_%d_%d" % [cell.x, cell.y]
-	root.position = Vector3(cell.x * cell_size, 0.0, cell.y * cell_size)  # LevelBuilder._cell_center
+	root.position = Vector3(cell.x * cell_size, map.floor_y(cell), cell.y * cell_size)  # LevelBuilder._cell_center, on the Cavern's own floor
+
 	var from := approach(map, cell)
 	root.rotation.y = atan2(float(from.x), float(from.y))  # local +Z toward the approach
 	var id := at(map, cell)
+	if id == "climb":
+		return _climb_prop(root, cell_size, open)
 	if id == "portal":
 		var arch := MeshInstance3D.new()
 		var box := BoxMesh.new()

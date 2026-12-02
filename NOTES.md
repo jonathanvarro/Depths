@@ -13,6 +13,11 @@ Format:
 
 ---
 
+## 2026-12-01 – Claude (the Pathfinders' gate: the surveyors' climb, #305)
+- Did: `Gates.GATES["climb"]` in the Cavern: three Scouts climb it once (20 time) for a silver-tier cache; afterwards any party can climb home from it (ends the expedition). Gate props now stand at `map.floor_y` (the Cavern's heights). Stand-in look only (dark crack, pegs, rope). New `tools/scout_climb_check.gd`; gates/area-network/challenges/formations/cavern-terrain checks pass.
+- Next: art for the climb (a real crack-and-pegs wall piece); owner playtest.
+- Watch out: the portal story outline is `docs/portal-and-past-city.md`, awaiting owner answers.
+
 ## 2026-12-01 – Claude (safeguards audit, #188)
 - Did: audited the #188 checklist against the live game: `docs/safeguards-audit.md`. One real loophole fixed: retreating reset a fight (fresh or full-strength group), while kills before the retreat still paid purses, mastery, contract counts and journal kills. Now the room keeps only the starting group's survivors (summons and fled foes dropped); if none survive, it's clear. Owner decision: wanderers' purses ×0.34, chest gold doubled (common 6+4/floor, silver 20+10, gilded 60+24). Everything else was already safe (reasons in the doc). New `tools/safeguards_check.gd`.
 - Next: owner playtest; when the brainstorm items (spike, Echo, Gravewax, strain prayer) are built, follow the rules at the end of the audit.

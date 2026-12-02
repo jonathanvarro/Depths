@@ -1023,6 +1023,9 @@ Templates > Download and Install; already installed on the owner's PC).
   (spores via steady_members), Scout wading `wade_share`; arrival card and
   side-exit prompt use the hint; `CampState.areas_seen` feeds "Suits:" at the
   fire/preparation. `tools/challenges_check.gd`.
+  Scout gate (2026-12-01): GATES "climb" (cavern, pure:Scout; `home`: climb
+  home once open; `cache`: a tier's loot once via Main `_open_tiered`).
+  `tools/scout_climb_check.gd`.
   Formation gates (#305): `scripts/gates.gd` GATES (formation, area, wording,
   time; bridge in "reservoir" for now, portal unplaced), `Gates.place` (main,
   before wall lights; `marks["formation_gates"]` cell -> id, solid),

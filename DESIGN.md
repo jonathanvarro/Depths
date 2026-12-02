@@ -496,6 +496,10 @@ Answers to the open-decisions list. Proposals marked "(Claude)" still need the o
 ### Gates and the portal (#305)
 - **Formation bonus sizes:** keep the first guesses; adjust after playtesting.
 - **Scout gate:** Pathfinders find a **hidden climb** (old survey marks up to a lost passage).
+  **Built 2026-12-01:** "the surveyors' climb", a crack with old iron pegs in a Cavern room
+  wall. Three Scouts climb it (20 time) to a silver-tier cache, once; after that it's roped
+  for good, and **any party can climb home** from it (ends the expedition). Stand-in look:
+  a dark crack and pegs, then a rope. `tools/scout_climb_check.gd`.
 - **Soldier gate:** lies **beyond the portal**, in the past city (a Shield Wall holding a breach
   during the siege fits).
 - **Where the portal is:** in the **heart of the hidden ruined city**, inside its temple.
