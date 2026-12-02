@@ -78,11 +78,33 @@ Still to do (owner's notes, in their order):
 2. The wall-torch flame animation could burn better.
 3. Rubble stands out, mostly its texture painting.
 4. Goblin animations are a little simplistic; improve them.
-5. Boss fight proposals:
-   - the red danger border should be larger, then fade;
-   - the party should be kept to the combat area, or (relaxed) the boss only engages inside it
-     and the party may escape;
-   - stepping back is always the safe answer, which gets repetitive: the wind-up should vary
-     whether the safe answer is strafing left/right, backing up or bracing;
-   - a push action to drive the boss into the spikes, leaving him vulnerable for a while.
+5. Boss fight proposals: done the same day (owner chose "Yes, boss fight"; see below).
 6. Final polish: dress the approach hallway with torture chambers, mostly for looks.
+
+### The Executioner's fight, as built (2026-12-02)
+
+- **Wind-ups** (`EnemyType.windups`, `CombatState.WINDUPS`, `_wind_up`): his heavy blow is one
+  of four, each marking the tiles it sweeps around the party (relative to the party facing him)
+  and naming its answer in the intent line: cut across your right (step left), across your left
+  (step right), low and wide (back away), or a shoulder charge through everything (Brace).
+  Never the same twice running; an answer into rock or a foe is never asked for. A committed
+  wind-up swings whatever the party does, so a step the wrong way still takes it. Bracing
+  turns aside only the charge; against the others it softens the blow as a normal guard.
+- **Shove** (field action, `CombatState.unit_shove`): the front row drives the foe ahead back a
+  cell. A brute catching its breath always goes; set and ready, big foes (threat 10+, or
+  shovers) budge 25% of the time, others 70%. Open floor: it staggers back. Rock: 2 damage.
+  A spiked wall: 5 damage and it hangs there, pinned (`Intent.PINNED`) for two of its turns,
+  doing nothing and taking double from every blow. Works on any foe on the map.
+  The Execution Halls get 10 spiked faces (`Spikes.MOST_IN`), mostly round the arena.
+- **The arena** (Main `_arena_fight`, `_field_hold`, `ARENA_LEAVE`): in a lair's boss fight
+  the boss and his guards fight only inside the arena room. Step out and they hold; stay out
+  two beats and they go back to their post: you got away, and the whole group stands there
+  again next time (`CombatState.standing`).
+- **Sidesteps**: Q/E and two new pad buttons (`art/ui/controls-v1/step-left/right.svg`) step
+  sideways while still facing ahead, everywhere, not just in fights.
+- **Danger edge**: a wide red glow fading inward from the screen's edge (about a sixth of the
+  way in) that fades in when you stand on a marked tile, in place of the thin border.
+- His name is now **Executioner** (`data/enemies/headsman.tres`; the file keeps its id).
+
+Check: `tools/execution_fight_check.gd` (44 checks; with an output folder on the hidden
+desktop it also captures a wind-up and the real fight panel).

@@ -36,7 +36,7 @@ const GOBLIN_SHIELD_CHANCE := 0.4
 ## Enemy intentions (#60): every enemy shows what it will do on its next
 ## turn - the action, never the target - so Defend, targeting and items are
 ## real choices. Each is planned after the enemy acts (and at the start).
-enum Intent { ATTACK, LUNGE, DART, WEB, BITE, SWING, HEAVY, SHIELD, KILLING_BLOW, SHOOT, BASH, BRACE, CALL, SCREECH, CLEAVER, RUSH, RECOVER, BEAT, SWOOP, SWELL, GRAB, CURL, SNARE, DRAIN, RALLY, BROOD, REACH, BITES, BIRTH, KEEN, RISE, SWEEP, THRUST, BLOOM, SHOVE }
+enum Intent { ATTACK, LUNGE, DART, WEB, BITE, SWING, HEAVY, SHIELD, KILLING_BLOW, SHOOT, BASH, BRACE, CALL, SCREECH, CLEAVER, RUSH, RECOVER, BEAT, SWOOP, SWELL, GRAB, CURL, SNARE, DRAIN, RALLY, BROOD, REACH, BITES, BIRTH, KEEN, RISE, SWEEP, THRUST, BLOOM, SHOVE, PINNED }
 const INTENT_TEXT := {
 	Intent.ATTACK: "attacking",
 	Intent.LUNGE: "lunging",
@@ -73,7 +73,30 @@ const INTENT_TEXT := {
 	Intent.THRUST: "levelling its spear",
 	Intent.BLOOM: "its flower opening",
 	Intent.SHOVE: "setting its shoulder to shove",
+	Intent.PINNED: "caught on the spikes, wrenching free",
 }
+## The Executioner's wind-ups (owner playtest, 2026-12-02): stepping back
+## was always the answer, so each heavy blow now asks for its own. The
+## tiles it sweeps are marked (relative to where the party stands, facing
+## him); the one answer is the tile or the guard it leaves alone.
+## kind -> [intent words, how to get clear]
+const WINDUPS := {
+	"left": ["hauling the axe back to cut across your right", "Step left, out of the cut."],
+	"right": ["hauling the axe back to cut across your left", "Step right, out of the cut."],
+	"back": ["swinging the axe low and wide across the whole width", "Back away out of the sweep."],
+	"brace": ["lowering his shoulder to crash through everything", "Nowhere to step: Brace for it."],
+}
+## Shoving a foe (owner playtest, 2026-12-02): the front row drives the foe
+## ahead back a cell. A foe off balance (a brute catching its breath) always
+## goes; otherwise big ones rarely do. Into a spiked wall it hangs there,
+## helpless and taking double from every blow, for PINNED_TURNS of its turns.
+const SHOVE_CHANCE := 0.7
+const SHOVE_BIG_CHANCE := 0.25
+const SHOVE_BIG_THREAT := 10
+const SHOVE_SPIKE_DAMAGE := 5
+const SHOVE_ROCK_DAMAGE := 2
+const PINNED_TURNS := 2
+const PINNED_MULTIPLIER := 2
 ## The Choir of One's keening (the Buried City, 2026-11-27): every standing
 ## hero's nerves fray this much.
 const KEEN_STRAIN := 5.0
@@ -206,6 +229,22 @@ class Foe:
 	var risen := false  # Shelfbound: it has risen once already
 	var turns := 0  # Hollow Sentinel: its turns so far (it braces every third)
 	var bloomed := false  # the Flower Knight: its one bloom
+	var windup := ""  # the Executioner: which wind-up its heavy blow is (WINDUPS)
+	var last_windup := ""
+	var extra_marks: Array[Vector2i] = []  # more tiles its wind-up sweeps
+	var pinned := 0  # shoved onto spikes: its turns left hanging there
+
+	## Whether its marked blow will land on `c`.
+	func marks(c: Vector2i) -> bool:
+		return marked_cell != Vector2i(-1, -1) and (c == marked_cell or c in extra_marks)
+
+	## Every tile its marked blow will land on.
+	func marked_cells() -> Array[Vector2i]:
+		var out: Array[Vector2i] = []
+		if marked_cell != Vector2i(-1, -1):
+			out.append(marked_cell)
+			out.append_array(extra_marks)
+		return out
 
 	func in_back() -> bool:
 		return (row_override if row_override != "" else type.row) == "back"
@@ -251,9 +290,11 @@ const REAR_DAMAGE := 1.5
 ## Moves that mark the tile they'll hit (so stepping off it avoids them).
 const MARKED_INTENTS: Array[Intent] = [Intent.HEAVY, Intent.REACH, Intent.KILLING_BLOW, Intent.CLEAVER, Intent.THRUST, Intent.SHOVE]
 ## Moves that don't need to reach the party: summons, drums, shields...
-const FAR_INTENTS: Array[Intent] = [Intent.CALL, Intent.BROOD, Intent.BIRTH, Intent.BEAT, Intent.SHIELD, Intent.BRACE, Intent.RALLY, Intent.CURL, Intent.SCREECH, Intent.RECOVER, Intent.SWELL, Intent.DRAIN, Intent.KEEN, Intent.RISE, Intent.BLOOM]
+const FAR_INTENTS: Array[Intent] = [Intent.PINNED, Intent.CALL, Intent.BROOD, Intent.BIRTH, Intent.BEAT, Intent.SHIELD, Intent.BRACE, Intent.RALLY, Intent.CURL, Intent.SCREECH, Intent.RECOVER, Intent.SWELL, Intent.DRAIN, Intent.KEEN, Intent.RISE, Intent.BLOOM]
 ## Whether a cell can be stood in or seen through (set by main.gd).
 var open_cell := Callable()
+## Optional: whether the wall on side `dir` of `cell` is spiked (Main).
+var spiked := Callable()
 ## Optional legal terrain edge. Height differences are not walls to shoot
 ## through, nor a free melee connection between neighbouring cliff ledges.
 var linked_cell := Callable()
@@ -301,6 +342,16 @@ var base_types: Array[EnemyType] = []
 ## Who from the starting group is still standing (not fled), as their own
 ## unscaled kinds: what a room holds after a retreat (#188: the dead stay
 ## dead, so a retreat can't reset a fight for more purses and mastery).
+## The starting group still on its feet, whether it fought on or fell back
+## to its post (a lair's arena, owner playtest 2026-12-02).
+func standing() -> Array[EnemyType]:
+	var left: Array[EnemyType] = []
+	for i in mini(base_types.size(), foes.size()):
+		if foes[i].health > 0:
+			left.append(base_types[i])
+	return left
+
+
 func survivors() -> Array[EnemyType]:
 	var left: Array[EnemyType] = []
 	for i in mini(base_types.size(), foes.size()):
@@ -413,8 +464,57 @@ func _taste_blood(foe: Foe) -> void:
 ## Picks what `foe` will do on its next turn (shown to the player).
 ## Call again after changing a foe's state from outside (e.g. has_webbed).
 func plan(foe: Foe) -> void:
+	foe.windup = ""
+	foe.extra_marks.clear()
+	if foe.pinned > 0:
+		foe.intent = Intent.PINNED
+		foe.marked_cell = Vector2i(-1, -1)
+		return
 	_plan(foe)
 	foe.marked_cell = party_cell if field and foe.intent in MARKED_INTENTS else Vector2i(-1, -1)
+	if field and foe.intent == Intent.HEAVY and foe.type.windups:
+		_wind_up(foe)
+
+
+## The party's left and right, standing where it does and facing `foe`.
+func _sides(foe: Foe) -> Array[Vector2i]:
+	var toward := foe.cell - party_cell
+	if absi(toward.x) + absi(toward.y) != 1:
+		toward = facing
+	return [Vector2i(toward.y, -toward.x), Vector2i(-toward.y, toward.x)]
+
+
+## Whether the party could step from where it stands into `cell`.
+func _can_step_to(cell: Vector2i) -> bool:
+	if open_cell.is_valid() and not open_cell.call(cell):
+		return false
+	if linked_cell.is_valid() and not linked_cell.call(party_cell, cell):
+		return false
+	return not living_foes().any(func(f: Foe): return f.cell == cell)
+
+
+## Picks one of WINDUPS whose answer is open (never the same twice running)
+## and marks the tiles it sweeps.
+func _wind_up(foe: Foe) -> void:
+	var sides := _sides(foe)
+	var left: Vector2i = party_cell + sides[0]
+	var right: Vector2i = party_cell + sides[1]
+	var toward := foe.cell - party_cell
+	var back: Vector2i = party_cell - (toward if absi(toward.x) + absi(toward.y) == 1 else facing)
+	var safe := {"left": left, "right": right, "back": back}
+	var choices: Array[String] = []
+	for kind: String in WINDUPS:
+		if kind != foe.last_windup and (kind == "brace" or _can_step_to(safe[kind])):
+			choices.append(kind)
+	if choices.is_empty():
+		choices.append("brace")
+	var kind: String = choices[rng.randi_range(0, choices.size() - 1)]
+	foe.windup = kind
+	foe.last_windup = kind
+	foe.marked_cell = party_cell
+	for cell: Vector2i in [left, right, back]:
+		if kind == "brace" or cell != safe[kind]:
+			foe.extra_marks.append(cell)
 
 
 func _plan(foe: Foe) -> void:
@@ -588,6 +688,8 @@ func _killing_blow(foe: Foe) -> Dictionary:
 
 ## How the intent reads on screen, e.g. "winding up a heavy blow".
 static func intent_text(foe) -> String:
+	if foe.intent == Intent.HEAVY and foe.windup != "":
+		return WINDUPS[foe.windup][0]
 	return INTENT_TEXT[foe.intent]
 
 
@@ -707,6 +809,8 @@ func from_behind(foe: Foe) -> bool:
 func foe_in_range(foe: Foe) -> bool:
 	if not field or foe.intent in FAR_INTENTS:
 		return true
+	if foe.intent == Intent.HEAVY and foe.windup != "":
+		return true  # a wind-up is committed: it sweeps its tiles, whoever's there
 	if side_of(foe) != "far":
 		return true
 	# The Goblin King's long reach is the dark stage's back row; on the board
@@ -837,6 +941,8 @@ func hero_attack(hero: Companion, target: Foe) -> Dictionary:
 		_opened[hero] = true
 		if target.type.tactic == EnemyType.Tactic.BRUTE and target.intent == Intent.RECOVER:
 			damage += BRUTE_OPENING  # a brute catching its breath is wide open (#140)
+		if target.pinned > 0:
+			damage *= PINNED_MULTIPLIER  # hanging on the spikes, helpless
 		damage = _versus_armour(hero.weapon, target, damage)  # #192
 		if target.curled:
 			damage = mini(damage, CURLED_DAMAGE)  # a curled beetle: a scratch at most
@@ -1011,6 +1117,46 @@ func unit_strike() -> Array:
 	return outcomes
 
 
+## Shove (owner playtest, 2026-12-02): the front row puts its shoulders
+## into the foe ahead. Returns {"foe", "moved", "pinned", "damage", "text"};
+## an empty "foe" when there's no one ahead. A brute catching its breath
+## always goes; big foes otherwise rarely. Behind it: open floor (it staggers
+## back a cell), rock (it slams into it) or spikes (it hangs there, pinned).
+func unit_shove() -> Dictionary:
+	var out := {"foe": null, "moved": false, "pinned": false, "damage": 0, "text": ""}
+	var foe := foe_ahead()
+	if foe == null or not party.living_members().any(func(h: Companion): return hero_in_front(h) and not is_grabbed(h)):
+		return out
+	out["foe"] = foe
+	var who := foe.name.to_lower()
+	var off_balance := foe.intent == Intent.RECOVER or foe.pinned > 0
+	var chance := SHOVE_BIG_CHANCE if foe.type.threat >= SHOVE_BIG_THREAT or foe.type.shoves else SHOVE_CHANCE
+	if not off_balance and rng.randf() >= chance:
+		out["text"] = "You throw your weight into the %s. It doesn't budge." % who
+		return out
+	var behind := foe.cell + facing
+	var open: bool = (not open_cell.is_valid() or open_cell.call(behind)) and (not linked_cell.is_valid() or linked_cell.call(foe.cell, behind)) 			and not living_foes().any(func(f: Foe): return f.cell == behind) and behind != party_cell
+	out["from"] = foe.cell
+	if open:
+		foe.cell = behind
+		out["moved"] = true
+		out["text"] = "You drive the %s back a step." % who
+	elif spiked.is_valid() and spiked.call(foe.cell, facing):
+		foe.health = maxi(0, foe.health - SHOVE_SPIKE_DAMAGE)
+		foe.pinned = PINNED_TURNS
+		out["pinned"] = true
+		out["damage"] = SHOVE_SPIKE_DAMAGE
+		out["text"] = "You drive the %s onto the spiked wall! It hangs there, caught - strike now." % who
+	else:
+		foe.health = maxi(0, foe.health - SHOVE_ROCK_DAMAGE)
+		out["damage"] = SHOVE_ROCK_DAMAGE
+		out["text"] = "You slam the %s into the rock behind it." % who
+	if foe.is_alive() and foe.pinned > 0:
+		plan(foe)  # its wind-up is lost: it hangs there
+	_check_end()
+	return out
+
+
 ## Shoot: the back row's reaching attacks at `target`, along the line ahead.
 func unit_shoot(target: Foe) -> Array:
 	var outcomes := []
@@ -1123,7 +1269,7 @@ const SHOVE_DAMAGE := 1
 func _shove(foe: Foe) -> Dictionary:
 	var who := foe.name.to_lower()
 	var none := {"target": null, "hit": false, "damage": 0, "injury": null}
-	if field and foe.marked_cell != Vector2i(-1, -1) and foe.marked_cell != party_cell:
+	if field and foe.marked_cell != Vector2i(-1, -1) and not foe.marks(party_cell):
 		foe.marked_cell = Vector2i(-1, -1)
 		none["text"] = "The %s's shoulder meets empty air where you stood." % who
 		none["dodged"] = true
@@ -1262,6 +1408,10 @@ func _carry_out(foe: Foe) -> Dictionary:
 			return _bloom(foe)
 		Intent.SHOVE:
 			return _shove(foe)
+		Intent.PINNED:
+			foe.pinned = maxi(0, foe.pinned - 1)
+			return {"target": null, "hit": false, "damage": 0, "injury": null,
+					"text": ("The %s wrenches at the spikes, still caught." if foe.pinned > 0 else "The %s tears itself free of the spikes, bleeding.") % foe.name.to_lower()}
 		Intent.KEEN:
 			for hero: Companion in party.living_members():
 				hero.change_strain(KEEN_STRAIN)
@@ -1312,7 +1462,7 @@ func _carry_out(foe: Foe) -> Dictionary:
 	var heavy := foe.intent == Intent.HEAVY
 	var reaching := foe.intent == Intent.REACH
 	var thrusting := foe.intent == Intent.THRUST
-	if field and foe.marked_cell != Vector2i(-1, -1) and foe.marked_cell != party_cell:
+	if field and foe.marked_cell != Vector2i(-1, -1) and not foe.marks(party_cell):
 		var missed := "The %s's %s smashes into the empty stone where you stood." % [foe.name.to_lower(), "lunge" if reaching else "blow"]
 		foe.marked_cell = Vector2i(-1, -1)
 		return {"target": null, "hit": false, "damage": 0, "injury": null, "text": missed, "dodged": true}
@@ -1344,7 +1494,7 @@ func _carry_out(foe: Foe) -> Dictionary:
 		var behind := from_behind(foe)
 		if behind:
 			damage = ceili(damage * _rear_damage(target))  # struck from behind (#171)
-		if heavy and is_defending(target):
+		if heavy and is_defending(target) and foe.windup in ["", "brace"]:
 			damage = 0  # braced for it: the heavy blow is turned aside
 		elif is_defending(target):
 			damage = maxi(1, floori(damage * target.guard_factor))

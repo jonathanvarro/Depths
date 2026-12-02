@@ -13,8 +13,9 @@ const DungeonMap := preload("res://scripts/dungeon_map.gd")
 const AREAS := ["fortress", "jail", "execution", "undercroft"]
 const MOST := 6
 ## Areas with more of them: the Court's Undercroft is built to bleed whoever
-## comes in (owner, 2026-12-02).
-const MOST_IN := {"undercroft": 14}
+## comes in (owner, 2026-12-02). The Execution Halls' arena gets more, for
+## shoving the Executioner onto (owner playtest, 2026-12-02).
+const MOST_IN := {"undercroft": 14, "execution": 10}
 ## Walking into spikes; a shove into them is worse (Main SHOVE_SPIKES).
 const BUMP_DAMAGE := 2
 const BLEED_TIME := 80

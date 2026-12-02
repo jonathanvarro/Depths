@@ -135,13 +135,17 @@ func place(dungeon_map, at: Vector2i) -> void:
 func _process(_delta: float) -> void:
 	if _busy or locked or paused:
 		return
-	var stepping := Input.is_action_pressed("move_forward") or Input.is_action_pressed("move_back")
+	var stepping := Input.is_action_pressed("move_forward") or Input.is_action_pressed("move_back") 			or Input.is_action_pressed("step_left") or Input.is_action_pressed("step_right")
 	if stepping and bolts_now():
 		_bolt()
 	elif Input.is_action_pressed("move_forward"):
 		_try_step(DIRECTIONS[facing])
 	elif Input.is_action_pressed("move_back"):
 		_try_step(-DIRECTIONS[facing])
+	elif Input.is_action_pressed("step_left"):
+		_try_step(DIRECTIONS[(facing + 3) % 4])  # sidestep, still facing ahead
+	elif Input.is_action_pressed("step_right"):
+		_try_step(DIRECTIONS[(facing + 1) % 4])
 	elif Input.is_action_pressed("turn_left"):
 		_turn(-1)
 	elif Input.is_action_pressed("turn_right"):

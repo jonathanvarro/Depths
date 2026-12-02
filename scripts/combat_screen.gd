@@ -200,6 +200,13 @@ func _field_foes_turn() -> void:
 			continue
 		if _state.rests_this_turn(foe):
 			continue  # slow: it moves or strikes only every other turn (#171)
+		if field_hooks.has("hold") and field_hooks["hold"].call(foe):
+			# The party left the boss's arena: it holds, then gives it up.
+			if field_hooks.has("lost") and field_hooks["lost"].call(foe):
+				_state.give_up(foe)
+				if _tags.has(foe):
+					_tags[foe].visible = false
+			continue
 		if _state.foe_in_range(foe):
 			await get_tree().create_timer(ENEMY_PAUSE).timeout
 			await _enemy_action(foe)
@@ -230,6 +237,22 @@ func _field_action(action: Dictionary) -> void:
 			var target = _target
 			for o in _state.unit_shoot(target):
 				await _show_attack(o["hero"], target, o)
+		"shove":
+			outcome = _state.unit_shove()
+			var pushed = outcome["foe"]
+			if pushed != null:
+				var at := _foe_point(pushed)
+				if outcome["damage"] > 0:
+					Sounds.play(self, "map_heavy_blow", -4.0, 0.05)
+					_fx.slash(at, outcome["pinned"])
+					_fx.number(at + Vector2(70, -50), str(outcome["damage"]), CombatFx.COLOR_DAMAGE, CombatFx.NUMBER_SIZE, 0.12)
+					await _play(pushed, "hurt", 0.35)
+					if not pushed.is_alive():
+						await _fade_out(pushed)
+				elif outcome["moved"]:
+					Sounds.play(self, "hit", -8.0)
+				else:
+					Sounds.play(self, "block", -8.0)
 		"brace":
 			_state.unit_brace()
 			Sounds.play(self, "block", -10.0)
@@ -262,7 +285,7 @@ func _update_field_buttons() -> void:
 		return
 	for button: Button in _field_buttons.get_children():
 		match button.text:
-			"Strike":
+			"Strike", "Shove":
 				button.disabled = _state.foe_ahead() == null
 			"Shoot":
 				button.disabled = _state.shooters(_target).is_empty()
@@ -869,6 +892,7 @@ func _intent_icon(intent: int) -> Texture2D:
 		CombatState.Intent.THRUST: return LONG_LUNGE
 		CombatState.Intent.BLOOM: return Glyphs.intention(CombatState.Intent.SCREECH)
 		CombatState.Intent.SHOVE: return MARKS["rush"]  # until its own mark
+		CombatState.Intent.PINNED: return MARKS["recover"]
 	return Glyphs.intention(intent)
 
 
@@ -941,8 +965,11 @@ func _update_intent_line() -> void:
 	words.append_array(_state_words(_target))
 	if _state.field and _target.type.slow:
 		words.append("Slow: it rests this turn." if _state.will_rest(_target) else "Slow: it acts this turn, then rests.")
-	if _state.field and _target.marked_cell == _state.party_cell:
-		words.append("It will land where you stand: step away, or Brace.")  # #171
+	if _state.field and _target.marks(_state.party_cell):
+		if _target.windup != "":
+			words.append(CombatState.WINDUPS[_target.windup][1])  # owner playtest, 2026-12-02
+		else:
+			words.append("It will land where you stand: step away, or Brace.")  # #171
 	_intent_label.text = " ".join(words)
 	_rules_card.visible = show_rules and _target.type.intro != "" and _actions.visible
 	_rules_label.text = _target.type.intro + "\n" + FLARE_NOTE.get(CombatState.flare_effect(_target), "")  # it names the monster itself
@@ -1269,7 +1296,7 @@ func _build() -> void:
 	# stairs, a door shut behind you, or out of their sight.
 	# No Wait in a fight (owner, 2026-11-25: it adds little next to Brace);
 	# Wait stays on the exploration pad, where a beat passes.
-	for spec in [["Strike", "strike"], ["Shoot", "shoot"], ["Brace", "brace"], ["Cast", "cast"], ["Item", ""]]:
+	for spec in [["Strike", "strike"], ["Shove", "shove"], ["Shoot", "shoot"], ["Brace", "brace"], ["Cast", "cast"], ["Item", ""]]:
 		var button := _button(spec[0])
 		var kind: String = spec[1]
 		if kind == "cast":
@@ -1280,10 +1307,13 @@ func _build() -> void:
 		else:
 			button.pressed.connect(func(): _action_chosen.emit({"kind": kind}))
 		_field_buttons.add_child(button)
-	_field_buttons.get_child(0).tooltip_text = "Your front row strikes the enemy you face. Turning is free."
-	_field_buttons.get_child(1).tooltip_text = "Your back row's reach attacks the chosen enemy, along the line you face."
-	_field_buttons.get_child(2).tooltip_text = "Everyone defends: heavy blows are turned aside."
-	_field_buttons.get_child(3).tooltip_text = "Your Acolyte prays: a few casts each trip."
+	var tips := {"Strike": "Your front row strikes the enemy you face. Turning is free.",
+		"Shove": "Your front row shoves the enemy you face back a step. One catching its breath always goes; onto a spiked wall, it hangs there helpless.",
+		"Shoot": "Your back row's reach attacks the chosen enemy, along the line you face.",
+		"Brace": "Everyone defends: heavy blows are turned aside.",
+		"Cast": "Your Acolyte prays: a few casts each trip."}
+	for button: Button in _field_buttons.get_children():
+		button.tooltip_text = tips.get(button.text, "")
 	_item_buttons = HBoxContainer.new()
 	_item_buttons.add_theme_constant_override("separation", 8)
 	_item_buttons.visible = false

@@ -500,13 +500,13 @@ func _update_marks() -> void:
 		if not seen.has(foe.cell):
 			# Unseen: no outlines or rings give it away. If it's about to
 			# strike you, your tile still glows red: you hear it coming.
-			if _state.foe_in_range(foe) and foe.intent != _state.Intent.RECOVER:
-				threat[foe.marked_cell if foe.marked_cell != Vector2i(-1, -1) else party_cell] = true
+			if _state.foe_in_range(foe) and not foe.intent in [_state.Intent.RECOVER, _state.Intent.PINNED]:
+				_threat_cells(foe, party_cell, threat)
 			continue
 		for cell in _reach_cells(foe):
 			reach[cell] = true
-		if _state.foe_in_range(foe) and foe.intent != _state.Intent.RECOVER:
-			threat[foe.marked_cell if foe.marked_cell != Vector2i(-1, -1) else party_cell] = true
+		if _state.foe_in_range(foe) and not foe.intent in [_state.Intent.RECOVER, _state.Intent.PINNED]:
+			_threat_cells(foe, party_cell, threat)
 		for hero in _state.party.living_members():
 			if _state.can_hit(hero, foe):
 				targets.append(foe.cell)
@@ -602,3 +602,13 @@ func _flat(colour: Color) -> StandardMaterial3D:
 		material.transparency = BaseMaterial3D.TRANSPARENCY_ALPHA
 	material.no_depth_test = false
 	return material
+
+
+## The tiles `foe`'s next blow lands on: its marked tiles (a wind-up sweeps
+## several), or the party's own.
+func _threat_cells(foe, party_cell: Vector2i, threat: Dictionary) -> void:
+	var cells: Array = foe.marked_cells()
+	if cells.is_empty():
+		cells = [party_cell]
+	for cell in cells:
+		threat[cell] = true

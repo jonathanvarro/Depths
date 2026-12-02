@@ -10,7 +10,7 @@
 
 [resource]
 script = ExtResource("5_trueg")
-display_name = "The Headsman"
+display_name = "Executioner"
 scene = ExtResource("4_1r6o0")
 model = ExtResource("model")
 strike_delay = 0.2916667
@@ -23,8 +23,8 @@ injury_chance = 0.35
 injuries = Array[ExtResource("1_n2suj")]([ExtResource("2_3c1p3"), ExtResource("3_063hd")])
 attack_verb = "cleaves"
 tactic = 10
-intro = "The Headsman of the Execution Halls: a hooded goblin twice a brute's size, dragging a cleaver-axe. Placeholder art until his own model is made. Brace when he winds up."
-loot_line = "Among the Headsman's grim keepsakes: %s."
+intro = "The Executioner of the Execution Halls: a hooded goblin twice a brute's size, dragging a cleaver-axe. Each wind-up sweeps the tiles marked red: step left, right or back out of it, or Brace when there is nowhere to go. Once he has swung, he catches his breath: Shove him onto a spiked wall and he hangs there, helpless."
+loot_line = "Among the Executioner's grim keepsakes: %s."
 purse = Vector2i(10, 20)
 fears_fire = false
 threat = 12
@@ -33,3 +33,4 @@ armour = 2
 drop = ExtResource("salvage")
 drop_chance = 0.5
 shoves = true
+windups = true

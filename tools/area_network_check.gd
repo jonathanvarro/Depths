@@ -81,7 +81,7 @@ func _initialize() -> void:
 	check("the Execution Halls have their own blood-stained stone", main.environment_theme == main.EXECUTION_THEME and main.environment_theme.wall_material.resource_path.ends_with("execution-blood-v1/stained-masonry.tres") and main.environment_theme.floor_material.resource_path.ends_with("execution-blood-v1/stained-flagstones.tres") and main.environment_theme.ceiling_material.resource_path.ends_with("execution-blood-v1/vault-ceiling.tres"))
 	var boss: Vector2i = main._map.marks.get("boss", Vector2i(-1, -1))
 	var group: Array = main._map.fight_groups.get(boss, [])
-	check("the Execution Halls hold the Headsman (placeholder) and his guards", not group.is_empty() and group[0].display_name == "The Headsman", group.map(func(t): return t.display_name))
+	check("the Execution Halls hold the Executioner and his guards", not group.is_empty() and group[0].display_name == "Executioner", group.map(func(t): return t.display_name))
 	check("...and no way on but back up", _downs(main).is_empty() and main._map.find_content(main.DungeonMap.Content.STAIRS_UP) != Vector2i(-1, -1))
 	main._party.place(main._map, boss)
 	main._area_boss_won()

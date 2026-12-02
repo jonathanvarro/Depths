@@ -1195,6 +1195,12 @@ Templates > Download and Install; already installed on the owner's PC).
   `PartyState.anchored`, `CombatState.hero_throw_echo`/`steadfast`, Main
   `_echo_ahead`), prayer `sin_eating` (`Spells.sin_bearer`/`sin_eat`).
   `tools/push_and_items_check.gd`.
+  Executioner fight (owner playtest, 2026-12-02): `EnemyType.windups`,
+  `CombatState.WINDUPS` (step left/right/back or Brace; `Foe.extra_marks`,
+  `marks()`), field action Shove (`unit_shove`, `Intent.PINNED`, `spiked`),
+  lair arena only (Main `_arena_fight`/`_field_hold`), sidesteps `step_left`/
+  `step_right` (Q/E, pad). `tools/execution_fight_check.gd`;
+  `docs/jail-and-execution-direction.md`.
 - Safeguards (#188, 2026-12-01): `docs/safeguards-audit.md`. A retreat keeps
   only the starting group's survivors (`CombatState.base_types`/`survivors`,
   Main `_after_retreat`; set fights/lairs/elites/opening excluded); wanderers'

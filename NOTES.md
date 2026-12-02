@@ -13,6 +13,12 @@ Format:
 
 ---
 
+## 2026-12-02 – Claude (the Executioner's fight: wind-ups, Shove, arena, sidesteps)
+- Did: from the owner's playtest. His heavy blow is now one of four wind-ups (step left, step right, back away, or Brace), the swept tiles marked red and the answer named; Shove (new field action) drives the foe ahead back a cell, and onto a spiked wall pins it for two turns taking double damage (works on any foe); in a lair the boss fights only inside the arena and goes back to his post if you leave; Q/E and pad buttons sidestep; the danger edge is a wide fading red glow. Renamed "The Headsman" to "Executioner" (file id unchanged). Details: `docs/jail-and-execution-direction.md`.
+- Checks: `tools/execution_fight_check.gd` 44 pass (native captures in `build/local-execution-fight-v1`); push_and_items, map_fights, area_network, safeguards, rows, fortress, hollows_creatures, city_temple, named_elites, early_floor_view, quest_sites, jail_key and the Halls' live check pass. Private Execution save rebuilt.
+- Next: owner plays it again. Remaining playtest notes: 3D ceiling dressings, torch flame, rubble texture, goblin animations, torture chambers along the approach.
+- Watch out: the pad is now four columns. Old journal entries under "The Headsman" stay as they were. AGENTS.md has a line for it under "Shoves and spikes".
+
 ## 2026-12-02 – Claude (Execution Halls playtest: soft mist, veiled blood)
 - Did: owner played the private Execution save and loved the look and music. Fixed their two quick points: the exploration mist (`art/effects/exploration-mist-v1/mist.gdshader`) now reads the depth texture and fades over its last 0.45 m before walls, steps, props and floor, so its sheets no longer cut hard light lines (every area); floor blood decals draw under the mist again (`render_priority = -1`). `tools/execution_blood/live_check.gd` 143 checks pass with native captures.
 - Next: the owner's remaining notes are listed in `docs/jail-and-execution-direction.md` ("Owner playtest"): 3D ceiling dressings, torch flame, rubble texture, goblin animations, boss-fight proposals (bigger fading danger border, combat area, varied wind-up answers, push into spikes) and torture chambers along the approach.

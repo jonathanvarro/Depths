@@ -21,6 +21,8 @@ const Brews := preload("res://scripts/brews.gd")
 const Refuge := preload("res://scripts/refuge.gd")
 const GearModel := preload("res://scripts/gear_model.gd")
 const TURN_LEFT_ICON := preload("res://art/ui/controls-v1/turn-left.svg")
+const STEP_LEFT_ICON := preload("res://art/ui/controls-v1/step-left.svg")
+const STEP_RIGHT_ICON := preload("res://art/ui/controls-v1/step-right.svg")
 const SPADE := preload("res://data/items/spade.tres")
 const PICK := preload("res://data/items/pick.tres")
 const CLEAR_PASSAGE_TIME := 4
@@ -326,6 +328,8 @@ const KEY_BINDINGS := {
 	"move_back": [KEY_S, KEY_DOWN],
 	"turn_left": [KEY_A, KEY_LEFT],
 	"turn_right": [KEY_D, KEY_RIGHT],
+	"step_left": [KEY_Q],  # sidestep (owner playtest, 2026-12-02)
+	"step_right": [KEY_E],
 	"toggle_debug": [KEY_F3],
 	"toggle_map": [KEY_M, KEY_TAB],
 	"toggle_pack": [KEY_I, KEY_B],
@@ -1984,6 +1988,9 @@ func _start_combat(cell: Vector2i, types: Array[EnemyType] = []) -> void:
 ## fights, lairs, elites and the opening keep their own rules.
 func _after_retreat(state, cell: Vector2i) -> void:
 	var left: Array[EnemyType] = state.survivors()
+	if _arena_fight:
+		left = state.standing()  # they went back to their posts, not away
+		_arena_fight = false
 	var remember: bool = _fight_kind == "" and not _in_opening and not (_engaged != null and _engaged.named != "")
 	if remember and left.is_empty():
 		_map_fight_over(true)  # all who started it are dead: the room is clear
@@ -2575,6 +2582,24 @@ func _map_fight_over(won: bool) -> void:
 
 var _danger_marks: Array[Node3D] = []
 var _danger_edge: Control  # a red edge while the party stands on a marked tile
+const DANGER_EDGE_SHADER := """
+shader_type canvas_item;
+// Red at the screen's edge, fading to nothing about a sixth of the way in.
+void fragment() {
+	vec2 px = SCREEN_PIXEL_SIZE;
+	vec2 size = 1.0 / px;
+	vec2 at = SCREEN_UV * size;
+	float edge = min(min(at.x, size.x - at.x), min(at.y, size.y - at.y));
+	float band = min(size.x, size.y) * 0.17;
+	float glow = 1.0 - smoothstep(0.0, band, edge);
+	COLOR = vec4(0.85, 0.08, 0.05, 0.55 * glow * glow);
+}
+"""
+## The boss's arena (owner playtest, 2026-12-02): in a lair, the boss and his
+## guards fight only inside the arena room. Leave it and they hold; stay out
+## this many beats and they turn back to their post - you got away.
+const ARENA_LEAVE := 2
+var _arena_fight := false
 var _field_step_check := Callable()
 
 ## The foes take cells: the leader where it reached the party, the rest in
@@ -2585,6 +2610,8 @@ func _begin_field_fight(state, leader_cell: Vector2i) -> void:
 	state.facing = _party.DIRECTIONS[_party.facing]
 	state.open_cell = func(c: Vector2i) -> bool: return _map.is_passable(c)
 	state.linked_cell = func(a: Vector2i,b: Vector2i) -> bool: return _map.linked(a,b)
+	state.spiked = func(c: Vector2i, dir: Vector2i) -> bool: return Spikes.at(_map, c, dir)
+	_arena_fight = _is_arena_fight(state)
 	var taken := {_party.cell: true}
 	var spots: Array[Vector2i] = _free_cells_near(leader_cell, state.foes.size(), taken)
 	if _fight_kind == "queen":
@@ -2610,7 +2637,7 @@ func _begin_field_fight(state, leader_cell: Vector2i) -> void:
 	_touch_pad.add_theme_constant_override("margin_bottom", 24 + int(_combat._actions.get_combined_minimum_size().y) + 16)
 	_lift_field_foes.call_deferred()
 	_unseen.clear()
-	_combat.field_hooks = {"step_foe": _field_step_foe, "danger": _draw_danger, "lost": _field_lost}
+	_combat.field_hooks = {"step_foe": _field_step_foe, "danger": _draw_danger, "lost": _field_lost, "hold": _field_hold}
 	_combat.place_foe = func(foe):
 		var busy: Dictionary = _occupied(state)
 		busy[_party.cell] = true  # never on the party's own tile (#257: a called guard landed there)
@@ -2778,8 +2805,33 @@ func _field_moved(cell: Vector2i) -> void:
 		_combat._state.escape()
 
 
+## A lair's boss fight: the boss of this map's lair is among the foes.
+func _is_arena_fight(state) -> bool:
+	var lair: String = _map.marks.get("lair", "")
+	if lair == "" or not Areas.LAIRS.has(lair) or _map.marks.get("boss_beaten", false):
+		return false
+	var boss: EnemyType = load(Areas.LAIRS[lair]["boss"])
+	# A fight's foes may be toughened copies (no file path): match by name too.
+	return state.foes.any(func(f): return f.type.resource_path == boss.resource_path or f.type.display_name == boss.display_name)
+
+
+## In the arena (owner playtest, 2026-12-02): while the party is outside it,
+## the boss and his guards hold their ground instead of following.
+func _field_hold(_foe) -> bool:
+	return _arena_fight and not _map._is_room_cell(_party.cell)
+
+
 ## True once `foe` has gone LOSE_TRAIL beats without sight of the party.
 func _field_lost(foe) -> bool:
+	if _arena_fight:
+		if _map._is_room_cell(_party.cell):
+			_unseen.erase(foe)
+			return false
+		_unseen[foe] = _unseen.get(foe, 0) + 1
+		if _unseen[foe] < ARENA_LEAVE:
+			return false
+		_show_message("The %s will not leave his hall. He turns back to wait for you." % foe.name if foe.type.windups else "The %s falls back into the hall." % foe.name.to_lower())
+		return true
 	if _fight_kind == "queen":
 		return false  # the King's hall: no turning back
 	var band: int = _party_state.effective_light_band()
@@ -2799,13 +2851,18 @@ func _field_lost(foe) -> bool:
 ## The tiles a dangerous move will hit, marked on the floor (#171).
 func _draw_danger(clear := false) -> void:
 	if _danger_edge == null:
-		_danger_edge = ReferenceRect.new()
-		_danger_edge.border_color = Color(0.9, 0.12, 0.08, 0.7)
-		_danger_edge.border_width = 10.0
-		_danger_edge.editor_only = false
+		# A wide red glow that fades inward from the screen's edge (owner
+		# playtest, 2026-12-02: the old thin border was easy to miss).
+		_danger_edge = ColorRect.new()
 		_danger_edge.mouse_filter = Control.MOUSE_FILTER_IGNORE
 		_danger_edge.set_anchors_and_offsets_preset(Control.PRESET_FULL_RECT)
+		var glow := ShaderMaterial.new()
+		glow.shader = Shader.new()
+		glow.shader.code = DANGER_EDGE_SHADER
+		_danger_edge.material = glow
+		_danger_edge.visible = false
 		_message_label.get_parent().add_child(_danger_edge)
+	var was_shown: bool = _danger_edge.visible
 	_danger_edge.visible = false
 	var before := {}  # cells already marked: only a new mark sounds its warning (#217)
 	for mark in _danger_marks:
@@ -2815,9 +2872,11 @@ func _draw_danger(clear := false) -> void:
 	_danger_marks.clear()
 	if clear or _combat._state == null:
 		return
+	var cells := {}
 	for foe in _combat._state.living_foes():
-		if foe.marked_cell == Vector2i(-1, -1):
-			continue
+		for c: Vector2i in foe.marked_cells():
+			cells[c] = true
+	for c: Vector2i in cells:
 		var mesh := PlaneMesh.new()
 		mesh.size = Vector2(CELL_SIZE * 0.9, CELL_SIZE * 0.9)
 		var material := StandardMaterial3D.new()
@@ -2827,7 +2886,7 @@ func _draw_danger(clear := false) -> void:
 		mesh.material = material
 		var mark := MeshInstance3D.new()
 		mark.mesh = mesh
-		mark.position = _world_at(foe.marked_cell) + Vector3.UP*.14
+		mark.position = _world_at(c) + Vector3.UP*.14
 		add_child(mark)
 		_danger_marks.append(mark)
 		if not before.has(mark.position):
@@ -2835,9 +2894,12 @@ func _draw_danger(clear := false) -> void:
 			before[mark.position] = true
 	# Where you stand is marked too: the floor under you is out of view, so
 	# the screen's edge glows red while you're on a marked tile.
-	var standing_on: bool = _combat._state.living_foes().any(func(f): return f.marked_cell == _party.cell)
+	var standing_on: bool = cells.has(_party.cell)
 	if _danger_edge:
 		_danger_edge.visible = standing_on
+		if standing_on and not was_shown:
+			_danger_edge.modulate.a = 0.0
+			create_tween().tween_property(_danger_edge, "modulate:a", 1.0, 0.3)
 	if not _danger_marks.is_empty():
 		_tip("danger_tiles", "A heavy blow or a lunge is coming at the tile marked red - and when it's yours, the screen's edge glows red. Step off it and the blow hits empty stone; stepping is the party's action for the round.")
 
@@ -5354,7 +5416,9 @@ func _shove_party(dir: Vector2i) -> void:
 
 ## Fight 3: her blows glance off; after a swing or two, the throw is taught.
 func _on_combat_hero_acted(_hero: Companion, action: Dictionary, outcome: Dictionary) -> void:
-	if action["kind"] in ["brew", "cast", "echo"] and outcome.get("text", "") != "":
+	if action["kind"] == "shove" and outcome.get("moved", false) and outcome.get("foe") and is_instance_valid(outcome["foe"].node):
+		_animate_actor(outcome["foe"].node, outcome["from"], outcome["foe"].cell).tween_callback(_lift_field_foes)
+	if action["kind"] in ["brew", "cast", "echo", "shove"] and outcome.get("text", "") != "":
 		_show_message(outcome["text"])  # what the thrown brew (#175) or the prayer (#170) did
 	if outcome.get("lure", false) and not _in_opening and wandering and _wanderers.stir():
 		_hear_wanderers.call_deferred("Something out there heard the echo.")
@@ -6354,16 +6418,14 @@ func _build_ui(minimap: Control) -> void:
 	pad_corner.grow_vertical = Control.GROW_DIRECTION_BEGIN
 	_set_margins(pad_corner, 24)
 	var pad := GridContainer.new()
-	pad.columns = 3
-	# The turn arrows are drawn, not typed: the web build has no system font
-	# to fall back on for ↺ and ↻.
-	for spec in [[TURN_LEFT_ICON, "turn_left"], ["▲", "move_forward"], [TURN_RIGHT_ICON, "turn_right"],
-			["", ""], ["▼", "move_back"], ["", ""]]:
+	pad.columns = 4
+	# The turn and sidestep arrows are drawn, not typed: the web build has no
+	# system font to fall back on for ↺ and ↻. Sidesteps (owner playtest,
+	# 2026-12-02) keep the party facing ahead.
+	for spec in [[TURN_LEFT_ICON, "turn_left"], ["▲", "move_forward"], [TURN_RIGHT_ICON, "turn_right"], ["", ""],
+			[STEP_LEFT_ICON, "step_left"], ["▼", "move_back"], [STEP_RIGHT_ICON, "step_right"]]:
 		pad.add_child(_make_touch_button(spec[0], spec[1]))
 	# Wait (#171): a beat passes where you stand - they come to you.
-	var spacer: Node = pad.get_child(5)
-	pad.remove_child(spacer)
-	spacer.queue_free()
 	var wait_button := Button.new()
 	wait_button.text = "Wait"
 	wait_button.custom_minimum_size = TOUCH_BUTTON_SIZE
