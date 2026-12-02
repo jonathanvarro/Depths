@@ -296,7 +296,7 @@ Walls block the light.
 
 - **Where:** in a fight, **Cast** sits beside Brace (only when a Mage is in the party) and lists the fighting prayers with the casts left. Outside a fight, the Mage's **Status** tab in the Pack lists their prayers with Cast buttons.
 - **Miscasts:** a **Shaken** caster's prayer fails 15% of the time, a **Panicking** one's 30%. The cast is spent, nothing happens ("Alwen's prayer falters. Nothing answers.") and the caster gains 6 strain.
-- **Not yet:** the end-game borrowed spells (worse miscasts), items that grant spells, and art (#216). Later spells: #222.
+- **Not yet:** the end-game borrowed spells, now blood magic paid in companions' health (owner, 2026-12-01), spell-granting unique items, and art (#216). Later spells: #222.
 
 ## Identification — decided 2026-11-03
 
@@ -488,6 +488,68 @@ area network; exactly what lies beyond the portal and how it connects to the rel
   find), Chantry (strain ×0.9). Mixed: Survey Party (strain ×0.9, lantern oil ×0.9).
 - Set on leaving camp (`Companion.set_out`); steps down and back up underground, with a
   message.
+
+## Owner decisions — 2026-12-01 (#305, #201, #181, #222, #182–#189)
+
+Answers to the open-decisions list. Proposals marked "(Claude)" still need the owner's OK.
+
+### Gates and the portal (#305)
+- **Formation bonus sizes:** keep the first guesses; adjust after playtesting.
+- **Scout gate:** Pathfinders find a **hidden climb** (old survey marks up to a lost passage).
+- **Soldier gate:** lies **beyond the portal**, in the past city (a Shield Wall holding a breach
+  during the siege fits).
+- **Where the portal is:** in the **heart of the hidden ruined city**, inside its temple.
+- **Opening it is a quest:** delve into dungeons in the city and its outskirts first, then
+  push to the temple itself. A full Acolyte party still opens it.
+- **What lies beyond (owner idea):** an **alternative, past version of the ruined city, still
+  populated.** It is where the story is told. Three factions vie for control of a relic, and
+  that struggle destroys the city, leaving the ruin the party finds:
+  - **The humans,** who turned to the dark arts and vampirism (the vampire queen concept,
+    #154, and blood magic belong here).
+  - **The dark elves,** the relic's keepers then as now.
+  - **A third faction** (to be designed).
+- **Fit with the story so far (Claude):** this matches the decided story. The relic is the
+  living thing below (slice 2), the dark elves are its old keepers who caused the ambush to
+  stop anyone reaching it, and the portal "explains without spelling out" why the deep is
+  influenced. Seeing the city fall shows *why* the elves are guilty-but-right, and why
+  Vael's ambition is dangerous. It keeps "the same place" (one cave), now at another time.
+  Suggestion: the third faction is the city's own temple priesthood, who tried to wake or
+  bargain with the relic; their failure is what broke the city.
+
+### Named companions (#201, #181, #197–#200)
+- **Vessa, Orren and Iven approved** as proposed. Companions are **unlocked in their areas
+  or after activities** (Vessa near the Overlook, Orren in the goblin prison, Iven in the
+  Drowned Waterworks).
+- **Sael is held for the end game.** Owner wants the dark elf knight concept worked in if
+  possible (which concept is meant is being confirmed).
+- **Portraits:** ChatGPT draws animated portraits for **Branna, Nessa and Maelin**; **Rook
+  reuses the approved male Fixer face** (#163, fixer-a).
+
+### Magic (#222)
+- **End-game spells are blood magic** (a blood mage), paid for with **companions' health**.
+  Ties to the past city's humans who turned to vampirism.
+- **Spell-granting items:** yes, but **only very specific unique items.**
+- No identification prayer is needed beyond Discern.
+
+### Ideas lists (#182–#186)
+- **Climbing spike** (was the Surveyor's Chain): hammered into stone to hold against being
+  pushed or pulled.
+- **Bottled Echo:** thrown; **hitting a creature scares it away**, otherwise the noise lures.
+- **Gravewax:** only the **temporary stop to bleeding**; the hinge use is dropped.
+- **Strain transfer** (was Lend Courage): an **Acolyte prayer** (they're steadier under strain)
+  moving a companion's strain onto the caster, with a darker name (Claude suggests
+  **Sin-eating**).
+- Everything else in #182–#187 stays parked.
+
+### Safeguards (#188)
+- Owner: yes, Claude audits the checklist against the live game and fixes what it finds.
+
+### Underground camps and fast travel (#189)
+- **Build it.** An underground camp that **isn't established** gives only a **meagre rest**
+  and the option to **leave back to the surface camp.**
+- **Establishing it is a quest:** invest gold or resources at the surface, then do a task,
+  for example **escort two builders** to the camp without them dying. Once established,
+  it gives a full rest and fast travel there.
 
 ## Map and dungeon progression
 
