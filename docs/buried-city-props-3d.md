@@ -79,6 +79,13 @@ with 29 captures.
 The existing `city_check`, `city_creatures_check` and `descent_finish_check` also pass. Their
 "resources still in use at exit" message comes from music still playing when the test quits.
 
+## Walking it
+
+`tools/city_props_3d/make_city_save.gd` writes a private review save that starts at the City's stair
+up with a level-4 party (run with APPDATA pointed at a private folder; it never touches the real
+save). The local launcher `build/local-city-v1/START_CITY.cmd` starts the game from a fresh copy of
+that save each time.
+
 ## Still to do
 
 - Owner review of the nine models and their placement.
