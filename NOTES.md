@@ -13,6 +13,16 @@ Format:
 
 ---
 
+## 2026-12-01 – Claude (Rest Area camp quest, #189)
+- Did: the Rest Area is bare until established: meagre fire (`data/events/refuge_bare.tres`), no store, no scouts' route; the Overlook's Mine target offers the way back to camp. Garran's Routes tab funds the camp (120 gold, coal ×3, spider silk ×2); builders Hob and Wenna follow the next expedition (HUD line above the cards), can be struck by blows aimed at the back row or reaching (35%), heal on any rest, and establish the camp on reaching the Rest Area. A death ends the escort (rehire 40 gold); a wipe loses them. New `tools/rest_camp_check.gd`; batch, damp_and_rest and the native cavern_live fixture updated for the new rule.
+- Next: owner playtest of the escort and the numbers. Builders have no art yet (text only); a later art task could add two worker figures following and a built-up Overlook.
+- Watch out: older saves with `rest_secured` lose the Rest Area route until the camp is built (owner wanted the quest). `tools/cavern_live_check.gd` (native fixture, not in run_checks) now sets the camp established and leaves the Overlook by "onward"; it wasn't rerun here.
+
+## 2026-12-01 – Claude (owner decisions on the open design issues)
+- Did: recorded the owner's answers in DESIGN.md "Owner decisions — 2026-12-01" and commented them on #305, #201, #181, #197–#200, #222, #182, #183, #186, #188 and #189. Highlights: Scout gate = hidden climb; Soldier gate beyond the portal; portal in the heart of the ruined city, opened by a quest (city/outskirts dungeons, then the temple); beyond it a populated past version of the city where humans (dark arts, vampirism), dark elves and a third faction fight over the relic. Vessa/Orren/Iven approved, Sael held for the end game. Portraits for Branna/Nessa/Maelin go to ChatGPT; Rook reuses fixer-a. End-game spells = blood magic paid in companions' health; spell-granting only on specific unique items. Climbing spike, Bottled Echo (hit scares, miss lures), Gravewax (bleeding only), an Acolyte strain-transfer prayer (darker name; Sin-eating suggested). Underground camps: meagre rest until established by an invest-then-escort-two-builders quest.
+- Next: ChatGPT: portraits #197–#199. Claude: #188 safeguard audit; #189 underground camp quest; the four item/prayer ideas; the Scout hidden-climb gate.
+- Watch out: the owner mentioned "the dark elf knight concept" for Sael; no such concept was found in the repo (only the #131 dark elf man/woman portraits and the spearman), so it is being confirmed with the owner.
+
 ## 2026-12-01 – ChatGPT (owner-approved Jail character feedback, #339 / PR #340)
 - Decision: owner approves selected source art, diseased/undead Shackled skin, cadaverous grey-green Executioner skin and The Caged's new hostile skeletal direction. The Executioner is the confirmed name and Jail special boss, replacing Headsman as the current display name. The existing Execution Halls lair remains off the Jail; no route move requested.
 - Did: three built-in image_gen revisions in art/source/jail-execution-sharp-v3; exact prompts/reference/output hashes retained. The Caged now stands hunched and reaches beneath the spiked head cage; skull replaces living face, stool removed. The passive witness/conversation proposal is superseded. Selected sixteen-piece gallery and registry updated; older sources retained unchanged and linked. No models/live enemy rules or bindings changed.
@@ -708,7 +718,6 @@ Format:
 ## 2026-11-18 – Claude (full suite after the 11-17 batch)
 
 - Full suite: 70 of 73 passed first time. Fixed the three: `merchant_nurse` replies now use summary labels with a line per starting hero (builder updated, rebuilt); held_light_check sets first person (the default view is now above, #248); small_items_check counts the four new smith weapons in the forge's fine stock. All three pass now.
-
 
 ## 2026-11-18 – ChatGPT (goblin models and view toggle, #251)
 

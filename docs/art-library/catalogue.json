@@ -11250,6 +11250,7 @@
       "priority": 90,
       "notes": "",
       "evidence": [
+        "data/events/refuge_bare.tres",
         "data/events/refuge_scouts.tres"
       ],
       "active_paths": [

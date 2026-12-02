@@ -9,6 +9,8 @@ extends RefCounted
 
 const DungeonMap := preload("res://scripts/dungeon_map.gd")
 const EVENT := preload("res://data/events/refuge_scouts.tres")
+## Before the Rest Area camp is established (#189): a meagre rest.
+const BARE := preload("res://data/events/refuge_bare.tres")
 const DEPTH := 3
 ## How far from the stairs down a room may be before a passage nook will do.
 const NEAR := 12

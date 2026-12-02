@@ -84,6 +84,11 @@ func _initialize() -> void:
 		await RenderingServer.frame_post_draw
 		root.get_texture().get_image().save_png(dir.path_join("overlook.png"))
 	main._overlook.target_activated.emit("stash")
+	check("a bare refuge has no store yet (#189)", not main._overlook_stash.visible)
+	main._party.locked = false
+	main._camp_state.rest_camp = main._camp_state.RestCamp.ESTABLISHED
+	main._run_event(cell)
+	main._overlook.target_activated.emit("stash")
 	check("the Overlook opens the persistent camp stash", main._overlook_stash.visible and main._overlook_stash._camp == main._camp_state)
 	main._overlook_stash.closed.emit()
 	main._overlook.target_activated.emit("fire")

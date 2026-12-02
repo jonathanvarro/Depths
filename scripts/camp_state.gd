@@ -535,9 +535,140 @@ var areas_seen := {}
 var rest_secured := false
 
 
+## The Rest Area camp (#189, owner 2026-12-01). Found, it's a bare
+## scouts' shelter: a meagre rest and the way home. Garran builds it up for
+## gold and materials, then two builders go down with the next expedition;
+## brought there alive, they make it a real camp: a full rest, its own store
+## and the scouts' route straight there. Numbers are first guesses.
+const REST_CAMP_GOLD := 120
+const REST_CAMP_MATERIALS := {"coal": 3, "spider_silk": 2}
+## Replacing builders after one dies (the materials are already down there).
+const BUILDER_REHIRE := 40
+const BUILDER_NAMES := ["Hob", "Wenna"]
+const BUILDER_HEALTH := 12
+enum RestCamp { BARE, FUNDED, ESTABLISHED }
+var rest_camp := RestCamp.BARE
+## The builders following the party on this trip: [{"name", "health", "max"}].
+var builders: Array = []
+## A builder died (or the party fell with them): new ones must be hired.
+var builders_lost := false
+
+
+func rest_established() -> bool:
+	return rest_camp == RestCamp.ESTABLISHED
+
+
+## What's still missing to fund the camp, in words ("" if nothing).
+func rest_camp_shortfall(party) -> String:
+	var missing: Array[String] = []
+	var gold: int = party.supplies.gold + stash.gold
+	if gold < REST_CAMP_GOLD:
+		missing.append("%d more gold" % (REST_CAMP_GOLD - gold))
+	for id: String in REST_CAMP_MATERIALS:
+		var item: SupplyItem = load(ISSUE_ITEM % id)
+		var have: int = party.supplies.count(item) + stash.count(item)
+		if have < int(REST_CAMP_MATERIALS[id]):
+			missing.append("%d more %s" % [int(REST_CAMP_MATERIALS[id]) - have, item.display_name.to_lower()])
+	return "Still needed: %s." % ", ".join(missing) if not missing.is_empty() else ""
+
+
+## "120 gold, coal ×3, spider silk ×2".
+func rest_camp_price() -> String:
+	var parts := ["%d gold" % REST_CAMP_GOLD]
+	for id: String in REST_CAMP_MATERIALS:
+		parts.append("%s ×%d" % [load(ISSUE_ITEM % id).display_name.to_lower(), int(REST_CAMP_MATERIALS[id])])
+	return ", ".join(PackedStringArray(parts))
+
+
+## Pays for the camp (pack first, then the stash). False if it can't.
+func fund_rest_camp(party) -> bool:
+	if not rest_secured or rest_camp != RestCamp.BARE or rest_camp_shortfall(party) != "":
+		return false
+	pay(party, REST_CAMP_GOLD)
+	for id: String in REST_CAMP_MATERIALS:
+		var item: SupplyItem = load(ISSUE_ITEM % id)
+		var owed: int = int(REST_CAMP_MATERIALS[id]) - party.supplies.drop(item, int(REST_CAMP_MATERIALS[id]))
+		if owed > 0:
+			stash.drop(item, owed)
+	rest_camp = RestCamp.FUNDED
+	builders_lost = false
+	party.supplies.changed.emit()
+	changed.emit()
+	return true
+
+
+## Hires new builders after a death. False if there's nothing to do or no gold.
+func rehire_builders(party) -> bool:
+	if rest_camp != RestCamp.FUNDED or not builders_lost or not pay(party, BUILDER_REHIRE):
+		return false
+	builders_lost = false
+	party.supplies.changed.emit()
+	changed.emit()
+	return true
+
+
+## The builders are waiting to go down with the next expedition.
+func builders_waiting() -> bool:
+	return rest_camp == RestCamp.FUNDED and not builders_lost
+
+
+## An expedition sets out: waiting builders follow it. Returns their names.
+func set_out_builders() -> Array:
+	builders.clear()
+	if builders_waiting():
+		for name: String in BUILDER_NAMES:
+			builders.append({"name": name, "health": BUILDER_HEALTH, "max": BUILDER_HEALTH})
+	return builders.map(func(b): return b["name"])
+
+
+## After a fight: a builder who fell ends the escort. The other goes home by
+## the scouts' marks. Returns the fallen builders' names.
+func builders_after_fight() -> Array:
+	var fallen: Array = builders.filter(func(b): return int(b["health"]) <= 0).map(func(b): return b["name"])
+	if not fallen.is_empty():
+		builders.clear()
+		builders_lost = true
+		changed.emit()
+	return fallen
+
+
+## A rest heals the builders too.
+func rest_builders() -> void:
+	for b: Dictionary in builders:
+		b["health"] = b["max"]
+
+
+## The escort reached the Rest Area: the camp is built. True if it was.
+func builders_arrived() -> bool:
+	if builders.is_empty() or rest_camp != RestCamp.FUNDED:
+		return false
+	builders.clear()
+	rest_camp = RestCamp.ESTABLISHED
+	changed.emit()
+	return true
+
+
+## The expedition ended with the builders still along: home safe they wait
+## for the next trip; if the party fell, they fell too.
+func builders_home(wiped: bool) -> bool:
+	if builders.is_empty():
+		return false
+	builders.clear()
+	if wiped:
+		builders_lost = true
+	changed.emit()
+	return true
+
+
+## "Hob 9/12 · Wenna 12/12", or "" with no escort.
+func builders_text() -> String:
+	return " · ".join(PackedStringArray(builders.map(func(b): return "%s %d/%d" % [b["name"], maxi(0, int(b["health"])), int(b["max"])])))
+
+
 func route_open(depth := 2) -> bool:
 	if depth == 3:
-		return rest_secured  # the Rest Area's route (2026-11-26)
+		# The Rest Area's route (2026-11-26): only to an established camp (#189).
+		return rest_secured and rest_established()
 	return ROUTE_PRICES.has(depth) and times_reached(depth) >= ROUTE_AFTER
 
 
