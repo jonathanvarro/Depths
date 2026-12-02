@@ -13,6 +13,22 @@ Format:
 
 ---
 
+## 2026-12-01 – ChatGPT (City and waterworks architectural sources)
+
+Owner selected another 2D batch. Added three original built-in image_gen
+paintings for outstanding production-brief directions: collapsed City roof,
+corroded valve assembly and silt-choked culvert. One complete three-quarter
+object per alpha PNG. Source proposals only; approval and Claude conversion
+remain. No live models, placements, interactions, routes, equipment or saves
+changed. City icon stage still waits for a specific item list (#343).
+
+Exact prompts, paths/hashes, selected metadata and retained unselected valve
+framing trial: `art/source/regional-architecture-v1/generation.json`.
+Offline gallery: `art/concepts/regional-architecture-v1/inspector.html`.
+Handoff: `docs/regional-architecture-sources.md`. Existing sources preserved.
+27 source checks, 9 isolated headless gallery checks and 10 catalogue tests pass;
+all three selected paintings inspected on light/dark backgrounds.
+
 ## 2026-12-01 – Claude (Execution Halls props in 3D, #339)
 - Did: converted #339's five approved prop paintings with local TripoSG + `tools/execution_props/finish_meshes.py` into `art/props/execution-halls-v1`: execution block, gallows (stretched 20% taller so the noose clears a 2.4 m room), pike fixture, tool rack, and a 1 m modular blood gutter (exact length, flat centred ends). One opaque shared Wood/Iron/Stone draw each, 2,396–3,000 tris, painted blood carried in vertex colour. New: colour is projected from each painting's fitted viewpoint (turn/elevation matching the painted outline), which fixed red smearing over the gutter's stone rim; no smoothing pass for hard-edged pieces. Registry rows added (action `place_when_arena_approved`), source rows marked converted. Doc: `docs/execution-halls-props-3d.md`.
 - Validation: `tools/execution_props/check.gd` headless 62/0; native Mobile on the hidden desktop 83/0 with 21 captures (`build/local-execution-props-v1/native`, with raws, masters and clay renders). Catalogue tests 10/10.

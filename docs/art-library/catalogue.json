@@ -21161,6 +21161,58 @@
       "retention": "Keep until curated reconciliation."
     },
     {
+      "id": "concepts/regional-architecture-v1",
+      "name": "Regional architecture",
+      "category": "concepts",
+      "regions": [
+        "Shared / review"
+      ],
+      "status": "review",
+      "format": "Library",
+      "scene": null,
+      "models": [],
+      "aliases": [],
+      "thumbnail": null,
+      "thumbnail_role": "Library sample",
+      "source": null,
+      "review": "art/concepts/regional-architecture-v1/inspector.html",
+      "manifest": null,
+      "files": 2,
+      "bytes": 7035,
+      "action": "none",
+      "priority": 100,
+      "notes": "Browse the existing kit; a reference scan does not establish approval or obsolescence.",
+      "evidence": [],
+      "approval": "See selected concepts and provenance in the linked kit.",
+      "retention": "Keep until curated reconciliation."
+    },
+    {
+      "id": "source/regional-architecture-v1",
+      "name": "Regional architecture",
+      "category": "source",
+      "regions": [
+        "Shared / review"
+      ],
+      "status": "source",
+      "format": "Library",
+      "scene": null,
+      "models": [],
+      "aliases": [],
+      "thumbnail": "art/source/regional-architecture-v1/city-collapsed-roof.png",
+      "thumbnail_role": "Library sample",
+      "source": "art/source/regional-architecture-v1",
+      "review": null,
+      "manifest": "art/source/regional-architecture-v1/generation.json",
+      "files": 7,
+      "bytes": 8809246,
+      "action": "none",
+      "priority": 100,
+      "notes": "Retained production inputs.",
+      "evidence": [],
+      "approval": "See selected concepts and provenance in the linked kit.",
+      "retention": "Keep until curated reconciliation."
+    },
+    {
       "id": "concepts/regional-dressing-v1",
       "name": "Regional dressing",
       "category": "concepts",
@@ -22935,8 +22987,8 @@
     }
   ],
   "summary": {
-    "tracked_art_files": 8705,
-    "tracked_art_bytes": 1549448067,
+    "tracked_art_files": 8714,
+    "tracked_art_bytes": 1558264091,
     "world_scene_files": 527,
     "scene_objects_after_aliases": 459,
     "status_counts": {
@@ -22945,8 +22997,8 @@
       "current_2d": 36,
       "current_3d": 249,
       "current_art": 69,
-      "review": 286,
-      "source": 96
+      "review": 287,
+      "source": 97
     },
     "conversion_queue": 50,
     "tracked_3d_exports": 358
