@@ -212,6 +212,8 @@ const Fortress := preload("res://scripts/fortress.gd")
 const FortressDressing := preload("res://scripts/fortress_dressing.gd")
 const FORTRESS_THEME := preload("res://themes/fortress.tres")
 const JAIL_THEME := preload("res://themes/jail.tres")
+## Blood-stained masonry and flagstones (#339, seamless tiles 2026-12-02); doors/gates are the Fortress's.
+const EXECUTION_THEME := preload("res://themes/execution-halls.tres")
 const FUNGAL_THEME := preload("res://themes/fungal-caverns.tres")
 const KayKitPilot := preload("res://scripts/kaykit_pilot.gd")
 const GATE_FIGHT: Array = [GUARD, GUARD, ARCHER]
@@ -3718,6 +3720,7 @@ func _apply_theme() -> void:
 			"fortress":
 				theme = FORTRESS_THEME
 				if _area == "jail":theme = JAIL_THEME
+				if _area == "execution":theme = EXECUTION_THEME
 				if _area == "fortress":
 					theme = FORTRESS_THEME.duplicate()
 					theme.dressing_script = preload("res://scripts/fortress_occupation.gd")

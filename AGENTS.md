@@ -93,7 +93,8 @@ Templates > Download and Install; already installed on the owner's PC).
   image_gen PNGs/prompts/hashes are in art/source/jail-execution-sharp-v2.
   Owner source approval is recorded; Claude's coordinated conversion remains. Do not build
   parallel duplicates. Seamless wall/floor tiles made from them (Claude, 2026-12-02):
-  `art/textures/execution-blood-v1` (`docs/execution-blood-tiles.md`), not yet bound.
+  `art/textures/execution-blood-v1` (`docs/execution-blood-tiles.md`), live as the Execution
+  Halls' own theme `themes/execution-halls.tres` (Main `EXECUTION_THEME`).
   No model/runtime/rule changes. Read docs/jail-execution-sharp-art.md.
   Owner feedback adds an approved diseased/undead Shackled revision and approved
   grey-green undead skin study in art/source/jail-execution-sharp-v3. The

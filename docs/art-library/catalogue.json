@@ -6792,6 +6792,7 @@
       "priority": 90,
       "notes": "",
       "evidence": [
+        "themes/execution-halls.tres",
         "themes/fortress.tres"
       ],
       "active_paths": [
@@ -6853,6 +6854,7 @@
       "priority": 90,
       "notes": "",
       "evidence": [
+        "themes/execution-halls.tres",
         "themes/fortress.tres"
       ],
       "active_paths": [
@@ -7795,6 +7797,7 @@
       "priority": 90,
       "notes": "",
       "evidence": [
+        "themes/execution-halls.tres",
         "themes/fortress.tres"
       ],
       "active_paths": [
@@ -7856,6 +7859,7 @@
       "priority": 90,
       "notes": "",
       "evidence": [
+        "themes/execution-halls.tres",
         "themes/fortress.tres"
       ],
       "active_paths": [
@@ -14321,6 +14325,7 @@
         "art/props/fortress-production-v1/galleries-onward.tscn",
         "art/props/fortress-production-v1/jail-onward.tscn",
         "themes/buried-city.tres",
+        "themes/execution-halls.tres",
         "themes/jail.tres",
         "themes/stone.tres"
       ],
@@ -14383,6 +14388,7 @@
         "art/props/fortress-production-v1/galleries-return.tscn",
         "art/props/fortress-production-v1/jail-return.tscn",
         "themes/buried-city.tres",
+        "themes/execution-halls.tres",
         "themes/jail.tres",
         "themes/stone.tres"
       ],
@@ -18635,7 +18641,7 @@
       "regions": [
         "Shared / review"
       ],
-      "status": "review",
+      "status": "current_art",
       "format": "Library",
       "scene": null,
       "models": [],
@@ -18650,7 +18656,11 @@
       "action": "none",
       "priority": 100,
       "notes": "Browse the existing kit; a reference scan does not establish approval or obsolescence.",
-      "evidence": [],
+      "evidence": [
+        "art/textures/execution-blood-v1/stained-flagstones.tres",
+        "art/textures/execution-blood-v1/stained-masonry.tres",
+        "themes/execution-halls.tres"
+      ],
       "approval": "See selected concepts and provenance in the linked kit.",
       "retention": "Keep until curated reconciliation."
     },
@@ -23390,8 +23400,8 @@
       "concept": 16,
       "current_2d": 35,
       "current_3d": 260,
-      "current_art": 69,
-      "review": 289,
+      "current_art": 70,
+      "review": 288,
       "source": 97
     },
     "conversion_queue": 42,

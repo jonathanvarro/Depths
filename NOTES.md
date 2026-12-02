@@ -13,6 +13,12 @@ Format:
 
 ---
 
+## 2026-12-02 – Claude (Execution Halls theme, #339)
+- Did: `themes/execution-halls.tres` gives the Execution Halls their own look: blood-stained masonry walls (one tile per wall face) and flagstone floor from `art/textures/execution-blood-v1`, the Jail ceiling, stone stairs. It keeps the Fortress hall doors and barred gate with new wording. Main `EXECUTION_THEME` is picked when `_area == "execution"`.
+- Validation: `area_network_check` passes with a new theme check; `tools/execution_blood/live_check.gd` native first-person captures (`build/local-execution-blood-v1/live`).
+- Next: owner look in game; decals (pool, dragged stain, smear) need a Mobile-safe overlay; arena composition still waits for the owner.
+- Watch out: the default dresser still runs there, and no arena props are placed.
+
 ## 2026-12-02 – Claude (seamless Execution Halls blood tiles, #339)
 - Did: made seamless runtime tiles of #339's blood-stained masonry and flagstones in `art/textures/execution-blood-v1` (PNG + opaque repeating materials). `tools/execution_blood/make_seamless.py` joins each edge pair along a minimum-error cut (mostly along mortar joints) and evens out the edge brightness. Seam steps went from 1.5–2.2 to 0.8–1.1. Sources unchanged. Doc `docs/execution-blood-tiles.md`; registry notes updated.
 - Validation: `tools/execution_blood/check.gd` 14/0 headless; native Mobile tiled wall/floor captures on the hidden desktop (`build/local-execution-blood-v1/native`).

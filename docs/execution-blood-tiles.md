@@ -45,11 +45,25 @@ recess shading reads well under a torch.
 
 14 checks pass headless; the native Mobile run on the hidden desktop passes with 2 captures.
 
+## The Execution Halls theme (2026-12-02)
+
+`themes/execution-halls.tres` (Main `EXECUTION_THEME`, chosen when `_area == "execution"`) gives the
+Halls their own look instead of the Fortress's:
+- **Walls:** the stained masonry, one tile per 2 m wall face (`wall_face_uv`).
+- **Floor:** the stained flagstones, one tile per cell.
+- **Ceiling:** the Jail's cold ceiling.
+- **Transitions:** the stone stairs, as in the Jail.
+
+Doors and gates stay the Fortress's timber hall doors and barred gate, reworded ("Heavy door",
+"its bars crusted dark"). It uses the stone ambience and steps. The default dresser is unchanged, so
+the arena layout and boss placement are untouched; those still wait for the owner's concepts.
+
+`tools/area_network_check.gd` checks that the Halls use the theme.
+`tools/execution_blood/live_check.gd` captures first-person views from the real Halls on the hidden
+desktop (`build/local-execution-blood-v1/live`).
+
 ## Not done
 
-- **Not bound to a theme.** The Execution Halls still borrow the Fortress look. Giving them their own
-  theme with these surfaces is the next step, separate from the arena layout the owner is still
-  deciding.
 - **Decals not placed.** The three decals (pool, dragged stain, wall smear) aren't used yet; they need a
   Mobile-safe overlay approach.
 - No physical iPhone check.
