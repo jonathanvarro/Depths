@@ -1409,9 +1409,9 @@
       "review": "art/concepts/jail-execution-sharp-v2/inspector.html",
       "manifest": "art/source/jail-execution-sharp-v2/generation.json",
       "approval": "Owner approved source artwork; production model/material review remains",
-      "action": "model_from_source",
+      "action": "none",
       "priority": 42,
-      "notes": "#339 source-only artwork. Coordinate one conversion/rigging pass with Claude using the approved source art. See docs/jail-execution-sharp-art.md."
+      "notes": "#339 approved source. Converted to 3D (Claude, 2026-12-01): art/props/execution-halls-v1/blood-gutter.tscn; see docs/execution-halls-props-3d.md."
     },
     {
       "id": "jail.execution.sharp-v2.15-dragged-stain",
@@ -1453,9 +1453,9 @@
       "review": "art/concepts/jail-execution-sharp-v2/inspector.html",
       "manifest": "art/source/jail-execution-sharp-v2/generation.json",
       "approval": "Owner approved source artwork; production model/material review remains",
-      "action": "model_from_source",
+      "action": "none",
       "priority": 42,
-      "notes": "#339 source-only artwork. Coordinate one conversion/rigging pass with Claude using the approved source art. See docs/jail-execution-sharp-art.md."
+      "notes": "#339 approved source. Converted to 3D (Claude, 2026-12-01): art/props/execution-halls-v1/execution-block.tscn; see docs/execution-halls-props-3d.md."
     },
     {
       "id": "jail.execution.sharp-v2.10-tool-rack",
@@ -1475,9 +1475,9 @@
       "review": "art/concepts/jail-execution-sharp-v2/inspector.html",
       "manifest": "art/source/jail-execution-sharp-v2/generation.json",
       "approval": "Owner approved source artwork; production model/material review remains",
-      "action": "model_from_source",
+      "action": "none",
       "priority": 42,
-      "notes": "#339 source-only artwork. Coordinate one conversion/rigging pass with Claude using the approved source art. See docs/jail-execution-sharp-art.md."
+      "notes": "#339 approved source. Converted to 3D (Claude, 2026-12-01): art/props/execution-halls-v1/tool-rack.tscn; see docs/execution-halls-props-3d.md."
     },
     {
       "id": "jail.execution.sharp-v2.05-false-king",
@@ -1520,9 +1520,9 @@
       "review": "art/concepts/jail-execution-sharp-v2/inspector.html",
       "manifest": "art/source/jail-execution-sharp-v2/generation.json",
       "approval": "Owner approved source artwork; production model/material review remains",
-      "action": "model_from_source",
+      "action": "none",
       "priority": 42,
-      "notes": "#339 source-only artwork. Coordinate one conversion/rigging pass with Claude using the approved source art. See docs/jail-execution-sharp-art.md."
+      "notes": "#339 approved source. Converted to 3D (Claude, 2026-12-01): art/props/execution-halls-v1/gallows-frame.tscn; see docs/execution-halls-props-3d.md."
     },
     {
       "id": "jail.execution.sharp-v2.02-gaoler",
@@ -1588,9 +1588,9 @@
       "review": "art/concepts/jail-execution-sharp-v2/inspector.html",
       "manifest": "art/source/jail-execution-sharp-v2/generation.json",
       "approval": "Owner approved source artwork; production model/material review remains",
-      "action": "model_from_source",
+      "action": "none",
       "priority": 42,
-      "notes": "#339 source-only artwork. Coordinate one conversion/rigging pass with Claude using the approved source art. See docs/jail-execution-sharp-art.md."
+      "notes": "#339 approved source. Converted to 3D (Claude, 2026-12-01): art/props/execution-halls-v1/pike-fixture.tscn; see docs/execution-halls-props-3d.md."
     },
     {
       "id": "jail.execution.sharp-v2.14-pooled-blood",
@@ -1748,6 +1748,146 @@
       "action": "keep_2d",
       "priority": 42,
       "notes": "#339 source-only artwork. Texture/material review pending; wall/floor candidates are not certified seamless. No 3D reconstruction required. See docs/jail-execution-sharp-art.md."
+    },
+    {
+      "id": "prop.execution.blood-gutter",
+      "name": "Blood-gutter trough (1 m run)",
+      "category": "props",
+      "regions": [
+        "Execution Halls"
+      ],
+      "status": "review",
+      "format": "3D",
+      "scene": "art/props/execution-halls-v1/blood-gutter.tscn",
+      "models": [
+        "art/props/execution-halls-v1/blood-gutter.glb"
+      ],
+      "aliases": [],
+      "manifest": "art/props/execution-halls-v1/catalog.json",
+      "thumbnail": "art/source/jail-execution-sharp-v2/11-blood-gutter.png",
+      "thumbnail_role": "Approved source painting, not a model render",
+      "source": "art/source/jail-execution-sharp-v2/11-blood-gutter.png",
+      "approval": "Owner approved the source painting (2026-12-01); the 3D model awaits owner review",
+      "action": "place_when_arena_approved",
+      "priority": 43,
+      "notes": "No resolved production path in this static scan. Dynamic references and library/test use require review.",
+      "evidence": [],
+      "active_paths": [],
+      "binding_state": "unresolved",
+      "dynamic_evidence": [],
+      "retention": "Keep source, state variants and build inputs; alias does not authorize deletion."
+    },
+    {
+      "id": "prop.execution.execution-block",
+      "name": "Execution block",
+      "category": "props",
+      "regions": [
+        "Execution Halls"
+      ],
+      "status": "review",
+      "format": "3D",
+      "scene": "art/props/execution-halls-v1/execution-block.tscn",
+      "models": [
+        "art/props/execution-halls-v1/execution-block.glb"
+      ],
+      "aliases": [],
+      "manifest": "art/props/execution-halls-v1/catalog.json",
+      "thumbnail": "art/source/jail-execution-sharp-v2/07-execution-block.png",
+      "thumbnail_role": "Approved source painting, not a model render",
+      "source": "art/source/jail-execution-sharp-v2/07-execution-block.png",
+      "approval": "Owner approved the source painting (2026-12-01); the 3D model awaits owner review",
+      "action": "place_when_arena_approved",
+      "priority": 43,
+      "notes": "No resolved production path in this static scan. Dynamic references and library/test use require review.",
+      "evidence": [],
+      "active_paths": [],
+      "binding_state": "unresolved",
+      "dynamic_evidence": [],
+      "retention": "Keep source, state variants and build inputs; alias does not authorize deletion."
+    },
+    {
+      "id": "prop.execution.tool-rack",
+      "name": "Execution tool rack",
+      "category": "props",
+      "regions": [
+        "Execution Halls"
+      ],
+      "status": "review",
+      "format": "3D",
+      "scene": "art/props/execution-halls-v1/tool-rack.tscn",
+      "models": [
+        "art/props/execution-halls-v1/tool-rack.glb"
+      ],
+      "aliases": [],
+      "manifest": "art/props/execution-halls-v1/catalog.json",
+      "thumbnail": "art/source/jail-execution-sharp-v2/10-tool-rack.png",
+      "thumbnail_role": "Approved source painting, not a model render",
+      "source": "art/source/jail-execution-sharp-v2/10-tool-rack.png",
+      "approval": "Owner approved the source painting (2026-12-01); the 3D model awaits owner review",
+      "action": "place_when_arena_approved",
+      "priority": 43,
+      "notes": "No resolved production path in this static scan. Dynamic references and library/test use require review.",
+      "evidence": [],
+      "active_paths": [],
+      "binding_state": "unresolved",
+      "dynamic_evidence": [],
+      "retention": "Keep source, state variants and build inputs; alias does not authorize deletion."
+    },
+    {
+      "id": "prop.execution.gallows-frame",
+      "name": "Gallows frame",
+      "category": "props",
+      "regions": [
+        "Execution Halls"
+      ],
+      "status": "review",
+      "format": "3D",
+      "scene": "art/props/execution-halls-v1/gallows-frame.tscn",
+      "models": [
+        "art/props/execution-halls-v1/gallows-frame.glb"
+      ],
+      "aliases": [],
+      "manifest": "art/props/execution-halls-v1/catalog.json",
+      "thumbnail": "art/source/jail-execution-sharp-v2/08-gallows-frame.png",
+      "thumbnail_role": "Approved source painting, not a model render",
+      "source": "art/source/jail-execution-sharp-v2/08-gallows-frame.png",
+      "approval": "Owner approved the source painting (2026-12-01); the 3D model awaits owner review",
+      "action": "place_when_arena_approved",
+      "priority": 43,
+      "notes": "No resolved production path in this static scan. Dynamic references and library/test use require review.",
+      "evidence": [],
+      "active_paths": [],
+      "binding_state": "unresolved",
+      "dynamic_evidence": [],
+      "retention": "Keep source, state variants and build inputs; alias does not authorize deletion."
+    },
+    {
+      "id": "prop.execution.pike-fixture",
+      "name": "Pike fixture",
+      "category": "props",
+      "regions": [
+        "Execution Halls"
+      ],
+      "status": "review",
+      "format": "3D",
+      "scene": "art/props/execution-halls-v1/pike-fixture.tscn",
+      "models": [
+        "art/props/execution-halls-v1/pike-fixture.glb"
+      ],
+      "aliases": [],
+      "manifest": "art/props/execution-halls-v1/catalog.json",
+      "thumbnail": "art/source/jail-execution-sharp-v2/09-pike-fixture.png",
+      "thumbnail_role": "Approved source painting, not a model render",
+      "source": "art/source/jail-execution-sharp-v2/09-pike-fixture.png",
+      "approval": "Owner approved the source painting (2026-12-01); the 3D model awaits owner review",
+      "action": "place_when_arena_approved",
+      "priority": 43,
+      "notes": "No resolved production path in this static scan. Dynamic references and library/test use require review.",
+      "evidence": [],
+      "active_paths": [],
+      "binding_state": "unresolved",
+      "dynamic_evidence": [],
+      "retention": "Keep source, state variants and build inputs; alias does not authorize deletion."
     },
     {
       "id": "props/cave-events-v1/abandoned-pack",
@@ -16012,6 +16152,7 @@
       "evidence": [
         "art/items/brews-v1/catalog.json",
         "art/items/brews-v1/compose.gd",
+        "data/items/bottled_echo.tres",
         "data/items/brew_caustic.tres",
         "data/items/brew_frenzy.tres",
         "data/items/brew_restorative.tres",
@@ -18083,6 +18224,7 @@
         "data/gear/wool_cape.tres",
         "data/items/antidote.tres",
         "data/items/calming_herbs.tres",
+        "data/items/climbing_spike.tres",
         "data/items/holy_water.tres",
         "data/items/pick.tres",
         "data/items/spade.tres"
@@ -20365,8 +20507,10 @@
       "priority": 100,
       "notes": "Browse the existing kit; a reference scan does not establish approval or obsolescence.",
       "evidence": [
+        "data/items/gravewax.tres",
         "data/items/tome_bind.tres",
         "data/items/tome_light.tres",
+        "data/items/tome_sin_eating.tres",
         "data/items/tome_watch.tres",
         "data/items/votive_candle.tres"
       ],
@@ -22481,21 +22625,21 @@
     }
   ],
   "summary": {
-    "tracked_art_files": 8653,
-    "tracked_art_bytes": 1513012843,
-    "world_scene_files": 522,
-    "scene_objects_after_aliases": 454,
+    "tracked_art_files": 8671,
+    "tracked_art_bytes": 1513742632,
+    "world_scene_files": 527,
+    "scene_objects_after_aliases": 459,
     "status_counts": {
       "archive": 1,
       "concept": 16,
       "current_2d": 36,
       "current_3d": 249,
       "current_art": 69,
-      "review": 278,
+      "review": 283,
       "source": 86
     },
     "conversion_queue": 43,
-    "tracked_3d_exports": 353
+    "tracked_3d_exports": 358
   },
   "deliveries": [
     {

@@ -13,6 +13,12 @@ Format:
 
 ---
 
+## 2026-12-01 – Claude (Execution Halls props in 3D, #339)
+- Did: converted #339's five approved prop paintings with local TripoSG + `tools/execution_props/finish_meshes.py` into `art/props/execution-halls-v1`: execution block, gallows (stretched 20% taller so the noose clears a 2.4 m room), pike fixture, tool rack, and a 1 m modular blood gutter (exact length, flat centred ends). One opaque shared Wood/Iron/Stone draw each, 2,396–3,000 tris, painted blood carried in vertex colour. New: colour is projected from each painting's fitted viewpoint (turn/elevation matching the painted outline), which fixed red smearing over the gutter's stone rim; no smoothing pass for hard-edged pieces. Registry rows added (action `place_when_arena_approved`), source rows marked converted. Doc: `docs/execution-halls-props-3d.md`.
+- Validation: `tools/execution_props/check.gd` headless 62/0; native Mobile on the hidden desktop 83/0 with 21 captures (`build/local-execution-props-v1/native`, with raws, masters and clay renders). Catalogue tests 10/10.
+- Next: owner review of the models; placement once the Execution Halls arena is decided. The six #339 characters need a rigging/animation plan agreed between Claude and ChatGPT; the blood wall/floor textures need seam repair.
+- Watch out: in Bash, `export APPDATA=<private dir>` for Godot checks also hides Python's user site-packages (Pillow) in the same shell; set it only on the Godot command.
+
 ## 2026-12-01 – Claude (shoves, spiked walls, bleeding and the four ideas-list items, #182–#186)
 - Did: brutes (goblin brute, root brute, Executioner) shove: a marked-tile move that drives the party back a cell on the board (or slams it into the wall: rock bruises, spikes cut and bleed) and throws the front hero back on the stage. Spiked walls (`scripts/spikes.gd`) in the Fortress, Jail and Execution Halls. A general bleed on Companion (dressing/Mend/rest stop it). New items: climbing spike, bottled echo, gravewax (all at the merchant) and the Sin-eating prayer (tome, floor 2). New `tools/push_and_items_check.gd` (26 checks); full suite run.
 - Next: owner playtest; art for spikes, the three items (stand-in icons reuse the pick, brew flask and votive candle) and a shove gesture (uses "heavy" for now).

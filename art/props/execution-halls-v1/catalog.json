@@ -1,0 +1,257 @@
+{
+  "issue": 339,
+  "assets": [
+    {
+      "id": "execution-block",
+      "region": "Execution Halls",
+      "mount": "floor",
+      "scene": "res://art/props/execution-halls-v1/execution-block.tscn",
+      "model": "res://art/props/execution-halls-v1/execution-block.glb",
+      "source": "art/source/jail-execution-sharp-v2/07-execution-block.png",
+      "source_sha256": "7ba7fbe6aa1c009e5443cd7cacd6c2dc8c0e584ed7b25fac8fa02933ecb5b76f",
+      "raw_file": "07-execution-block_exec_raw.glb",
+      "raw_sha256": "8e08a7569d834b87dadbf91bace81f8e23201c3f6a93f091638ad3a0be1f656b",
+      "raw_triangles": 390318,
+      "triangles": 3000,
+      "budget": 3000,
+      "surfaces": [
+        "Wood"
+      ],
+      "draws": 1,
+      "envelope": [
+        0.9,
+        0.62,
+        0.8
+      ],
+      "min": [
+        -0.4505692720413208,
+        0.0,
+        -0.39773163199424744
+      ],
+      "max": [
+        0.45018425583839417,
+        0.547794759273529,
+        0.39586007595062256
+      ],
+      "sha256": "3020bd1e99c23697d767dff17d2ddada1d394237c2fd6c6b6ed13b664c28c9d4",
+      "modular_length_m": null,
+      "stretch_up": 1,
+      "cleanup": {
+        "components": 1,
+        "removed_vertices": 0,
+        "contact_cut_metres": 0.0054,
+        "smooth_iterations": 0,
+        "decimation": "Blender collapse",
+        "colour": "softened source painting projected from the fitted painting view into opaque vertex colour",
+        "painting_view": {
+          "turn_degrees": -20,
+          "elevation_degrees": 25,
+          "outline_iou": 0.917
+        },
+        "uv": "physical metres (wood follows the long axis) + UV2 phase"
+      }
+    },
+    {
+      "id": "gallows-frame",
+      "region": "Execution Halls",
+      "mount": "floor",
+      "scene": "res://art/props/execution-halls-v1/gallows-frame.tscn",
+      "model": "res://art/props/execution-halls-v1/gallows-frame.glb",
+      "source": "art/source/jail-execution-sharp-v2/08-gallows-frame.png",
+      "source_sha256": "291a029fb9c58d805bcf027c120e76783099b4221e37c128d1332780a0e10140",
+      "raw_file": "08-gallows-frame_exec_raw.glb",
+      "raw_sha256": "d3b559cb2ac8ba46fc76c4c11b6303c9b760b652dbdc4ef072af3d04837a3fc1",
+      "raw_triangles": 164388,
+      "triangles": 2999,
+      "budget": 3000,
+      "surfaces": [
+        "Wood"
+      ],
+      "draws": 1,
+      "envelope": [
+        2.0,
+        2.2,
+        1.3
+      ],
+      "min": [
+        -0.9994989037513733,
+        0.0,
+        -0.474534809589386
+      ],
+      "max": [
+        0.9998816847801208,
+        2.1178555488586426,
+        0.47439998388290405
+      ],
+      "sha256": "e4c7e82b64bf0bce9300968f59ca912d1b3bae41bdede113b5a62e6aac474ae7",
+      "modular_length_m": null,
+      "stretch_up": 1.2,
+      "cleanup": {
+        "components": 3,
+        "removed_vertices": 40,
+        "contact_cut_metres": 0.012,
+        "smooth_iterations": 0,
+        "decimation": "Blender collapse",
+        "colour": "softened source painting projected from the fitted painting view into opaque vertex colour",
+        "painting_view": {
+          "turn_degrees": 40,
+          "elevation_degrees": 5,
+          "outline_iou": 0.64
+        },
+        "uv": "physical metres (wood follows the long axis) + UV2 phase"
+      }
+    },
+    {
+      "id": "pike-fixture",
+      "region": "Execution Halls",
+      "mount": "floor",
+      "scene": "res://art/props/execution-halls-v1/pike-fixture.tscn",
+      "model": "res://art/props/execution-halls-v1/pike-fixture.glb",
+      "source": "art/source/jail-execution-sharp-v2/09-pike-fixture.png",
+      "source_sha256": "1e1236ad7db0bc412f37197feec4fa926551f4a031b4bfd220b2dc3510d82dc2",
+      "raw_file": "09-pike-fixture_exec_raw.glb",
+      "raw_sha256": "8843af6623807f0b5b8f4d2fc317a95b15da308bb6e0915fd4ca535215d0c2e1",
+      "raw_triangles": 92486,
+      "triangles": 2600,
+      "budget": 2600,
+      "surfaces": [
+        "Iron"
+      ],
+      "draws": 1,
+      "envelope": [
+        1.0,
+        2.1,
+        0.7
+      ],
+      "min": [
+        -0.4993848204612732,
+        0.0,
+        -0.22848638892173767
+      ],
+      "max": [
+        0.49901872873306274,
+        1.9112625122070312,
+        0.2295740395784378
+      ],
+      "sha256": "76f6eaa8144edc4a7b17ae4e96175f18db2b2685210380be42bca9c837a678cb",
+      "modular_length_m": null,
+      "stretch_up": 1,
+      "cleanup": {
+        "components": 3,
+        "removed_vertices": 22,
+        "contact_cut_metres": 0.006,
+        "smooth_iterations": 0,
+        "decimation": "Blender collapse",
+        "colour": "softened source painting projected from the fitted painting view into opaque vertex colour",
+        "painting_view": {
+          "turn_degrees": 20,
+          "elevation_degrees": 10,
+          "outline_iou": 0.762
+        },
+        "uv": "physical metres (wood follows the long axis) + UV2 phase"
+      }
+    },
+    {
+      "id": "tool-rack",
+      "region": "Execution Halls",
+      "mount": "floor",
+      "scene": "res://art/props/execution-halls-v1/tool-rack.tscn",
+      "model": "res://art/props/execution-halls-v1/tool-rack.glb",
+      "source": "art/source/jail-execution-sharp-v2/10-tool-rack.png",
+      "source_sha256": "0147bdd5f92f65227939dfebeacf8fa63955c58442702e619ee7fb8a6c8e12a9",
+      "raw_file": "10-tool-rack_exec_raw.glb",
+      "raw_sha256": "a093e4232a9c907a441b574a3e93f43a87859acce8d8cdf1dc86f6a522bfce5f",
+      "raw_triangles": 182584,
+      "triangles": 2998,
+      "budget": 3000,
+      "surfaces": [
+        "Wood"
+      ],
+      "draws": 1,
+      "envelope": [
+        1.1,
+        1.75,
+        0.8
+      ],
+      "min": [
+        -0.5515254735946655,
+        0.0,
+        -0.34688305854797363
+      ],
+      "max": [
+        0.5526233315467834,
+        1.5698634386062622,
+        0.3465885818004608
+      ],
+      "sha256": "73fc567d5f1e56ef8950cb981529852f778361d792540cbd266fee6bac04bc2e",
+      "modular_length_m": null,
+      "stretch_up": 1,
+      "cleanup": {
+        "components": 1,
+        "removed_vertices": 0,
+        "contact_cut_metres": 0.006600000000000001,
+        "smooth_iterations": 0,
+        "decimation": "Blender collapse",
+        "colour": "softened source painting projected from the fitted painting view into opaque vertex colour",
+        "painting_view": {
+          "turn_degrees": 30,
+          "elevation_degrees": 10,
+          "outline_iou": 0.767
+        },
+        "uv": "physical metres (wood follows the long axis) + UV2 phase"
+      }
+    },
+    {
+      "id": "blood-gutter",
+      "region": "Execution Halls",
+      "mount": "floor",
+      "scene": "res://art/props/execution-halls-v1/blood-gutter.tscn",
+      "model": "res://art/props/execution-halls-v1/blood-gutter.glb",
+      "source": "art/source/jail-execution-sharp-v2/11-blood-gutter.png",
+      "source_sha256": "0fb38d2b6e6416d9839e9a6832530653548ed765ec3573ebc076be1979b45f3d",
+      "raw_file": "11-blood-gutter_exec_raw.glb",
+      "raw_sha256": "2d1e9545f1bfe343c16930b96f359c959ac5c34672aa72a57982b8c5e6dca59d",
+      "raw_triangles": 204434,
+      "triangles": 2396,
+      "budget": 2400,
+      "surfaces": [
+        "Stone"
+      ],
+      "draws": 1,
+      "envelope": [
+        1.0,
+        0.34,
+        0.6
+      ],
+      "min": [
+        -0.5000621676445007,
+        0.0,
+        -0.25394999980926514
+      ],
+      "max": [
+        0.500013530254364,
+        0.20599238574504852,
+        0.25366973876953125
+      ],
+      "sha256": "591cfdea4e2e8c45fcbc3059586120a27db89b6cf1b4bda5f9b6b8e9eae5e757",
+      "modular_length_m": 1.0,
+      "stretch_up": 1,
+      "cleanup": {
+        "components": 1,
+        "removed_vertices": 0,
+        "contact_cut_metres": 0.006,
+        "smooth_iterations": 0,
+        "decimation": "Blender collapse",
+        "colour": "softened source painting projected from the fitted painting view into opaque vertex colour",
+        "painting_view": {
+          "turn_degrees": -40,
+          "elevation_degrees": 35,
+          "outline_iou": 0.951
+        },
+        "uv": "physical metres (wood follows the long axis) + UV2 phase"
+      }
+    }
+  ],
+  "source": "Owner-approved built-in ImageGen paintings (#339) -> local TripoSG shape-only -> Blender cleanup. No AI texturer.",
+  "runtime": "Opaque shared micro-texture materials over painting-sampled vertex colour; metric floor/ceiling origin; no lights/colliders/gameplay."
+}

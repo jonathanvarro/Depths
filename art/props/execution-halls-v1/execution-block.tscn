@@ -1,0 +1,9 @@
+[gd_scene load_steps=3 format=3]
+[ext_resource type="Script" path="res://art/props/execution-halls-v1/presentation.gd" id="script"]
+[ext_resource type="PackedScene" path="res://art/props/execution-halls-v1/execution-block.glb" id="model"]
+[node name="execution_block" type="Node3D"]
+script=ExtResource("script")
+metadata/asset_id="execution-block"
+metadata/region="Execution Halls"
+metadata/floor_origin=true
+[node name="Model" parent="." instance=ExtResource("model")]

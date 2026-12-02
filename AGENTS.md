@@ -73,6 +73,12 @@ Templates > Download and Install; already installed on the owner's PC).
   undead, standing/reaching under the tall cage. New skin tones and selected
   source artwork are approved; no model/gameplay approval is implied.
   148 source checks, 15 headless gallery checks and 10 catalogue tests pass.
+  Props converted (Claude, 2026-12-01): five static 3D props in
+  `art/props/execution-halls-v1` (block, gallows, pike fixture, tool rack, 1 m
+  modular blood gutter; 2,400–3,000 tris, one opaque shared Wood/Iron/Stone draw,
+  painted blood in vertex colour projected from each painting's fitted view).
+  Not placed: arena composition is held for the owner. Finisher/check:
+  `tools/execution_props/`; see `docs/execution-halls-props-3d.md`.
 
 - #334 supplies nine original single-object source paintings for regional
   dressing in `art/source/regional-dressing-v1`: Hollows cup/bole/pendant lobe,

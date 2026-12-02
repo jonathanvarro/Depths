@@ -403,6 +403,81 @@
       "action": "none",
       "priority": 36,
       "notes": "Regional dressing (#334), Drowned Galleries / Black Reservoir. Sparse seeded wall-edge dressing with the #332 pool; no loot or interaction. Native review: build/local-regional-dressing-3d-v1."
+    },
+    {
+      "id": "prop.execution.execution-block",
+      "name": "Execution block",
+      "scene": "art/props/execution-halls-v1/execution-block.tscn",
+      "regions": [
+        "Execution Halls"
+      ],
+      "source": "art/source/jail-execution-sharp-v2/07-execution-block.png",
+      "thumbnail": "art/source/jail-execution-sharp-v2/07-execution-block.png",
+      "thumbnail_role": "Approved source painting, not a model render",
+      "approval": "Owner approved the source painting (2026-12-01); the 3D model awaits owner review",
+      "action": "place_when_arena_approved",
+      "priority": 43,
+      "notes": "Static opaque TripoSG prop (local, shape only) with painting-sampled vertex colour. Not placed: Execution Halls arena composition is held for the owner. docs/execution-halls-props-3d.md."
+    },
+    {
+      "id": "prop.execution.gallows-frame",
+      "name": "Gallows frame",
+      "scene": "art/props/execution-halls-v1/gallows-frame.tscn",
+      "regions": [
+        "Execution Halls"
+      ],
+      "source": "art/source/jail-execution-sharp-v2/08-gallows-frame.png",
+      "thumbnail": "art/source/jail-execution-sharp-v2/08-gallows-frame.png",
+      "thumbnail_role": "Approved source painting, not a model render",
+      "approval": "Owner approved the source painting (2026-12-01); the 3D model awaits owner review",
+      "action": "place_when_arena_approved",
+      "priority": 43,
+      "notes": "Static opaque TripoSG prop (local, shape only) with painting-sampled vertex colour. Not placed: Execution Halls arena composition is held for the owner. docs/execution-halls-props-3d.md."
+    },
+    {
+      "id": "prop.execution.pike-fixture",
+      "name": "Pike fixture",
+      "scene": "art/props/execution-halls-v1/pike-fixture.tscn",
+      "regions": [
+        "Execution Halls"
+      ],
+      "source": "art/source/jail-execution-sharp-v2/09-pike-fixture.png",
+      "thumbnail": "art/source/jail-execution-sharp-v2/09-pike-fixture.png",
+      "thumbnail_role": "Approved source painting, not a model render",
+      "approval": "Owner approved the source painting (2026-12-01); the 3D model awaits owner review",
+      "action": "place_when_arena_approved",
+      "priority": 43,
+      "notes": "Static opaque TripoSG prop (local, shape only) with painting-sampled vertex colour. Not placed: Execution Halls arena composition is held for the owner. docs/execution-halls-props-3d.md."
+    },
+    {
+      "id": "prop.execution.tool-rack",
+      "name": "Execution tool rack",
+      "scene": "art/props/execution-halls-v1/tool-rack.tscn",
+      "regions": [
+        "Execution Halls"
+      ],
+      "source": "art/source/jail-execution-sharp-v2/10-tool-rack.png",
+      "thumbnail": "art/source/jail-execution-sharp-v2/10-tool-rack.png",
+      "thumbnail_role": "Approved source painting, not a model render",
+      "approval": "Owner approved the source painting (2026-12-01); the 3D model awaits owner review",
+      "action": "place_when_arena_approved",
+      "priority": 43,
+      "notes": "Static opaque TripoSG prop (local, shape only) with painting-sampled vertex colour. Not placed: Execution Halls arena composition is held for the owner. docs/execution-halls-props-3d.md."
+    },
+    {
+      "id": "prop.execution.blood-gutter",
+      "name": "Blood-gutter trough (1 m run)",
+      "scene": "art/props/execution-halls-v1/blood-gutter.tscn",
+      "regions": [
+        "Execution Halls"
+      ],
+      "source": "art/source/jail-execution-sharp-v2/11-blood-gutter.png",
+      "thumbnail": "art/source/jail-execution-sharp-v2/11-blood-gutter.png",
+      "thumbnail_role": "Approved source painting, not a model render",
+      "approval": "Owner approved the source painting (2026-12-01); the 3D model awaits owner review",
+      "action": "place_when_arena_approved",
+      "priority": 43,
+      "notes": "Static opaque TripoSG prop (local, shape only) with painting-sampled vertex colour. Not placed: Execution Halls arena composition is held for the owner. docs/execution-halls-props-3d.md."
     }
   ],
   "concepts": [
@@ -888,9 +963,9 @@
       "review": "art/concepts/jail-execution-sharp-v2/inspector.html",
       "manifest": "art/source/jail-execution-sharp-v2/generation.json",
       "approval": "Owner approved source artwork; production model/material review remains",
-      "action": "model_from_source",
+      "action": "none",
       "priority": 42,
-      "notes": "#339 source-only artwork. Coordinate one conversion/rigging pass with Claude using the approved source art. See docs/jail-execution-sharp-art.md."
+      "notes": "#339 approved source. Converted to 3D (Claude, 2026-12-01): art/props/execution-halls-v1/execution-block.tscn; see docs/execution-halls-props-3d.md."
     },
     {
       "id": "jail.execution.sharp-v2.08-gallows-frame",
@@ -910,9 +985,9 @@
       "review": "art/concepts/jail-execution-sharp-v2/inspector.html",
       "manifest": "art/source/jail-execution-sharp-v2/generation.json",
       "approval": "Owner approved source artwork; production model/material review remains",
-      "action": "model_from_source",
+      "action": "none",
       "priority": 42,
-      "notes": "#339 source-only artwork. Coordinate one conversion/rigging pass with Claude using the approved source art. See docs/jail-execution-sharp-art.md."
+      "notes": "#339 approved source. Converted to 3D (Claude, 2026-12-01): art/props/execution-halls-v1/gallows-frame.tscn; see docs/execution-halls-props-3d.md."
     },
     {
       "id": "jail.execution.sharp-v2.09-pike-fixture",
@@ -932,9 +1007,9 @@
       "review": "art/concepts/jail-execution-sharp-v2/inspector.html",
       "manifest": "art/source/jail-execution-sharp-v2/generation.json",
       "approval": "Owner approved source artwork; production model/material review remains",
-      "action": "model_from_source",
+      "action": "none",
       "priority": 42,
-      "notes": "#339 source-only artwork. Coordinate one conversion/rigging pass with Claude using the approved source art. See docs/jail-execution-sharp-art.md."
+      "notes": "#339 approved source. Converted to 3D (Claude, 2026-12-01): art/props/execution-halls-v1/pike-fixture.tscn; see docs/execution-halls-props-3d.md."
     },
     {
       "id": "jail.execution.sharp-v2.10-tool-rack",
@@ -954,9 +1029,9 @@
       "review": "art/concepts/jail-execution-sharp-v2/inspector.html",
       "manifest": "art/source/jail-execution-sharp-v2/generation.json",
       "approval": "Owner approved source artwork; production model/material review remains",
-      "action": "model_from_source",
+      "action": "none",
       "priority": 42,
-      "notes": "#339 source-only artwork. Coordinate one conversion/rigging pass with Claude using the approved source art. See docs/jail-execution-sharp-art.md."
+      "notes": "#339 approved source. Converted to 3D (Claude, 2026-12-01): art/props/execution-halls-v1/tool-rack.tscn; see docs/execution-halls-props-3d.md."
     },
     {
       "id": "jail.execution.sharp-v2.11-blood-gutter",
@@ -976,9 +1051,9 @@
       "review": "art/concepts/jail-execution-sharp-v2/inspector.html",
       "manifest": "art/source/jail-execution-sharp-v2/generation.json",
       "approval": "Owner approved source artwork; production model/material review remains",
-      "action": "model_from_source",
+      "action": "none",
       "priority": 42,
-      "notes": "#339 source-only artwork. Coordinate one conversion/rigging pass with Claude using the approved source art. See docs/jail-execution-sharp-art.md."
+      "notes": "#339 approved source. Converted to 3D (Claude, 2026-12-01): art/props/execution-halls-v1/blood-gutter.tscn; see docs/execution-halls-props-3d.md."
     },
     {
       "id": "jail.execution.sharp-v2.12-stained-masonry",
