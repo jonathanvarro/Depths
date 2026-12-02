@@ -1090,6 +1090,16 @@ Templates > Download and Install; already installed on the owner's PC).
   (Main `_wall_height()`). Fairy lights in `mine_life.gd`; rooted remains in
   `fungal_dressing._dress_remains`; `FoeView.model_pose` tries "wind_up"
   spellings and `MODEL_ALIASES`. `tools/hollows_creatures_check.gd`.
+- Shoves and spikes (2026-12-01): `EnemyType.shoves` (brutes, Executioner),
+  `CombatState.Intent.SHOVE`/`_shove` (marked tile; `outcome["shove"]` = direction,
+  Main `_shove_party`: back a cell keeping facing, or slam into rock/spikes);
+  `scripts/spikes.gd` (`marks["spikes"]` {cell: [dirs]}, fortress/jail/execution;
+  Main `_spiked`, bump in `_on_party_bumped_wall`). Bleeding: Companion
+  `bleed_left`/`waxed`/`start_bleeding`/`stop_bleeding` (ticks in advance_time;
+  dressing, Mend, rest stop it). Items: SupplyItem ANCHOR/ECHO/WAX (14–16;
+  `PartyState.anchored`, `CombatState.hero_throw_echo`/`steadfast`, Main
+  `_echo_ahead`), prayer `sin_eating` (`Spells.sin_bearer`/`sin_eat`).
+  `tools/push_and_items_check.gd`.
 - Safeguards (#188, 2026-12-01): `docs/safeguards-audit.md`. A retreat keeps
   only the starting group's survivors (`CombatState.base_types`/`survivors`,
   Main `_after_retreat`; set fights/lairs/elites/opening excluded); wanderers'

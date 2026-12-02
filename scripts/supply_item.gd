@@ -22,6 +22,9 @@ enum Effect {
 	CANDLE,  ## gives a Mage `amount` casts back, outside a fight (#170)
 	IDENTIFY,  ## a touchstone: reads one unidentified piece (owner, 2026-11-03)
 	CALM,  ## calming herbs: everyone's strain falls by `amount` (owner, 2026-11-08)
+	ANCHOR,  ## climbing spike: in a fight, the party can't be shoved; not used up (2026-12-01)
+	ECHO,  ## bottled echo: thrown at a foe (a hit scares it off) or ahead at a heard group (2026-12-01)
+	WAX,  ## gravewax: holds one hero's bleeding closed for `amount` time (2026-12-01)
 }
 
 @export var display_name := "Supply"

@@ -1,0 +1,17 @@
+[gd_resource type="Resource" script_class="SupplyItem" format=3]
+
+[ext_resource type="Texture2D" path="res://art/items/prayers-v1/tome_light.png" id="icon"]
+[ext_resource type="Script" path="res://scripts/supply_item.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+icon = ExtResource("icon")
+display_name = "Tome: Sin-eating"
+description = "A black-bound book of funeral rites. An Acolyte who reads it learns Sin-eating: taking another's dread onto themselves."
+effect = 10
+use_time = 5
+usable_in_combat = false
+price = 30
+stack = 1
+a_name = "a tome of sin-eating"
+spell = "sin_eating"

@@ -432,6 +432,13 @@ func _hero_action(hero: Companion, action: Dictionary) -> void:
 			if outcome["killed"]:
 				last_blow = "fire"
 				await _fade_out(target)
+		"echo":  # a Bottled Echo (2026-12-01)
+			var target = _target
+			outcome = _state.hero_throw_echo(hero, target, action["item"])
+			Sounds.play(self, "brew_shatter", -5.0)
+			_fx.icon(_foe_point(target), action["item"].icon, 56.0)
+			if outcome["fled"]:
+				await _fade_out(target)
 		"cast":  # a Mage's prayer (#170)
 			var caster: Companion = action["caster"]
 			var target = _target if action["spell"] == "bind" else null
@@ -606,7 +613,7 @@ func _action_pose(foe, intent: int, outcome: Dictionary) -> String:
 			CombatState.Intent.RALLY: "horn", CombatState.Intent.RECOVER: "recover", CombatState.Intent.SWOOP: "swoop",
 			CombatState.Intent.CURL: "curled", CombatState.Intent.GRAB: "grab", CombatState.Intent.DRAIN: "drain",
 			CombatState.Intent.LUNGE: "lunge", CombatState.Intent.RISE: "rise", CombatState.Intent.SWEEP: "sweep",
-			CombatState.Intent.THRUST: "thrust", CombatState.Intent.BLOOM: "bloom"}.get(intent, "")
+			CombatState.Intent.THRUST: "thrust", CombatState.Intent.BLOOM: "bloom", CombatState.Intent.SHOVE: "heavy"}.get(intent, "")
 	if gesture != "" and FoeView.is_model(foe.node) and FoeView.has_pose(foe.node, gesture):
 		return gesture
 	# The Goblin King (#257) plants his staff to call his guards or bellow.
@@ -861,6 +868,7 @@ func _intent_icon(intent: int) -> Texture2D:
 		CombatState.Intent.SWEEP: return Glyphs.intention(CombatState.Intent.HEAVY)
 		CombatState.Intent.THRUST: return LONG_LUNGE
 		CombatState.Intent.BLOOM: return Glyphs.intention(CombatState.Intent.SCREECH)
+		CombatState.Intent.SHOVE: return MARKS["rush"]  # until its own mark
 	return Glyphs.intention(intent)
 
 
@@ -1111,6 +1119,8 @@ func _show_spells() -> void:
 			button.disabled = only_action != "" or (id == "bind" and (_target == null or not _target.is_alive()))
 			if id == "mend" and _state.party.most_hurt() == null:
 				button.disabled = true
+			if id == "sin_eating" and Spells.sin_bearer(_state.party, caster) == null:
+				button.disabled = true
 			button.pressed.connect(func(): _action_chosen.emit({"kind": "cast", "spell": id, "caster": caster}))
 			_item_buttons.add_child(button)
 	var back := _button("Back")
@@ -1148,6 +1158,14 @@ func _show_items() -> void:
 			lob.disabled = only_action != ""
 			lob.pressed.connect(func(): _action_chosen.emit({"kind": "brew", "item": item}))
 			_item_buttons.add_child(lob)
+			continue
+		if item.effect == SupplyItem.Effect.ECHO:  # thrown at the chosen foe too
+			var echo := _button("Throw %s ×%d" % [item.display_name.to_lower(), _state.party.supplies.count(item)])
+			echo.icon = item.icon
+			echo.tooltip_text = item.description
+			echo.disabled = only_action != "" or _target == null or not _target.is_alive()
+			echo.pressed.connect(func(): _action_chosen.emit({"kind": "echo", "item": item}))
+			_item_buttons.add_child(echo)
 			continue
 		if not item.usable_in_combat:
 			continue

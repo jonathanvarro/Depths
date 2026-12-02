@@ -28,3 +28,4 @@ threat = 5
 slow = false
 fears_fire = true
 family = "beast"
+shoves = true

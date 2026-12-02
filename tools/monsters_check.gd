@@ -66,7 +66,7 @@ func _initialize() -> void:
 		cycle.append(brute.intent)
 		fight.rng.seed = 5
 		fight.enemy_act(brute)
-	check("a brute swings, winds up, recovers, swings", cycle == [CS.Intent.SWING, CS.Intent.HEAVY, CS.Intent.RECOVER, CS.Intent.SWING], str(cycle))
+	check("a brute swings, winds up, recovers, shoves (2026-12-01)", cycle == [CS.Intent.SWING, CS.Intent.HEAVY, CS.Intent.RECOVER, CS.Intent.SHOVE], str(cycle))
 	brute.intent = CS.Intent.HEAVY
 	fight.hero_defend(mara)
 	var before: int = mara.health

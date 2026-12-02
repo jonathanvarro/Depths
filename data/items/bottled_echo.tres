@@ -1,0 +1,17 @@
+[gd_resource type="Resource" script_class="SupplyItem" format=3]
+
+[ext_resource type="Texture2D" path="res://art/items/brews-v1/brew-flask.png" id="icon"]
+[ext_resource type="Script" path="res://scripts/supply_item.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+icon = ExtResource("icon")
+display_name = "Bottled echo"
+description = "A stoppered flask that holds a roar. Thrown so it bursts beside a creature, it usually bolts; miss, and the noise carries to whatever else is listening. Thrown ahead, it can scare off a group you've heard."
+effect = 15
+amount = 1
+use_time = 1
+usable_in_combat = true
+price = 16
+stack = 3
+a_name = "a bottled echo"

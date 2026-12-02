@@ -544,6 +544,27 @@ Answers to the open-decisions list. Proposals marked "(Claude)" still need the o
   moving a companion's strain onto the caster, with a darker name (Claude suggests
   **Sin-eating**).
 - Everything else in #182–#187 stays parked.
+- **Built 2026-12-01 (Claude, `tools/push_and_items_check.gd`; numbers are first guesses):**
+  - **Shoves:** goblin brutes, root brutes and the Executioner add a shove to their rhythm
+    (swing, heavy blow, catch breath, shove). It marks the party's tile like a heavy blow;
+    stepping off dodges it. On the board it drives the party one cell back, still facing the
+    foe; with no room behind, the front row slams into the wall (1 damage and strain, or 3
+    damage and a bleed against spikes). On the stage it throws the front hero into the back
+    row.
+  - **Spiked walls:** up to six wall faces in the Goblin Fortress, Jail and Execution Halls,
+    mostly in fight rooms (stand-in iron plates with spikes). Walking into one cuts the lead
+    hero (2 damage) and starts a bleed.
+  - **Bleeding:** costs 1 health every 12 time for 80 time, never the last point. A dressing,
+    Mend or a rest stops it; Gravewax holds it shut for 80 time, then it carries on.
+  - **Climbing spike** (18 gold, merchant): in a fight, hammer it in and the party can't be
+    shoved until it steps. Kept after.
+  - **Bottled echo** (16 gold, merchant): thrown at the chosen foe in a fight; a hit makes it
+    bolt (set fights' foes only lose a turn), a miss stirs the wanderers. Thrown ahead at a
+    group a Scout heard, it scatters them for the trip, but half the time something else
+    hears.
+  - **Gravewax** (10 gold, merchant).
+  - **Sin-eating** (tome from floor 2): moves up to 30 strain from the most strained companion
+    onto the caster; none is lost.
 
 ### Safeguards (#188)
 - Owner: yes, Claude audits the checklist against the live game and fixes what it finds.

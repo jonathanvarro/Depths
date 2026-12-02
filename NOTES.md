@@ -13,6 +13,11 @@ Format:
 
 ---
 
+## 2026-12-01 – Claude (shoves, spiked walls, bleeding and the four ideas-list items, #182–#186)
+- Did: brutes (goblin brute, root brute, Executioner) shove: a marked-tile move that drives the party back a cell on the board (or slams it into the wall: rock bruises, spikes cut and bleed) and throws the front hero back on the stage. Spiked walls (`scripts/spikes.gd`) in the Fortress, Jail and Execution Halls. A general bleed on Companion (dressing/Mend/rest stop it). New items: climbing spike, bottled echo, gravewax (all at the merchant) and the Sin-eating prayer (tome, floor 2). New `tools/push_and_items_check.gd` (26 checks); full suite run.
+- Next: owner playtest; art for spikes, the three items (stand-in icons reuse the pick, brew flask and votive candle) and a shove gesture (uses "heavy" for now).
+- Watch out: SupplyItem effects are 14–16 (enum append; the summary's old note that CALM was 14 was wrong: it's 13). Floors built before this have no spikes until a new expedition rebuilds them.
+
 ## 2026-12-01 – Claude (the Pathfinders' gate: the surveyors' climb, #305)
 - Did: `Gates.GATES["climb"]` in the Cavern: three Scouts climb it once (20 time) for a silver-tier cache; afterwards any party can climb home from it (ends the expedition). Gate props now stand at `map.floor_y` (the Cavern's heights). Stand-in look only (dark crack, pegs, rope). New `tools/scout_climb_check.gd`; gates/area-network/challenges/formations/cavern-terrain checks pass.
 - Next: art for the climb (a real crack-and-pegs wall piece); owner playtest.

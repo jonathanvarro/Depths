@@ -36,7 +36,7 @@ const GOBLIN_SHIELD_CHANCE := 0.4
 ## Enemy intentions (#60): every enemy shows what it will do on its next
 ## turn - the action, never the target - so Defend, targeting and items are
 ## real choices. Each is planned after the enemy acts (and at the start).
-enum Intent { ATTACK, LUNGE, DART, WEB, BITE, SWING, HEAVY, SHIELD, KILLING_BLOW, SHOOT, BASH, BRACE, CALL, SCREECH, CLEAVER, RUSH, RECOVER, BEAT, SWOOP, SWELL, GRAB, CURL, SNARE, DRAIN, RALLY, BROOD, REACH, BITES, BIRTH, KEEN, RISE, SWEEP, THRUST, BLOOM }
+enum Intent { ATTACK, LUNGE, DART, WEB, BITE, SWING, HEAVY, SHIELD, KILLING_BLOW, SHOOT, BASH, BRACE, CALL, SCREECH, CLEAVER, RUSH, RECOVER, BEAT, SWOOP, SWELL, GRAB, CURL, SNARE, DRAIN, RALLY, BROOD, REACH, BITES, BIRTH, KEEN, RISE, SWEEP, THRUST, BLOOM, SHOVE }
 const INTENT_TEXT := {
 	Intent.ATTACK: "attacking",
 	Intent.LUNGE: "lunging",
@@ -72,6 +72,7 @@ const INTENT_TEXT := {
 	Intent.SWEEP: "drawing back for a sweep",
 	Intent.THRUST: "levelling its spear",
 	Intent.BLOOM: "its flower opening",
+	Intent.SHOVE: "setting its shoulder to shove",
 }
 ## The Choir of One's keening (the Buried City, 2026-11-27): every standing
 ## hero's nerves fray this much.
@@ -244,7 +245,7 @@ const FIELD_REACH := 2
 ## A blow from behind lands this much harder.
 const REAR_DAMAGE := 1.5
 ## Moves that mark the tile they'll hit (so stepping off it avoids them).
-const MARKED_INTENTS: Array[Intent] = [Intent.HEAVY, Intent.REACH, Intent.KILLING_BLOW, Intent.CLEAVER, Intent.THRUST]
+const MARKED_INTENTS: Array[Intent] = [Intent.HEAVY, Intent.REACH, Intent.KILLING_BLOW, Intent.CLEAVER, Intent.THRUST, Intent.SHOVE]
 ## Moves that don't need to reach the party: summons, drums, shields...
 const FAR_INTENTS: Array[Intent] = [Intent.CALL, Intent.BROOD, Intent.BIRTH, Intent.BEAT, Intent.SHIELD, Intent.BRACE, Intent.RALLY, Intent.CURL, Intent.SCREECH, Intent.RECOVER, Intent.SWELL, Intent.DRAIN, Intent.KEEN, Intent.RISE, Intent.BLOOM]
 ## Whether a cell can be stood in or seen through (set by main.gd).
@@ -462,6 +463,7 @@ func _plan(foe: Foe) -> void:
 			match foe.intent:
 				Intent.SWING: foe.intent = Intent.HEAVY
 				Intent.HEAVY: foe.intent = Intent.RECOVER
+				Intent.RECOVER: foe.intent = Intent.SHOVE if foe.type.shoves else Intent.SWING
 				_: foe.intent = Intent.SWING
 		EnemyType.Tactic.BLOAT:
 			foe.intent = Intent.SWELL if hurt else Intent.ATTACK
@@ -1099,6 +1101,78 @@ func enemy_act(foe: Foe) -> Dictionary:
 	return outcome
 
 
+## A set fight (a lair, the gates, the King, a named pack): its foes don't
+## scare. Main sets it; a Bottled Echo only rattles them.
+var steadfast := false
+## A shove (owner, 2026-12-01): on the board the party is driven back a cell
+## (Main moves it, or slams it into the wall behind: rock or spikes); on the
+## stage the front hero is thrown into the back row. A stepped-off tile, a
+## hammered climbing spike or a miss saves it.
+const SHOVE_DAMAGE := 1
+
+
+func _shove(foe: Foe) -> Dictionary:
+	var who := foe.name.to_lower()
+	var none := {"target": null, "hit": false, "damage": 0, "injury": null}
+	if field and foe.marked_cell != Vector2i(-1, -1) and foe.marked_cell != party_cell:
+		foe.marked_cell = Vector2i(-1, -1)
+		none["text"] = "The %s's shoulder meets empty air where you stood." % who
+		none["dodged"] = true
+		return none
+	if field and side_of(foe) == "far":
+		none["text"] = "The %s lunges to shove, but you're out of its reach." % who
+		return none
+	var target := _choose_target(foe)
+	if target == null:
+		return none
+	if party.anchored:
+		none["text"] = "The %s throws its weight at you - the climbing spike holds, and you don't give an inch." % who
+		none["anchored"] = true
+		return none
+	if is_defending(target) or rng.randf() >= _foe_accuracy(foe):
+		none["target"] = target
+		none["text"] = "The %s barrels into %s, who keeps their footing." % [who, target.display_name]
+		return none
+	target.change_health(-SHOVE_DAMAGE)
+	var out := {"target": target, "hit": true, "damage": SHOVE_DAMAGE, "injury": null}
+	if field:
+		out["shove"] = party_cell - foe.cell  # Main drives the party that way
+		out["text"] = "The %s slams into %s and drives the party back!" % [who, target.display_name]
+	elif target.row == "front" and party.living_members().size() > 1:
+		target.row = "back"
+		target.emit_changed()
+		out["text"] = "The %s shoves %s clean into the back row!" % [who, target.display_name]
+	else:
+		out["text"] = "The %s shoves %s off their feet." % [who, target.display_name]
+	_check_end()
+	return out
+
+
+## A Bottled Echo thrown at `target` (owner, 2026-12-01): a hit bursts beside
+## its ear and it bolts; set-fight foes only flinch. A miss bursts against the
+## stone and carries: something out there hears (Main stirs wanderers).
+func hero_throw_echo(hero: Companion, target: Foe, item: SupplyItem) -> Dictionary:
+	var outcome := {"fled": false, "lure": false, "damage": 0, "killed": false, "text": ""}
+	if target == null or not target.is_alive() or party.supplies.count(item) <= 0:
+		return outcome
+	_webbed.erase(hero)
+	party.supplies.take(item)
+	var who := target.name.to_lower()
+	if rng.randf() >= hero_hit_chance(hero):
+		outcome["lure"] = true
+		outcome["text"] = "%s's echo bursts against the stone - the noise rolls away down the passages." % hero.display_name
+		return outcome
+	if steadfast or target.elite != "" or target.type.tactic in [EnemyType.Tactic.QUEEN, EnemyType.Tactic.KNIGHT, EnemyType.Tactic.SHEPHERD]:
+		_dazzled[target] = true  # it only rattles them: a lost turn
+		outcome["text"] = "The echo bursts beside the %s's head. It reels, but holds its ground." % who
+		return outcome
+	target.fled = true
+	outcome["fled"] = true
+	outcome["text"] = "The echo bursts beside the %s - a roar from nowhere. It bolts!" % who
+	_check_end()
+	return outcome
+
+
 ## Builders escorted to the Rest Area (#189): CampState.builders, shared.
 ## They huddle behind the back row: a blow aimed at the back row, or from a
 ## foe that reaches over the front, finds one of them this often instead.
@@ -1174,6 +1248,8 @@ func _carry_out(foe: Foe) -> Dictionary:
 			return _sweep(foe)
 		Intent.BLOOM:
 			return _bloom(foe)
+		Intent.SHOVE:
+			return _shove(foe)
 		Intent.KEEN:
 			for hero: Companion in party.living_members():
 				hero.change_strain(KEEN_STRAIN)
@@ -1363,6 +1439,8 @@ func hero_cast(hero: Companion, id: String, target: Foe = null) -> Dictionary:
 				elif flare_effect(foe) == "squint":
 					_squinting[foe] = true
 			outcome["text"] = "%s calls down a holy light%s" % [hero.display_name, " - the beasts reel back, blinded." if not outcome["dazzled"].is_empty() else "."]
+		"sin_eating":  # owner, 2026-12-01 (#186)
+			outcome["text"] = Spells.sin_eat(party, hero)
 		"bind":
 			var turns: int = Spells.BIND_BOSS_TURNS if target.type.tactic == EnemyType.Tactic.QUEEN else Spells.bind_turns(hero)
 			_bound[target] = turns

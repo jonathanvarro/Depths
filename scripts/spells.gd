@@ -21,8 +21,11 @@ const SPELLS := {
 	"bind": {"name": "Bind", "text": "Holds the chosen foe in place: it loses its next %d turns.", "fight": true, "field": false},
 	"watch": {"name": "Watchful eye", "text": "For %d time, the monsters on this floor show on the map.", "fight": false, "field": true},
 	"discern": {"name": "Discern", "text": "Reveals the hidden properties, and any curse, of every unidentified piece the party wears or carries.", "fight": false, "field": true},
+	# Owner, 2026-12-01 (#186): Acolytes bear strain better, so they can take it on.
+	"sin_eating": {"name": "Sin-eating", "text": "Takes up to %d strain from the most strained companion onto the caster. Nothing is lost: it is carried.", "fight": true, "field": true},
 }
-const ORDER := ["mend", "light", "bind", "watch", "discern"]
+const ORDER := ["mend", "light", "bind", "watch", "discern", "sin_eating"]
+const SIN_EAT := 30
 const STARTING := ["mend"]
 const MEND := 8
 const LIGHT_TIME := 40
@@ -45,6 +48,7 @@ static func describe(id: String, hero: Companion = null) -> String:
 		"light": return text % light_time(hero)
 		"bind": return text % bind_turns(hero)
 		"watch": return text % watch_time(hero)
+		"sin_eating": return text % SIN_EAT
 	return text
 
 
@@ -120,9 +124,35 @@ static func mend(party, who: Companion = null, caster: Companion = null) -> Stri
 		return "No one is hurt."
 	var before := target.health
 	target.change_health(mend_amount(caster))
+	if target.stop_bleeding():  # a spiked wall's wound closes (2026-12-01)
+		load("res://scripts/hollows.gd").cure(target)
+		return "%s is mended (+%d), and the bleeding stops." % [target.display_name, target.health - before]
 	if load("res://scripts/hollows.gd").cure(target):  # the prayer clears spore sickness too (#304)
 		return "%s is mended (+%d), and the spore sickness lifts." % [target.display_name, target.health - before]
 	return "%s is mended (+%d)." % [target.display_name, target.health - before]
+
+
+## Sin-eating's burden: the most strained companion other than `caster`, or null.
+static func sin_bearer(party, caster: Companion) -> Companion:
+	var worst: Companion = null
+	for member: Companion in party.living_members():
+		if member != caster and member.strain > 0.0 and (worst == null or member.strain > worst.strain):
+			worst = member
+	return worst
+
+
+## Sin-eating: strain moves from them to the caster (never destroyed).
+static func sin_eat(party, caster: Companion) -> String:
+	var from: Companion = sin_bearer(party, caster)
+	if from == null:
+		return "No one else carries any strain."
+	var moved: float = minf(float(SIN_EAT), from.strain)
+	from.change_strain(-moved, true)
+	caster.change_strain(moved)
+	var self_word := "themself"
+	if caster.pronouns.size() > 1 and caster.pronouns[1] in ["him", "her"]:
+		self_word = caster.pronouns[1] + "self"
+	return "%s takes %s's dread onto %s (%d strain)." % [caster.display_name, from.display_name, self_word, roundi(moved)]
 
 
 ## Casting outside a fight, from the Pack. Returns the message.
@@ -132,6 +162,8 @@ static func cast_in_field(party, hero: Companion, id: String, rng: RandomNumberG
 	if id == "mend" and party.most_hurt() == null:
 		return ""
 	if id == "discern" and party.unidentified().is_empty():
+		return ""
+	if id == "sin_eating" and sin_bearer(party, hero) == null:
 		return ""
 	var failed := spend(hero, rng)
 	party.advance_time(1)
@@ -147,6 +179,8 @@ static func cast_in_field(party, hero: Companion, id: String, rng: RandomNumberG
 			party.watch_left = watch_time(hero)
 			party.changed.emit()
 			return "%s prays, and the floor's monsters show on the map." % hero.display_name
+		"sin_eating":
+			return sin_eat(party, hero)
 		"discern":  # owner, 2026-11-03: identification
 			var read := PackedStringArray()
 			for piece: Equipment in party.unidentified():

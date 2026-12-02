@@ -95,6 +95,9 @@ enum Tactic {
 @export_enum("front", "back") var row := "front"
 ## Attacks reach the heroes' back row (a spider drops from above).
 @export var reach_back := false
+## Shoves the party (owner, 2026-12-01): every third turn, a blow that drives
+## the party back a step, into a wall or spikes if one's behind.
+@export var shoves := false
 ## Spiders: chance to web again after a bite, and whether bites poison.
 @export_range(0.0, 1.0) var web_chance := 0.25
 @export var venomous := true

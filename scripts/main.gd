@@ -30,6 +30,8 @@ const Minimap := preload("res://scripts/minimap.gd")
 const FloorGenerator := preload("res://scripts/floor_generator.gd")
 const Challenges := preload("res://scripts/challenges.gd")
 const Gates := preload("res://scripts/gates.gd")
+const Spikes := preload("res://scripts/spikes.gd")  # spiked walls (2026-12-01)
+const BOTTLED_ECHO := preload("res://data/items/bottled_echo.tres")
 const CityGenerator := preload("res://scripts/city_generator.gd")
 const DAMP_THEME := preload("res://themes/damp-caves.tres")
 const CITY_THEME := preload("res://themes/buried-city.tres")
@@ -968,6 +970,7 @@ func _go_to_area(id: String, arrival: Arrival, from_area := "") -> void:
 			Galleries.flood(_floors[key], _site_seed + depth * 7919 + 37, drained, depth)
 		if not _in_opening and not use_debug_layout:
 			Gates.place(_floors[key], id, _site_seed)  # formation gates (#305), before the wall lights
+			Spikes.place(_floors[key], id, _site_seed)  # spiked walls (2026-12-01)
 			if id != "rest": WallLights.place(_floors[key], depth, _site_seed, Challenges.light_share(id))  # spare torches, old lanterns; few in the spores (#305)
 			if Hollows.glows(id):
 				Hollows.place_glow(_floors[key], _site_seed + depth * 7919 + posmod(hash(id), 997))  # glowing rooms (#304)
@@ -1100,6 +1103,9 @@ func _build_level() -> void:
 	_add_room_props()
 	for cell in _map.marks.get("formation_gates", {}):  # #305
 		_level.add_child(Gates.build_prop(_map, cell, _camp_state.gates_open.has(Gates.at(_map, cell)), CELL_SIZE))
+	for cell: Vector2i in _map.marks.get("spikes", {}):  # spiked walls (2026-12-01)
+		for dir: Vector2i in _map.marks["spikes"][cell]:
+			_level.add_child(Spikes.build_prop(_map, cell, dir, CELL_SIZE))
 	for cell in _map.water:  # floor 5's deep water (placeholder art, #166)
 		var surface := Galleries.water_surface(cell,CELL_SIZE,Settings.get_value("flashes"))
 		surface.position.y += _map.floor_y(cell); _level.add_child(surface)
@@ -1245,11 +1251,37 @@ func _refresh_wall_lights() -> void:
 ## Walking into the wall a light hangs on uses it (owner, 2026-11-24: on
 ## purpose, never just by passing).
 func _on_party_bumped_wall(target: Vector2i) -> void:
-	if _map == null or _in_opening or _in_combat or _camp.visible:
+	if _map == null or _in_opening or _camp.visible:
+		return
+	if Spikes.at(_map, _party.cell, target - _party.cell):
+		_spiked(Spikes.BUMP_DAMAGE, "You walk into the spikes driven into the wall.")
+		return
+	if _in_combat:
 		return
 	var light: Dictionary = WallLights.at(_map, _party.cell)
 	if not light.is_empty() and light["side"] == target - _party.cell:
 		_wall_light(_party.cell)
+
+
+## Spiked walls (2026-12-01): the front of the party is cut and bleeds.
+func _spiked(damage: int, text: String) -> void:
+	var hurt: Array[String] = []
+	var first: Companion = null
+	for hero: Companion in _party_state.living_members():
+		if hero.row != "front" and _party_state.living_members().any(func(h: Companion): return h.row == "front"):
+			continue
+		hero.change_health(-mini(damage, maxi(0, hero.health - 1)) if not _in_combat else -damage)
+		hero.start_bleeding(Spikes.BLEED_TIME)
+		hero.change_strain(4.0)
+		hurt.append(hero.display_name)
+		first = hero if first == null else first
+		if not _in_combat:
+			break  # walking into them: whoever leads
+	Sounds.play(self, "map_heavy_blow", -6.0, 0.05)
+	if first:
+		_bleed_pulse(first)
+	_show_message("%s %s bleeding." % [text, " and ".join(hurt) + (" is" if hurt.size() == 1 else " are")])
+	_tip("spikes", "Spiked walls cut. A bleeding wound costs health as time passes. Bind it with a dressing, pray Mend over it, rest, or hold it shut with gravewax.")
 
 
 ## Using a wall light: a spare torch is taken, an unlit lantern offered to
@@ -1746,6 +1778,8 @@ func _start_combat(cell: Vector2i, types: Array[EnemyType] = []) -> void:
 		types.assign(encounter_pool(_groups_depth(), _party_state.living_members().size()).pick_random())
 	var state = CombatState.new(_party_state, types)
 	state.escort = _camp_state.builders  # the builders huddle behind (#189)
+	state.steadfast = _fight_kind != ""  # set fights don't scare (a Bottled Echo)
+	_party_state.anchored = false  # a climbing spike goes in fresh each fight
 	if not _in_opening:
 		state.beaten = _camp_state.bestiary.keys().filter(func(k): return int(_camp_state.bestiary[k].get("killed", 0)) > 0)  # elites only of kinds already beaten (#226)
 		state.prepare(_depth, _fight_kind)  # deeper is tougher (#140)
@@ -3817,9 +3851,24 @@ func _warn_ahead(fight_cell: Vector2i) -> void:
 	var scout := _slip_leader()
 	if scout:
 		choices.append(["Slip past (%d%%)" % roundi(_slip_chance() * 100), _slip_past.bind(fight_cell, scout)])
+	if _party_state.supplies.count(BOTTLED_ECHO) > 0:
+		choices.append(["Throw an echo", _echo_ahead.bind(fight_cell)])
 	choices.append(["Back away", _step_back])
 	_choose("Ahead, unaware of you: %s." % _group_words(group), choices)
 	_tip("heard_first", "Sharp ears: your Scout heard them first. Strike first to act before them - though they may hear you coming - or back away and come back later. A seasoned Scout can learn to slip past.")
+
+
+## A Bottled Echo thrown ahead at a heard group (2026-12-01): a roar from the
+## dark sends them off for this trip, but the noise carries.
+func _echo_ahead(fight_cell: Vector2i) -> void:
+	_party_state.supplies.take(BOTTLED_ECHO)
+	_map.triggered[fight_cell] = true
+	Sounds.play(self, "brew_shatter", -5.0)
+	var text := "The echo bursts in the dark ahead: a roar from nowhere. They scatter."
+	if not _in_opening and wandering and _rng.randf() < 0.5 and _wanderers.stir():
+		_hear_wanderers(text + " But something else heard it too.")
+		return
+	_show_message(text)
 
 
 ## Starts the heard fight: as usual, or striking first.
@@ -5185,6 +5234,8 @@ func _on_torch_burnt_out() -> void:
 ## Fight 3: the spider bites and bites; once she's nearly down, the game
 ## makes her throw the torch (#69).
 func _on_combat_enemy_acted(_foe, _outcome: Dictionary) -> void:
+	if _outcome.has("shove"):
+		_shove_party(_outcome["shove"])
 	if not _in_opening or _opening_fights_done != OPENING_FIGHTS.size() - 1:
 		return
 	if not _party_state.supplies.torch_lit():
@@ -5198,10 +5249,41 @@ func _on_combat_enemy_acted(_foe, _outcome: Dictionary) -> void:
 		_show_hint("Throw your torch! It's the only thing the spider fears.", "force_throw", "ok")
 
 
+## A brute's shove on the board (2026-12-01): the party is driven a cell back,
+## still facing it; with no room behind, it slams into the wall: rock bruises
+## and shakes, spikes cut and start a bleed.
+const SHOVE_SLAM := 1
+const SHOVE_SPIKES := 3
+
+
+func _shove_party(dir: Vector2i) -> void:
+	var state = _combat._state
+	var from: Vector2i = _party.cell
+	var to := from + dir
+	if _map.can_step(from, to) and not _map.solid.has(to) and not _occupied(state).has(to):
+		var face: int = _party.facing
+		_party.place(_map, to)
+		_party.facing = face
+		_party.rotation.y = _party._facing_to_yaw(face)
+		_party.moved.emit(to, face)
+		return
+	if Spikes.at(_map, from, dir):
+		_spiked(SHOVE_SPIKES, "Driven back onto the spiked wall!")
+		return
+	for hero: Companion in _party_state.living_members():
+		if state.hero_in_front(hero):
+			hero.change_health(-SHOVE_SLAM)
+			hero.change_strain(3.0)
+	Sounds.play(self, "map_heavy_blow", -8.0, 0.05)
+	_show_message("Slammed back against the rock!")
+
+
 ## Fight 3: her blows glance off; after a swing or two, the throw is taught.
 func _on_combat_hero_acted(_hero: Companion, action: Dictionary, outcome: Dictionary) -> void:
-	if action["kind"] in ["brew", "cast"] and outcome.get("text", "") != "":
+	if action["kind"] in ["brew", "cast", "echo"] and outcome.get("text", "") != "":
 		_show_message(outcome["text"])  # what the thrown brew (#175) or the prayer (#170) did
+	if outcome.get("lure", false) and not _in_opening and wandering and _wanderers.stir():
+		_hear_wanderers.call_deferred("Something out there heard the echo.")
 	if not _in_opening or _opening_fights_done != OPENING_FIGHTS.size() - 1:
 		return
 	if action["kind"] != "attack":
@@ -5890,6 +5972,8 @@ func _note_quest_site(cell: Vector2i) -> void:
 
 func _on_party_moved(cell: Vector2i, facing: int) -> void:
 	if _in_combat and _combat._state and _combat._state.field:
+		if cell != _combat._state.party_cell:
+			_party_state.anchored = false  # stepping pulls the climbing spike
 		_combat._state.party_cell = cell  # where the unit stands and faces (#171)
 		_combat._state.facing = _party.DIRECTIONS[facing]
 		_lift_field_foes.call_deferred()

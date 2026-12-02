@@ -40,6 +40,7 @@ const TREASURE := [
 	[preload("res://data/items/tome_bind.tres"), 2, 1],
 	[preload("res://data/items/tome_watch.tres"), 2, 1],
 	[preload("res://data/items/tome_discern.tres"), 1, 1],
+	[preload("res://data/items/tome_sin_eating.tres"), 2, 1],  # owner, 2026-12-01 (#186)
 	# Manuals (#233): anyone who reads one learns a skill for good.
 	[preload("res://data/items/manual_triage.tres"), 1, 1],
 	[preload("res://data/items/manual_thick_skull.tres"), 2, 1],

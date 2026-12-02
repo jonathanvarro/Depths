@@ -32,3 +32,4 @@ family = "goblin"
 armour = 2
 drop = ExtResource("salvage")
 drop_chance = 0.5
+shoves = true

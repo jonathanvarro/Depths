@@ -1,0 +1,17 @@
+[gd_resource type="Resource" script_class="SupplyItem" format=3]
+
+[ext_resource type="Texture2D" path="res://art/items/prayers-v1/votive_candle.png" id="icon"]
+[ext_resource type="Script" path="res://scripts/supply_item.gd" id="1"]
+
+[resource]
+script = ExtResource("1")
+icon = ExtResource("icon")
+display_name = "Gravewax"
+description = "Grey wax from the tombs, pressed into a wound. It holds a bleeding wound shut for a while; it doesn't heal it. Bind it properly, pray over it, or rest."
+effect = 16
+amount = 80
+use_time = 2
+usable_in_combat = true
+price = 10
+stack = 4
+a_name = "some gravewax"

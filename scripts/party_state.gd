@@ -193,6 +193,9 @@ func can_field_bind(hero: Companion) -> bool:
 var field_binds := 0
 ## A Mage's Watchful eye (#170): time left showing the floor's monsters.
 var watch_left := 0
+## A climbing spike hammered in (2026-12-01): the party can't be shoved until
+## it steps or the fight ends. Main clears it.
+var anchored := false
 
 
 func field_bind(hero: Companion) -> bool:
@@ -289,6 +292,14 @@ func step_time() -> int:
 
 
 ## The first living hero with an injury that a dressing could bind.
+## The first hero with a bleeding wound (spiked walls), or null.
+func first_bleeding() -> Companion:
+	for member in living_members():
+		if member.bleed_left > 0:
+			return member
+	return null
+
+
 func first_undressed_injured() -> Companion:
 	for member in living_members():
 		if not member.hindering_injuries().is_empty():
@@ -421,6 +432,7 @@ func rest() -> void:
 	for member in living_members():
 		member.change_strain(StrainRules.RESTING, true)
 		Hollows.cure(member)  # a rest clears spore sickness (#304)
+		member.stop_bleeding()  # time to bind it properly
 	rested.emit()
 
 
@@ -469,7 +481,7 @@ func cannot_use_reason(item: SupplyItem, in_combat := false, recipient: Companio
 		if living_members().is_empty():
 			return "No one to drink it"
 		return ""
-	if recipient != null and item.effect in [SupplyItem.Effect.HEAL_ONE, SupplyItem.Effect.DRESS_INJURY, SupplyItem.Effect.LIFT_BANE] + ([SupplyItem.Effect.CURE_VENOM] if not in_combat else []):
+	if recipient != null and item.effect in [SupplyItem.Effect.HEAL_ONE, SupplyItem.Effect.DRESS_INJURY, SupplyItem.Effect.LIFT_BANE, SupplyItem.Effect.WAX] + ([SupplyItem.Effect.CURE_VENOM] if not in_combat else []):
 		if recipient not in members:
 			return "That hero is not in the party"
 		if not recipient.is_alive() and not (item.effect == SupplyItem.Effect.HEAL_ONE and recipient.is_unconscious()):
@@ -479,8 +491,11 @@ func cannot_use_reason(item: SupplyItem, in_combat := false, recipient: Companio
 				if recipient.health >= recipient.effective_max_health():
 					return recipient.display_name + " is not hurt"
 			SupplyItem.Effect.DRESS_INJURY:
-				if recipient.hindering_injuries().is_empty():
+				if recipient.hindering_injuries().is_empty() and recipient.bleed_left <= 0:
 					return "No injury to bind on " + recipient.display_name
+			SupplyItem.Effect.WAX:
+				if recipient.bleed_left <= 0:
+					return recipient.display_name + " is not bleeding"
 			SupplyItem.Effect.LIFT_BANE:
 				if not recipient.has_bane():
 					return recipient.display_name + " is not cursed"
@@ -513,8 +528,18 @@ func cannot_use_reason(item: SupplyItem, in_combat := false, recipient: Companio
 			if most_hurt() == null:
 				return "Nobody is hurt"
 		SupplyItem.Effect.DRESS_INJURY:
-			if first_undressed_injured() == null:
+			if first_undressed_injured() == null and first_bleeding() == null:
 				return "No injury to bind"
+		SupplyItem.Effect.WAX:
+			if first_bleeding() == null:
+				return "No one is bleeding"
+		SupplyItem.Effect.ANCHOR:
+			if not in_combat:
+				return "For a fight: hammer it in to hold your ground"
+			if anchored:
+				return "The spike is already in"
+		SupplyItem.Effect.ECHO:
+			return "Thrown at a foe in a fight, or ahead at a group you've heard"
 	return ""
 
 
@@ -570,6 +595,25 @@ func use_item(item: SupplyItem, in_combat := false, recipient: Companion = null)
 			target.add_effect_over_time("health", _healing(item.amount), item.duration)
 			if not living_members().is_empty():
 				load("res://scripts/progression.gd").note_deed(living_members()[0], "healed", _healing(item.amount))  # Herbalist (#233)
+		SupplyItem.Effect.ANCHOR:  # not used up: pulled out again after
+			anchored = true
+			changed.emit()
+			return item.use_message if item.use_message != "" else "The spike goes into the rock. Nothing is moving the party now."
+		SupplyItem.Effect.WAX:
+			var waxer := recipient if recipient != null else first_bleeding()
+			supplies.take(item)
+			waxer.waxed = item.amount
+			waxer.emit_changed()
+			if not in_combat:
+				advance_time(item.use_time)
+			return "%s presses gravewax into the wound. It holds, for now." % waxer.display_name
+		SupplyItem.Effect.DRESS_INJURY when (recipient != null and recipient.bleed_left > 0) or (recipient == null and first_bleeding() != null):
+			supplies.take(item)
+			var bleeder := recipient if recipient != null else first_bleeding()
+			bleeder.stop_bleeding()
+			if not in_combat:
+				advance_time(item.use_time)
+			return "%s's wound is bound tight. The bleeding stops." % bleeder.display_name
 		SupplyItem.Effect.DRESS_INJURY:
 			supplies.take(item)
 			var patient := recipient if recipient != null else first_undressed_injured()

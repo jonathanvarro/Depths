@@ -37,6 +37,10 @@ const MERCHANT_STOCK: Array[SupplyItem] = [
 	preload("res://data/items/votive_candle.tres"),  # a Mage's cast back (#170)
 	preload("res://data/items/touchstone.tres"),  # reads an unidentified piece (2026-11-03)
 	preload("res://data/items/calming_herbs.tres"),  # keeps panic in check (2026-11-08)
+	# Owner, 2026-12-01: the ideas list's tools.
+	preload("res://data/items/gravewax.tres"),  # holds a bleeding wound shut
+	preload("res://data/items/bottled_echo.tres"),  # scares a creature off, or lures
+	preload("res://data/items/climbing_spike.tres"),  # can't be shoved
 ]
 ## The nurse lifts a bane for this much (#133).
 const LIFT_BANE_PRICE := 20

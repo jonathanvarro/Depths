@@ -41,7 +41,7 @@ pays better than farming.
 | Temporary health becoming permanent | Maximum health is always worked out from level, vitality, class and talents (`Companion.refresh_stats`); healing is clamped to it. Nothing temporary adds to it. Enemy scaling and elites copy the enemy type, so they never change the shared definition. |
 | Immunities switching off a floor | Nothing makes a party immune to a whole floor's threat. Damage always does at least 1 (only a braced heavy blow is turned aside). The Shield Wall takes 1 off each blow; Holy light and glowing rooms save oil but don't stop fights; fire-fearing foes are scared off one torch at a time. |
 | Rare spells only from boss drops | Prayer tomes come from ordinary treasure (Holy light and Discern from floor 1; Bind and Watchful eye from floor 2), and a spare copy can be sold. Nothing relies on a boss drop. |
-| Multi-beat escape tools | None exist yet. Retreat is immediate; on the map, you escape by moving away. Revisit this when the climbing spike or Bottled Echo are built. |
+| Multi-beat escape tools | Retreat is immediate; on the map, you escape by moving away. Since 2026-12-01 the Bottled Echo scares off one foe per bottle (set fights' foes only lose a turn), and thrown ahead it scatters one heard group, but each bottle is used up and a miss (or half of the throws ahead) stirs the wanderers. The climbing spike only stops shoves, until the party steps. |
 | Stored brews and reshuffles | A brew's effect belongs to the bottle's kind and never changes. Each expedition reshuffles only the looks, and what you know about them. Going back to camp can't reroll what a bottle does. |
 | Gold, items or mastery from trading | The merchant buys only treasure and sells none, so nothing can be bought and sold back. Gear bought at full price (or 90% with a haggler) sells for 50%, plus at most 30% for mastery 3: always a loss. Issued supplies count what's in the stash, and supplies can't be sold. Charity torches need an empty purse, no torches and no lantern, once a day. |
 | Action costs when slowed | No slowing status or ward exists yet. Revisit this with #185's statuses. |
@@ -56,3 +56,5 @@ Rules to keep, from the checklist:
 - **Climbing spike:** shows what it prevents, what ends it, and what it costs.
 - **Gravewax:** stops bleeding for a while; the bleeding returns unless treated.
 - **Strain-transfer prayer:** moves strain; never destroys it.
+
+All four were built on 2026-12-01 within these rules (see DESIGN.md "Ideas lists").

@@ -131,6 +131,14 @@ var strain_locked := false
 var appearance: Array[String] = []
 ## Losing health as they walk (the opening, #69): shown on their card.
 var bleeding := false
+## A bleeding wound (owner, 2026-12-01: spiked walls): time units left, the
+## clock to the next point lost, and Gravewax's hold (time it stops the
+## bleeding for). Bleeding never takes the last point of health. A dressing,
+## Mend or a rest stops it. (The opening's own bleeding uses only `bleeding`.)
+var bleed_left := 0
+var bleed_clock := 0
+var waxed := 0
+const BLEED_EVERY := 12
 ## Spore sickness (#304, hollows.gd): time units left, and the clock to the
 ## next point of health it costs.
 var spore_sick := 0
@@ -494,8 +502,41 @@ func add_effect_over_time(stat: String, total: int, units: int) -> void:
 	emit_changed()
 
 
+## Starts (or lengthens) a bleeding wound.
+func start_bleeding(time: int) -> void:
+	if not is_alive():
+		return
+	bleed_left = maxi(bleed_left, time)
+	bleeding = true
+	emit_changed()
+
+
+## Stops a bleeding wound. True if there was one.
+func stop_bleeding() -> bool:
+	if bleed_left <= 0:
+		return false
+	bleed_left = 0
+	bleed_clock = 0
+	waxed = 0
+	bleeding = false
+	emit_changed()
+	return true
+
+
 func advance_time(units: int) -> void:
 	for i in units:
+		if bleed_left > 0 and is_alive():
+			if waxed > 0:
+				waxed -= 1  # Gravewax holds it closed for now
+			else:
+				bleed_left -= 1
+				bleed_clock += 1
+				if bleed_clock >= BLEED_EVERY:
+					bleed_clock = 0
+					if health > 1:
+						change_health(-1)
+				if bleed_left <= 0:
+					stop_bleeding()
 		for effect in pending_effects:
 			_apply(effect["stat"], effect["per_unit"])
 			effect["units_left"] -= 1

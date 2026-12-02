@@ -614,6 +614,7 @@ func _add_prayers(h: Companion) -> void:
 		var reason:=Spells.cannot_cast(h,id,false)
 		if reason=="" and id=="mend" and _party.most_hurt()==null:reason="No one is hurt"
 		if reason=="" and id=="discern" and _party.unidentified().is_empty():reason="Nothing to identify"
+		if reason=="" and id=="sin_eating" and Spells.sin_bearer(_party,h)==null:reason="No one else is strained"
 		if reason=="Only in a fight" or not Spells.SPELLS[id]["field"]:
 			_status_content.add_child(_wrapped("%s (in a fight): %s" % [Spells.name_of(id),Spells.describe(id,h)],17,FieldKit.MUTED))
 			continue
