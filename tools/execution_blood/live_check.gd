@@ -41,7 +41,7 @@ func run() -> void:
 				check(q.position.y-q.mesh.size.y/2.0>0.0 and top<main._wall_height(),"Smear stays on the wall face (%.2f-%.2f)"%[q.position.y-q.mesh.size.y/2.0,top])
 			else:
 				check(q.position.y>0.004 and q.position.y<0.03,"Floor blood lies just above the floor (%.4f)"%q.position.y)
-				check(q.material_override.render_priority>0,"Floor blood draws after the low mist, so it stays readable")
+				check(q.material_override.render_priority<0,"Floor blood draws before the low mist, so the mist veils it (owner, 2026-12-02)")
 		var stairs: Array=[]
 		for y in main._map.height:
 			for x in main._map.width:

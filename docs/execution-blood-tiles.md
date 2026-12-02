@@ -88,8 +88,9 @@ wall. Caps: 30 pools, 12 trails, 24 smears per floor. No shadows, collision, rul
 seeded from the layout, so the blood is the same on every visit. Stairs, doors, events and quest
 sites stay clean, and a smear never sits behind a wall light.
 
-The floor decals draw after the low exploration mist (`render_priority = 1`); under the mist they
-were nearly invisible. The arena's props (block, gallows, racks) still wait for the owner's layout.
+The floor decals draw before the low exploration mist (`render_priority = -1`), so the mist veils
+them. They first drew on top of it, but the owner's playtest (2026-12-02) found unveiled blood
+stood out oddly; the mist now also fades softly against walls, steps and props. The arena's props (block, gallows, racks) still wait for the owner's layout.
 
 Check: `tools/execution_blood/live_check.gd` (143 checks, captures on the hidden desktop; seed
 339 gives 16 pools, 7 trails, 8 smears).

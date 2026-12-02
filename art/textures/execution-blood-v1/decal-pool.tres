@@ -4,7 +4,7 @@
 
 [resource]
 resource_name = "Execution Halls - pooled blood decal"
-render_priority = 1
+render_priority = -1
 transparency = 1
 cull_mode = 0
 texture_filter = 3

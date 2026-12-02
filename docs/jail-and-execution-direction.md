@@ -60,3 +60,29 @@ Reports, unchanged native captures, separate editable masters and private-save
 play launcher: `build/local-jail-production-v1/inspector.html` and START_JAIL.cmd.
 Godot 4.7.2 Mobile, isolated desktop/profile/cache; owner saves/settings and active
 screen are untouched. Physical iPhone performance and owner style review remain.
+
+## Owner playtest of the Execution Halls (2026-12-02)
+
+The owner played the private review save (`tools/execution_blood/make_execution_save.gd`).
+Verdict: "this looks amazing visually"; the music is excellent; the fight is fun.
+
+Fixed the same day:
+
+- A hard-edged see-through layer crossed the floor, steps, walls and props: the low exploration
+  mist's flat sheets. The mist now fades softly against anything solid (all areas).
+- Mist may veil the floor blood ("otherwise it stands out oddly"): floor decals draw under it.
+
+Still to do (owner's notes, in their order):
+
+1. Ceiling dressings (hanging bones, chains) can be converted to 3D.
+2. The wall-torch flame animation could burn better.
+3. Rubble stands out, mostly its texture painting.
+4. Goblin animations are a little simplistic; improve them.
+5. Boss fight proposals:
+   - the red danger border should be larger, then fade;
+   - the party should be kept to the combat area, or (relaxed) the boss only engages inside it
+     and the party may escape;
+   - stepping back is always the safe answer, which gets repetitive: the wind-up should vary
+     whether the safe answer is strafing left/right, backing up or bracing;
+   - a push action to drive the boss into the spikes, leaving him vulnerable for a while.
+6. Final polish: dress the approach hallway with torture chambers, mostly for looks.

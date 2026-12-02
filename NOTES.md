@@ -13,6 +13,11 @@ Format:
 
 ---
 
+## 2026-12-02 – Claude (Execution Halls playtest: soft mist, veiled blood)
+- Did: owner played the private Execution save and loved the look and music. Fixed their two quick points: the exploration mist (`art/effects/exploration-mist-v1/mist.gdshader`) now reads the depth texture and fades over its last 0.45 m before walls, steps, props and floor, so its sheets no longer cut hard light lines (every area); floor blood decals draw under the mist again (`render_priority = -1`). `tools/execution_blood/live_check.gd` 143 checks pass with native captures.
+- Next: the owner's remaining notes are listed in `docs/jail-and-execution-direction.md` ("Owner playtest"): 3D ceiling dressings, torch flame, rubble texture, goblin animations, boss-fight proposals (bigger fading danger border, combat area, varied wind-up answers, push into spikes) and torture chambers along the approach.
+- Watch out: the mist depth read costs a little on phones; check on a real iPhone.
+
 ## 2026-12-02 – Claude (the past city: crossing the portal, first slice)
 - Did: owner chose rule B (carried out) and approved the other recommendations, then "build it". The opened archway now leads to the living city's Square (area `past`, safe). Its map (`past_city_screen.gd`) offers the Sanctuary (free, heals everything incl. injuries), a lodging house (12g, injuries stay), a stall (same gold), the errand "Medicine for the Lower Ward" (under-streets, guarded door, +40g) and a repeatable outer-ward patrol, plus the archway home. Beaten in the past: the watch carries those who were standing to the Sanctuary, the mission is failed and its finds lost (`_carried_out`). The Warden stays gone once the portal is open. Saved in `CampState.past`. `tools/past_city_check.gd`.
 - Next: owner playtest; ChatGPT art (#352, including the painted city map); then chapter 2 and the donor reveal (H03–H06), designed first.
