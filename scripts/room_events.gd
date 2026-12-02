@@ -180,6 +180,11 @@ func resolve(party, choice: EventChoice, forced := -1, flags: Array = []) -> Dic
 			notes.append("%s is spore sick" % hero.display_name)
 			chip.call(SICK_ICON, "sick", false, hero)
 			changes[-1]["tip"] = "Spore sick: loses a point of health every %d time for %d time (never below 1), and no one can tell how much health is left. An antidote, a rest or Mend clears it." % [Hollows.SICK_EVERY, units]
+		if outcome.bleed > 0:
+			hero.start_bleeding(outcome.bleed)
+			notes.append("%s is bleeding" % hero.display_name)
+			chip.call(Glyphs.STATUS["bleeding"], "bleeding", false, hero)
+			changes[-1]["tip"] = "Bleeding: loses health as time passes (never the last point). A dressing, Mend, a rest or gravewax stops it. Here, the vampires smell it."
 		if outcome.strain != 0.0:
 			hero.change_strain(outcome.strain, outcome.strain < 0.0)  # a shrine's calm ends panic
 			notes.append("%s %s" % [hero.display_name, "steadies" if outcome.strain < 0 else "is shaken"])

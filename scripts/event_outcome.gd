@@ -26,6 +26,9 @@ enum Target {
 ## Spore sickness for this many time units (#304, hollows.gd); halved with
 ## an Acolyte along.
 @export var sickness := 0
+## A bleeding wound for this many time units (the Court's Undercroft traps,
+## 2026-12-02): it costs health as time passes until it's bound.
+@export var bleed := 0
 @export var strain := 0.0
 @export var injury: Injury
 ## Oil poured straight into the lantern (negative spills it).

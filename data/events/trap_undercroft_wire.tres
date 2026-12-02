@@ -1,0 +1,57 @@
+[gd_resource type="Resource" script_class="RoomEvent" format=3]
+
+[ext_resource type="Script" path="res://scripts/event_choice.gd" id="1_choice"]
+[ext_resource type="Script" path="res://scripts/event_outcome.gd" id="2_outcome"]
+[ext_resource type="Script" path="res://scripts/room_event.gd" id="3_event"]
+[ext_resource type="PackedScene" path="res://art/props/traps-sites-3d-v1/tripwire.tscn" id="4_prop"]
+
+[sub_resource type="Resource" id="Resource_over"]
+script = ExtResource("2_outcome")
+weight = 3
+text = "You step high over the wire, one at a time, and nobody touches it."
+
+[sub_resource type="Resource" id="Resource_cut"]
+script = ExtResource("2_outcome")
+text = "A heel catches it. The wire sings tight and opens your shin to the bone."
+health = -2
+bleed = 60
+
+[sub_resource type="Resource" id="Resource_step"]
+script = ExtResource("1_choice")
+label = "Step over it"
+bypass = true
+outcomes = Array[ExtResource("2_outcome")]([SubResource("Resource_over"), SubResource("Resource_cut")])
+
+[sub_resource type="Resource" id="Resource_slack"]
+script = ExtResource("2_outcome")
+text = "You find the anchor pin and draw it. The wire falls slack and harmless."
+
+[sub_resource type="Resource" id="Resource_lash"]
+script = ExtResource("2_outcome")
+text = "The pin won't give, then gives all at once. The wire lashes back across your hands."
+health = -1
+bleed = 60
+
+[sub_resource type="Resource" id="Resource_unpin"]
+script = ExtResource("1_choice")
+label = "Unpin the wire"
+outcomes = Array[ExtResource("2_outcome")]([SubResource("Resource_slack"), SubResource("Resource_lash")])
+
+[sub_resource type="Resource" id="Resource_sprung"]
+script = ExtResource("2_outcome")
+text = "Something fine and cold bites across your shins. Razor wire, strung where no one would see it, and it has done this before."
+health = -2
+bleed = 80
+
+[resource]
+script = ExtResource("3_event")
+kind = 3
+title = "Razor wire"
+clue = "A wire as fine as hair crosses the passage at shin height, dark and tacky with old blood."
+choices = Array[ExtResource("1_choice")]([SubResource("Resource_step"), SubResource("Resource_unpin")])
+min_depth = 7
+max_depth = 7
+weight = 12
+prop = ExtResource("4_prop")
+sprung = SubResource("Resource_sprung")
+areas = Array[String](["undercroft"])

@@ -4352,6 +4352,8 @@ func _wander_step(cell: Vector2i) -> bool:
 	if _in_opening or _in_combat or not wandering:
 		return false
 	var clear: bool = _map.content_at(cell) == DungeonMap.Content.NONE and not _map.encounter_zones.has(cell)
+	if _smelt_blood():
+		return false
 	match _wanderers.step(_party_state.time_elapsed, _rng, clear):
 		"stir":
 			var index := Sounds.warning_index()
@@ -4360,6 +4362,19 @@ func _wander_step(cell: Vector2i) -> bool:
 			_wanderers_arrive(cell)
 			return true
 	return false
+
+
+## The Court's Undercroft (owner, 2026-12-02): while anyone bleeds openly, the
+## vampires may catch the scent and come. True when they've been heard.
+const BLOOD_SCENT := 0.06  # a step
+func _smelt_blood() -> bool:
+	if _area != "undercroft" or not _party_state.living_members().any(func(h: Companion): return h.smells_of_blood()):
+		return false
+	if _rng.randf() >= BLOOD_SCENT or not _wanderers.stir():
+		return false
+	_hear_wanderers("Somewhere in the dark, something draws a long breath through its nose. It has smelt your blood.")
+	_tip("blood_scent", "The Court's vampires smell open wounds. Bind bleeding with a dressing or Mend, or hold it shut with gravewax, and they lose the scent.")
+	return true
 
 
 func _hear_wanderers(sound: String, sound_index := -1) -> void:

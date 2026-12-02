@@ -1,0 +1,57 @@
+[gd_resource type="Resource" script_class="RoomEvent" format=3]
+
+[ext_resource type="Script" path="res://scripts/event_choice.gd" id="1_choice"]
+[ext_resource type="Script" path="res://scripts/event_outcome.gd" id="2_outcome"]
+[ext_resource type="Script" path="res://scripts/room_event.gd" id="3_event"]
+[ext_resource type="PackedScene" path="res://art/props/traps-sites-3d-v1/hollow-floor.tscn" id="4_prop"]
+
+[sub_resource type="Resource" id="Resource_edge"]
+script = ExtResource("2_outcome")
+weight = 3
+text = "You keep to the rim stones, backs to the wall, and the floor stays still."
+
+[sub_resource type="Resource" id="Resource_blades"]
+script = ExtResource("2_outcome")
+text = "A rim stone tilts. Blades flick up through the slots and down again, wet."
+health = -2
+bleed = 80
+
+[sub_resource type="Resource" id="Resource_walk"]
+script = ExtResource("1_choice")
+label = "Keep to the edge"
+bypass = true
+outcomes = Array[ExtResource("2_outcome")]([SubResource("Resource_edge"), SubResource("Resource_blades")])
+
+[sub_resource type="Resource" id="Resource_jammed"]
+script = ExtResource("2_outcome")
+text = "You wedge the slots with rubble one by one. When the floor tilts, the blades grind and stay down."
+
+[sub_resource type="Resource" id="Resource_missed"]
+script = ExtResource("2_outcome")
+text = "You miss one slot. Its blade comes up through your boot."
+health = -2
+bleed = 60
+
+[sub_resource type="Resource" id="Resource_jam"]
+script = ExtResource("1_choice")
+label = "Jam the slots"
+outcomes = Array[ExtResource("2_outcome")]([SubResource("Resource_jammed"), SubResource("Resource_missed")])
+
+[sub_resource type="Resource" id="Resource_sprung"]
+script = ExtResource("2_outcome")
+text = "The floor tilts under you. Blades come up through narrow slots in the stone and go down again, and the gutters at the edge carry the blood away."
+health = -3
+bleed = 80
+
+[resource]
+script = ExtResource("3_event")
+kind = 3
+title = "Bleeding floor"
+clue = "The flagstones here are cut with narrow slots, and shallow gutters run along the walls toward a drain. The stone is stained dark."
+choices = Array[ExtResource("1_choice")]([SubResource("Resource_walk"), SubResource("Resource_jam")])
+min_depth = 7
+max_depth = 7
+weight = 12
+prop = ExtResource("4_prop")
+sprung = SubResource("Resource_sprung")
+areas = Array[String](["undercroft"])

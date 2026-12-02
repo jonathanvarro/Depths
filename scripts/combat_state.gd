@@ -102,6 +102,10 @@ const SNARE_INITIATIVE := 10
 const DRAIN_OIL := 12.0
 const DRAIN_TORCH := 12.0
 const PACK_DAMAGE := 1
+## The Court's vampires and blood (owner, 2026-12-02): they go for a bleeding
+## hero past any guard and bite harder; a bite that lands opens a wound.
+const BLOOD_FRENZY_DAMAGE := 2
+const VAMPIRE_BITE_BLEED := 40
 const BROOD_HATCHLINGS := 2
 ## The deep monsters (slice 2): the Underhound's long lunge hits this much
 ## harder; the Borrowed Pack has this many heads; the Marrow Shepherd's
@@ -1329,6 +1333,9 @@ func _carry_out(foe: Foe) -> Dictionary:
 			damage += REACH_DAMAGE
 		if foe.type.tactic == EnemyType.Tactic.PACK and living_foes().any(func(f: Foe): return f != foe and f.type.tactic == EnemyType.Tactic.PACK):
 			damage += PACK_DAMAGE  # hounds hunt together (#140)
+		var frenzy: bool = foe.type.tactic == EnemyType.Tactic.VAMPIRE and target.smells_of_blood()
+		if frenzy:
+			damage += BLOOD_FRENZY_DAMAGE  # the smell of blood drives it on (2026-12-02)
 		if _drummed.has(foe):
 			damage += DRUM_DAMAGE
 			_drummed.erase(foe)
@@ -1365,6 +1372,12 @@ func _carry_out(foe: Foe) -> Dictionary:
 			if target.add_injury(injury):
 				outcome["injury"] = injury
 				outcome["text"] += " %s suffers a %s!" % [target.display_name, injury.display_name.to_lower()]
+		if frenzy:
+			outcome["frenzy"] = true
+			outcome["text"] += " It smells the blood."
+		if foe.type.tactic == EnemyType.Tactic.VAMPIRE and target.is_alive():
+			target.start_bleeding(VAMPIRE_BITE_BLEED)  # the bite stays open
+			outcome["text"] += " The bite bleeds."
 		if foe.type.tactic == EnemyType.Tactic.VAMPIRE and foe.health < foe.type.max_health:
 			var drunk := mini(damage, foe.type.max_health - foe.health)
 			foe.health += drunk  # it drinks (2026-12-02)
@@ -1764,6 +1777,10 @@ func _choose_target(foe: Foe = null) -> Companion:
 			pool = back if foe.intent in [Intent.REACH, Intent.THRUST] and not back.is_empty() else living
 		EnemyType.Tactic.HYDRA:
 			pool = living  # each head picks its own
+		EnemyType.Tactic.VAMPIRE:
+			# It smells blood: an open wound draws it past any guard (2026-12-02).
+			var bleeding := living.filter(func(h: Companion): return h.smells_of_blood())
+			pool = bleeding if not bleeding.is_empty() else (guards if not guards.is_empty() else living)
 		EnemyType.Tactic.GRABBER:
 			# It swings at whoever it holds; it grabs whoever isn't braced.
 			var held: Array = living.filter(func(h: Companion): return _grabbed.get(h) == foe)

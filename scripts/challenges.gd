@@ -49,6 +49,10 @@ const AREAS := {
 		"calm": 0.85, "lights": 0.4, "content": {"T": 2}},
 	"grove": {"leans": ["Mage"], "hint": "Glowing rot and thick spores: an Acolyte knows the safer caps.",
 		"calm": 0.9, "lights": 0.0},
+	# The Court's Undercroft (owner, 2026-12-02): built to bleed intruders, and
+	# what lives there smells it.
+	"undercroft": {"leans": ["Fixer"], "hint": "Blades in the floor, spiked walls and things that smell blood: Sapper ground. Bind every wound.",
+		"content": {"T": 3}, "closed": 0.4},
 	"city": {"leans": ["Scout"], "hint": "Streets that all look alike, fallen lanes and shut houses: Scout ground.",
 		"blocked": 0.14, "lights": 0.3},
 	"galleries": {"leans": ["Fixer", "Scout"], "hint": "Floods, sluices and gates: Sapper and Scout ground.",

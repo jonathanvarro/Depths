@@ -539,8 +539,14 @@ off the City streets:
 - **The Court's vampires:** Court thrall, blood-starved noble, the Pale Warden (tactic
   VAMPIRE: a bite that lands heals it; light dazzles it; the Warden calls a thrall once
   when badly hurt). All use the fallen explorer as a stand-in model.
-- Not built: passing through the portal (needs the past-city rules), district art, Vael's
-  reaction at camp.
+- **Blood (owner, 2026-12-02):** vampires go for a bleeding hero past any guard, bite
+  harder for it and leave the bitten bleeding; gravewax hides the scent. The Undercroft
+  is built to bleed: many spiked walls, razor wire and slotted bleeding floors, and an
+  open wound there can bring its vampires from afar.
+- Not built: passing through the portal. Its design is proposed in
+  `docs/past-city-crossing-design.md` (owner decisions pending). District art is
+  requested from ChatGPT in `docs/ruined-city-and-past-art-brief.md`. Vael's reaction at
+  camp.
 
 ### Gates and the portal (#305)
 - **Formation bonus sizes:** keep the first guesses; adjust after playtesting.

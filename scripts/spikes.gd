@@ -10,8 +10,11 @@ extends RefCounted
 
 const DungeonMap := preload("res://scripts/dungeon_map.gd")
 
-const AREAS := ["fortress", "jail", "execution"]
+const AREAS := ["fortress", "jail", "execution", "undercroft"]
 const MOST := 6
+## Areas with more of them: the Court's Undercroft is built to bleed whoever
+## comes in (owner, 2026-12-02).
+const MOST_IN := {"undercroft": 14}
 ## Walking into spikes; a shove into them is worse (Main SHOVE_SPIKES).
 const BUMP_DAMAGE := 2
 const BLEED_TIME := 80
@@ -41,7 +44,7 @@ static func place(map, area: String, seed_value: int) -> void:
 	var spikes := {}
 	var count := 0
 	for face in preferred + others:
-		if count >= MOST:
+		if count >= MOST_IN.get(area, MOST):
 			break
 		var cell: Vector2i = face[0]
 		if spikes.has(cell):

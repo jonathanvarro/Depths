@@ -502,6 +502,12 @@ func add_effect_over_time(stat: String, total: int, units: int) -> void:
 	emit_changed()
 
 
+## An open, unsealed wound: what the Court's vampires smell (owner,
+## 2026-12-02). Gravewax holding it shut hides the scent too.
+func smells_of_blood() -> bool:
+	return is_alive() and bleed_left > 0 and waxed <= 0
+
+
 ## Starts (or lengthens) a bleeding wound.
 func start_bleeding(time: int) -> void:
 	if not is_alive():

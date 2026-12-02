@@ -1172,6 +1172,13 @@ Templates > Download and Install; already installed on the owner's PC).
   GATES["portal"] area "temple"; `_open_gate` resolves the quest. EnemyType Tactic
   VAMPIRE (court_thrall, blood_noble, pale_warden; ENCOUNTER_GROUPS["undercroft"]).
   `CampState.acolyte_wanted` keeps an Acolyte by the fire. `tools/city_temple_check.gd`.
+  Blood (owner, 2026-12-02): vampires target bleeding heroes past guards
+  (`Companion.smells_of_blood`, gravewax hides it), bite harder (`BLOOD_FRENZY_DAMAGE`)
+  and leave a bleed; in the Undercroft an open wound stirs wanderers (main
+  `_smelt_blood`). Undercroft: `Spikes.MOST_IN`, Challenges "undercroft" (traps),
+  `EventOutcome.bleed`, traps `trap_undercroft_wire`/`_slots`.
+  Past city crossing: proposal `docs/past-city-crossing-design.md` (owner decisions
+  pending, not built). ChatGPT art request: `docs/ruined-city-and-past-art-brief.md`.
 - Shoves and spikes (2026-12-01): `EnemyType.shoves` (brutes, Executioner),
   `CombatState.Intent.SHOVE`/`_shove` (marked tile; `outcome["shove"]` = direction,
   Main `_shove_party`: back a cell keeping facing, or slam into rock/spikes);
