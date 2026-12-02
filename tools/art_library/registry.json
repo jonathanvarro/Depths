@@ -498,6 +498,72 @@
       "priority": 9,
       "notes": "Static TripoSG figure (local, shape only), 6,000 triangles, painting-sampled vertex colour on a plain matte surface. Live via quest_keeper in place of the borrowed fallen traveller. Not rigged. Owner direction (#346): if the keeper ever moves around, replace this with a rigged keeper model animated into the seated/lying pose rather than a fixed sculpt. docs/story-props-3d.md.",
       "approval": "Owner accepted as an interim static figure (2026-12-02)"
+    },
+    {
+      "id": "architecture.source.city-collapsed-roof",
+      "name": "Collapsed City roof section",
+      "category": "props",
+      "regions": [
+        "Buried City"
+      ],
+      "status": "source",
+      "format": "Source painting",
+      "scene": null,
+      "models": [],
+      "aliases": [],
+      "source": "art/source/regional-architecture-v1/city-collapsed-roof.png",
+      "thumbnail": "art/source/regional-architecture-v1/city-collapsed-roof.png",
+      "thumbnail_role": "Owner-approved 2D source, not a model render",
+      "review": "art/concepts/regional-architecture-v1/inspector.html",
+      "manifest": "art/source/regional-architecture-v1/generation.json",
+      "approval": "Owner approved all three selected 2D paintings on 2026-12-01; model/gameplay review remains.",
+      "action": "model_from_source",
+      "priority": 48,
+      "notes": "Roof/wall-edge mount; proposed compact nonwalkable module. Author continuous load-bearing support, separate major slab fractures from texture. Actual roof height, collision and cavern-rock overlap need measured production fitting. Coordinated Claude conversion only. See docs/regional-architecture-sources.md."
+    },
+    {
+      "id": "architecture.source.waterworks-valve",
+      "name": "Corroded waterworks valve",
+      "category": "props",
+      "regions": [
+        "Drowned Galleries"
+      ],
+      "status": "source",
+      "format": "Source painting",
+      "scene": null,
+      "models": [],
+      "aliases": [],
+      "source": "art/source/regional-architecture-v1/waterworks-valve.png",
+      "thumbnail": "art/source/regional-architecture-v1/waterworks-valve.png",
+      "thumbnail_role": "Owner-approved 2D source, not a model render",
+      "review": "art/concepts/regional-architecture-v1/inspector.html",
+      "manifest": "art/source/regional-architecture-v1/generation.json",
+      "approval": "Owner approved all three selected 2D paintings on 2026-12-01; model/gameplay review remains.",
+      "action": "model_from_source",
+      "priority": 48,
+      "notes": "Pipe-axis mount; appearance candidate only. Reconstruct hollow flanges and open wheel spokes, keep valve chamber opaque. No new interaction or water-control rule. Do not replace the existing sluice/flow gate. Coordinated Claude conversion only. See docs/regional-architecture-sources.md."
+    },
+    {
+      "id": "architecture.source.waterworks-silt-culvert",
+      "name": "Silt-choked culvert mouth",
+      "category": "props",
+      "regions": [
+        "Drowned Galleries"
+      ],
+      "status": "source",
+      "format": "Source painting",
+      "scene": null,
+      "models": [],
+      "aliases": [],
+      "source": "art/source/regional-architecture-v1/waterworks-silt-culvert.png",
+      "thumbnail": "art/source/regional-architecture-v1/waterworks-silt-culvert.png",
+      "thumbnail_role": "Owner-approved 2D source, not a model render",
+      "review": "art/concepts/regional-architecture-v1/inspector.html",
+      "manifest": "art/source/regional-architecture-v1/generation.json",
+      "approval": "Owner approved all three selected 2D paintings on 2026-12-01; model/gameplay review remains.",
+      "action": "model_from_source",
+      "priority": 48,
+      "notes": "Wall/floor-edge mount; blocked appearance candidate. Connected silt wedge and invert. No automatic clearing/traversal rule; caller selects actual passage state. Existing 3D gate machinery remains. Coordinated Claude conversion only. See docs/regional-architecture-sources.md."
     }
   ],
   "concepts": [

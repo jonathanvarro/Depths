@@ -59,6 +59,17 @@ Templates > Download and Install; already installed on the owner's PC).
 
 ## Project structure
 
+- Regional architectural source batch adds three original built-in image_gen
+  paintings in `art/source/regional-architecture-v1`: collapsed City roof,
+  corroded waterworks valve and silt-choked culvert. Single whole objects in
+  three-quarter views with unchanged alpha; exact prompts/hashes and a retained
+  unselected valve framing trial are recorded. Review
+  `art/concepts/regional-architecture-v1/inspector.html`; handoff
+  `docs/regional-architecture-sources.md`. Owner approved all three selected
+  2D sources on 2026-12-01; coordinated Claude conversion remains. The unselected
+  valve trial is not approved. No model, placement, interaction,
+  lore, save or equipment changes. City equipment icons still wait for a list.
+
 - #339 adds source-only sharper Jail/Execution art: six character revisions,
   five modular props, two blood-stained albedo candidates and three alpha decals.
   Review art/concepts/jail-execution-sharp-v2/inspector.html; immutable built-in

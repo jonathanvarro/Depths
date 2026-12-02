@@ -1,0 +1,84 @@
+{
+  "method": "built-in image_gen",
+  "stage": "owner-approved 2D sources; coordinated Claude conversion pending",
+  "assets": [
+    {
+      "id": "city-collapsed-roof",
+      "name": "Collapsed City roof section",
+      "region": "Buried City",
+      "prompt": "Use case: stylized-concept. Asset type: original painted source for image-to-3D reconstruction for Depths, a dark grounded dungeon crawler. Paint exactly ONE complete solid object, whole and uncropped, centred in ONE clear three-quarter view with generous transparent margins. Genuine transparent alpha background. Worn muted hand-painted materials, crisp readable construction, clear neutral even lighting, material detail without photoreal noise. No environment, scenery, ground plane, display plinth, cast shadow, scale figure, character, words, labels, watermark, additional views or detached sample pieces. No water, flame, glow, mist or smoke. Broad connected forms that will reconstruct cleanly; no fragile dangling cords. Subject: a single broken section of a low pitched ancient stone-slab roof, suitable for a ruined house buried inside a cavern. A short compact roof module with six to eight thick overlapping grey-buff limestone slabs on two heavy weathered dark timber beams; show a substantial irregular collapsed right edge exposing the solid beam ends. Dusty warm buff plaster on the surviving fascia; a restrained recessed stepped-diamond band relates it to the City's doors. Several slabs shifted but attached, chipped slab corners, deep broad cracks and compacted dry ochre silt caught along the lower roof lip. Clearly an architectural roof fragment, not a tiny complete house, pile of loose stones or roof sticking out of a landscape. Nothing behind or below the object; show its underside enough to explain thickness.",
+      "generated_path": "C:/Users/jonat/.codex/generated_images/01a14858-bf41-7241-a1a3-335ffc204971/exec-55a1f39a-c33f-4861-8a56-2c50aef279eb.png",
+      "source": "art/source/regional-architecture-v1/city-collapsed-roof.png",
+      "handoff": "Roof/wall-edge mount; proposed compact nonwalkable module. Author continuous load-bearing support, separate major slab fractures from texture. Actual roof height, collision and cavern-rock overlap need measured production fitting.",
+      "sha256": "b2a9ea86daff2b43decaeaeb2c9a782a4bef3f3e74d813c1e690b1dafeddfc03",
+      "image_size": [
+        1536,
+        1024
+      ],
+      "alpha_bbox_gt8": [
+        37,
+        116,
+        1481,
+        939
+      ],
+      "source_approval": "approved 2026-12-01"
+    },
+    {
+      "id": "waterworks-valve",
+      "name": "Corroded waterworks valve",
+      "region": "Drowned Galleries",
+      "prompt": "Edit this valve source painting only to give it generous transparent margins. Keep the exact same valve design, proportions, materials, colour, corrosion and three-quarter view. Fit the ENTIRE unchanged object within the central 75% of the canvas, with at least 10% completely transparent margin above the handwheel and below the flanges and clear transparent space on both sides. Whole uncropped object. Genuine transparent alpha background, no background or ground, cast shadow, labels or extra objects. Do not add or remove any parts.",
+      "generated_path": "C:/Users/jonat/.codex/generated_images/01a14858-bf41-7241-a1a3-335ffc204971/exec-7ecdfad1-4575-460a-8aef-404c20f51f6e.png",
+      "source": "art/source/regional-architecture-v1/waterworks-valve.png",
+      "history": [
+        {
+          "generated_path": "C:/Users/jonat/.codex/generated_images/01a14858-bf41-7241-a1a3-335ffc204971/exec-e303ca42-520e-4870-9e40-f18d83c2f350.png",
+          "prompt": "Use case: stylized-concept. Asset type: original painted source for image-to-3D reconstruction for Depths, a dark grounded dungeon crawler. Paint exactly ONE complete solid object, whole and uncropped, centred in ONE clear three-quarter view with generous transparent margins. Genuine transparent alpha background. Worn muted hand-painted materials, crisp readable construction, clear neutral even lighting, material detail without photoreal noise. No environment, scenery, ground plane, display plinth, cast shadow, scale figure, character, words, labels, watermark, additional views or detached sample pieces. No water, flame, glow, mist or smoke. Broad connected forms that will reconstruct cleanly; no fragile dangling cords. Subject: one compact manual shutoff valve assembly on a short thick horizontal cast-iron pipe spool, with two broad flanges and a vertical stem topped by a sturdy circular four-spoke handwheel. Show hollow pipe opening at the near end and enough side to read the valve chamber. Dark brown-black corroded iron, irregular dull reddish rust, lime crust, old olive-grey deposits in recesses, worn metal on the wheel rim; restrained muted ochre paint residue. Wheel and stem whole and functional in appearance, substantial broad spokes, chunky connected components, no loose chain or thin wires, no modern logo or pressure gauge. Simple heavy preindustrial waterworks construction; not a sluice gate or machinery diorama. No water.",
+          "disposition": "retained framing trial; selected sibling adds margin",
+          "sha256": "ec92bc4cab5899705105f203e2a2bc53f09893257b2228c9c166fb2a602b9f73",
+          "retained_source": "art/source/regional-architecture-v1/waterworks-valve-framing-trial.png"
+        }
+      ],
+      "reference": "C:/Users/jonat/.codex/generated_images/01a14858-bf41-7241-a1a3-335ffc204971/exec-e303ca42-520e-4870-9e40-f18d83c2f350.png",
+      "handoff": "Pipe-axis mount; appearance candidate only. Reconstruct hollow flanges and open wheel spokes, keep valve chamber opaque. No new interaction or water-control rule. Do not replace the existing sluice/flow gate.",
+      "sha256": "6f183b686fa75b723df587406aa703c0e4f55710509b4f5935caff224eef1e62",
+      "image_size": [
+        1536,
+        1024
+      ],
+      "alpha_bbox_gt8": [
+        344,
+        84,
+        1188,
+        929
+      ],
+      "source_approval": "approved 2026-12-01"
+    },
+    {
+      "id": "waterworks-silt-culvert",
+      "name": "Silt-choked culvert mouth",
+      "region": "Drowned Galleries",
+      "prompt": "Use case: stylized-concept. Asset type: original painted source for image-to-3D reconstruction for Depths, a dark grounded dungeon crawler. Paint exactly ONE complete solid object, whole and uncropped, centred in ONE clear three-quarter view with generous transparent margins. Genuine transparent alpha background. Worn muted hand-painted materials, crisp readable construction, clear neutral even lighting, material detail without photoreal noise. No environment, scenery, ground plane, display plinth, cast shadow, scale figure, character, words, labels, watermark, additional views or detached sample pieces. No water, flame, glow, mist or smoke. Broad connected forms that will reconstruct cleanly; no fragile dangling cords. Subject: one small modular collapsed stone culvert mouth: a squat semicircular arch of heavy waterworn dark slate-grey masonry blocks, the short tunnel throat visibly filled almost to its crown by one broad solid wedge of dried grey-ochre compacted silt and embedded broken masonry. The blocked entrance must read clearly, with a small dark recess under the arch top, not an open traversable doorway. An upper-right arch block broken away and adjoining stones sagging, but all supported and connected. Mineral tide bands and dull brown iron stains. A short integral stone invert only, contained tightly within the culvert footprint, not a terrain disk or scenic ground. Three-quarter view reveals a short shallow side depth. No protruding roots, vegetation, pipes, water, loose floating debris or extra separate objects.",
+      "generated_path": "C:/Users/jonat/.codex/generated_images/01a14858-bf41-7241-a1a3-335ffc204971/exec-240629a2-016a-45db-85da-dba01ebeb8da.png",
+      "source": "art/source/regional-architecture-v1/waterworks-silt-culvert.png",
+      "handoff": "Wall/floor-edge mount; blocked appearance candidate. Connected silt wedge and invert. No automatic clearing/traversal rule; caller selects actual passage state. Existing 3D gate machinery remains.",
+      "sha256": "55c56e68e9890b93aac01624be2a66fda3564716623818bf35bbc11bbb53528c",
+      "image_size": [
+        1536,
+        1024
+      ],
+      "alpha_bbox_gt8": [
+        165,
+        79,
+        1375,
+        975
+      ],
+      "source_approval": "approved 2026-12-01"
+    }
+  ],
+  "source_approval": {
+    "date": "2026-12-01",
+    "evidence": "Owner replied Approved after the three-source delivery",
+    "scope": "Three selected 2D paintings only; not unselected valve trial, models, placements or gameplay"
+  }
+}
