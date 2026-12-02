@@ -119,7 +119,7 @@ After H10 the archway collapses and throws the party back to the present (approv
 story, step 7). The past can't be visited again; the finale happens in the present
 sanctuary.
 
-## 6. When it goes wrong
+## 6. When it goes wrong (owner chose B, 2026-12-02)
 
 This is the decision that most needs the owner, because it touches the game's
 normal risk. Two workable rules:
@@ -128,7 +128,7 @@ normal risk. Two workable rules:
   else. Main heroes wake at the surface camp; other fallen heroes are lost (their
   bodies can't be fetched from a buried century). The mission stays open and can
   be tried again by a new party.
-- **B. Carried out (the owner's proposal, recommended).** Defenders drag the
+- **B. Carried out (the owner's proposal; owner chose B, 2026-12-02).** Defenders drag the
   beaten party back to the **Sanctuary**, where they wake healed, **by renewal,
   without being asked**. The price is real:
   - **The mission is failed for good.** The person or place it would have saved is
@@ -171,10 +171,13 @@ owner has played this slice.
 
 ## Decisions for the owner
 
-1. **When a party is beaten in the past:** A (normal rules) or B (carried out to
-   the Sanctuary, mission lost, recommended)?
-2. **Can heroes die for good in the past?** Recommended: yes in a fight that's lost
-   outright under rule A. Under rule B everyone is carried out, so no one dies.
+1. ~~When a party is beaten in the past~~ **Decided 2026-12-02: B, carried out.**
+   Defenders bring the beaten party to the Sanctuary, healed by renewal unasked; the
+   mission is failed for good and its finds are lost; the healing counts as a
+   Sanctuary treatment.
+2. **Can heroes die for good in the past?** Under rule B everyone in a beaten party
+   is carried out. Recommended: no one dies from a lost fight in the past; the cost
+   is the failed mission and the Sanctuary's price.
 3. **Money:** the same gold in the past (recommended, simplest), or a separate
    coin?
 4. **The Sanctuary at first:** free and heals everything, lasting injuries
