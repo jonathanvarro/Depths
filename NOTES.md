@@ -13,6 +13,11 @@ Format:
 
 ---
 
+## 2026-12-02 – Claude (owner review of the story props)
+- Did: recorded the owner's review: the lower water gate and goblin stash 3D models are approved; the seated keeper stays as an interim static figure. Registry approvals and `docs/story-props-3d.md` updated.
+- Next: #346: if the keeper ever moves around, make a rigged keeper model animated into the seated/lying pose (keep the sculpt as fallback).
+- Watch out: nothing new.
+
 ## 2026-12-02 – Claude (story props in 3D: water gate, wounded keeper, goblin stash, #341/#343)
 - Did: converted #341's lower water gate and seated keeper and #343's closed/searched goblin stash into `art/props/story-props-3d-v1` and bound them: `quest_lower_gate.tres` (and `tools/story/build_packages.gd`), `quest_keeper.tres` (replacing the borrowed fallen traveller), `chest_goblin_stash.tres`. The stash is one scene with both models and the container `state` API, so looted stashes show searched; `Main.DAMP_PROPS` maps the new path to the wet stash too. TripoSG shattered the gate (160–300 separate shells over four seeds and octree 9), so its shape is authored in Blender from bevelled blocks (`tools/story_props_3d/build_gate.py`) with per-piece colours measured from the painting. Keeper uses a new plain matte surface (`plain.tres`). Old scenes retained. Registry updated; doc `docs/story-props-3d.md`.
 - Validation: `tools/story_props_3d/check.gd` headless 54/0; native Mobile on the hidden desktop 71/0 with 17 captures (`build/local-story-props-v1/native`). `damp_sites_check`, `quest_sites_check`, `event_prep_check` pass.

@@ -58,6 +58,7 @@ Existing `damp_sites_check`, `quest_sites_check` and `event_prep_check` pass.
 
 ## Still to do
 
-- Owner review of the three models (the gate is the most different from the painting's carved
-  detail: the meander relief is not modelled, only its colour).
+- Owner review (2026-12-02): the gate and stash are approved. The keeper is fine for now, but
+  if she ever moves around (walks, follows the party), she should become a rigged keeper model
+  animated into the seated/lying pose, not this fixed sculpt (#346).
 - No physical iPhone check yet.
