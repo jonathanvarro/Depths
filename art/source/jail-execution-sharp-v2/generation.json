@@ -1,0 +1,572 @@
+{
+  "issue": 339,
+  "date": "2026-12-01",
+  "method": "built-in image_gen",
+  "scope": "16 selected source proposals, including owner feedback revisions; earlier selections retained",
+  "assets": [
+    {
+      "id": "01-shackled",
+      "title": "Shackled · diseased undead revision",
+      "category": "character",
+      "transparent": true,
+      "reference": "E:\\GitHub\\Depths\\build\\execution-art-checkout\\art\\source\\jail-execution-sharp-v2\\01-shackled.png",
+      "prompt": "Use case: precise-object-edit. Edit target: the attached Shackled character. Preserve the powerful accepted silhouette EXACTLY: crouching long-forearmed adult humanoid, sack-covered face, sharply spiked timber shoulder yoke, short pointed iron wrist cuffs, rough modest knee-length cloth and one ankle weight on short chunky chain. Preserve coherent anatomy of two arms/two legs and five fingers each hand. Change ONLY exposed body condition and surface wear to unmistakably diseased UNDEAD. The current figure looks too clean and healthy: replace warm pink healthy skin with cold ashen grey, sickly desaturated yellow-green mottling, bruised purple pooling at joints, dark branching superficial veins, a few small dry crusted lesions, blackened nails and ingrained filth. Make forearms/shoulders subtly more wasted and tendon-bound, hands skeletal, but keep pose/proportions and bony crouching strength. No exposed viscera or large open wounds, no cartoon zombie, no glow. Dirty sweat-darkened cloth and sack, grime under cuffs and around ankles. Retain fine grounded painterly material quality and readable dark fantasy form, matte skin, rusty iron, charcoal brown timber, oatmeal rags. One WHOLE uncropped character in one three-quarter view on TRUE transparent alpha. Every spike tip, foot, finger and weight fully visible with at least 5 percent clear margin on all sides. No background, scenery, ground plane, ground shadow, gradient halo, text, scale figure, inset, second view, flames, mist or magical effects.",
+      "generated_path": "C:\\Users\\jonat\\.codex\\generated_images\\01a14858-bf41-7241-a1a3-335ffc204971\\exec-479717ba-e33a-4ffc-9ca4-8d000fec6263.png",
+      "source": "art/source/jail-execution-sharp-v3/01-shackled-diseased.png",
+      "status": "source_art_approved",
+      "sha256": "ba6558580ee2dead448746123c928c9e442bc80d7889ac30df622618b1eda720",
+      "reference_workspace": "art/source/jail-execution-sharp-v2/01-shackled.png",
+      "reference_sha256": "6b2557c059734e732e2cc27033ffbc91f31cdd068497f7ba7cf801e5e93b0a06",
+      "image_size": [
+        1536,
+        1024
+      ],
+      "alpha_bbox_gt8": [
+        180,
+        9,
+        1363,
+        1017
+      ],
+      "supersedes_source": "art/source/jail-execution-sharp-v2/01-shackled.png",
+      "review_note": "Owner approved diseased/undead skin and source",
+      "approval": {
+        "by": "owner",
+        "date": "2026-12-01",
+        "scope": "2D source art and selected character appearances; not models or combat rules"
+      }
+    },
+    {
+      "id": "02-gaoler",
+      "title": "Gaoler",
+      "category": "character",
+      "transparent": true,
+      "reference": "E:/GitHub/Depths/build/execution-art-checkout/art/concepts/jail-execution-v1/02-gaoler.png",
+      "prompt": "Use case: stylized-concept. Original dark fantasy production source painting, grounded worn materials and fine painterly texture, restrained realistic anatomy, readable broad forms. One whole uncropped subject in a single three-quarter view, generous transparent margin all around including spike tips and feet. Truly transparent alpha background. No background, floor, ground shadow, scenery, labels, text, scale figures, rear view, inset or second subject. Neutral diffuse studio illumination, no flames, glow, mist or magical effects. Charcoal and rust iron, rough timber, dirty oatmeal cloth, umber leather and oxblood accents. Keep loose cords/fringe minimal and chains short and chunky. Strong elongated sharp metal with a few conspicuous long tapering spikes, broad solid roots and clean pointed tips, rather than many tiny pins. This sharp identity is essential. One connected assembled subject suitable as a foundation for image-to-3D; do not blunt the spikes.\nInput image: accepted character identity/material/role reference, specifically its MAIN figure only. Reimagine with the following sharper metal correction. Remove all other views and parchment from the reference.\nPreserve the reference's stocky heavy goblin guard, olive-grey ears/hands, closed iron face mask, breastplate, charcoal short cloak, belt keys, boots. Rectangular shield in HIS LEFT hand, short cleaver in HIS RIGHT. Restore an aggressive silhouette: shield has three substantial long tapered iron edge spikes, one tall narrow iron ridge on helmet and long outward pauldron points. Heavy blunt shield mass with razor pointed attachments, not decorative pin clutter. Distinguish from Headsman: compact armored guard, shield and cleaver.",
+      "generated_path": "C:\\Users\\jonat\\.codex\\generated_images\\01a14858-bf41-7241-a1a3-335ffc204971\\exec-2946ca0b-3e04-46df-83fa-140b4d1ada76.png",
+      "source": "art/source/jail-execution-sharp-v2/02-gaoler.png",
+      "status": "source_art_approved",
+      "sha256": "bfaf3c44103134def40a27bab1915392ac49e65f489050a76d73808add539ab3",
+      "reference_workspace": "art/concepts/jail-execution-v1/02-gaoler.png",
+      "reference_sha256": "3b44f5a1032d9b79d436a1a189e6a6684a213b6f7fabffabf15fe3f3e044188f",
+      "image_size": [
+        1148,
+        1370
+      ],
+      "alpha_bbox_gt8": [
+        100,
+        16,
+        1114,
+        1331
+      ],
+      "approval": {
+        "by": "owner",
+        "date": "2026-12-01",
+        "scope": "2D source art and selected character appearances; not models or combat rules"
+      },
+      "review_note": "Owner approved source artwork; production model/material review remains"
+    },
+    {
+      "id": "03-overseer",
+      "title": "Goblin Overseer",
+      "category": "character",
+      "transparent": true,
+      "reference": "E:/GitHub/Depths/build/execution-art-checkout/art/concepts/jail-execution-v1/03-overseer.png",
+      "prompt": "Use case: stylized-concept. Original dark fantasy production source painting, grounded worn materials and fine painterly texture, restrained realistic anatomy, readable broad forms. One whole uncropped subject in a single three-quarter view, generous transparent margin all around including spike tips and feet. Truly transparent alpha background. No background, floor, ground shadow, scenery, labels, text, scale figures, rear view, inset or second subject. Neutral diffuse studio illumination, no flames, glow, mist or magical effects. Charcoal and rust iron, rough timber, dirty oatmeal cloth, umber leather and oxblood accents. Keep loose cords/fringe minimal and chains short and chunky. Strong elongated sharp metal with a few conspicuous long tapering spikes, broad solid roots and clean pointed tips, rather than many tiny pins. This sharp identity is essential. One connected assembled subject suitable as a foundation for image-to-3D; do not blunt the spikes.\nInput image: accepted character identity/material/role reference, specifically its MAIN figure only. Reimagine with the following sharper metal correction. Remove all other views and parchment from the reference.\nPreserve the reference's lean older goblin prison authority, long ears, lined olive face, leather tunic, one dirty fur shoulder, black stole, few keys/tally tokens/bells. Upright cell-bar staff in one hand with a tall narrow pointed cage finial, two elongated iron spear prongs and restrained bone token; other hand holds one tally token. Sharply tapered metal shoulder fittings. Upright lean silhouette, prison ritual keeper, no forest roots/antlers, no glow. No extra objects loose beside him.",
+      "generated_path": "C:\\Users\\jonat\\.codex\\generated_images\\01a14858-bf41-7241-a1a3-335ffc204971\\exec-5cd08687-cf61-4b35-a4b6-0ed9b98fa49d.png",
+      "source": "art/source/jail-execution-sharp-v2/03-overseer.png",
+      "status": "source_art_approved",
+      "sha256": "0b453a6eaae5ea8a9519ee3353d60682101f8c2eeb5f186360342263fb9ed9a5",
+      "reference_workspace": "art/concepts/jail-execution-v1/03-overseer.png",
+      "reference_sha256": "c63266cf7fc1f4c8bdac5fa1107b16c4c531a0dcae1487b3faf5c6424ebf191c",
+      "image_size": [
+        1024,
+        1536
+      ],
+      "alpha_bbox_gt8": [
+        171,
+        9,
+        869,
+        1528
+      ],
+      "approval": {
+        "by": "owner",
+        "date": "2026-12-01",
+        "scope": "2D source art and selected character appearances; not models or combat rules"
+      },
+      "review_note": "Owner approved source artwork; production model/material review remains"
+    },
+    {
+      "id": "04-caged-witness",
+      "title": "The Caged",
+      "category": "character",
+      "transparent": true,
+      "reference": "E:\\GitHub\\Depths\\build\\execution-art-checkout\\art\\source\\jail-execution-sharp-v2\\04-caged-witness.png",
+      "prompt": "Use case: precise-object-edit. Use the attached character as a reference for its tall spiked iron head cage, worn prison coat, shackles and material quality. REIMAGINE its role from passive seated human witness into THE CAGED, a hostile skeletal UNDEAD Jail encounter. ONE whole full-body adult undead creature in a single three-quarter view. Remove stool completely. Change pose to standing with bent knees, hunched shoulders and an ominous forward lean, weight planted on both feet; one bony hand reaching toward the viewer and the other clawlike hand gripping an outer cage bar. Coherent skeleton anatomy, exactly two arms/two legs and five fingers on each hand. The head is a clearly recognizable weathered yellow-grey human SKULL inside the cage, hollow deep black sockets, exposed teeth and crooked slightly open jaw; no living human face or hair. Tall narrow cylindrical iron cage with long severe lancet-pointed crown uprights, thick iron collar and broad attachment roots; preserve conspicuous elongated sharp metal. Filthy torn dark umber knee-length coat over rough oatmeal prisoner rags and decayed grey-green scraps of skin, skeletal wrists/hands, worn wrapped feet with exposed bony toes. Short heavy rusty cuffs and one short broken ankle chain, no floating chains or thin fringe. Readable gothic dungeon horror, tangible grounded painterly materials, cold bone and matte cadaverous skin, dark rust and grime, no shiny collectible aesthetic. No fresh injury scene, blood spray or viscera, no glowing eyes or magic effects. Whole creature completely UNCROPPED, all spike tips, fingertips, feet and chain within generous at least 5 percent clear margin. TRUE transparent alpha background, no backdrop, gradient halo, ground plane, cast ground shadow, scenery, scale figure, text, labels, extra objects, rear view or second figure. Entire assembled subject suitable as a local 3D foundation; no separate skull beside it.",
+      "generated_path": "C:\\Users\\jonat\\.codex\\generated_images\\01a14858-bf41-7241-a1a3-335ffc204971\\exec-32b7bb0d-e4f2-4160-927d-d94fdc81bdce.png",
+      "source": "art/source/jail-execution-sharp-v3/04-the-caged-undead.png",
+      "status": "source_art_approved",
+      "sha256": "b0fbcb37067c24246fedab86306fb1c9e788054ae8c527f34c662a44c280df7c",
+      "reference_workspace": "art/source/jail-execution-sharp-v2/04-caged-witness.png",
+      "reference_sha256": "ae68b75a8ced8f69343d74a593dafc3dae970be12f2368ccdc4408a919f82a59",
+      "image_size": [
+        1024,
+        1536
+      ],
+      "alpha_bbox_gt8": [
+        93,
+        7,
+        898,
+        1522
+      ],
+      "supersedes_source": "art/source/jail-execution-sharp-v2/04-caged-witness.png",
+      "review_note": "Owner approved The Caged as hostile skeletal undead",
+      "approval": {
+        "by": "owner",
+        "date": "2026-12-01",
+        "scope": "2D source art and selected character appearances; not models or combat rules"
+      }
+    },
+    {
+      "id": "05-false-king",
+      "title": "False King",
+      "category": "character",
+      "transparent": true,
+      "reference": "E:/GitHub/Depths/build/execution-art-checkout/art/concepts/jail-execution-v1/05-false-king.png",
+      "prompt": "Use case: stylized-concept. Original dark fantasy production source painting, grounded worn materials and fine painterly texture, restrained realistic anatomy, readable broad forms. One whole uncropped subject in a single three-quarter view, generous transparent margin all around including spike tips and feet. Truly transparent alpha background. No background, floor, ground shadow, scenery, labels, text, scale figures, rear view, inset or second subject. Neutral diffuse studio illumination, no flames, glow, mist or magical effects. Charcoal and rust iron, rough timber, dirty oatmeal cloth, umber leather and oxblood accents. Keep loose cords/fringe minimal and chains short and chunky. Strong elongated sharp metal with a few conspicuous long tapering spikes, broad solid roots and clean pointed tips, rather than many tiny pins. This sharp identity is essential. One connected assembled subject suitable as a foundation for image-to-3D; do not blunt the spikes.\nInput image: accepted character identity/material/role reference, specifically its MAIN figure only. Reimagine with the following sharper metal correction. Remove all other views and parchment from the reference.\nPreserve the mature elderly male prisoner, lined face, receding grey hair, proud tired standing posture, faded burgundy mantle, brown trousers, bare adult feet. Short wooden wrist stocks at waist with practical hinges, hands intact, broken ceremonial blade held down. Replace stubby crown with a tall narrow angular iron crown with several LONG razor tapered prongs and angular half-mask with elongated pointed nose/beak. Plain weathered iron with restrained old gilding, no royal pristine fantasy armor. Dignified suspicious expression, not attack pose. No wounds. Whole stock, blade and feet visible.",
+      "generated_path": "C:\\Users\\jonat\\.codex\\generated_images\\01a14858-bf41-7241-a1a3-335ffc204971\\exec-7485f884-8a86-49d2-8b43-f8f6de608c0d.png",
+      "source": "art/source/jail-execution-sharp-v2/05-false-king.png",
+      "status": "source_art_approved",
+      "sha256": "881344df651fb2c0310f09feb3404f54126c696cb1668c812f0d64da30b3e3a2",
+      "reference_workspace": "art/concepts/jail-execution-v1/05-false-king.png",
+      "reference_sha256": "73787852e577259d28c267f21c56bd4d4e525a1edc40b0ddaf9537b1bc56e0d8",
+      "image_size": [
+        1024,
+        1536
+      ],
+      "alpha_bbox_gt8": [
+        80,
+        4,
+        800,
+        1526
+      ],
+      "approval": {
+        "by": "owner",
+        "date": "2026-12-01",
+        "scope": "2D source art and selected character appearances; not models or combat rules"
+      },
+      "review_note": "Owner approved source artwork; production model/material review remains"
+    },
+    {
+      "id": "06-headsman",
+      "title": "The Executioner · undead skin study",
+      "category": "character",
+      "transparent": true,
+      "reference": "E:\\GitHub\\Depths\\build\\execution-art-checkout\\art\\source\\jail-execution-sharp-v2\\06-headsman.png",
+      "prompt": "Use case: precise-object-edit. Edit target: the attached massive executioner boss character, now called THE EXECUTIONER. Preserve EXACT accepted silhouette, massive working strength and gear: tall tapered sharp iron hood with side flanges and narrow grille, broad shoulders and two deliberate long shoulder spikes, coarse shoulder mantle, oxblood-stained leather apron, belt, boots, gloves and one huge broad pointed two-handed axe held low across body. Preserve anatomy, strong arms, coherent hand grips and all metal design. This is a SKIN PALETTE STUDY: replace healthy pink/tan exposed arms and upper chest with diseased UNDEAD flesh, cold corpse-grey with muted desaturated green undertone, patchy yellowed pallor, purplish bruised veins, a few small dry crusted lesions and embedded soot. Clearly cadaverous without losing boss mass; thick dead powerful muscle rather than skinny zombie or bloated comic monster. No bright goblin green, no change into orc/goblin, no exposed viscera/large wounds. Worn matte skin, no bright specular skin sheen or eye glow. Keep existing leather, iron and blood palette, high quality grounded painterly dark fantasy. SINGLE whole uncropped character in one three-quarter view on TRUE alpha transparency, no background, scenery, ground plane or shadow, gradient halo, labels/text, scale figures, other views, flames/glow/mist. Keep complete axe haft/blade, boots and tallest hood tip inside generous 5 percent clear margin on EVERY side. No lettering in picture.",
+      "generated_path": "C:\\Users\\jonat\\.codex\\generated_images\\01a14858-bf41-7241-a1a3-335ffc204971\\exec-5e97b37c-d5e7-4697-96d9-13ed944811b2.png",
+      "source": "art/source/jail-execution-sharp-v3/06-executioner-undead-study.png",
+      "status": "source_art_approved",
+      "sha256": "46af46b440db85807c43659475041a31befa70fc8f392ce0db7b5038b97f5ee0",
+      "reference_workspace": "art/source/jail-execution-sharp-v2/06-headsman.png",
+      "reference_sha256": "d254e2d39c82978c4bf53104c1227fb06f920a86d4133b862b6ea1ff1f1ee7ad",
+      "image_size": [
+        1024,
+        1536
+      ],
+      "alpha_bbox_gt8": [
+        13,
+        8,
+        1016,
+        1529
+      ],
+      "supersedes_source": "art/source/jail-execution-sharp-v2/06-headsman.png",
+      "review_note": "Owner approved The Executioner name, Jail boss role and undead skin",
+      "approval": {
+        "by": "owner",
+        "date": "2026-12-01",
+        "scope": "2D source art and selected character appearances; not models or combat rules"
+      }
+    },
+    {
+      "id": "07-execution-block",
+      "title": "Execution block",
+      "category": "prop",
+      "transparent": true,
+      "prompt": "Use case: stylized-concept. An original dark fantasy dungeon production source painting for Depths Execution Halls. One complete assembled object, whole and uncropped with generous margin, SINGLE three-quarter view. True transparent alpha background, no scenery, floor/ground plane, cast ground shadow, scale figures, labels, lettering, insets, separate loose objects or extra views. Detailed worn painterly materials consistent with rusted forged iron, rough dark timber, cold charcoal stone, deep brown oxblood stains and limited dark crimson fresher stains. Severe utilitarian prison craftsmanship, long tapering metal and sharp points in a few strong readable forms. Neutral diffuse lighting. No victims, body parts, flames, glow, mist, water or fluid effects. Simplify rope loops/chain/fittings; broad anchored detail suitable for local image-to-3D foundations. Blood is painted staining on the object, substantial and visible without an active injury scene.\nSubject: A squat heavy execution chopping block: broad dark oak stump with a deeply cut flat top, blunt sloped neck-rest recess along front edge, thick riveted iron bands and four broad splayed timber feet. Deep layered oxblood staining on top and down grain, chipped cuts, worn working object. No axe or tools beside/on it. No head or person. Show whole object top and two sides.",
+      "generated_path": "C:\\Users\\jonat\\.codex\\generated_images\\01a14858-bf41-7241-a1a3-335ffc204971\\exec-3f027aae-8a91-41ed-9e30-f308d7de46d3.png",
+      "source": "art/source/jail-execution-sharp-v2/07-execution-block.png",
+      "status": "source_art_approved",
+      "sha256": "7ba7fbe6aa1c009e5443cd7cacd6c2dc8c0e584ed7b25fac8fa02933ecb5b76f",
+      "image_size": [
+        1536,
+        1024
+      ],
+      "alpha_bbox_gt8": [
+        82,
+        8,
+        1447,
+        1017
+      ],
+      "approval": {
+        "by": "owner",
+        "date": "2026-12-01",
+        "scope": "2D source art and selected character appearances; not models or combat rules"
+      },
+      "review_note": "Owner approved source artwork; production model/material review remains"
+    },
+    {
+      "id": "08-gallows-frame",
+      "title": "Gallows frame",
+      "category": "prop",
+      "transparent": true,
+      "prompt": "Use case: precise-object-edit. Edit target: the single attached gallows fixture. Preserve this exact object, style, materials, rope, staining and sharp metal. Reframe it smaller so the WHOLE fixture fits COMFORTABLY inside the canvas with 8 percent genuinely TRANSPARENT margin on ALL FOUR sides. Reconstruct the complete sharp top spike tip; do not clip any finial or footing. One whole assembled object, single three-quarter view, true alpha background. No ground, ground shadow, gradient backdrop, extra objects, labels, alternate views. Keep full noose and every foot within margin.",
+      "generated_path": "C:\\Users\\jonat\\.codex\\generated_images\\01a14858-bf41-7241-a1a3-335ffc204971\\exec-978bddd3-d4b4-48b7-ba72-42617491216e.png",
+      "original_generation": {
+        "prompt": "Use case: stylized-concept. An original dark fantasy dungeon production source painting for Depths Execution Halls. One complete assembled object, whole and uncropped with generous margin, SINGLE three-quarter view. True transparent alpha background, no scenery, floor/ground plane, cast ground shadow, scale figures, labels, lettering, insets, separate loose objects or extra views. Detailed worn painterly materials consistent with rusted forged iron, rough dark timber, cold charcoal stone, deep brown oxblood stains and limited dark crimson fresher stains. Severe utilitarian prison craftsmanship, long tapering metal and sharp points in a few strong readable forms. Neutral diffuse lighting. No victims, body parts, flames, glow, mist, water or fluid effects. Simplify rope loops/chain/fittings; broad anchored detail suitable for local image-to-3D foundations. Blood is painted staining on the object, substantial and visible without an active injury scene.\nSubject: A complete freestanding compact timber gallows fixture: two tall square posts on broad joined splayed footings, single overhead crossbeam and diagonal braces, large forged iron corner straps tapering into pointed finials. ONE short thick simple hanging rope with one plainly readable oval noose secured to crossbeam. Solid rope, no fine fraying, no long swirls. Entire feet and highest point visible. No platform scenery, steps or corpse.",
+        "generated_path": "C:\\Users\\jonat\\.codex\\generated_images\\01a14858-bf41-7241-a1a3-335ffc204971\\exec-6da874d7-c815-48be-a7d8-6b609ce53575.png",
+        "reason": "Uppermost spike touches canvas; reframe before conversion.",
+        "source": "art/source/jail-execution-sharp-v2/iterations/08-gallows-frame-fb7bb315f7ef.png",
+        "sha256": "fb7bb315f7efef990dca498765cede7af37901d914154df32fdb8a306bf035c5"
+      },
+      "reference": "C:\\Users\\jonat\\.codex\\generated_images\\01a14858-bf41-7241-a1a3-335ffc204971\\exec-6da874d7-c815-48be-a7d8-6b609ce53575.png",
+      "source": "art/source/jail-execution-sharp-v2/08-gallows-frame.png",
+      "status": "source_art_approved",
+      "sha256": "291a029fb9c58d805bcf027c120e76783099b4221e37c128d1332780a0e10140",
+      "reference_workspace": "art/source/jail-execution-sharp-v2/iterations/08-gallows-frame-fb7bb315f7ef.png",
+      "reference_sha256": "fb7bb315f7efef990dca498765cede7af37901d914154df32fdb8a306bf035c5",
+      "image_size": [
+        1312,
+        1199
+      ],
+      "alpha_bbox_gt8": [
+        150,
+        94,
+        1156,
+        1090
+      ],
+      "approval": {
+        "by": "owner",
+        "date": "2026-12-01",
+        "scope": "2D source art and selected character appearances; not models or combat rules"
+      },
+      "review_note": "Owner approved source artwork; production model/material review remains"
+    },
+    {
+      "id": "09-pike-fixture",
+      "title": "Pike fixture",
+      "category": "prop",
+      "transparent": true,
+      "prompt": "Use case: stylized-concept. An original dark fantasy dungeon production source painting for Depths Execution Halls. One complete assembled object, whole and uncropped with generous margin, SINGLE three-quarter view. True transparent alpha background, no scenery, floor/ground plane, cast ground shadow, scale figures, labels, lettering, insets, separate loose objects or extra views. Detailed worn painterly materials consistent with rusted forged iron, rough dark timber, cold charcoal stone, deep brown oxblood stains and limited dark crimson fresher stains. Severe utilitarian prison craftsmanship, long tapering metal and sharp points in a few strong readable forms. Neutral diffuse lighting. No victims, body parts, flames, glow, mist, water or fluid effects. Simplify rope loops/chain/fittings; broad anchored detail suitable for local image-to-3D foundations. Blood is painted staining on the object, substantial and visible without an active injury scene.\nSubject: A single freestanding low iron stand holding THREE upright prison pikes rigidly fixed in a broad integral rectangular foot base. Central pike taller than flanking pair, long narrow lancet shaped pointed heads with broad metal roots and dark worn shafts, inward secure brackets; menacing elongated sharp metal silhouette. Very few components, no clutter or heads. Dark dried blood stains concentrated around metal tips and upper shafts. Entire fixture and base visible.",
+      "generated_path": "C:\\Users\\jonat\\.codex\\generated_images\\01a14858-bf41-7241-a1a3-335ffc204971\\exec-ad5d2630-b5e6-4f5c-aa3a-3c6e859184e6.png",
+      "source": "art/source/jail-execution-sharp-v2/09-pike-fixture.png",
+      "status": "source_art_approved",
+      "sha256": "1e1236ad7db0bc412f37197feec4fa926551f4a031b4bfd220b2dc3510d82dc2",
+      "image_size": [
+        1024,
+        1536
+      ],
+      "alpha_bbox_gt8": [
+        106,
+        10,
+        915,
+        1515
+      ],
+      "approval": {
+        "by": "owner",
+        "date": "2026-12-01",
+        "scope": "2D source art and selected character appearances; not models or combat rules"
+      },
+      "review_note": "Owner approved source artwork; production model/material review remains"
+    },
+    {
+      "id": "10-tool-rack",
+      "title": "Execution tool rack",
+      "category": "prop",
+      "transparent": true,
+      "prompt": "Use case: precise-object-edit. Preserve this exact single assembled execution tool rack with three mounted tools, timber, iron, blood stains, sharp pointed caps and broad stable feet. Reframe smaller so the WHOLE object including COMPLETE top spike tips and ALL footings has 8 percent transparent margin on ALL FOUR sides. Show one three-quarter view with right-side depth clearly visible, no second view. Truly transparent alpha background, no ground, backdrop, shadow, labels or extra objects. Entire cleaver, mallet and hook remain attached to the rack in their existing places. Do not blunt the spikes.",
+      "generated_path": "C:\\Users\\jonat\\.codex\\generated_images\\01a14858-bf41-7241-a1a3-335ffc204971\\exec-09590075-e767-4eec-83a2-0547db14d6ec.png",
+      "source": "art/source/jail-execution-sharp-v2/10-tool-rack.png",
+      "status": "source_art_approved",
+      "original_generation": {
+        "prompt": "Use case: stylized-concept. An original dark fantasy dungeon production source painting for Depths Execution Halls. One complete assembled object, whole and uncropped with generous margin, SINGLE three-quarter view. True transparent alpha background, no scenery, floor/ground plane, cast ground shadow, scale figures, labels, lettering, insets, separate loose objects or extra views. Detailed worn painterly materials consistent with rusted forged iron, rough dark timber, cold charcoal stone, deep brown oxblood stains and limited dark crimson fresher stains. Severe utilitarian prison craftsmanship, long tapering metal and sharp points in a few strong readable forms. Neutral diffuse lighting. No victims, body parts, flames, glow, mist, water or fluid effects. Simplify rope loops/chain/fittings; broad anchored detail suitable for local image-to-3D foundations. Blood is painted staining on the object, substantial and visible without an active injury scene.\nSubject: A single freestanding narrow timber-and-iron tool rack, two uprights joined to a wide stable base and crossbars. THREE attached tools held securely in broad iron brackets: one broad cleaver, one short heavy mallet and one long iron hook. All tools visibly distinct, simple sturdy handles. Two long narrow pointed iron caps on uprights. Stained dark wood, rusty brackets, oxblood marks. Tools remain part of assembled rack; no loose objects beside it.",
+        "generated_path": "C:\\Users\\jonat\\.codex\\generated_images\\01a14858-bf41-7241-a1a3-335ffc204971\\exec-a5ace6eb-1d1d-43c8-8328-24691623d401.png",
+        "reason": "Top spike at canvas edge; reframe.",
+        "source": "art/source/jail-execution-sharp-v2/iterations/10-tool-rack-05b3e26faf77.png",
+        "sha256": "05b3e26faf779e0265d9ea28ec84e2cbf802a13a44d4305117b1f66d286a6e6e"
+      },
+      "reference": "C:\\Users\\jonat\\.codex\\generated_images\\01a14858-bf41-7241-a1a3-335ffc204971\\exec-a5ace6eb-1d1d-43c8-8328-24691623d401.png",
+      "sha256": "0147bdd5f92f65227939dfebeacf8fa63955c58442702e619ee7fb8a6c8e12a9",
+      "reference_workspace": "art/source/jail-execution-sharp-v2/iterations/10-tool-rack-05b3e26faf77.png",
+      "reference_sha256": "05b3e26faf779e0265d9ea28ec84e2cbf802a13a44d4305117b1f66d286a6e6e",
+      "image_size": [
+        1145,
+        1374
+      ],
+      "alpha_bbox_gt8": [
+        127,
+        85,
+        1019,
+        1275
+      ],
+      "approval": {
+        "by": "owner",
+        "date": "2026-12-01",
+        "scope": "2D source art and selected character appearances; not models or combat rules"
+      },
+      "review_note": "Owner approved source artwork; production model/material review remains"
+    },
+    {
+      "id": "11-blood-gutter",
+      "title": "Blood-gutter trough",
+      "category": "prop",
+      "transparent": true,
+      "prompt": "Use case: stylized-concept. An original dark fantasy dungeon production source painting for Depths Execution Halls. One complete assembled object, whole and uncropped with generous margin, SINGLE three-quarter view. True transparent alpha background, no scenery, floor/ground plane, cast ground shadow, scale figures, labels, lettering, insets, separate loose objects or extra views. Detailed worn painterly materials consistent with rusted forged iron, rough dark timber, cold charcoal stone, deep brown oxblood stains and limited dark crimson fresher stains. Severe utilitarian prison craftsmanship, long tapering metal and sharp points in a few strong readable forms. Neutral diffuse lighting. No victims, body parts, flames, glow, mist, water or fluid effects. Simplify rope loops/chain/fittings; broad anchored detail suitable for local image-to-3D foundations. Blood is painted staining on the object, substantial and visible without an active injury scene.\nSubject: A single short modular low stone blood-gutter trough, a thick rectangular dark grey masonry U-shaped channel open at BOTH ends, straight clean mating ends, iron-lined shallow interior and worn chipped outer faces. View top and two sides clearly. Layered thick dark dried burgundy blood deposits and limited crimson smears along inner channel and one lip; no actual liquid surface, puddle outside or effects. No surrounding floor, rocks, pipes or drainage scene. Whole module fully visible.",
+      "generated_path": "C:\\Users\\jonat\\.codex\\generated_images\\01a14858-bf41-7241-a1a3-335ffc204971\\exec-48fdd948-bada-49b8-a98d-8466aaa55c0e.png",
+      "source": "art/source/jail-execution-sharp-v2/11-blood-gutter.png",
+      "status": "source_art_approved",
+      "sha256": "0fb38d2b6e6416d9839e9a6832530653548ed765ec3573ebc076be1979b45f3d",
+      "image_size": [
+        1536,
+        1024
+      ],
+      "alpha_bbox_gt8": [
+        42,
+        10,
+        1512,
+        1015
+      ],
+      "approval": {
+        "by": "owner",
+        "date": "2026-12-01",
+        "scope": "2D source art and selected character appearances; not models or combat rules"
+      },
+      "review_note": "Owner approved source artwork; production model/material review remains"
+    },
+    {
+      "id": "12-stained-masonry",
+      "title": "Stained masonry wall",
+      "transparent": false,
+      "category": "surface",
+      "prompt": "Use case: stylized-concept. Original dark fantasy game surface master for the blood-heavy Execution Halls of Depths. Rich detailed aged staining, dark dried burgundy, brown oxidised blood and controlled deeper crimson centers. Substantial visible blood, bleak severe prison tone. No people, body parts, weapons, text, symbols, frames, grid, labels, scale figures, vignette, lighting effects or directional cast shadows. Orthographic texture/decal source, NOT a scene or three-quarter object illustration. Even neutral diffuse light and pigment colour only; no baked glossy highlights or ambient occlusion. Preserve detail without neon scarlet.\nSquare seamless-candidate full-bleed wall ALBEDO texture. Cold dark grey irregular old masonry blocks and thin grey mortar, coarse pores and chipped edges. Extensive layered oxblood splashes, gravity-driven vertical drips and broad overlapping old stains across middle and lower courses. Blood reads strongly at thumbnail size, masonry still identifiable. Flat straight-on view, NO perspective or thickness. Full opaque image edge to edge. Distribute small-scale stone grain evenly to edges, avoid unique large stain touching outer edges; aim repeatable opposing edges without tile frame.",
+      "generated_path": "C:\\Users\\jonat\\.codex\\generated_images\\01a14858-bf41-7241-a1a3-335ffc204971\\exec-daf7b9da-0802-4c28-9c87-6d2de807c012.png",
+      "source": "art/source/jail-execution-sharp-v2/12-stained-masonry.png",
+      "status": "source_art_approved",
+      "sha256": "2cc2f45a475a455948405f3ece9089b490beedcd28e7b432be12a56442092bbd",
+      "image_size": [
+        1254,
+        1254
+      ],
+      "seam_review": {
+        "left_right_mean_abs_rgb": 16.24,
+        "top_bottom_mean_abs_rgb": 23.24,
+        "status": "Not certified seamless; inspect 2x2 repeat. Repair boundary topology before runtime tiling."
+      },
+      "approval": {
+        "by": "owner",
+        "date": "2026-12-01",
+        "scope": "2D source art and selected character appearances; not models or combat rules"
+      },
+      "review_note": "Owner approved source artwork; production model/material review remains"
+    },
+    {
+      "id": "13-stained-flagstones",
+      "title": "Stained flagstone floor",
+      "transparent": false,
+      "category": "surface",
+      "prompt": "Use case: stylized-concept. Original dark fantasy game surface master for the blood-heavy Execution Halls of Depths. Rich detailed aged staining, dark dried burgundy, brown oxidised blood and controlled deeper crimson centers. Substantial visible blood, bleak severe prison tone. No people, body parts, weapons, text, symbols, frames, grid, labels, scale figures, vignette, lighting effects or directional cast shadows. Orthographic texture/decal source, NOT a scene or three-quarter object illustration. Even neutral diffuse light and pigment colour only; no baked glossy highlights or ambient occlusion. Preserve detail without neon scarlet.\nSquare seamless-candidate full-bleed floor ALBEDO texture. Dark cold grey worn flagstones, irregular broad slabs with narrow grime seams, extensive diffuse dark oxblood soaked stains, broad deep crimson patches and scuffed smear marks between slabs. Blood visibly dominates much of surface while stone remains readable. Flat top-down orthographic view, NO perspective/thickness, NO raised surface, NO liquid reflections. Full opaque image edge to edge. Keep subtle even stone grain along boundaries, no unique large stain touching outer edge; aim repeatable opposing edges without tile frame.",
+      "generated_path": "C:\\Users\\jonat\\.codex\\generated_images\\01a14858-bf41-7241-a1a3-335ffc204971\\exec-eb77febe-06f4-4d5c-ade3-6d0370429281.png",
+      "source": "art/source/jail-execution-sharp-v2/13-stained-flagstones.png",
+      "status": "source_art_approved",
+      "sha256": "fd0358044fe3aabd678cb7d693ea623c5eddfdba379d1a5999adb5177f2f1080",
+      "image_size": [
+        1254,
+        1254
+      ],
+      "seam_review": {
+        "left_right_mean_abs_rgb": 11.18,
+        "top_bottom_mean_abs_rgb": 9.52,
+        "status": "Not certified seamless; inspect 2x2 repeat. Repair boundary topology before runtime tiling."
+      },
+      "approval": {
+        "by": "owner",
+        "date": "2026-12-01",
+        "scope": "2D source art and selected character appearances; not models or combat rules"
+      },
+      "review_note": "Owner approved source artwork; production model/material review remains"
+    },
+    {
+      "id": "14-pooled-blood",
+      "title": "Pooled blood decal",
+      "transparent": true,
+      "category": "decal",
+      "prompt": "Use case: stylized-concept. Original dark fantasy game surface master for the blood-heavy Execution Halls of Depths. Rich detailed aged staining, dark dried burgundy, brown oxidised blood and controlled deeper crimson centers. Substantial visible blood, bleak severe prison tone. No people, body parts, weapons, text, symbols, frames, grid, labels, scale figures, vignette, lighting effects or directional cast shadows. Orthographic texture/decal source, NOT a scene or three-quarter object illustration. Even neutral diffuse light and pigment colour only; no baked glossy highlights or ambient occlusion. Preserve detail without neon scarlet.\nA single irregular isolated flat pooled-blood DECAL, top-down orthographic view. One broad contiguous asymmetrical rounded patch with a few short lobes, dense deep wine-red center and a thin darker brown dried rim, subtle uneven pigment mottling. Crisp natural edge with a few small nearby attached droplets, generous fully transparent margin. NO floor or underlying stone, NO mound or thickness, NO reflection/gloss highlight/shadow. True alpha background, one stain only.",
+      "generated_path": "C:\\Users\\jonat\\.codex\\generated_images\\01a14858-bf41-7241-a1a3-335ffc204971\\exec-1d508e49-fa9a-4540-8f96-5736cfcbb615.png",
+      "source": "art/source/jail-execution-sharp-v2/14-pooled-blood.png",
+      "status": "source_art_approved",
+      "sha256": "6e1474ff98b91e38496678d693c311642e51abed4324ccfa7a7b7b1204782c36",
+      "image_size": [
+        1536,
+        1024
+      ],
+      "alpha_bbox_gt8": [
+        16,
+        15,
+        1520,
+        1011
+      ],
+      "approval": {
+        "by": "owner",
+        "date": "2026-12-01",
+        "scope": "2D source art and selected character appearances; not models or combat rules"
+      },
+      "review_note": "Owner approved source artwork; production model/material review remains"
+    },
+    {
+      "id": "15-dragged-stain",
+      "title": "Dragged blood stain decal",
+      "transparent": true,
+      "category": "decal",
+      "prompt": "Use case: precise-object-edit. Preserve this EXACT single dragged blood stain silhouette, diagonal orientation, every coarse streak and generous transparent margins. Remove ALL white, pale pink and bright specular highlights inside the blood; replace them with diffuse dark burgundy pigment consistent with the nearby stain. Make it a flat albedo-only blood DECAL with dark dried brown rim, dark wine-red main pigment and subtle matte mottling, no thickness or wet shine. No lighting effects, glow, reflections, cast shadows, floor or background. Keep actual transparent alpha outside and in the gaps. Do not enlarge or crop the stain or add another shape.",
+      "generated_path": "C:\\Users\\jonat\\.codex\\generated_images\\01a14858-bf41-7241-a1a3-335ffc204971\\exec-3725b1c7-a1d1-45c2-8ea6-90403541cb8f.png",
+      "source": "art/source/jail-execution-sharp-v2/15-dragged-stain-matte.png",
+      "status": "source_art_approved",
+      "original_generation": {
+        "prompt": "Use case: precise-object-edit. Preserve the attached single dragged blood stain's exact broad diagonal silhouette, textured pigment and three long trailing streaks. Make the WHOLE stain comfortably smaller within the canvas, with 8 percent completely transparent margin around EVERY outermost speck on ALL FOUR edges. Reconstruct complete upper-left splatter contour so nothing is cut off. Top-down orthographic flat pigment decal, true alpha background and gaps. No underlying floor, backdrop, ground shadow, glow, depth, reflections, lettering, frame, or extra stain variants.",
+        "generated_path": "C:\\Users\\jonat\\.codex\\generated_images\\01a14858-bf41-7241-a1a3-335ffc204971\\exec-eda3b3bf-5e2c-4834-8ad8-3d106d1c01f1.png",
+        "reason": "Reframe introduced bright baked highlights; remove for flat decal.",
+        "source": "art/source/jail-execution-sharp-v2/iterations/15-dragged-stain-c4590f426617.png",
+        "sha256": "c4590f42661729681b146ff983322b23c8632a661501d488069922a7a2c769c9"
+      },
+      "reference": "C:\\Users\\jonat\\.codex\\generated_images\\01a14858-bf41-7241-a1a3-335ffc204971\\exec-eda3b3bf-5e2c-4834-8ad8-3d106d1c01f1.png",
+      "refinement_history": [
+        {
+          "prompt": "Use case: stylized-concept. Original dark fantasy game surface master for the blood-heavy Execution Halls of Depths. Rich detailed aged staining, dark dried burgundy, brown oxidised blood and controlled deeper crimson centers. Substantial visible blood, bleak severe prison tone. No people, body parts, weapons, text, symbols, frames, grid, labels, scale figures, vignette, lighting effects or directional cast shadows. Orthographic texture/decal source, NOT a scene or three-quarter object illustration. Even neutral diffuse light and pigment colour only; no baked glossy highlights or ambient occlusion. Preserve detail without neon scarlet.\nA single long isolated flat dragged-blood DECAL, top-down orthographic. Broad continuous dark burgundy streak pulled diagonally from a dense rounded starting patch into three coarse elongated broken brush-like trails at the other end. Clearly readable broad directional smear, dry brown edge and dark crimson overlaps, no recognizable body/object silhouette. Transparent alpha background throughout gaps and generous perimeter. No underlying floor, stone, reflection, depth or shadow. One continuous stain, not a sheet of variants.",
+          "generated_path": "C:\\Users\\jonat\\.codex\\generated_images\\01a14858-bf41-7241-a1a3-335ffc204971\\exec-9cd480e0-c26a-4825-90a6-0a812472fb61.png",
+          "reason": "Uppermost splatter touches edge; reframe.",
+          "source": "art/source/jail-execution-sharp-v2/iterations/15-dragged-stain-280e1d237229.png",
+          "sha256": "280e1d2372298a17a12f8a019b048b86fad28d72ba44f1efd202080c6176e596"
+        }
+      ],
+      "sha256": "2ee9beb5e44c2f162d335e552ad4d6be8de7f77a7cafe81b1c0d8e934ae3ae10",
+      "reference_workspace": "art/source/jail-execution-sharp-v2/iterations/15-dragged-stain-c4590f426617.png",
+      "reference_sha256": "c4590f42661729681b146ff983322b23c8632a661501d488069922a7a2c769c9",
+      "image_size": [
+        1774,
+        887
+      ],
+      "alpha_bbox_gt8": [
+        226,
+        111,
+        1508,
+        779
+      ],
+      "approval": {
+        "by": "owner",
+        "date": "2026-12-01",
+        "scope": "2D source art and selected character appearances; not models or combat rules"
+      },
+      "review_note": "Owner approved source artwork; production model/material review remains"
+    },
+    {
+      "id": "16-wall-smear",
+      "title": "Wall blood smear decal",
+      "transparent": true,
+      "category": "decal",
+      "prompt": "Use case: stylized-concept. Original dark fantasy game surface master for the blood-heavy Execution Halls of Depths. Rich detailed aged staining, dark dried burgundy, brown oxidised blood and controlled deeper crimson centers. Substantial visible blood, bleak severe prison tone. No people, body parts, weapons, text, symbols, frames, grid, labels, scale figures, vignette, lighting effects or directional cast shadows. Orthographic texture/decal source, NOT a scene or three-quarter object illustration. Even neutral diffuse light and pigment colour only; no baked glossy highlights or ambient occlusion. Preserve detail without neon scarlet.\nA single isolated flat WALL blood smear DECAL, straight-on orthographic view. Broad uneven dark oxblood swipe with an oblique upper smear and multiple gravity-driven long vertical drips joining below; restrained dark crimson overlap, worn brown dried outer edge. Full stain completely inside transparent margin. NO wall, plaster, bricks or underlying surface, no handprint/body shape, NO glossy reflections/depth/shadows. True alpha, one connected smear with minor adjacent specks, no separate variants.",
+      "generated_path": "C:\\Users\\jonat\\.codex\\generated_images\\01a14858-bf41-7241-a1a3-335ffc204971\\exec-3e26cd1b-5186-40be-9ae6-8462fe0e47e9.png",
+      "source": "art/source/jail-execution-sharp-v2/16-wall-smear.png",
+      "status": "source_art_approved",
+      "sha256": "69d5083cfaede4bb028cf0f421e6a9b72140e556c8bdda8ff109bfb06ae876df",
+      "image_size": [
+        1536,
+        1024
+      ],
+      "alpha_bbox_gt8": [
+        60,
+        16,
+        1488,
+        1009
+      ],
+      "approval": {
+        "by": "owner",
+        "date": "2026-12-01",
+        "scope": "2D source art and selected character appearances; not models or combat rules"
+      },
+      "review_note": "Owner approved source artwork; production model/material review remains"
+    }
+  ],
+  "retained_selections": [
+    {
+      "id": "01-shackled",
+      "title": "Shackled",
+      "category": "character",
+      "transparent": true,
+      "reference": "E:/GitHub/Depths/build/execution-art-checkout/art/concepts/jail-execution-v1/01-shackled.png",
+      "prompt": "Use case: stylized-concept. Original dark fantasy production source painting, grounded worn materials and fine painterly texture, restrained realistic anatomy, readable broad forms. One whole uncropped subject in a single three-quarter view, generous transparent margin all around including spike tips and feet. Truly transparent alpha background. No background, floor, ground shadow, scenery, labels, text, scale figures, rear view, inset or second subject. Neutral diffuse studio illumination, no flames, glow, mist or magical effects. Charcoal and rust iron, rough timber, dirty oatmeal cloth, umber leather and oxblood accents. Keep loose cords/fringe minimal and chains short and chunky. Strong elongated sharp metal with a few conspicuous long tapering spikes, broad solid roots and clean pointed tips, rather than many tiny pins. This sharp identity is essential. One connected assembled subject suitable as a foundation for image-to-3D; do not blunt the spikes.\nInput image: accepted character identity/material/role reference, specifically its MAIN figure only. Reimagine with the following sharper metal correction. Remove all other views and parchment from the reference.\nPreserve the reference's gaunt adult former prisoner, low forward crouch, sack hood hiding face, unusually long reaching forearms, wooden shoulder yoke, rough wrapped torso and knee-length skirt, rusty cuffs and single ankle weight. Exactly two arms/two legs and five fingers per hand. Add long tapered iron reinforcement blades projecting outward from the yoke ends and a small number of pointed cuff flanges, no impalement. Preserve thin bony human hands, not giant claws. Worn intact skin, no fresh wounds. Include entire weight and short chain. No weapon.",
+      "generated_path": "C:\\Users\\jonat\\.codex\\generated_images\\01a14858-bf41-7241-a1a3-335ffc204971\\exec-56eb0d2f-343c-414f-8c72-2bf6e228edb8.png",
+      "source": "art/source/jail-execution-sharp-v2/01-shackled.png",
+      "status": "conversion_source_review_pending",
+      "sha256": "6b2557c059734e732e2cc27033ffbc91f31cdd068497f7ba7cf801e5e93b0a06",
+      "reference_workspace": "art/concepts/jail-execution-v1/01-shackled.png",
+      "reference_sha256": "44ab48aeb739bcb0787c4e5766128f4a8f28df710701d7befbc009fc71d65db3",
+      "image_size": [
+        1536,
+        1024
+      ],
+      "alpha_bbox_gt8": [
+        187,
+        11,
+        1363,
+        1018
+      ]
+    },
+    {
+      "id": "06-headsman",
+      "title": "Headsman",
+      "category": "character",
+      "transparent": true,
+      "reference": "E:/GitHub/Depths/build/execution-art-checkout/art/concepts/jail-execution-v1/06-headsman.png",
+      "prompt": "Use case: stylized-concept. Original dark fantasy production source painting, grounded worn materials and fine painterly texture, restrained realistic anatomy, readable broad forms. One whole uncropped subject in a single three-quarter view, generous transparent margin all around including spike tips and feet. Truly transparent alpha background. No background, floor, ground shadow, scenery, labels, text, scale figures, rear view, inset or second subject. Neutral diffuse studio illumination, no flames, glow, mist or magical effects. Charcoal and rust iron, rough timber, dirty oatmeal cloth, umber leather and oxblood accents. Keep loose cords/fringe minimal and chains short and chunky. Strong elongated sharp metal with a few conspicuous long tapering spikes, broad solid roots and clean pointed tips, rather than many tiny pins. This sharp identity is essential. One connected assembled subject suitable as a foundation for image-to-3D; do not blunt the spikes.\nInput image: accepted character identity/material/role reference, specifically its MAIN figure only. Reimagine with the following sharper metal correction. Remove all other views and parchment from the reference.\nPreserve the reference's massive adult male executioner, powerful believable working build, broad bare arms, heavy leather apron, coarse short shoulder mantle, heavy gauntlets/boots and one enormous two-handed execution axe held low across body. Closed iron hood now notably TALL and tapered with a narrow dark grille, long sharp swept metal side flanges and two large deliberate shoulder spikes. Broad asymmetrical wedge axe blade with elongated vicious pointed upper back corner, sturdy wood haft, hands gripping coherently. Dark oxblood dried apron stains and narrow fresh blade edge stain, no victims/body parts/wounds. Boss mass clearly larger than compact Gaoler. Entire axe, helm tips and boots visible.",
+      "generated_path": "C:\\Users\\jonat\\.codex\\generated_images\\01a14858-bf41-7241-a1a3-335ffc204971\\exec-b3d7681c-28c4-4319-ae98-451ec411a138.png",
+      "source": "art/source/jail-execution-sharp-v2/06-headsman.png",
+      "status": "conversion_source_review_pending",
+      "sha256": "d254e2d39c82978c4bf53104c1227fb06f920a86d4133b862b6ea1ff1f1ee7ad",
+      "reference_workspace": "art/concepts/jail-execution-v1/06-headsman.png",
+      "reference_sha256": "937df16f523a8415380a55ed300c7af6635888d0cfc61edfc32b7b1856eb1faa",
+      "image_size": [
+        1024,
+        1536
+      ],
+      "alpha_bbox_gt8": [
+        12,
+        7,
+        1016,
+        1528
+      ]
+    },
+    {
+      "id": "04-caged-witness",
+      "title": "Caged Witness",
+      "category": "character",
+      "transparent": true,
+      "reference": "E:/GitHub/Depths/build/execution-art-checkout/art/concepts/jail-execution-v1/04-caged-witness.png",
+      "prompt": "Use case: stylized-concept. Original dark fantasy production source painting, grounded worn materials and fine painterly texture, restrained realistic anatomy, readable broad forms. One whole uncropped subject in a single three-quarter view, generous transparent margin all around including spike tips and feet. Truly transparent alpha background. No background, floor, ground shadow, scenery, labels, text, scale figures, rear view, inset or second subject. Neutral diffuse studio illumination, no flames, glow, mist or magical effects. Charcoal and rust iron, rough timber, dirty oatmeal cloth, umber leather and oxblood accents. Keep loose cords/fringe minimal and chains short and chunky. Strong elongated sharp metal with a few conspicuous long tapering spikes, broad solid roots and clean pointed tips, rather than many tiny pins. This sharp identity is essential. One connected assembled subject suitable as a foundation for image-to-3D; do not blunt the spikes.\nInput image: accepted character identity/material/role reference, specifically its MAIN figure only. Reimagine with the following sharper metal correction. Remove all other views and parchment from the reference.\nPreserve the gaunt adult human male seated quietly on his low wooden stool, tired visible face, brown coat, oatmeal clothes, hands together resting on knees, shoes flat and slack short ankle chain. Revise the head cage to a notably TALL NARROW cylindrical iron cage with widely spaced vertical bars and long pointed crown uprights, visibly sharper and taller than reference. Cage is held on padded collar; all metal points face outward away from skin. Exhausted dignity, no active suffering, no wounds, no hostility implied. Whole assembled character including stool, entire cage tips and feet; no other props.",
+      "generated_path": "C:\\Users\\jonat\\.codex\\generated_images\\01a14858-bf41-7241-a1a3-335ffc204971\\exec-b012a2e9-49d7-4ed8-8ed5-1668d83c5d2b.png",
+      "source": "art/source/jail-execution-sharp-v2/04-caged-witness.png",
+      "status": "conversion_source_review_pending",
+      "sha256": "ae68b75a8ced8f69343d74a593dafc3dae970be12f2368ccdc4408a919f82a59",
+      "reference_workspace": "art/concepts/jail-execution-v1/04-caged-witness.png",
+      "reference_sha256": "fe5ca6d034cc9ab383478fb9385f781cad53d577500383692055f992f8a2bfd9",
+      "image_size": [
+        1024,
+        1536
+      ],
+      "alpha_bbox_gt8": [
+        48,
+        12,
+        973,
+        1521
+      ]
+    }
+  ]
+}

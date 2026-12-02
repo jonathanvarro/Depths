@@ -28,6 +28,18 @@ Format:
 - Next: ChatGPT: portraits #197–#199. Claude: #188 safeguard audit; #189 underground camp quest; the four item/prayer ideas; the Scout hidden-climb gate.
 - Watch out: the owner mentioned "the dark elf knight concept" for Sael; no such concept was found in the repo (only the #131 dark elf man/woman portraits and the spearman), so it is being confirmed with the owner.
 
+## 2026-12-01 – ChatGPT (owner-approved Jail character feedback, #339 / PR #340)
+- Decision: owner approves selected source art, diseased/undead Shackled skin, cadaverous grey-green Executioner skin and The Caged's new hostile skeletal direction. The Executioner is the confirmed name and Jail special boss, replacing Headsman as the current display name. The existing Execution Halls lair remains off the Jail; no route move requested.
+- Did: three built-in image_gen revisions in art/source/jail-execution-sharp-v3; exact prompts/reference/output hashes retained. The Caged now stands hunched and reaches beneath the spiked head cage; skull replaces living face, stool removed. The passive witness/conversation proposal is superseded. Selected sixteen-piece gallery and registry updated; older sources retained unchanged and linked. No models/live enemy rules or bindings changed.
+- Next: one coordinated conversion/rigging/integration pass with Claude using these approved sources, including live names/copy. Keep The Caged hostile; do not restore the prisoner conversation proposal. Current runtime Executioner placeholder is a goblin; appearance approval does not define new undead combat rules. False King's story role remains open. Blood tile seam repair still required before runtime tiling.
+- Validation: 148 source checks, 15 headless gallery checks and 10 catalogue regressions pass. Review: art/concepts/jail-execution-sharp-v2/inspector.html; handoff: docs/jail-execution-sharp-art.md. Owner model review/physical iPhone remain later.
+
+## 2026-12-01 – ChatGPT (sharper Jail/Execution source art, #339)
+- Did: six character revisions restore long tapered metal and spikes; five modular Execution props (block, gallows, pikes, rack, gutter), two opaque blood/stone albedo candidates and three alpha decals. Built-in image_gen originals/prompts/reference and output hashes in art/source/jail-execution-sharp-v2. Six accepted older plates retained unchanged. Gallery: art/concepts/jail-execution-sharp-v2/inspector.html; handoff: docs/jail-execution-sharp-art.md. Added sixteen truthful source-stage catalogue records. No models, live bindings, rules or arena layout changed.
+- Next: owner source/style review, then one coordinated Claude conversion pass; character anatomy/rig/held props require the existing animation contracts. Preserve long spike silhouettes with solid deliberate geometry; check cage, rope loop, rack separation and gutter cavity. Keep normal bodies opaque. Avoid duplicate parallel modelling (#337/#338 decision).
+- Validation: 145 immutable source/reference/alpha/framing checks, 15 isolated headless Edge gallery checks and 10 catalogue regressions pass. Captures: build/local-execution-art-v2. No visible browser or owner profile used; no runtime tests needed for source-only delivery.
+- Watch out: wall/floor masters are not certified seamless; repeat previews expose boundary masonry/stain discontinuities. Repair before runtime tiling or use bounded panels. Alpha decals stay 2D, not model-generation inputs; choose Mobile-supported receiving materials. New visual sources await owner review; Witness/False King identity/hostility and final arena/boss rules remain undecided. Floor water-grate and living wounded elf art in Claude's note below are separate work, untouched here.
+
 ## 2026-12-01 – Claude (source painting prompts #341; registry for the bindings)
 - Did: posted #341 (art) with two #330-standard painting prompts for ChatGPT: a free-standing ancient floor water grate in a low stone kerb (no water, few thick bars) for `quest_lower_gate`, and the wounded dark-elf keeper seated against a wall (matching `art/portraits/wounded-keeper-v1/map-reading/resting.png`) for `quest_keeper`. Neither existing picture can be a 3D source: the keeper's are 192px busts cut at the waist; the gate billboard is a small wall fitting with water. Sources go in `art/source/story-props-3d-v1/`. Registry: iron seam, Lamp-eaters' lamp (now `lamp-store-3d.tscn`), travellers A/B -> done; lower gate -> repaint_then_model (#341). Catalogue rebuilt, tests 10/10.
 - Validation (headless, private APPDATA): story, quest_sites, galleries, damp_sites, damp_and_rest and area_network checks all `fails=0`. The first run printed GLB load errors for the #332/#334 dressing: this checkout's `.godot` import cache was stale; `--headless --import` fixed it (rerun clean apart from Godot's harmless "resources still in use at exit").
@@ -711,7 +723,6 @@ Format:
 ## 2026-11-18 – Claude (full suite after the 11-17 batch)
 
 - Full suite: 70 of 73 passed first time. Fixed the three: `merchant_nurse` replies now use summary labels with a line per starting hero (builder updated, rebuilt); held_light_check sets first person (the default view is now above, #248); small_items_check counts the four new smith weapons in the forge's fine stock. All three pass now.
-
 
 ## 2026-11-18 – ChatGPT (goblin models and view toggle, #251)
 

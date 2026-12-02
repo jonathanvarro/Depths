@@ -10,6 +10,7 @@ sources, superseded comparisons and material needing review have separate views.
 - [Maintenance and status definitions](../docs/art-library.md)
 - [Source-painting and local 3D generation workflow](../docs/local-3d-generation.md)
 - [Regional dressing sources: Hollows, Jail and waterworks](concepts/regional-dressing-v1/inspector.html)
+- [Sharper Jail / Execution characters, props and blood masters](concepts/jail-execution-sharp-v2/inspector.html)
 
 Existing game paths remain authoritative. An old version number does not mean
 the asset is unused: sprite fallbacks, state variants, masters and build inputs

@@ -10,8 +10,9 @@ the intensity of the Butcher's hall in Diablo 1. Blood-heavy stained masonry,
 pools and signs of repeated use are the direction. This replaces the earlier
 brief's restrained "dark and implied" blood gutters.
 
-The owner will supply concepts and additional direction shortly. Do not finalize
-the Execution Halls' arena composition or Headsman design before those arrive.
+The owner's references and accepted role concepts have now led to #339's
+[sharper character revisions and modular dressing/blood sources](jail-execution-sharp-art.md).
+The owner approved these paintings on 2026-12-01; final arena composition remains separate.
 Jail environment/prop work can proceed independently. New living-prisoner quests,
 recruits, torture mechanics and boss identity remain separate design decisions.
 
@@ -27,7 +28,7 @@ Physical UVs, vertex colours and opaque worked-prop materials follow the Fortres
 `jail_dressing.gd` places pieces at real wall faces, keeping floor furniture out
 of fights/quest sites/interactions and preserving .32m centre travel clearance.
 Main selects this theme only for the Jail; the Execution Halls retain their
-existing placeholder while the owner's concepts are pending. Existing area IDs,
+existing placeholder until the source proposals are converted and integrated. Existing area IDs,
 layout, encounters, music/sound gains and save schema are preserved.
 
 The puzzle adapter gains an optional area argument. In the Jail, the existing
