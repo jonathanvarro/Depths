@@ -40,7 +40,7 @@ func _snap(path: String) -> void:
 func _initialize() -> void:
 	rng.seed = 3052
 	check("the chasm sits in the Black Reservoir for now", Gates.for_area("reservoir") == ["bridge"])
-	check("the portal is defined but placed nowhere yet", Gates.GATES.has("portal") and not Gates.GATES.keys().any(func(id): return id == "portal" and Gates.for_area(Gates.info(id)["area"]).has("portal")))
+	check("the portal stands in the temple at the ruined city's heart (2026-12-02)", Gates.for_area("temple") == ["portal"])
 
 	var main = load("res://scenes/main.tscn").instantiate()
 	main.play_opening = false

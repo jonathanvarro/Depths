@@ -1162,6 +1162,16 @@ Templates > Download and Install; already installed on the owner's PC).
   (Main `_wall_height()`). Fairy lights in `mine_life.gd`; rooted remains in
   `fungal_dressing._dress_remains`; `FoeView.model_pose` tries "wind_up"
   spellings and `MODEL_ALIASES`. `tools/hollows_creatures_check.gd`.
+- The Sealed Temple (2026-12-02): Quests "temple_way" (flags `TEMPLE_FINDS`
+  preservation/boundary/routing, then portal_open), started on first City arrival
+  (main `_go_to_area`). Areas undercroft/keepers_watch/infirmary/temple are City side
+  exits (themes "undercroft"/"keep"/"infirmary"/"temple" borrow Jail/Cavern/City looks
+  in `_apply_theme`); temple is lair "warden", sealed until `_temple_unsealed()`.
+  `QuestPackage.area` places a package only in that area (`Packages.active(camp,
+  depth, area, main)`): undercroft_ledgers, keepers_controls, infirmary_routing.
+  GATES["portal"] area "temple"; `_open_gate` resolves the quest. EnemyType Tactic
+  VAMPIRE (court_thrall, blood_noble, pale_warden; ENCOUNTER_GROUPS["undercroft"]).
+  `CampState.acolyte_wanted` keeps an Acolyte by the fire. `tools/city_temple_check.gd`.
 - Shoves and spikes (2026-12-01): `EnemyType.shoves` (brutes, Executioner),
   `CombatState.Intent.SHOVE`/`_shove` (marked tile; `outcome["shove"]` = direction,
   Main `_shove_party`: back a cell keeping facing, or slam into rock/spikes);

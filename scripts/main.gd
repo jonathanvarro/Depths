@@ -201,6 +201,8 @@ const EXPLORER := preload("res://data/enemies/fallen_explorer.tres")
 const ROOT_BRUTE := preload("res://data/enemies/root_brute.tres")
 const SENTINEL := preload("res://data/enemies/hollow_sentinel.tres")
 const UNFOLDING := preload("res://data/enemies/unfolding.tres")
+const THRALL := preload("res://data/enemies/court_thrall.tres")  # the Court's Undercroft (2026-12-02)
+const NOBLE := preload("res://data/enemies/blood_noble.tres")
 const HOLLOW := preload("res://data/enemies/hollow_interval.tres")
 const BROODMOTHER := preload("res://data/enemies/broodmother.tres")
 const CAPTAIN := preload("res://data/enemies/gate_captain.tres")
@@ -271,6 +273,9 @@ const ENCOUNTER_GROUPS := {
 	"city": [[CHOIR], [UNFOLDING], [HOLLOW, HOLLOW], [SHEPHERD], [CHOIR, HOLLOW], [UNFOLDING, HOLLOW],
 			[CHOIR, UNFOLDING], [SHEPHERD, HOLLOW], [HOLLOW, HOLLOW, CHOIR], [UNFOLDING, UNFOLDING, CHOIR],
 			[SHEPHERD, CHOIR], [UNDERHOUND, HOLLOW, CHOIR], [UNFOLDING, HOLLOW, HOLLOW, CHOIR]],
+	# The Court's Undercroft (2026-12-02): its vampires and their thralls.
+	"undercroft": [[THRALL], [THRALL, THRALL], [NOBLE], [NOBLE, THRALL], [THRALL, THRALL, THRALL],
+			[NOBLE, THRALL, THRALL], [NOBLE, NOBLE], [CHOIR, THRALL], [NOBLE, NOBLE, THRALL]],
 	# The Black Reservoir: the stranger things the water hid.
 	6: [[UNDERHOUND], [BORROWED], [MINER, MINER], [UNDERHOUND, UNDERHOUND], [UNDERHOUND, MINER], [BORROWED, LAMP_EATER],
 			[BORROWED, UNDERHOUND], [UNDERHOUND, HOUND, HOUND], [MINER, MINER, UNDERHOUND], [BLOAT, UNDERHOUND, LAMP_EATER],
@@ -730,11 +735,11 @@ func _open_pause_menu() -> void:
 ## True if a story quest wants a site on this floor that `map` lacks: not
 ## recorded, or recorded but with any of its events gone (2026-11-24).
 func _missing_quest_site(map, depth: int) -> bool:
-	if _in_opening or use_debug_layout or not Areas.on_main_path(_area):
-		return false  # story sites live on the main path (#300)
+	if _in_opening or use_debug_layout:
+		return false
 	_repair_site_records(map, depth)
 	var events: Array = map.events.values()
-	for package: QuestPackage in Packages.active(_camp_state, depth):
+	for package: QuestPackage in Packages.active(_camp_state, depth, _area, Areas.on_main_path(_area)):
 		if package.id not in map.packages:
 			return true
 		for event: RoomEvent in package.events:
@@ -748,7 +753,7 @@ func _missing_quest_site(map, depth: int) -> bool:
 ## events lie, so the site is kept, marked and protected.
 func _repair_site_records(map, depth: int) -> void:
 	if _area == "fortress": _record_lower_gate_stair(map)
-	for package: QuestPackage in Packages.active(_camp_state, depth):
+	for package: QuestPackage in Packages.active(_camp_state, depth, _area, Areas.on_main_path(_area)):
 		if package.id in map.packages or package.events.is_empty():
 			continue
 		var cells: Array = []
@@ -796,7 +801,7 @@ func _quest_site_report() -> String:
 		return "-"
 	var parts: Array[String] = []
 	var events: Array = _map.events.values()
-	for package: QuestPackage in Packages.active(_camp_state, _depth):
+	for package: QuestPackage in Packages.active(_camp_state, _depth, _area, Areas.on_main_path(_area)):
 		var site: Rect2i = _map.marks.get("sites", {}).get(package.id, _map.marks.get("quests", {}).get(package.quest, Rect2i()))
 		var whole: bool = package.id in _map.packages and package.events.all(func(e): return e in events)
 		parts.append("%s %s at %s" % [package.id, "OK" if whole else "MISSING", str(site.get_center()) if site.size != Vector2i.ZERO else "?"])
@@ -835,6 +840,9 @@ func _go_to_area(id: String, arrival: Arrival, from_area := "") -> void:
 	_wanderers.arrive_on(0 if Areas.is_safe(id) or Areas.is_lair(id) else depth, _party_state.time_elapsed, Challenges.wander_pace(id))
 	_apply_theme()
 	_expedition.visit_floor(depth)
+	if id == "city" and not _in_opening and Quests.stage(_camp_state, "temple_way") == Quests.Stage.UNKNOWN:
+		Quests.set_stage(_camp_state, "temple_way", Quests.Stage.ACTIVE)  # the ruined city's quest (2026-12-02)
+		_add_to_message.call_deferred("At the city's heart stands a temple, its doors sealed with marks you can't read. Whatever opens them was kept somewhere in these streets. (New quest: The Sealed Temple.)")
 	# A floor kept from earlier today, made before a quest that belongs on it
 	# was taken, has no site for it: build it again (owner playtest,
 	# 2026-11-22: floor 1 with no survey party, and its way down shut).
@@ -870,7 +878,7 @@ func _go_to_area(id: String, arrival: Arrival, from_area := "") -> void:
 				var plain = DungeonMap.new(layout, depth)
 				join = plain.walking_distances(plain.find_content(DungeonMap.Content.STAIRS_UP))
 			# Story sites belong to the main path; side areas have their own.
-			var story: Array = [] if _in_opening or not Areas.on_main_path(id) else Packages.active(_camp_state, depth)
+			var story: Array = [] if _in_opening else Packages.active(_camp_state, depth, id, Areas.on_main_path(id))
 			var wanted: Array = story.duplicate()
 			if not _in_opening and not Areas.is_safe(id) and not Areas.is_lair(id):
 				wanted += Packages.lairs(depth, _site_seed + depth * 7919 + 29) + Packages.territories(depth, _site_seed + depth * 7919 + 31)
@@ -1383,6 +1391,11 @@ func _threshold(warning: String) -> String:
 	return "%s\n\nYour party: %s. Light: %s, %d torches spare." % [warning, ", ".join(lines), light, _party_state.supplies.count(TORCH)]
 
 
+## The ruined city's temple opens once all three districts' finds are in.
+func _temple_unsealed() -> bool:
+	return Quests.TEMPLE_FINDS.all(func(f): return Quests.has_flag(_camp_state, "temple_way", f))
+
+
 ## Where a way down at `cell` leads: a side area's exit, or the main way on.
 func _exit_destination(cell: Vector2i) -> String:
 	var exits: Dictionary = _map.marks.get("exits", {})
@@ -1560,6 +1573,9 @@ func _on_party_entered_cell(cell: Vector2i) -> void:
 				return
 			if not _in_opening and dest == Areas.info(_area)["main"] and Areas.on_main_path(_area) and not Story.way_down_open(_camp_state, _depth):
 				_show_message("Not yet. Commander Vael's order comes first: find where your party fell, then report to him.")  # #237
+				return
+			if dest == "temple" and not _temple_unsealed():
+				_show_message(Quests.next_step(_camp_state, "temple_way"))
 				return
 			var go_down := func():
 				Sounds.play(self, "stairs_down", -6.0, 0.0)
@@ -3112,6 +3128,9 @@ func _open_gate(id: String, cell: Vector2i) -> void:
 	_level.add_child(Gates.build_prop(_map, cell, true, CELL_SIZE))
 	Sounds.play(self, "level_up", -5.0, 0.0)
 	_show_message(Gates.info(id)["opened"])
+	if id == "portal":  # the ruined city's quest is done (2026-12-02)
+		Quests.set_flag(_camp_state, "temple_way", "portal_open")
+		Quests.set_stage(_camp_state, "temple_way", Quests.Stage.RESOLVED)
 	if Gates.info(id).has("cache"):  # what waited at the top, once
 		_open_tiered(Gates.info(id)["cache"])
 	_save_now()
@@ -3740,6 +3759,16 @@ func _apply_theme() -> void:
 				if _area == "cavern": theme.dressing_script = preload("res://scripts/cavern_dressing.gd")
 			"city":
 				theme = CITY_THEME  # limestone ashlar, paving and plaster (#139's buried-city family)
+			# The city's districts and temple (2026-12-02): borrowed looks until their own.
+			"undercroft":
+				theme = JAIL_THEME.duplicate()
+				theme.display_name = Areas.area_name(_area)
+			"keep":
+				theme = CAVERN_THEME.duplicate()
+				theme.display_name = Areas.area_name(_area)
+			"infirmary", "temple":
+				theme = CITY_THEME.duplicate()
+				theme.display_name = Areas.area_name(_area)
 	environment_theme = theme
 	_apply_area_atmosphere()
 	_refresh_place_ambience()
@@ -5924,6 +5953,7 @@ func _clear_passage(cell: Vector2i) -> void:
 ## entering, listed with the floor's discoveries.
 const QUEST_SITE_NAMES := {
 	"left_behind": "Where the survey party fell",
+	"temple_way": "What the temple's way in needs",
 }
 const QUEST_SITE_HINTS := {
 	"left_behind": "This is where your party fell. Walk into the bodies to search them for what Commander Vael asked for.",
@@ -5932,7 +5962,7 @@ const QUEST_SITE_HINTS := {
 
 ## Whether a quest's site on this floor still has something to do (#230).
 func _quest_site_open(quest: String) -> bool:
-	return Areas.on_main_path(_area) and Packages.active(_camp_state, _depth).any(func(p): return p.quest == quest)
+	return Packages.active(_camp_state, _depth, _area, Areas.on_main_path(_area)).any(func(p): return p.quest == quest)
 
 
 ## A quest's site goes on the map once the party is close: within
@@ -6087,6 +6117,14 @@ func _set_full_map(open: bool) -> void:
 	if open:
 		_full_map_title.text = Areas.area_name(_area) if not _in_opening else environment_theme.display_name
 		_full_map_close.grab_focus.call_deferred()
+
+
+## Adds `text` under the message showing now (the arrival card), or shows it.
+func _add_to_message(text: String) -> void:
+	if _message_label.modulate.a > 0.0 and _message_label.text != "":
+		text = _message_label.text + "
+" + text
+	_show_message(text)
 
 
 func _show_message(text: String) -> void:

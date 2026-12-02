@@ -12,6 +12,10 @@ extends Resource
 @export var id := ""
 @export var min_depth := 1
 @export var max_depth := 1
+## Placed only in this area (an area id, areas.gd), whatever its depth: the
+## sites of side areas like the Buried City's districts (2026-12-02). Empty:
+## the main path's floor at min..max depth, as before.
+@export var area := ""
 ## Placed while this quest is at one of these stages (quests.gd Stage)...
 @export var quest := ""
 @export var stages: Array[int] = [2]

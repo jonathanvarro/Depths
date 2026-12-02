@@ -54,14 +54,14 @@ const GATES := {
 	},
 	"portal": {
 		"formation": "pure:Mage",
-		"area": "",  # not placed yet (owner, 2026-11-26)
+		"area": "temple",  # the temple at the ruined city's heart (owner, 2026-12-01/02)
 		"name": "the sealed archway",
 		"party": "a Vigil (three Acolytes)",
-		"seen": "A sealed archway, carved with marks no one here can read. The air near it hums.",
+		"seen": "At the temple's heart, a sealed archway, carved with the same marks as the records you carried here. The air near it hums.",
 		"shut": "The archway doesn't open to hands or tools. It hums louder when an Acolyte is near.",
 		"ask": "The archway's hum rises to meet your Acolytes' prayers. Pray it open? (%d)",
-		"opened": "Three voices, one prayer. The seal gives, and the archway stands open.",
-		"beyond": "Beyond the archway the cave goes on, and it is wrong. That way isn't open yet.",
+		"opened": "Three voices, one prayer. The seal gives. Through the archway you see the square you crossed to get here, but whole: lamps lit, the fountain running, people talking. Then the picture wavers, and won't hold still enough to step into. Not yet.",
+		"beyond": "Through the archway: the city as it was, lit and alive. The picture wavers and won't hold still enough to step into. Not yet.",
 		"time": 20,
 	},
 }

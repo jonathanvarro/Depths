@@ -1,0 +1,28 @@
+[gd_resource type="Resource" script_class="RoomEvent" format=3]
+
+[ext_resource type="Script" path="res://scripts/event_choice.gd" id="choice"]
+[ext_resource type="Script" path="res://scripts/event_outcome.gd" id="outcome"]
+[ext_resource type="Script" path="res://scripts/room_event.gd" id="event"]
+[ext_resource type="PackedScene" path="res://art/props/buried-city-v1/waterworks-silt-culvert.tscn" id="prop"]
+
+[sub_resource type="Resource" id="o0_0"]
+script = ExtResource("outcome")
+text = "The records show how the healing reached ordinary homes, street by street, and where the old pipes run: all of them toward the temple. Whoever kept this place believed in it."
+quest = "temple_way"
+quest_flag = "routing"
+
+[sub_resource type="Resource" id="c0"]
+script = ExtResource("choice")
+label = "Take the routing records"
+time_cost = 3
+outcomes = Array[ExtResource("outcome")]([SubResource("o0_0")])
+
+[resource]
+script = ExtResource("event")
+kind = 4
+title = "The routing records"
+clue = "A public infirmary: rows of cots, and a pipe running along every wall and out into the streets. By the main valve, a ledger lists not patients but streets and households, each with its share. Painted above it, faded: For everyone, by right."
+choices = Array[ExtResource("choice")]([SubResource("c0")])
+min_depth = 99
+prop = ExtResource("prop")
+prop_on_wall = true

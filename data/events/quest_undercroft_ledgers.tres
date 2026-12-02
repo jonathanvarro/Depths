@@ -1,0 +1,28 @@
+[gd_resource type="Resource" script_class="RoomEvent" format=3]
+
+[ext_resource type="Script" path="res://scripts/event_choice.gd" id="choice"]
+[ext_resource type="Script" path="res://scripts/event_outcome.gd" id="outcome"]
+[ext_resource type="Script" path="res://scripts/room_event.gd" id="event"]
+[ext_resource type="PackedScene" path="res://art/props/jail-production-v1/warden-desk.tscn" id="prop"]
+
+[sub_resource type="Resource" id="o0_0"]
+script = ExtResource("outcome")
+text = "You take the ledger of procedures: how the Court kept its own alive and young, and what it drew from others to do it. The first pages are careful medicine. The last are not. Its margins are marked with the same signs as the temple's seal."
+quest = "temple_way"
+quest_flag = "preservation"
+
+[sub_resource type="Resource" id="c0"]
+script = ExtResource("choice")
+label = "Take the procedures"
+time_cost = 3
+outcomes = Array[ExtResource("outcome")]([SubResource("o0_0")])
+
+[resource]
+script = ExtResource("event")
+kind = 4
+title = "The preservation ledgers"
+clue = "A long stone room of treatment couches, each with straps at wrist and ankle. On the desk, ledgers in two columns: those who received, and those who gave. The giving column is far longer. Near the end, a different hand has added two words beside each giver: by order."
+choices = Array[ExtResource("choice")]([SubResource("c0")])
+min_depth = 99
+prop = ExtResource("prop")
+prop_on_wall = false

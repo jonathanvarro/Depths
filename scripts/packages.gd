@@ -29,10 +29,13 @@ static func library() -> Array[QuestPackage]:
 	return found.duplicate()
 
 
-## Packages the story wants on floor `depth` right now.
-static func active(camp, depth: int) -> Array[QuestPackage]:
+## Packages the story wants on floor `depth` right now. `area`: the area
+## being built; a package with its own `area` goes only there, and the
+## depth-ranged ones only on the main path (`main`).
+static func active(camp, depth: int, area := "", main := true) -> Array[QuestPackage]:
 	return library().filter(func(p: QuestPackage):
-		return p.lair == "" and p.chance == 0.0 and depth >= p.min_depth and depth <= p.max_depth \
+		return p.lair == "" and p.chance == 0.0 \
+				and (p.area == area if p.area != "" else main and depth >= p.min_depth and depth <= p.max_depth) \
 				and Quests.stage(camp, p.quest) in p.stages \
 				and not Array(p.unless_flags).any(func(f): return Quests.has_flag(camp, p.quest, f)) 				and Array(p.needs_flags).all(func(f): return Quests.has_flag(camp, p.quest, f)))
 

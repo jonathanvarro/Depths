@@ -41,6 +41,11 @@ piece of portal access, so the quest is not simply three interchangeable keys.
 | R04 — Public infirmary remains | Follow the former public distribution network and recover its routing instructions. | Evidence shows treatment reached ordinary homes. A shared-access movement existed; this was not simply a secret awakening cult. | Secure the instructions and optional personal records. They explain how to reach the old city without yet resolving how safe widespread connection was. |
 | R05 — Temple threshold | Combine the preservation, boundary and routing discoveries; prepare a full Acolyte party to open the portal once. | The portal is a connection to the interrupted sanctuary event, not an unrelated gate to another setting. | After opening, any party can enter. Explicitly teach later party access; preserve reliable Acolyte recruitment. |
 
+**Built 2026-12-02 (Claude):** R02–R05 as side areas of the Buried City (Court's Undercroft,
+Keepers' Watch, Public Infirmary, Temple Precinct) with one guarded find each and the
+three-Acolyte portal in the temple; see DESIGN.md "Approved working story". R01's
+landmarks and the optional dependent/evidence choices are not built.
+
 The three threads provide partial evidence rather than the complete moral answer.
 The player knows that abuse occurred, but has not yet learned how ordinary sanctuary
 recovery is connected to it or why even humane distribution can be dangerous.

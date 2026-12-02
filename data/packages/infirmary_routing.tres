@@ -1,0 +1,22 @@
+[gd_resource type="Resource" script_class="QuestPackage" format=3]
+
+[ext_resource type="Script" path="res://scripts/quest_package.gd" id="pkg"]
+[ext_resource type="Script" path="res://scripts/room_event.gd" id="event_script"]
+[ext_resource type="Script" path="res://scripts/enemy_type.gd" id="enemy_script"]
+[ext_resource type="Resource" path="res://data/events/quest_infirmary_routing.tres" id="e0"]
+[ext_resource type="Resource" path="res://data/enemies/hollow_interval.tres" id="f0"]
+[ext_resource type="Resource" path="res://data/enemies/marrow_shepherd.tres" id="f1"]
+
+[resource]
+script = ExtResource("pkg")
+id = "infirmary_routing"
+min_depth = 7
+max_depth = 7
+area = "infirmary"
+quest = "temple_way"
+stages = Array[int]([2])
+unless_flags = PackedStringArray("routing")
+rows = PackedStringArray("#######", "#,,1,,#", "#,,,,,#", "#,,E,,#", "###.###")
+events = Array[ExtResource("event_script")]([ExtResource("e0")])
+fight = Array[ExtResource("enemy_script")]([ExtResource("f1"), ExtResource("f0")])
+full_party_extra = Array[ExtResource("enemy_script")]([ExtResource("f0")])

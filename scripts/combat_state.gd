@@ -499,6 +499,11 @@ func _plan(foe: Foe) -> void:
 			foe.intent = Intent.SWING
 		EnemyType.Tactic.SENTINEL:
 			foe.intent = Intent.BRACE if (foe.turns + 1) % SENTINEL_BRACE_EVERY == 0 else Intent.SWEEP
+		EnemyType.Tactic.VAMPIRE:  # the Court's vampires (2026-12-02)
+			if foe.type.summons and foe.calls < 1 and hurt and living_foes().size() < 4:
+				foe.intent = Intent.CALL
+			else:
+				foe.intent = Intent.BITE
 		EnemyType.Tactic.KNIGHT:
 			if not foe.bloomed and foe.health * 2 <= foe.type.max_health:
 				foe.intent = Intent.BLOOM
@@ -1228,7 +1233,10 @@ func _carry_out(foe: Foe) -> Dictionary:
 			return {"target": null, "hit": false, "damage": 0, "injury": null,
 					"text": "The %s braces behind its shield." % foe.name.to_lower()}
 		Intent.CALL:
-			return _call_guard(foe)
+			var called := _call_guard(foe)
+			if foe.type.tactic == EnemyType.Tactic.VAMPIRE:
+				called["text"] = "The %s hisses a name - a %s shambles in to shield it." % [foe.name.to_lower().trim_prefix("the "), foe.type.summons.display_name.to_lower()]
+			return called
 		Intent.RECOVER:
 			return {"target": null, "hit": false, "damage": 0, "injury": null,
 					"text": "The %s pants, catching its breath." % foe.name.to_lower()}
@@ -1357,6 +1365,11 @@ func _carry_out(foe: Foe) -> Dictionary:
 			if target.add_injury(injury):
 				outcome["injury"] = injury
 				outcome["text"] += " %s suffers a %s!" % [target.display_name, injury.display_name.to_lower()]
+		if foe.type.tactic == EnemyType.Tactic.VAMPIRE and foe.health < foe.type.max_health:
+			var drunk := mini(damage, foe.type.max_health - foe.health)
+			foe.health += drunk  # it drinks (2026-12-02)
+			outcome["drank"] = drunk
+			outcome["text"] += " It drinks, and its wounds close (+%d)." % drunk
 		if not target.is_alive():
 			outcome["text"] += _fall_text(target)
 	else:
@@ -1378,6 +1391,8 @@ static func flare_effect(foe: Foe) -> String:
 			return "drink"
 		EnemyType.Tactic.BLOAT:
 			return ""
+		EnemyType.Tactic.VAMPIRE:
+			return "dazzle"  # light burns a vampire's eyes (2026-12-02)
 	return "dazzle" if foe.type.fears_fire else "squint"
 
 

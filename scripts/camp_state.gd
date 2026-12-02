@@ -248,9 +248,20 @@ func _fill_fire(party = null) -> void:
 		var role := ""
 		if candidates.size() == candidate_count(party) - 1 and not candidates.any(func(c: Companion): return load("res://scripts/classes.gd").of(c.role) in FRONT_ROLES):
 			role = FRONT_ROLES[rng.randi_range(0, FRONT_ROLES.size() - 1)]
+		# The portal needs three Acolytes (DESIGN "The temple portal"): while
+		# its quest is open, one always waits by the fire (2026-12-02).
+		if role == "" and acolyte_wanted() and not candidates.any(func(c: Companion): return load("res://scripts/classes.gd").of(c.role) == "Mage"):
+			role = "Mage"
 		var recruit: Companion = Recruits.make(rng, _used_names, faces, 1, role)  # levels start each expedition (#172)
 		_used_names.append(recruit.display_name)
 		candidates.append(recruit)
+
+
+## While the ruined city's temple quest is open, the fire always offers an
+## Acolyte, so no one is stuck at the portal by bad luck.
+func acolyte_wanted() -> bool:
+	var Quests = load("res://scripts/quests.gd")
+	return Quests.is_active(self, "temple_way") and not Quests.has_flag(self, "temple_way", "portal_open")
 
 
 ## Free while there's no gold (#42). Returns false if the party is full.

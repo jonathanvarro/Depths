@@ -1,0 +1,32 @@
+[gd_resource type="Resource" script_class="EnemyType" format=3]
+
+[ext_resource type="Script" path="res://scripts/injury.gd" id="1_inj"]
+[ext_resource type="Resource" path="res://data/injuries/deep_wound.tres" id="2_deep"]
+[ext_resource type="PackedScene" path="res://art/enemies/hollows-grove-v1/sprites/fallen-explorer/scene.tscn" id="4_sprite"]
+[ext_resource type="PackedScene" path="res://art/enemies/hollows-grove-v1/fallen-explorer.tscn" id="model"]
+[ext_resource type="Script" path="res://scripts/enemy_type.gd" id="5_type"]
+[ext_resource type="Resource" path="res://data/enemies/court_thrall.tres" id="thrall"]
+
+[resource]
+script = ExtResource("5_type")
+display_name = "The Pale Warden"
+scene = ExtResource("4_sprite")
+model = ExtResource("model")
+tint = Color(1, 0.55, 0.55, 1)
+sprite_scale = 1.25
+max_health = 60
+damage_min = 4
+damage_max = 7
+accuracy = 0.8
+initiative = 12
+injury_chance = 0.25
+injuries = Array[ExtResource("1_inj")]([ExtResource("2_deep")])
+attack_verb = "bites"
+tactic = 27
+summons = ExtResource("thrall")
+intro = "The Pale Warden: the Court's last guard on the temple doors, a vampire who has drunk from everything that came down here. Every bite that lands heals it; badly hurt, it calls a thrall to it. Light burns its eyes. (Stand-in model until its own is made.)"
+loot_line = "Among the Warden's keys and rings: %s."
+purse = Vector2i(15, 30)
+threat = 14
+fears_fire = false
+family = "court"

@@ -64,6 +64,8 @@ enum Tactic {
 	SPORER,  ## quick cuts; struck up close, its growth may burst spores in the striker's face (Fallen Explorer)
 	SENTINEL,  ## sweeps the whole front row, braces behind its plate every third turn (Hollow Sentinel)
 	KNIGHT,  ## guards with its leaf shield once struck, thrusts at the back row, blooms once (the Flower Knight)
+	# The ruined city's Court (owner story, 2026-12-02).
+	VAMPIRE,  ## bites, and drinks: a bite that lands heals it; light burns its eyes; badly hurt, calls its summons once (Court vampires)
 }
 @export var tactic := Tactic.BASIC
 ## Shown when the fight starts: a hint at how it fights.

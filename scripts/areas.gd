@@ -28,7 +28,15 @@ const AREAS := {
 	"hollows": {"name": "Fungal Hollows", "depth": 3, "parent": "damp", "main": "", "side": ["grove"], "theme": "fungal", "groups": "hollows"},
 	# The Buried City (2026-11-26, #305): over the Sappers' bridge from the
 	# Black Reservoir, not down a stair. Its own street layout (city_generator.gd).
-	"city": {"name": "Buried City", "depth": 7, "parent": "reservoir", "main": "", "side": [], "theme": "city", "groups": "city", "gate": "bridge"},
+	"city": {"name": "Buried City", "depth": 7, "parent": "reservoir", "main": "", "side": ["undercroft", "keepers_watch", "infirmary", "temple"], "theme": "city", "groups": "city", "gate": "bridge"},
+	# Its districts (owner's approved story, 2026-12-02): each keeps one of the
+	# finds that unseal the temple (quests.gd "temple_way"). Borrowed looks.
+	"undercroft": {"name": "The Court's Undercroft", "depth": 7, "parent": "city", "main": "", "side": [], "theme": "undercroft", "groups": "undercroft"},
+	"keepers_watch": {"name": "The Keepers' Watch", "depth": 7, "parent": "city", "main": "", "side": [], "theme": "keep", "groups": "city"},
+	"infirmary": {"name": "The Public Infirmary", "depth": 7, "parent": "city", "main": "", "side": [], "theme": "infirmary", "groups": "city"},
+	# The temple precinct: sealed until all three finds are in; its warden
+	# guards the archway (the portal, gates.gd), which three Acolytes open.
+	"temple": {"name": "The Temple Precinct", "depth": 7, "parent": "city", "main": "", "side": [], "theme": "temple", "lair": "warden", "groups": "city"},
 	"grove": {"name": "Grove", "depth": 3, "parent": "hollows", "main": "", "side": [], "theme": "fungal", "lair": "heartrot", "groups": "hollows", "wall_height": 3.2},
 }
 
@@ -53,6 +61,8 @@ const RETURN_ART := {
 ## The boss lairs (placeholders until their art and bosses are made): who
 ## waits there, the warning at the way in, and the boss's own name.
 const LAIRS := {
+	"warden": {"boss": "res://data/enemies/pale_warden.tres", "followers": ["res://data/enemies/blood_noble.tres", "res://data/enemies/court_thrall.tres"],
+		"warning": "The temple doors stand unsealed. Inside, the air is cold and smells of old iron. Something has kept this place for centuries, and it has been drinking from whatever came down. Go in?"},
 	"headsman": {"boss": "res://data/enemies/headsman.tres", "followers": ["res://data/enemies/goblin_guard.tres", "res://data/enemies/goblin.tres"], "trophy": "headsmans_axe",
 		"warning": "The stair down reeks of old blood. Chains rattle below, and something heavy is dragged across stone. Whatever waits in the Execution Halls has killed everyone sent down. Go in?"},
 	# The Grove's boss is the Flower Knight (#320, owner 2026-11-30); the lair

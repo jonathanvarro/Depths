@@ -1,0 +1,28 @@
+[gd_resource type="Resource" script_class="RoomEvent" format=3]
+
+[ext_resource type="Script" path="res://scripts/event_choice.gd" id="choice"]
+[ext_resource type="Script" path="res://scripts/event_outcome.gd" id="outcome"]
+[ext_resource type="Script" path="res://scripts/room_event.gd" id="event"]
+[ext_resource type="PackedScene" path="res://art/props/buried-city-v1/waterworks-valve.tscn" id="prop"]
+
+[sub_resource type="Resource" id="o0_0"]
+script = ExtResource("outcome")
+text = "You turn the valve a single notch, as far as the gauge allows. Far off, something answers: a slow pulse through the stone, then stillness. Now you have the Keepers' limits: how much could safely be drawn, and what lay past the last mark. You also know the Keepers kept some of the flow for themselves."
+quest = "temple_way"
+quest_flag = "boundary"
+
+[sub_resource type="Resource" id="c0"]
+script = ExtResource("choice")
+label = "Read the limits, turn one notch"
+time_cost = 3
+outcomes = Array[ExtResource("outcome")]([SubResource("o0_0")])
+
+[resource]
+script = ExtResource("event")
+kind = 4
+title = "The boundary controls"
+clue = "A chamber of dark-elf work: valves and channels cut into the rock, and a carved gauge marked in steps. The last step is scored deep, as if to say: no further. Shelved beside it, a Keeper's record of lives. One name, one hand, four hundred years of entries."
+choices = Array[ExtResource("choice")]([SubResource("c0")])
+min_depth = 99
+prop = ExtResource("prop")
+prop_on_wall = true

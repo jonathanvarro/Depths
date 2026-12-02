@@ -21,7 +21,12 @@ const INFO := {
 	"the_arrow": {"title": "The Black Fletching", "giver": "the smith", "floor": 5, "hidden": false},
 	"keeper": {"title": "The Wounded Keeper", "giver": "", "floor": 5, "hidden": true},
 	"reservoir": {"title": "The Black Reservoir", "giver": "Commander Vael", "floor": 6, "hidden": false},
+	# The ruined city (owner's approved story, 2026-12-02): three districts'
+	# finds open the temple, where three Acolytes open the portal.
+	"temple_way": {"title": "The Sealed Temple", "giver": "", "floor": 7, "hidden": false},
 }
+## The ruined city's three finds (city_story.gd), in the order told.
+const TEMPLE_FINDS := ["preservation", "boundary", "routing"]
 
 
 static func _entry(camp, id: String) -> Dictionary:
@@ -85,6 +90,11 @@ static func brief(camp, id: String) -> String:
 			return "Help the wounded elf."
 		"reservoir":
 			return "Report to the commander." if has_flag(camp, id, "diverted") else "Divert the reservoir's flow."
+		"temple_way":
+			if has_flag(camp, id, "portal_open"):
+				return "The portal is open."
+			var found := TEMPLE_FINDS.filter(func(f): return has_flag(camp, id, f)).size()
+			return "Open the portal: three Acolytes." if found == 3 else "Search the city's districts (%d of 3)." % found
 	return ""
 
 
@@ -141,4 +151,15 @@ static func next_step(camp, id: String) -> String:
 			if has_flag(camp, id, "diverted"):
 				return "Tell Commander Vael what the reservoir was hiding."
 			return "Find the flow gate in the Black Reservoir, floor 6, and divert the water."
+		"temple_way":
+			var missing: Array[String] = []
+			if not has_flag(camp, id, "preservation"):
+				missing.append("the Court's Undercroft (its preservation records)")
+			if not has_flag(camp, id, "boundary"):
+				missing.append("the Keepers' Watch (their boundary controls)")
+			if not has_flag(camp, id, "routing"):
+				missing.append("the Public Infirmary (its routing records)")
+			if not missing.is_empty():
+				return "The temple at the city's heart is sealed. Its way in needs what was kept in " + ", ".join(missing) + "."
+			return "The temple doors stand unsealed. In its heart, a sealed archway that only three Acolytes praying together can open."
 	return ""

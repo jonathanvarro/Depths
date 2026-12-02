@@ -523,6 +523,25 @@ choice affecting people sustained by it. Quest progress opens the way for Vael.
 Exact mechanics, names, missions, portal expedition/death rules and endings remain to
 be designed; approval does not implement or override existing gameplay rules.
 
+**Built 2026-12-02 (Claude): the ruined city's quest, "The Sealed Temple"** (beat map R01–R05,
+`tools/city_temple_check.gd`). Arriving in the Buried City starts it. Four new ways lead
+off the City streets:
+- **The Court's Undercroft** (Jail look, vampire groups): the *preservation ledgers*.
+- **The Keepers' Watch** (Cavern look): the *boundary controls*; turning one notch makes
+  something far off answer.
+- **The Public Infirmary** (City look): the *routing records*.
+- Each find waits in a small chamber behind a guarding fight, placed in its own area while the quest wants it.
+- **The Temple Precinct**: sealed until all three finds are in; a lair where **the Pale
+  Warden** (a vampire) and a noble and thrall guard the sealed archway. Three Acolytes open
+  it (the existing portal gate); it shows the living city but won't hold still enough to
+  step into yet, and the quest resolves. While the quest is open, an Acolyte always waits
+  by the fire.
+- **The Court's vampires:** Court thrall, blood-starved noble, the Pale Warden (tactic
+  VAMPIRE: a bite that lands heals it; light dazzles it; the Warden calls a thrall once
+  when badly hurt). All use the fallen explorer as a stand-in model.
+- Not built: passing through the portal (needs the past-city rules), district art, Vael's
+  reaction at camp.
+
 ### Gates and the portal (#305)
 - **Formation bonus sizes:** keep the first guesses; adjust after playtesting.
 - **Scout gate:** Pathfinders find a **hidden climb** (old survey marks up to a lost passage).
