@@ -32,43 +32,6 @@
     "retention": "Keep source, state variants and build inputs; alias does not authorize deletion."
   },
   {
-    "id": "prop.iron-seam",
-    "name": "Iron seam",
-    "category": "props",
-    "regions": [
-      "Cavern"
-    ],
-    "status": "current_3d",
-    "format": "3D",
-    "scene": "art/props/cavern-rest-v1/iron-seam.tscn",
-    "models": [
-      "art/props/cavern-rest-v1/iron-seam-fresh.glb",
-      "art/props/cavern-rest-v1/iron-seam-worked.glb"
-    ],
-    "aliases": [
-      "art/props/story-slice-v1/iron-seam.tscn"
-    ],
-    "manifest": "art/props/cavern-rest-v1/catalog.json",
-    "thumbnail": "art/props/story-slice-v1/iron-seam.png",
-    "thumbnail_role": "Painting / texture reference",
-    "source": "art/source/story-slice-v1/iron-seam-master.png",
-    "approval": "Current binding is not a separate concept approval",
-    "action": "hookup_review",
-    "priority": 3,
-    "notes": "Existing fresh/worked 3D seam in the Cavern/Rest kit. The older quest resource still points to the painted scene; check actual runtime dispatch and saved worked state before changing a binding. Do not commission a duplicate model.",
-    "evidence": [
-      "data/events/quest_iron_seam.tres"
-    ],
-    "active_paths": [
-      "art/props/cavern-rest-v1/iron-seam.tscn"
-    ],
-    "binding_state": "canonical_referenced",
-    "dynamic_evidence": [
-      "scripts/cavern_dressing.gd"
-    ],
-    "retention": "Keep source, state variants and build inputs; alias does not authorize deletion."
-  },
-  {
     "id": "prop.lower-water-gate",
     "name": "Lower water gate",
     "category": "props",
@@ -76,140 +39,24 @@
       "Goblin Fortress",
       "Drowned Galleries"
     ],
-    "status": "current_3d",
-    "format": "3D",
-    "scene": "art/props/fortress-waterworks-3d-v1/flow-gate.tscn",
-    "models": [
-      "art/props/fortress-waterworks-3d-v1/flow-drum.glb",
-      "art/props/fortress-waterworks-3d-v1/flow-frame.glb",
-      "art/props/fortress-waterworks-3d-v1/flow-shutter.glb"
-    ],
-    "aliases": [
-      "art/props/story-slice-v1/lower-water-gate.tscn"
-    ],
-    "manifest": "art/props/fortress-waterworks-3d-v1/catalog.json",
+    "status": "current_2d",
+    "format": "2D",
+    "scene": "art/props/story-slice-v1/lower-water-gate.tscn",
+    "models": [],
+    "aliases": [],
+    "manifest": "art/props/story-slice-v1/catalog.json",
     "thumbnail": "art/props/story-slice-v1/lower-water-gate.png",
     "thumbnail_role": "Painting / texture reference",
     "source": null,
     "approval": "Current binding is not a separate concept approval",
-    "action": "hookup_review",
+    "action": "repaint_then_model",
     "priority": 4,
-    "notes": "A live 3D flow-gate fitting already exists; the lower-gate quest also retains a painted scene. Audit its puzzle dispatch, opening states and replacement stair before treating it as new modelling work.",
+    "notes": "Still the painted billboard. The 3D flow-gate (art/props/fortress-waterworks-3d-v1/flow-gate.tscn) is a 2.3m wall fitting and does not fit: the quest puts the gate mid-room on the floor and that cell becomes the stairs down when opened. Needs a new single-object source painting of a floor grate in an old stone kerb (no water), then TripoSG: #341.",
     "evidence": [
-      "data/events/quest_flow_gate.tres",
-      "data/events/quest_lower_gate.tres",
-      "scripts/puzzle_props.gd"
+      "data/events/quest_lower_gate.tres"
     ],
     "active_paths": [
-      "art/props/fortress-waterworks-3d-v1/flow-gate.tscn",
       "art/props/story-slice-v1/lower-water-gate.tscn"
-    ],
-    "binding_state": "canonical_referenced",
-    "dynamic_evidence": [
-      "scripts/fortress_dressing.gd",
-      "scripts/landmarks.gd"
-    ],
-    "retention": "Keep source, state variants and build inputs; alias does not authorize deletion."
-  },
-  {
-    "id": "prop.lamp-eaters-lamp",
-    "name": "Lamp-eaters' lamp",
-    "category": "props",
-    "regions": [
-      "Shared / review"
-    ],
-    "status": "current_2d",
-    "format": "2D",
-    "scene": "art/props/traps-lamps-v1/lamp.tscn",
-    "models": [],
-    "aliases": [],
-    "manifest": "art/props/traps-lamps-v1/catalog.json",
-    "thumbnail": "art/props/traps-lamps-v1/lamp-closed.png",
-    "thumbnail_role": "Painting / texture reference",
-    "source": null,
-    "approval": "Current binding is not a separate concept approval",
-    "action": "adapt_existing_model",
-    "priority": 5,
-    "notes": "The territory event still binds the flat closed/used lamp. Existing standing/hanging/held lantern models provide candidates, not a verified drop-in replacement. Match its floor registration and states before integration.",
-    "evidence": [
-      "scripts/main.gd"
-    ],
-    "active_paths": [
-      "art/props/traps-lamps-v1/lamp.tscn"
-    ],
-    "binding_state": "canonical_referenced",
-    "dynamic_evidence": [],
-    "retention": "Keep source, state variants and build inputs; alias does not authorize deletion."
-  },
-  {
-    "id": "prop.fallen-traveller-a",
-    "name": "Fallen traveller A",
-    "category": "props",
-    "regions": [
-      "Tutorial",
-      "Shared / review"
-    ],
-    "status": "current_3d",
-    "format": "3D",
-    "scene": "art/props/opening-bodies-3d-v1/fallen-a.tscn",
-    "models": [
-      "art/props/opening-bodies-3d-v1/fallen-a.glb"
-    ],
-    "aliases": [
-      "art/props/opening-bodies-v1/fallen-a.tscn"
-    ],
-    "manifest": "art/props/opening-bodies-3d-v1/catalog.json",
-    "thumbnail": "art/props/opening-bodies-v1/fallen-a.png",
-    "thumbnail_role": "Painting / texture reference",
-    "source": null,
-    "approval": "Current binding is not a separate concept approval",
-    "action": "hookup_review",
-    "priority": 6,
-    "notes": "Main's tutorial/recovery bodies already use the anonymous clothed 3D version. Keeper/left-behind quest resources retain the older picture. Review those contexts and identity before reusing the anonymous model; no new corpse model requested.",
-    "evidence": [
-      "data/events/quest_keeper.tres",
-      "data/events/quest_left_behind_fallen.tres",
-      "scripts/main.gd"
-    ],
-    "active_paths": [
-      "art/props/opening-bodies-3d-v1/fallen-a.tscn",
-      "art/props/opening-bodies-v1/fallen-a.tscn"
-    ],
-    "binding_state": "canonical_referenced",
-    "dynamic_evidence": [],
-    "retention": "Keep source, state variants and build inputs; alias does not authorize deletion."
-  },
-  {
-    "id": "prop.fallen-traveller-b",
-    "name": "Fallen traveller B",
-    "category": "props",
-    "regions": [
-      "Tutorial",
-      "Shared / review"
-    ],
-    "status": "current_3d",
-    "format": "3D",
-    "scene": "art/props/opening-bodies-3d-v1/fallen-b.tscn",
-    "models": [
-      "art/props/opening-bodies-3d-v1/fallen-b.glb"
-    ],
-    "aliases": [
-      "art/props/opening-bodies-v1/fallen-b.tscn"
-    ],
-    "manifest": "art/props/opening-bodies-3d-v1/catalog.json",
-    "thumbnail": "art/props/opening-bodies-v1/fallen-b.png",
-    "thumbnail_role": "Painting / texture reference",
-    "source": null,
-    "approval": "Current binding is not a separate concept approval",
-    "action": "hookup_review",
-    "priority": 7,
-    "notes": "Main already binds the 3D version. The left-behind packs event retains a painted body binding; confirm intended prop and saved search state rather than generating another body.",
-    "evidence": [
-      "data/events/quest_left_behind_packs.tres",
-      "scripts/main.gd"
-    ],
-    "active_paths": [
-      "art/props/opening-bodies-3d-v1/fallen-b.tscn"
     ],
     "binding_state": "canonical_referenced",
     "dynamic_evidence": [],

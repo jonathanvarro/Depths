@@ -98,9 +98,9 @@
       "thumbnail_role": "Painting / texture reference",
       "source": "art/source/story-slice-v1/iron-seam-master.png",
       "approval": "Current binding is not a separate concept approval",
-      "action": "hookup_review",
+      "action": "none",
       "priority": 3,
-      "notes": "Existing fresh/worked 3D seam in the Cavern/Rest kit. The older quest resource still points to the painted scene; check actual runtime dispatch and saved worked state before changing a binding. Do not commission a duplicate model.",
+      "notes": "Live 3D since 2026-12-01: quest_iron_seam binds the Cavern/Rest kit's fresh/worked seam as a wall prop (prop_on_wall); Main's empty state shows it worked, so saved finished quests restore correctly. The painted story-slice scene is retained.",
       "evidence": [
         "data/events/quest_iron_seam.tres"
       ],
@@ -121,66 +121,24 @@
         "Goblin Fortress",
         "Drowned Galleries"
       ],
-      "status": "current_3d",
-      "format": "3D",
-      "scene": "art/props/fortress-waterworks-3d-v1/flow-gate.tscn",
-      "models": [
-        "art/props/fortress-waterworks-3d-v1/flow-drum.glb",
-        "art/props/fortress-waterworks-3d-v1/flow-frame.glb",
-        "art/props/fortress-waterworks-3d-v1/flow-shutter.glb"
-      ],
-      "aliases": [
-        "art/props/story-slice-v1/lower-water-gate.tscn"
-      ],
-      "manifest": "art/props/fortress-waterworks-3d-v1/catalog.json",
+      "status": "current_2d",
+      "format": "2D",
+      "scene": "art/props/story-slice-v1/lower-water-gate.tscn",
+      "models": [],
+      "aliases": [],
+      "manifest": "art/props/story-slice-v1/catalog.json",
       "thumbnail": "art/props/story-slice-v1/lower-water-gate.png",
       "thumbnail_role": "Painting / texture reference",
       "source": null,
       "approval": "Current binding is not a separate concept approval",
-      "action": "hookup_review",
+      "action": "repaint_then_model",
       "priority": 4,
-      "notes": "A live 3D flow-gate fitting already exists; the lower-gate quest also retains a painted scene. Audit its puzzle dispatch, opening states and replacement stair before treating it as new modelling work.",
+      "notes": "Still the painted billboard. The 3D flow-gate (art/props/fortress-waterworks-3d-v1/flow-gate.tscn) is a 2.3m wall fitting and does not fit: the quest puts the gate mid-room on the floor and that cell becomes the stairs down when opened. Needs a new single-object source painting of a floor grate in an old stone kerb (no water), then TripoSG: #341.",
       "evidence": [
-        "data/events/quest_flow_gate.tres",
-        "data/events/quest_lower_gate.tres",
-        "scripts/puzzle_props.gd"
+        "data/events/quest_lower_gate.tres"
       ],
       "active_paths": [
-        "art/props/fortress-waterworks-3d-v1/flow-gate.tscn",
         "art/props/story-slice-v1/lower-water-gate.tscn"
-      ],
-      "binding_state": "canonical_referenced",
-      "dynamic_evidence": [
-        "scripts/fortress_dressing.gd",
-        "scripts/landmarks.gd"
-      ],
-      "retention": "Keep source, state variants and build inputs; alias does not authorize deletion."
-    },
-    {
-      "id": "prop.lamp-eaters-lamp",
-      "name": "Lamp-eaters' lamp",
-      "category": "props",
-      "regions": [
-        "Shared / review"
-      ],
-      "status": "current_2d",
-      "format": "2D",
-      "scene": "art/props/traps-lamps-v1/lamp.tscn",
-      "models": [],
-      "aliases": [],
-      "manifest": "art/props/traps-lamps-v1/catalog.json",
-      "thumbnail": "art/props/traps-lamps-v1/lamp-closed.png",
-      "thumbnail_role": "Painting / texture reference",
-      "source": null,
-      "approval": "Current binding is not a separate concept approval",
-      "action": "adapt_existing_model",
-      "priority": 5,
-      "notes": "The territory event still binds the flat closed/used lamp. Existing standing/hanging/held lantern models provide candidates, not a verified drop-in replacement. Match its floor registration and states before integration.",
-      "evidence": [
-        "scripts/main.gd"
-      ],
-      "active_paths": [
-        "art/props/traps-lamps-v1/lamp.tscn"
       ],
       "binding_state": "canonical_referenced",
       "dynamic_evidence": [],
@@ -208,9 +166,9 @@
       "thumbnail_role": "Painting / texture reference",
       "source": null,
       "approval": "Current binding is not a separate concept approval",
-      "action": "hookup_review",
+      "action": "none",
       "priority": 6,
-      "notes": "Main's tutorial/recovery bodies already use the anonymous clothed 3D version. Keeper/left-behind quest resources retain the older picture. Review those contexts and identity before reusing the anonymous model; no new corpse model requested.",
+      "notes": "Live 3D: Main's tutorial/recovery bodies and, since 2026-12-01, quest_left_behind_fallen use the anonymous clothed model. quest_keeper (a living wounded elf) still borrows the old painted body until her own seated model exists (#341). That seated keeper needs a new painting, then TripoSG; this anonymous body is not her.",
       "evidence": [
         "data/events/quest_keeper.tres",
         "data/events/quest_left_behind_fallen.tres",
@@ -246,9 +204,9 @@
       "thumbnail_role": "Painting / texture reference",
       "source": null,
       "approval": "Current binding is not a separate concept approval",
-      "action": "hookup_review",
+      "action": "none",
       "priority": 7,
-      "notes": "Main already binds the 3D version. The left-behind packs event retains a painted body binding; confirm intended prop and saved search state rather than generating another body.",
+      "notes": "Live 3D: Main's bodies and, since 2026-12-01, quest_left_behind_packs use the anonymous clothed model. Search state is unchanged. The painted scene is retained.",
       "evidence": [
         "data/events/quest_left_behind_packs.tres",
         "scripts/main.gd"
@@ -5600,6 +5558,44 @@
       "retention": "Keep source, state variants and build inputs; alias does not authorize deletion."
     },
     {
+      "id": "props/fortress-waterworks-3d-v1/flow-gate",
+      "name": "Flow gate",
+      "category": "props",
+      "regions": [
+        "Goblin Fortress"
+      ],
+      "status": "current_3d",
+      "format": "3D",
+      "scene": "art/props/fortress-waterworks-3d-v1/flow-gate.tscn",
+      "models": [
+        "art/props/fortress-waterworks-3d-v1/flow-drum.glb",
+        "art/props/fortress-waterworks-3d-v1/flow-frame.glb",
+        "art/props/fortress-waterworks-3d-v1/flow-shutter.glb"
+      ],
+      "aliases": [],
+      "manifest": "art/props/fortress-waterworks-3d-v1/catalog.json",
+      "thumbnail": null,
+      "thumbnail_role": "",
+      "source": null,
+      "approval": "Current binding is not a separate concept approval",
+      "action": "none",
+      "priority": 90,
+      "notes": "",
+      "evidence": [
+        "data/events/quest_flow_gate.tres",
+        "scripts/puzzle_props.gd"
+      ],
+      "active_paths": [
+        "art/props/fortress-waterworks-3d-v1/flow-gate.tscn"
+      ],
+      "binding_state": "canonical_referenced",
+      "dynamic_evidence": [
+        "scripts/fortress_dressing.gd",
+        "scripts/landmarks.gd"
+      ],
+      "retention": "Keep source, state variants and build inputs; alias does not authorize deletion."
+    },
+    {
       "id": "dressing/cave-growth-3d-v1/flowstone-wall",
       "name": "Flowstone wall",
       "category": "dressing",
@@ -8035,11 +8031,12 @@
         "art/dressing/damp-dressing-v1/lamp-store-used.glb"
       ],
       "aliases": [
-        "art/props/traps-lamps-v1/lamp-store-3d.tscn"
+        "art/props/traps-lamps-v1/lamp-store-3d.tscn",
+        "art/props/traps-lamps-v1/lamp.tscn"
       ],
       "manifest": "art/dressing/damp-dressing-v1/catalog.json",
-      "thumbnail": null,
-      "thumbnail_role": "",
+      "thumbnail": "art/props/traps-lamps-v1/lamp-closed.png",
+      "thumbnail_role": "Painting / texture reference",
       "source": null,
       "approval": "Current binding is not a separate concept approval",
       "action": "none",
@@ -8052,7 +8049,8 @@
       ],
       "active_paths": [
         "art/dressing/damp-dressing-v1/lamp-store.tscn",
-        "art/props/traps-lamps-v1/lamp-store-3d.tscn"
+        "art/props/traps-lamps-v1/lamp-store-3d.tscn",
+        "art/props/traps-lamps-v1/lamp.tscn"
       ],
       "binding_state": "canonical_referenced",
       "dynamic_evidence": [
@@ -18828,7 +18826,7 @@
       "review": null,
       "manifest": "art/source/jail-execution-sharp-v2/generation.json",
       "files": 24,
-      "bytes": 39472198,
+      "bytes": 39471626,
       "action": "none",
       "priority": 100,
       "notes": "Retained production inputs.",
@@ -18854,7 +18852,7 @@
       "review": null,
       "manifest": "art/source/jail-execution-sharp-v3/generation.json",
       "files": 7,
-      "bytes": 6934779,
+      "bytes": 6934646,
       "action": "none",
       "priority": 100,
       "notes": "Retained production inputs.",
@@ -22483,7 +22481,7 @@
   ],
   "summary": {
     "tracked_art_files": 8653,
-    "tracked_art_bytes": 1513013548,
+    "tracked_art_bytes": 1513012843,
     "world_scene_files": 522,
     "scene_objects_after_aliases": 454,
     "status_counts": {
@@ -22495,7 +22493,7 @@
       "review": 278,
       "source": 86
     },
-    "conversion_queue": 47,
+    "conversion_queue": 43,
     "tracked_3d_exports": 353
   },
   "deliveries": [
