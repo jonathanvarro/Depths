@@ -101,6 +101,44 @@ The third faction's name, leader and institutional history remain open. The earl
 Votaries-as-awakening-cult proposal is superseded. They need not knowingly want the
 god awake. Their grievance against restricted access is legitimate.
 
+## City identity — accepted working direction, 2026-12-02
+
+The owner accepted a slightly Roman-influenced fantasy city and associated character
+culture: **a city of warm stone, bronze and public renewal, built around something
+older it never fully understood.** Blend the City of Renewal with older Keeper
+foundations; reserve greater imperial richness for the Court. This is a working
+visual/cultural direction, not approval of individual paintings, models or NPCs.
+
+- Civic architecture makes the relic's benefits ordinary: treatment baths, fountains,
+  courtyards, shaded walks and neighbourhood healing houses. Pale limestone, faded
+  red plaster, mosaics, linen and bronze provide a warmer living-city identity than
+  the medieval surface camp. Specific buildings and materials are examples to develop.
+- Renewal infrastructure connects everyday places to the sanctuary. Channels that
+  look like ordinary waterworks in the ruin can acquire another meaning in the past.
+  Keep physical water and magical distribution legible in later production design.
+- Public art celebrates restored health, generations and preserved knowledge. The
+  same youthful ruler in monuments from different centuries hints at the Court's
+  unnatural continuity. The city should initially feel desirable, not openly sinister.
+- Long life preserves expertise but obstructs succession: old rulers, property owners
+  and masters retain authority across generations. This gives shared-access advocates
+  grievances beyond wanting the same personal benefits.
+- Keeper work is visibly older: dark fitted stone, deep recesses and restrained
+  geometry beneath later human plaster, ornament and civic additions. Do not decide
+  the deepest builders or the relic's origin merely from an architectural motif.
+- Character clothing suggests antiquity within fantasy: layered tunics, asymmetric
+  mantles, shawls, belts, practical boots and bronze clasps. Soldier armour and Court
+  dress can differentiate function and privilege; these are not literal Roman uniforms.
+- Let repeated landmarks connect living and buried versions. The historical city was
+  buried at the fixed fall; do not silently make its ordinary civic life underground
+  before that event. Precise original geography and lighting still need scene design.
+
+Ma'habre and Don't Starve's ancient ruins are atmosphere references for age, changed
+places and partial understanding, not templates for copied architecture, iconography
+or lore. Explain human institutions, extraction and the fall through play while
+leaving the god's intention and deepest origins uncertain. Existing City sources and
+models remain retained; this direction does not commission replacements or override
+current source/model approvals. Coordinate later work with the painted-surface brief.
+
 ## Present-day expedition
 
 Miners breach older workings. Evidence of extraordinary healing draws the Crown

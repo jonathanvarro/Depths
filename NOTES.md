@@ -13,6 +13,16 @@ Format:
 
 ---
 
+## 2026-12-02 – Claude (the ruined city's quest: The Sealed Temple, beat map R02–R05)
+- Did: arriving in the Buried City starts "The Sealed Temple" (its line is added under the arrival card). Four new City side areas: the Court's Undercroft (vampires), the Keepers' Watch and the Public Infirmary each hold one guarded find (preservation ledgers, boundary controls, routing records; `QuestPackage.area` places them). With all three, the Temple Precinct unseals: a lair with the Pale Warden, and the existing three-Acolyte portal gate, now placed there. Opening it resolves the quest; the portal shows the living city but can't be entered yet. New Court vampires (tactic VAMPIRE: bites that land heal it, light dazzles it, the Warden calls a thrall when badly hurt). An Acolyte always waits by the fire while the quest is open (DESIGN promised it). New `tools/city_temple_check.gd`.
+- Next: owner playtest; art for the districts, the vampires (fallen-explorer stand-in for all three) and the temple; the past-city rules before the portal can be crossed; Vael/wizard camp reactions to the finds.
+- Watch out: the districts borrow the Jail, Cavern and City looks. Packages with `area` go only to that area; existing depth-ranged packages are unchanged (main path only). The #350 painted-grain edits in the tree belong to another session and were left out of this commit.
+
+## 2026-12-02 – ChatGPT (past-city cultural direction, #305/#122)
+- Did: recorded the owner's accepted Roman-influenced fantasy direction in `docs/approved-relic-story.md`: warm stone/bronze civic renewal, public treatment spaces and mosaics over older dark Keeper foundations, with richer Court styling. Antiquity-inspired clothing and longevity obstructing succession guide future characters.
+- Next: develop individual city/NPC concepts from this direction, coordinated with existing retained City assets and the painted-surface brief.
+- Watch out: working cultural direction only, not individual art/model approval or replacement commission. Keep the inhabited past desirable and the deepest origins uncertain; Ma'habre/Don't Starve are atmosphere references. Left other active gameplay/material/design edits untouched.
+
 ## 2026-12-02 – Claude (painted grain for flat-colour props, #350)
 - Did: new seamless 512 px grain `art/materials/painted-grain-v1/grain.png` (`tools/art/build_painted_grain.py`), smooth filtering + mipmaps, about 256 px/m at the existing 2 m world repeat. It replaces the 64 px sharp KayKit grain in every flat-colour prop library (cave growth, mine, fortress/waterworks, traps/sites, shrines, expedition, transitions, bone decor, KayKit pilot). Audit records `grain_px_per_m`; section added to `docs/texture-sharpness-audit.md`.
 - Checks: kaykit_pilot_check, models_3d_check, area_network_check pass; native audit re-run clean. `tools/bone_decor/check.gd` expectation updated (it runs only in its own review project).
