@@ -472,11 +472,12 @@ its only way in.
   Acolytes reliably come to the fire (alongside named Acolytes Alwen and Maelin), so no
   player is stuck at the climax by bad luck.
 - Story stays in one cave and its campsite (#122): beyond the portal reads as a deeper,
-  wrong version of the same cave rather than another world. Its link to the relic the
-  king wants is open.
+  wrong version of the same cave rather than another world. The approved 2026-12-02
+  story linked below now defines the past city and its connection to the relic.
 
 **Open:** bonus sizes and names; the Scout and Soldier gates; where each gate sits on the
-area network; exactly what lies beyond the portal and how it connects to the relic.
+area network. The approved 2026-12-02 story defines the portal/relic narrative;
+its detailed quests and travel rules still need design.
 **First slice — built 2026-11-26 (`scripts/formations.gd`; numbers are first guesses):**
 - Shown at the recruitment fire (under the recruits; a picked recruit previews "Together:
   ...") and on the preparation screen: name, bonus, and a blind spot per missing class.
@@ -492,6 +493,28 @@ area network; exactly what lies beyond the portal and how it connects to the rel
 ## Owner decisions — 2026-12-01 (#305, #201, #181, #222, #182–#189)
 
 Answers to the open-decisions list. Proposals marked "(Claude)" still need the owner's OK.
+
+### Approved working story — 2026-12-02 (#305, #122)
+
+The owner approved [the consolidated relic story](docs/approved-relic-story.md).
+This supersedes earlier conflicting proposals below and the retained 2026-12-01 outline.
+The relic is an instrument connected to a sleeping god, potentially a living fragment.
+Keepers used regulated power for healing/longevity; human amplification draws from
+other lives, injures donors and corrupts restoration. Widespread permanent connections
+also risk awakening the god. The Court concentrates access; the Keepers enforce limits
+while benefiting from inherited longevity; a temple-associated third faction demands
+shared access and underestimates the network's danger. Vael seeks peace/prosperity
+through control; a court wizard seeks shared longer lives and knowledge.
+
+Explore the ruined mixed, human-majority city, then its fragile living past through
+the once-opened Acolyte portal. Sanctuary recovery lets players benefit before learning
+the cost. A changing bird's-eye city overview connects dialogue and first-person
+missions. History has one fixed burial but meaningful individual survival outcomes.
+Only the inner sanctuary is temporally imprisoned: the historical climax forces the
+party back to the present for a physical final assault, Vael's resolution and a relic
+choice affecting people sustained by it. Quest progress opens the way for Vael.
+Exact mechanics, names, missions, portal expedition/death rules and endings remain to
+be designed; approval does not implement or override existing gameplay rules.
 
 ### Gates and the portal (#305)
 - **Formation bonus sizes:** keep the first guesses; adjust after playtesting.
@@ -512,7 +535,7 @@ Answers to the open-decisions list. Proposals marked "(Claude)" still need the o
     #154, and blood magic belong here).
   - **The dark elves,** the relic's keepers then as now.
   - **A third faction** (to be designed).
-- **Fit with the story so far (Claude):** this matches the decided story. The relic is the
+- **Earlier interpretation (Claude; superseded where different by 2026-12-02 approval):** this matched the then-current story. The relic is the
   living thing below (slice 2), the dark elves are its old keepers who caused the ambush to
   stop anyone reaching it, and the portal "explains without spelling out" why the deep is
   influenced. Seeing the city fall shows *why* the elves are guilty-but-right, and why
@@ -669,7 +692,7 @@ The connections above are design direction, **not implemented travel**. Exact br
 - Quests can't be missed in this slice.
 
 **Slice 2 answers (owner, 2026-10-26; [plan for review](docs/story-slice-2-plan.md)):**
-- **The relic is something alive:** a heart or egg in the deep, waking. The gas and the monsters are its breath and dreams leaking through the breach.
+- **Updated 2026-12-02:** a sleeping god lies below; the relic is a connected instrument, potentially a living fragment. Regulated power, corrupted amplification and widespread connections drive the approved story; see [the working draft](docs/approved-relic-story.md). This supersedes the earlier relic-as-heart-or-egg identity.
 - **Vael wants it for himself,** in the king's name; the king wants the breach closed.
 - **The dark elves caused the ambush.** They're its **old keepers**, who kept it asleep and killed the vanguard to stop anyone reaching it: guilty, and perhaps right.
 - **Below the fortress: the Drowned Galleries** (floors 5–6).

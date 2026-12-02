@@ -59,6 +59,13 @@ Templates > Download and Install; already installed on the owner's PC).
 
 ## Project structure
 
+- **Approved story, 2026-12-02:** `docs/approved-relic-story.md` is the current
+  narrative handoff (#305/#122); it supersedes conflicting earlier portal/relic
+  proposals. Connected relic, donor amplification/corruption, three flawed factions,
+  past-city recovery/reveal and fixed burial lead to the present sanctuary finale.
+  Only the inner sanctuary is temporally imprisoned. Mechanics/endings still need
+  scoped design; do not silently rewrite live healing, travel or saves.
+
 - Regional architectural source batch adds three original built-in image_gen
   paintings in `art/source/regional-architecture-v1`: collapsed City roof,
   corroded waterworks valve and silt-choked culvert. Single whole objects in

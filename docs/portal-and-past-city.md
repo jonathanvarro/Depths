@@ -1,4 +1,8 @@
-# The portal and the past city (story outline for review)
+# The portal and the past city (retained earlier proposal)
+
+**Superseded where different by the [owner-approved working story, 2026-12-02](approved-relic-story.md).**
+This earlier outline is retained for context. Its awakening-cult third faction,
+dream/memory portal explanation and relic identity are not the current direction.
 
 Drafted 2026-12-01 by Claude from the owner's direction (#305, #122): the ruined city is
 infested with monsters and vampires; the temple portal takes the party back to the city

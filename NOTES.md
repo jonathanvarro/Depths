@@ -13,6 +13,11 @@ Format:
 
 ---
 
+## 2026-12-02 – ChatGPT (approved relic and past-city story, #305/#122)
+- Did: recorded the owner's approved direction in `docs/approved-relic-story.md`, linked it from DESIGN/AGENTS and marked the earlier `portal-and-past-city.md` proposal superseded where different. Preserved faction motives, donor amplification/corruption, Keeper longevity, Vael/wizard contrast, recovery-before-reveal, fixed burial/individual survivors, inner-sanctuary temporal prison and present finale.
+- Next: weave revelations into playable quests, recovery, NPC relationships and changing city overview states; scope implementation separately.
+- Watch out: approval is narrative direction, not implemented mechanics. Names, exact extraction costs, portal expedition/death rules, survivor accounting and final encounters/endings remain open. Third faction is shared-access advocacy, not an approved awakening cult; relic is connected to the god, not simply the whole sleeper. No runtime/assets/save changes.
+
 ## 2026-12-02 – Claude (Buried City ruins and waterworks pieces in 3D, #343/#345)
 - Did: converted the six ruined City paintings (#343) and #345's roof, valve and culvert into `art/props/buried-city-v1` (local TripoSG, Blender finisher `tools/city_props_3d/finish_meshes.py`, scenes from `write_scenes.py`). Bound them: Buried City shut/opened doors and fallen-stone streets (`themes/buried-city.tres`); boundary stones, doorsteps, fallen roofs and one plaza fountain per floor (`scripts/city_dressing.gd`); valve and culvert against Galleries room walls (`scripts/galleries.gd` `ROOM_WALL_PIECES`). The doorway frame fills the 2 m cell and the door leaf is fitted to its ray-measured aperture on one hinge line (`doorway.gd`, `state` closed/open). Registry updated (8 new prop rows, 9 sources marked converted); doc `docs/buried-city-props-3d.md`.
 - Validation: `tools/city_props_3d/check.gd` headless 703/0; native Mobile on the hidden desktop 731/0, 29 captures (`build/local-city-v1/native`). `city_check`, `city_creatures_check`, `descent_finish_check` pass.
