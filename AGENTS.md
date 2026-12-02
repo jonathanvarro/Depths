@@ -59,6 +59,18 @@ Templates > Download and Install; already installed on the owner's PC).
 
 ## Project structure
 
+- Supply/blood art batch adds three original item pictures (Climbing spike,
+  Bottled Echo and Gravewax) in `art/items/supplies-v2`: fitted 128/direct64
+  exports, icon-path-only resource changes. Built-in masters/prompts/hashes:
+  `art/source/supplies-blood-v1`. Two edited blood albedos and opaque periodic
+  materials are in `art/textures/execution-blood-v1`; raw PNG edges still differ,
+  so use the supplied materials rather than plain repeat. Four filtered samples,
+  mipmaps and shared seam blending; no ALPHA. Original #339 sources remain.
+  Unbound while arena composition is held. Gallery:
+  `art/concepts/supplies-blood-v1/inspector.html`; handoff:
+  `docs/supplies-and-execution-blood-art.md`. New art/material approval and
+  physical iPhone review remain. No item rule, arena, model or save changes.
+
 - #339 adds source-only sharper Jail/Execution art: six character revisions,
   five modular props, two blood-stained albedo candidates and three alpha decals.
   Review art/concepts/jail-execution-sharp-v2/inspector.html; immutable built-in

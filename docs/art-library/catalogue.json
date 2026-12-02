@@ -16397,7 +16397,6 @@
       "evidence": [
         "art/items/brews-v1/catalog.json",
         "art/items/brews-v1/compose.gd",
-        "data/items/bottled_echo.tres",
         "data/items/brew_caustic.tres",
         "data/items/brew_frenzy.tres",
         "data/items/brew_restorative.tres",
@@ -18352,6 +18351,32 @@
       "retention": "Keep until curated reconciliation."
     },
     {
+      "id": "textures/execution-blood-v1",
+      "name": "Execution blood",
+      "category": "textures",
+      "regions": [
+        "Shared / review"
+      ],
+      "status": "review",
+      "format": "Library",
+      "scene": null,
+      "models": [],
+      "aliases": [],
+      "thumbnail": "art/textures/execution-blood-v1/blood-floor.png",
+      "thumbnail_role": "Library sample",
+      "source": null,
+      "review": null,
+      "manifest": null,
+      "files": 13,
+      "bytes": 1060638,
+      "action": "none",
+      "priority": 100,
+      "notes": "Browse the existing kit; a reference scan does not establish approval or obsolescence.",
+      "evidence": [],
+      "approval": "See selected concepts and provenance in the linked kit.",
+      "retention": "Keep until curated reconciliation."
+    },
+    {
       "id": "source/expedition-v1",
       "name": "Expedition",
       "category": "source",
@@ -18521,7 +18546,6 @@
         "data/gear/wool_cape.tres",
         "data/items/antidote.tres",
         "data/items/calming_herbs.tres",
-        "data/items/climbing_spike.tres",
         "data/items/holy_water.tres",
         "data/items/pick.tres",
         "data/items/spade.tres"
@@ -20804,7 +20828,6 @@
       "priority": 100,
       "notes": "Browse the existing kit; a reference scan does not establish approval or obsolescence.",
       "evidence": [
-        "data/items/gravewax.tres",
         "data/items/tome_bind.tres",
         "data/items/tome_light.tres",
         "data/items/tome_sin_eating.tres",
@@ -22276,6 +22299,88 @@
       "retention": "Keep until curated reconciliation."
     },
     {
+      "id": "items/supplies-v2",
+      "name": "Supplies",
+      "category": "items",
+      "regions": [
+        "Shared / review"
+      ],
+      "status": "current_art",
+      "format": "Library",
+      "scene": null,
+      "models": [],
+      "aliases": [],
+      "thumbnail": "art/items/supplies-v2/bottled_echo.png",
+      "thumbnail_role": "Library sample",
+      "source": null,
+      "review": null,
+      "manifest": "art/items/supplies-v2/catalog.json",
+      "files": 13,
+      "bytes": 54098,
+      "action": "none",
+      "priority": 100,
+      "notes": "Browse the existing kit; a reference scan does not establish approval or obsolescence.",
+      "evidence": [
+        "data/items/bottled_echo.tres",
+        "data/items/climbing_spike.tres",
+        "data/items/gravewax.tres"
+      ],
+      "approval": "See selected concepts and provenance in the linked kit.",
+      "retention": "Keep until curated reconciliation."
+    },
+    {
+      "id": "concepts/supplies-blood-v1",
+      "name": "Supplies blood",
+      "category": "concepts",
+      "regions": [
+        "Shared / review"
+      ],
+      "status": "review",
+      "format": "Library",
+      "scene": null,
+      "models": [],
+      "aliases": [],
+      "thumbnail": "art/concepts/supplies-blood-v1/blood-floor-repeat.png",
+      "thumbnail_role": "Library sample",
+      "source": null,
+      "review": "art/concepts/supplies-blood-v1/inspector.html",
+      "manifest": null,
+      "files": 9,
+      "bytes": 1575266,
+      "action": "none",
+      "priority": 100,
+      "notes": "Browse the existing kit; a reference scan does not establish approval or obsolescence.",
+      "evidence": [],
+      "approval": "See selected concepts and provenance in the linked kit.",
+      "retention": "Keep until curated reconciliation."
+    },
+    {
+      "id": "source/supplies-blood-v1",
+      "name": "Supplies blood",
+      "category": "source",
+      "regions": [
+        "Shared / review"
+      ],
+      "status": "source",
+      "format": "Library",
+      "scene": null,
+      "models": [],
+      "aliases": [],
+      "thumbnail": "art/source/supplies-blood-v1/blood-floor.png",
+      "thumbnail_role": "Library sample",
+      "source": "art/source/supplies-blood-v1",
+      "review": null,
+      "manifest": "art/source/supplies-blood-v1/generation.json",
+      "files": 8,
+      "bytes": 11522808,
+      "action": "none",
+      "priority": 100,
+      "notes": "Retained production inputs.",
+      "evidence": [],
+      "approval": "See selected concepts and provenance in the linked kit.",
+      "retention": "Keep until curated reconciliation."
+    },
+    {
       "id": "title/title-v1",
       "name": "Title",
       "category": "title",
@@ -23026,8 +23131,8 @@
     }
   ],
   "summary": {
-    "tracked_art_files": 8724,
-    "tracked_art_bytes": 1550406351,
+    "tracked_art_files": 8767,
+    "tracked_art_bytes": 1564618698,
     "world_scene_files": 530,
     "scene_objects_after_aliases": 462,
     "status_counts": {
@@ -23035,9 +23140,9 @@
       "concept": 16,
       "current_2d": 35,
       "current_3d": 252,
-      "current_art": 69,
-      "review": 287,
-      "source": 96
+      "current_art": 70,
+      "review": 289,
+      "source": 97
     },
     "conversion_queue": 48,
     "tracked_3d_exports": 362

@@ -495,6 +495,50 @@
       "action": "none",
       "priority": 9,
       "notes": "Static TripoSG figure (local, shape only), 6,000 triangles, painting-sampled vertex colour on a plain matte surface. Live via quest_keeper in place of the borrowed fallen traveller. Not rigged. Owner review remains. docs/story-props-3d.md."
+    },
+    {
+      "id": "execution.material.blood-wall",
+      "name": "Execution blood wall material",
+      "category": "textures",
+      "regions": [
+        "Execution Halls"
+      ],
+      "status": "review",
+      "format": "Opaque periodic ShaderMaterial",
+      "scene": null,
+      "models": [],
+      "aliases": [],
+      "source": "art/source/supplies-blood-v1/blood-wall.png",
+      "thumbnail": "art/textures/execution-blood-v1/blood-wall.png",
+      "thumbnail_role": "Raw paint reference; use periodic material for seamless repetition",
+      "review": "art/concepts/supplies-blood-v1/inspector.html",
+      "manifest": "art/source/supplies-blood-v1/generation.json",
+      "approval": "Owner requested blood surface seam work; new paint/material review remains.",
+      "action": "keep_2d",
+      "priority": 45,
+      "notes": "Material: art/textures/execution-blood-v1/blood-wall.tres. Four filtered samples, shared periodic include, opaque. Raw PNG alone is not seamless. Native Mobile checked; physical iPhone remains. Unbound while arena composition is held. Original #339 masters retained. See docs/supplies-and-execution-blood-art.md."
+    },
+    {
+      "id": "execution.material.blood-floor",
+      "name": "Execution blood floor material",
+      "category": "textures",
+      "regions": [
+        "Execution Halls"
+      ],
+      "status": "review",
+      "format": "Opaque periodic ShaderMaterial",
+      "scene": null,
+      "models": [],
+      "aliases": [],
+      "source": "art/source/supplies-blood-v1/blood-floor.png",
+      "thumbnail": "art/textures/execution-blood-v1/blood-floor.png",
+      "thumbnail_role": "Raw paint reference; use periodic material for seamless repetition",
+      "review": "art/concepts/supplies-blood-v1/inspector.html",
+      "manifest": "art/source/supplies-blood-v1/generation.json",
+      "approval": "Owner requested blood surface seam work; new paint/material review remains.",
+      "action": "keep_2d",
+      "priority": 45,
+      "notes": "Material: art/textures/execution-blood-v1/blood-floor.tres. Four filtered samples, shared periodic include, opaque. Raw PNG alone is not seamless. Native Mobile checked; physical iPhone remains. Unbound while arena composition is held. Original #339 masters retained. See docs/supplies-and-execution-blood-art.md."
     }
   ],
   "concepts": [

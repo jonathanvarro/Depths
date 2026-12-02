@@ -1,6 +1,6 @@
 [gd_resource type="Resource" script_class="SupplyItem" format=3]
 
-[ext_resource type="Texture2D" path="res://art/items/field-kit-v1/miners-pick.png" id="icon"]
+[ext_resource type="Texture2D" path="res://art/items/supplies-v2/climbing_spike.png" id="icon"]
 [ext_resource type="Script" path="res://scripts/supply_item.gd" id="1"]
 
 [resource]
