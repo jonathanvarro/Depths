@@ -1,0 +1,114 @@
+{
+  "issue": 341,
+  "method": "built-in image_gen",
+  "date": "2026-12-01",
+  "purpose": "3D-generation source paintings only; Claude converts and binds",
+  "status": "source_art_ready_for_review_and_conversion",
+  "assets": [
+    {
+      "id": "lower-water-gate",
+      "title": "Lower water gate",
+      "prompt": "Use case: precise-object-edit. Preserve the attached EXACT ancient square floor water gate: same kerb blocks, carvings, bars, crossbar, latch, proportions and three-quarter view. Change ONLY framing: shrink the entire unchanged subject to occupy at most 82 percent of canvas width AND 82 percent of canvas height, centered, with a completely clear 9 percent transparent margin on ALL FOUR sides. Nothing may touch the edges, including any stone corner. One whole assembled subject in this same single three-quarter view. TRUE transparent alpha outside the subject, including clean perimeter. NO ground plane, surrounding floor, added display plinth, backdrop, cast ground shadow, gradient halo, scenery, extra parts, scale figures, labels, text, borders, additional views, water, flames, glow, smoke or mist. Do not redesign or change anatomy/materials. Clear even lighting and fine worn muted painted detail.",
+      "references": [
+        "art/source/story-props-3d-v1/iterations/lower-water-gate-before-margin.png"
+      ],
+      "source": "art/source/story-props-3d-v1/lower-water-gate.png",
+      "mount": "floor; later centre-cell stair replacement",
+      "size_guidance_m": [
+        1.6,
+        0.45,
+        1.6
+      ],
+      "generated_path": "C:\\Users\\jonat\\.codex\\generated_images\\01a14858-bf41-7241-a1a3-335ffc204971\\exec-8f2ead63-5a98-4ab7-91a1-348ba71544c6.png",
+      "framing_generation": {
+        "prompt": "Paint exactly one ancient floor water gate as a source concept for image-to-3D\ngeneration in Depths: a heavy square iron grate set flush into a low, thick,\nsquare kerb of very old carved stone blocks, worn and chipped, with faint\nweathered geometric carvings, far older than the goblin fortress built around\nit. About 1.6 metres across and knee high. The grate has only five or six\nthick, broad, flat iron bars with one heavy crossbar and a massive iron ring\nlatch; corroded, solid and chunky, no thin rods. Between the bars, simple solid\ndarkness only. Show the entire subject, whole and uncropped, centred with clear\ntransparent margins, in one clear three-quarter view from slightly above so the\ntop of the grate is visible. Use a genuine transparent alpha background. Match\nthe game's worn, muted painted materials and use clear, even lighting that\nexplains the solid forms.\n\nNo background, scenery, ground plane, surrounding floor, added display plinth or\ncast shadow. No scale figures, reference silhouettes, extra characters, labels,\nmeasurements, borders, detached sample parts or additional views. Leave out\nwater, flames, glow, smoke and mist. No chains, ropes or hanging details.",
+        "generated_path": "C:\\Users\\jonat\\.codex\\generated_images\\01a14858-bf41-7241-a1a3-335ffc204971\\exec-e8e78c14-bfa3-49e6-99f0-4d14d90618d9.png",
+        "references": [],
+        "reason": "Increase clear transparent margins for reconstruction.",
+        "source": "art/source/story-props-3d-v1/iterations/lower-water-gate-before-margin.png",
+        "sha256": "96b2c0ad0f11f01954a19064480019e733c4a350b435046d7e128c9d348cd93a",
+        "reference_hashes": {}
+      },
+      "stage": "source_ready_for_conversion",
+      "sha256": "1a2dc58e6c5bc7b08261330a63c5863c3256e29e244f56975a2f547529a9e1f7",
+      "reference_hashes": {
+        "art/source/story-props-3d-v1/iterations/lower-water-gate-before-margin.png": "96b2c0ad0f11f01954a19064480019e733c4a350b435046d7e128c9d348cd93a"
+      },
+      "image_size": [
+        1536,
+        1024
+      ],
+      "alpha_bbox_gt8": [
+        208,
+        127,
+        1345,
+        897
+      ]
+    },
+    {
+      "id": "wounded-keeper-seated",
+      "title": "Wounded keeper · seated",
+      "prompt": "Use case: precise-object-edit. Preserve the attached EXACT full seated wounded keeper: SAME face, armour, seated body pose, her LEFT forearm crossing to HER RIGHT ribs, RIGHT hand on thigh, quiver along HER RIGHT hip on IMAGE LEFT, long ears, tied hair and compact solid fur. Change ONLY framing: shrink the entire unchanged subject to occupy at most 82 percent of canvas width AND 82 percent of canvas height, centered, with a completely clear 9 percent transparent margin on ALL FOUR sides. Nothing may touch the edges, including both boots, ears, every finger and quiver tuft. One whole assembled subject in this same single three-quarter view. TRUE transparent alpha outside the subject, including clean perimeter. NO ground plane, surrounding floor, added display plinth, backdrop, cast ground shadow, gradient halo, scenery, extra parts, scale figures, labels, text, borders, additional views, water, flames, glow, smoke or mist. Do not redesign or change anatomy/materials. Clear even lighting and fine worn muted painted detail.",
+      "references": [
+        "art/source/story-props-3d-v1/iterations/wounded-keeper-seated-before-margin.png"
+      ],
+      "source": "art/source/story-props-3d-v1/wounded-keeper-seated.png",
+      "mount": "floor; upright back facing caller's alcove wall",
+      "size_guidance_m": null,
+      "generated_path": "C:\\Users\\jonat\\.codex\\generated_images\\01a14858-bf41-7241-a1a3-335ffc204971\\exec-143450c2-f4f5-4712-8adc-2b9bb4d32fbe.png",
+      "initial_generation": {
+        "prompt": "Paint exactly one wounded dark elf woman as a source concept for image-to-3D\ngeneration in Depths, matching the attached reference portrait's face, grey\nskin, long ears, dark hair and dark plate-and-leather armour with a fur collar.\nShe sits on the ground, back upright as if leaning against a wall, legs\nstretched out in front with one knee slightly raised, her left hand pressed\nto her right side below the ribs, her right hand resting on her thigh. Tired,\nwatchful, defiant face. A closed dark leather arrow case lies on the ground\ntouching her right hip, its black fletching a single solid tuft. Her hair is\ntied back in one solid mass; the fur collar is a compact solid shape. Show the\nentire figure, whole and uncropped, centred with clear transparent margins, in\none clear three-quarter view from her front left. Use a genuine transparent\nalpha background. Match the game's worn, muted painted materials and use clear,\neven lighting that explains the solid forms.\n\nNo wall, background, scenery, ground plane, added display plinth or cast shadow.\nNo scale figures, reference silhouettes, extra characters, labels, measurements,\nborders, detached sample parts or additional views. Leave out blood pools,\nflames, glow, smoke, mist and water. No loose strands, fringes, torn cloth or\ndangling straps.\n\nInput image 1 is the approved runtime portrait; image 2 is its unchanged full-resolution master for identity detail. Match this same adult woman's slate-grey/blue skin, pale eyes, strong upswept brows, high cheekbones, straight nose and long ears, fluted black plate, restrained worn metal trim and faded violet undercloth. New full seated body; do NOT reproduce the parchment map, bust cropping or loose flowing hair of the reference. No map in either hand. Body proportions: realistic current-character adult, head about 1/7.5 of standing height, not oversized. Keep wound covered. Left/right are HER anatomical left/right. Entire head, ears, both boots, hands and touching arrow case fully inside generous clear transparent margin. The arrow case is part of this one assembled static prop, not an extra detached sample. Keep hair and compact fur solid for reconstruction.",
+        "generated_path": "C:\\Users\\jonat\\.codex\\generated_images\\01a14858-bf41-7241-a1a3-335ffc204971\\exec-7b8fbe0d-3054-48a8-85de-85da449147a8.png",
+        "reason": "Anatomical side correction: wound hand and arrow case must be on her right side.",
+        "references": [
+          "art/portraits/wounded-keeper-v1/map-reading/resting.png",
+          "art/source/wounded-keeper-v1/map-reading-master.png"
+        ],
+        "source": "art/source/story-props-3d-v1/iterations/wounded-keeper-seated-initial.png",
+        "sha256": "4398905b8ae4ba9eff49250790ce440bfbef3bcc2234bab256cc671dd3ff26a6",
+        "reference_hashes": {
+          "art/portraits/wounded-keeper-v1/map-reading/resting.png": "12250fd894a7315b72add69120c5898ec8bf2f288daa0f0ebd0408cfcb2441d1",
+          "art/source/wounded-keeper-v1/map-reading-master.png": "fc743185ea579fc34880d238e681180a939dcc03b79ea7c4e13eef3ade4f83f7"
+        }
+      },
+      "reference_images": [
+        "art/portraits/wounded-keeper-v1/map-reading/resting.png",
+        "art/source/wounded-keeper-v1/map-reading-master.png"
+      ],
+      "framing_generation": {
+        "prompt": "Use case: precise-object-edit. Image 1 is the full seated keeper to correct; image 2 is her approved portrait identity reference. Preserve image 1's SAME face, slate-grey skin, adult proportions, long pointed ears, tied-back black hair, compact fur collar, black fluted plate, faded violet cloth, seated pose with one raised knee, and the complete whole body. Make these precise ANATOMICAL corrections:\n1. Her LEFT arm (the arm at IMAGE RIGHT) must CROSS DIAGONALLY ACROSS HER ABDOMEN. Place its gloved left hand against HER RIGHT SIDE BELOW THE RIBS, at IMAGE LEFT of her torso. Clearly show the forearm crossing the front of her waist. Do NOT leave this hand under the shoulder at image right.\n2. Her RIGHT arm (IMAGE LEFT arm) drops naturally and her right gloved hand rests on the thigh.\n3. Relocate the closed arrow case from IMAGE RIGHT (her left hip) to HER RIGHT HIP, on the FAR SIDE of the figure at IMAGE LEFT. The closed dark leather cylinder should lie along the OUTSIDE of the raised right leg, touching her right hip, extending toward image left with one compact solid black fletching tuft. Make case visible sufficiently for reconstruction, but NOT on her left side. Do not add a second case.\nKeep exactly two anatomically coherent arms/hands and two legs/boots, with no merged extra fingers. No map. Make cloak/cloth hems simple intact broad edges, no torn strands/fringes. One complete assembled static prop in a three-quarter view from her FRONT LEFT (do not flip the viewpoint to solve the anatomy). Entire figure, ears, fingertips, both boots and quiver whole and uncropped with 6 percent TRANSPARENT margin on ALL sides. True alpha background, NO wall, scenery, floor/ground plane, added plinth, cast ground shadow, painted halo, labels, scale figures, extra subjects/views, blood pool, water, flames, glow or mist. Retain high-quality worn muted painterly materials.",
+        "generated_path": "C:\\Users\\jonat\\.codex\\generated_images\\01a14858-bf41-7241-a1a3-335ffc204971\\exec-356b7451-5e9e-4c65-bf4d-127f5a6f19e1.png",
+        "references": [
+          "art/source/story-props-3d-v1/iterations/wounded-keeper-seated-initial.png",
+          "art/portraits/wounded-keeper-v1/map-reading/resting.png"
+        ],
+        "reason": "Increase clear transparent margins for reconstruction.",
+        "source": "art/source/story-props-3d-v1/iterations/wounded-keeper-seated-before-margin.png",
+        "sha256": "2466f759ccca38794caaac4bbbb5fc9df6efc8bdd03a3a95af6323f3ca078cdf",
+        "reference_hashes": {
+          "art/source/story-props-3d-v1/iterations/wounded-keeper-seated-initial.png": "4398905b8ae4ba9eff49250790ce440bfbef3bcc2234bab256cc671dd3ff26a6",
+          "art/portraits/wounded-keeper-v1/map-reading/resting.png": "12250fd894a7315b72add69120c5898ec8bf2f288daa0f0ebd0408cfcb2441d1"
+        }
+      },
+      "stage": "source_ready_for_conversion",
+      "sha256": "c524f178b68f5e6cdb64bc7b98b414d8d92277802302cbecf971b5e82c510e6d",
+      "reference_hashes": {
+        "art/source/story-props-3d-v1/iterations/wounded-keeper-seated-before-margin.png": "2466f759ccca38794caaac4bbbb5fc9df6efc8bdd03a3a95af6323f3ca078cdf"
+      },
+      "identity_reference_hashes": {
+        "art/portraits/wounded-keeper-v1/map-reading/resting.png": "12250fd894a7315b72add69120c5898ec8bf2f288daa0f0ebd0408cfcb2441d1",
+        "art/source/wounded-keeper-v1/map-reading-master.png": "fc743185ea579fc34880d238e681180a939dcc03b79ea7c4e13eef3ade4f83f7"
+      },
+      "image_size": [
+        1536,
+        1024
+      ],
+      "alpha_bbox_gt8": [
+        224,
+        86,
+        1206,
+        949
+      ]
+    }
+  ]
+}

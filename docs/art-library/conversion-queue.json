@@ -45,13 +45,13 @@
     "models": [],
     "aliases": [],
     "manifest": "art/props/story-slice-v1/catalog.json",
-    "thumbnail": "art/props/story-slice-v1/lower-water-gate.png",
-    "thumbnail_role": "Painting / texture reference",
-    "source": null,
+    "thumbnail": "art/source/story-props-3d-v1/lower-water-gate.png",
+    "thumbnail_role": "New three-quarter source painting, not a model render",
+    "source": "art/source/story-props-3d-v1/lower-water-gate.png",
     "approval": "Current binding is not a separate concept approval",
-    "action": "repaint_then_model",
+    "action": "model_from_source",
     "priority": 4,
-    "notes": "Still the painted billboard. The 3D flow-gate (art/props/fortress-waterworks-3d-v1/flow-gate.tscn) is a 2.3m wall fitting and does not fit: the quest puts the gate mid-room on the floor and that cell becomes the stairs down when opened. Needs a new single-object source painting of a floor grate in an old stone kerb (no water), then TripoSG: #341.",
+    "notes": "#341 floor-grate source delivered; Claude converts/cleans/binds. Still the existing painted billboard at runtime. Closed/open/stair replacement remains caller-owned. Do not substitute the wall flow-gate. See docs/story-prop-sources.md.",
     "evidence": [
       "data/events/quest_lower_gate.tres"
     ],
@@ -61,6 +61,28 @@
     "binding_state": "canonical_referenced",
     "dynamic_evidence": [],
     "retention": "Keep source, state variants and build inputs; alias does not authorize deletion."
+  },
+  {
+    "id": "story.source.wounded-keeper-seated",
+    "name": "Wounded keeper · seated 3D source",
+    "category": "props",
+    "regions": [
+      "Drowned Galleries"
+    ],
+    "status": "source",
+    "format": "Source painting",
+    "scene": null,
+    "models": [],
+    "aliases": [],
+    "source": "art/source/story-props-3d-v1/wounded-keeper-seated.png",
+    "thumbnail": "art/source/story-props-3d-v1/wounded-keeper-seated.png",
+    "thumbnail_role": "New whole seated source painting; not a model render",
+    "review": "art/concepts/story-props-3d-v1/inspector.html",
+    "manifest": "art/source/story-props-3d-v1/generation.json",
+    "approval": "Requested portrait-matched source; new whole-body art awaits visual review.",
+    "action": "model_from_source",
+    "priority": 8,
+    "notes": "#341: living wounded dark elf woman; not the anonymous fallen traveller. Claude converts and binds quest_keeper. Standalone source record avoids aliasing her to the currently borrowed dead-body scene. See docs/story-prop-sources.md."
   },
   {
     "id": "enemies/borrowed-pack-v1/scene",
