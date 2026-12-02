@@ -65,6 +65,8 @@ const PuzzleProps := preload("res://scripts/puzzle_props.gd")
 const Quests := preload("res://scripts/quests.gd")
 const ConversationScreen := preload("res://scripts/conversation_screen.gd")
 const QuestLog := preload("res://scripts/quest_log.gd")
+const PastCity := preload("res://scripts/past_city.gd")  # the living city behind the portal (2026-12-02)
+const PastCityScreen := preload("res://scripts/past_city_screen.gd")
 const Story := preload("res://scripts/story.gd")
 const Packages := preload("res://scripts/packages.gd")
 const BattleStage := preload("res://scripts/battle_stage.gd")
@@ -273,6 +275,10 @@ const ENCOUNTER_GROUPS := {
 	"city": [[CHOIR], [UNFOLDING], [HOLLOW, HOLLOW], [SHEPHERD], [CHOIR, HOLLOW], [UNFOLDING, HOLLOW],
 			[CHOIR, UNFOLDING], [SHEPHERD, HOLLOW], [HOLLOW, HOLLOW, CHOIR], [UNFOLDING, UNFOLDING, CHOIR],
 			[SHEPHERD, CHOIR], [UNDERHOUND, HOLLOW, CHOIR], [UNFOLDING, HOLLOW, HOLLOW, CHOIR]],
+	# The past city's missions (2026-12-02): what comes up from below while
+	# the city still stands.
+	"past": [[HOLLOW], [HOLLOW, HOLLOW], [UNFOLDING], [UNFOLDING, HOLLOW], [UNDERHOUND], [UNDERHOUND, UNDERHOUND],
+			[CHOIR], [SHEPHERD], [UNFOLDING, UNFOLDING], [UNDERHOUND, HOLLOW, HOLLOW]],
 	# The Court's Undercroft (2026-12-02): its vampires and their thralls.
 	"undercroft": [[THRALL], [THRALL, THRALL], [NOBLE], [NOBLE, THRALL], [THRALL, THRALL, THRALL],
 			[NOBLE, THRALL, THRALL], [NOBLE, NOBLE], [CHOIR, THRALL], [NOBLE, NOBLE, THRALL]],
@@ -535,6 +541,8 @@ var _effect_player: AudioStreamPlayer
 var _music: Node  # music.gd: a track per place (#54)
 var _conversation: Control  # conversation_screen.gd (#122)
 var _quest_log: Control  # quest_log.gd (#123)
+var _past_map: Control  # past_city_screen.gd: the living city's places (2026-12-02)
+var _past_note := ""  # what the city map says first when it next opens
 var _stage: Node3D  # battle_stage.gd: fog and darkness behind every fight
 var _spoils: Control  # spoils_screen.gd: retired by #231 (spoils show on the cards), kept for its arrival art
 var _vision: CanvasLayer  # vision_filter.gd: the cold blue of memories and dreams
@@ -725,7 +733,7 @@ func _unhandled_input(event: InputEvent) -> void:
 
 
 func _open_pause_menu() -> void:
-	if _settings.visible or _quest_log.visible or _pause_menu.visible:return
+	if _settings.visible or _quest_log.visible or _pause_menu.visible or _past_map.visible:return
 	_pause_menu.open()  # existing save_and_exit remains the saving authority
 
 
@@ -821,6 +829,7 @@ func _go_to_floor(depth: int, arrival: Arrival) -> void:
 ## party at its way up; from below (`from_area`, the area left), at the way
 ## down that leads back there.
 func _go_to_area(id: String, arrival: Arrival, from_area := "") -> void:
+	var previous := _area
 	var depth: int = Areas.depth(id)
 	var key = Areas.key(id)
 	_area = id
@@ -1027,6 +1036,7 @@ func _go_to_area(id: String, arrival: Arrival, from_area := "") -> void:
 		_show_message("Hob and Wenna set down their tools: the Rest Area camp is established. A full rest, a store, and the scouts' route straight here.")
 	if not _in_opening and _party_state.members.size() > 1:
 		_tip("row_tap", "Tap a hero's front/back tag on their card any time to change rows. Front heroes take the blows; back heroes need reach (a spear, a sling, a prayer) to strike.")
+	_past_arrival(id, arrival, previous)
 	_save_now()  # autosave on every floor change (#45)
 
 
@@ -1473,7 +1483,11 @@ func _make_layout(depth: int, attempt := 0) -> PackedStringArray:
 	if Areas.is_lair(_area):
 		var lair_rng := RandomNumberGenerator.new()
 		lair_rng.seed = hash([_site_seed, _area, attempt])
-		return Areas.lair_layout(lair_rng)["layout"]
+		var lair_layout: PackedStringArray = Areas.lair_layout(lair_rng)["layout"]
+		if _area == "temple" and Quests.has_flag(_camp_state, "temple_way", "portal_open"):
+			for y in lair_layout.size():  # the Warden is gone; the temple stays quiet (2026-12-02)
+				lair_layout[y] = lair_layout[y].replace("E", ",")
+		return lair_layout
 	# Side areas share their tier with a main-path floor: their own seed.
 	var seed_value: int = _site_seed + (depth - 1) * FLOOR_SEED_STEP + attempt * 104729
 	if not Areas.on_main_path(_area):
@@ -1485,6 +1499,9 @@ func _make_layout(depth: int, attempt := 0) -> PackedStringArray:
 	if Areas.is_safe(_area):  # the Rest Area: no fights
 		for y in layout.size():
 			layout[y] = layout[y].replace("E", ",")
+			if _area == "past":  # the living city's Square: no traps or loot lying about
+				for symbol in ["T", "C", "O", "R"]:
+					layout[y] = layout[y].replace(symbol, ",")
 	return layout
 
 
@@ -1595,6 +1612,9 @@ func _on_party_entered_cell(cell: Vector2i) -> void:
 		DungeonMap.Content.CHEST, DungeonMap.Content.STRANGE_OBJECT, DungeonMap.Content.REST_SPOT:
 			_run_event(cell)
 		DungeonMap.Content.STAIRS_UP:
+			if _area == "past":  # the archway on the Square: the city map, with the way home
+				_open_past_map()
+				return
 			var parent: String = Areas.info(_area)["parent"]
 			if _depth <= 1 or parent == "":  # floor 1, or the opening's daylight exit
 				_ask("%s Leave the mine?" % environment_theme.exit_message,
@@ -2911,6 +2931,9 @@ func _who_wakes() -> String:
 
 
 func _end_expedition(ending: int) -> void:
+	if ending == Expedition.Ending.WIPED and Areas.in_past(_area) and not _ending:
+		_carried_out()  # beaten in the past: carried to the Sanctuary (owner chose B, 2026-12-02)
+		return
 	_tactical.exit()  # camp is seen as itself (#248)
 	if _ending:
 		return
@@ -3766,8 +3789,11 @@ func _apply_theme() -> void:
 			"keep":
 				theme = CAVERN_THEME.duplicate()
 				theme.display_name = Areas.area_name(_area)
-			"infirmary", "temple":
+			"infirmary", "temple", "past", "past_ward":
 				theme = CITY_THEME.duplicate()
+				theme.display_name = Areas.area_name(_area)
+			"past_cellars":  # the under-streets: cellars and cisterns (borrowed looks, 2026-12-02)
+				theme = JAIL_THEME.duplicate()
 				theme.display_name = Areas.area_name(_area)
 	environment_theme = theme
 	_apply_area_atmosphere()
@@ -5853,7 +5879,7 @@ func _update_lantern() -> void:
 	_apply_area_atmosphere()
 	# A lit wall lantern's light counts as the party's own (2026-11-23).
 	var borrowed: bool = _map != null and not _in_opening and WallLights.lights_cell(_map, _party.cell, _party_state.time_elapsed)
-	var glowing: bool = _map != null and not _in_opening and Hollows.in_glow(_map, _party.cell)  # the Hollows' glowing rooms (#304)
+	var glowing: bool = _map != null and not _in_opening and (Hollows.in_glow(_map, _party.cell) or _area == "past")  # the Hollows' glowing rooms (#304); the living city's lit Square (2026-12-02)
 	if glowing and not borrowed:
 		_tip("glow_pocket", "The caps here glow enough to see by: in this room your lantern burns nothing and nerves ease. The passages between stay dark.")
 	borrowed = borrowed or glowing
@@ -6390,6 +6416,10 @@ func _build_ui(minimap: Control) -> void:
 	talk_layer.add_child(_conversation)
 	_quest_log = QuestLog.new()
 	talk_layer.add_child(_quest_log)
+	_past_map = PastCityScreen.new()
+	talk_layer.add_child(_past_map)
+	_past_map.chose.connect(_past_site)
+	_past_map.closed.connect(func(): _party.locked = false)
 	_spoils = SpoilsScreen.new()
 	talk_layer.add_child(_spoils)
 	_vision = VisionFilter.new()
@@ -6439,11 +6469,129 @@ func _build_ui(minimap: Control) -> void:
 	_apply_safe_area()
 
 
+## The living city behind the portal (2026-12-02, past_city.gd) ---------------
+
+## Arriving somewhere in the past: the Square opens its map (after a crossing,
+## a mission or being carried out); a mission remembers how it began.
+func _past_arrival(id: String, arrival: Arrival, previous: String) -> void:
+	if not Areas.in_past(id) or _in_opening:
+		return
+	var past: Dictionary = PastCity.state(_camp_state)
+	if id != "past":
+		if previous == "past":  # a mission begins
+			past["mission"] = id
+			past["standing"] = _party_state.living_members().map(func(h: Companion): return h.display_name)
+			past["pack"] = PastCity.snapshot(_party_state.supplies)
+		return
+	past["mission"] = ""
+	var note := _past_note
+	_past_note = ""
+	if note == "" and arrival == Arrival.FROM_ABOVE:
+		note = "Back through the archway, into the living city." if past["crossed"] else "You step through. The hum of the archway fades behind you. This is the square you crossed in the ruins, but the fountain runs, lamps are lit along the colonnade, and nobody here has heard of a fall. An attendant in pale linen is already coming down the Sanctuary steps to meet you."
+		past["crossed"] = true
+	elif note == "" and Quests.stage(_camp_state, PastCity.ERRAND) == Quests.Stage.ACTIVE and Quests.has_flag(_camp_state, PastCity.ERRAND, "delivered"):
+		Quests.set_flag(_camp_state, PastCity.ERRAND, "done")
+		Quests.set_stage(_camp_state, PastCity.ERRAND, Quests.Stage.RESOLVED)
+		_party_state.supplies.gold += PastCity.ERRAND_REWARD
+		_party_state.supplies.changed.emit()
+		note = "The healer is waiting on the Sanctuary steps. She has already heard: the boy ran all the way. She presses a purse into your hands and won't take it back. (+%d gold)" % PastCity.ERRAND_REWARD
+	_open_past_map.call_deferred(note)
+
+
+## The city map: its places and what they offer (past_city_screen.gd).
+func _open_past_map(note := "") -> void:
+	if _area != "past" or _ending or _in_combat:
+		return
+	_party.locked = true
+	_past_map.open(PastCity.sites(_camp_state, _party_state), note)
+
+
+## A place on the city map, chosen.
+func _past_site(id: String) -> void:
+	var past: Dictionary = PastCity.state(_camp_state)
+	var supplies = _party_state.supplies
+	var said := ""
+	match id:
+		"sanctuary":
+			PastCity.renew(_party_state)
+			past["treatments"] += 1
+			Sounds.play(self, "level_up", -12.0, 0.0)
+			said = "The attendant settles you on clean linen in a quiet ward. Warmth, then sleep. You wake whole: wounds closed, old injuries gone, as if they'd never been."
+		"lodging":
+			if supplies.gold < PastCity.LODGING_PRICE:
+				return
+			supplies.gold -= PastCity.LODGING_PRICE
+			PastCity.lodge(_party_state)
+			said = "A night behind a locked door, a hot meal, the city quiet outside. Rested, though old injuries ache as they did."
+		"errand":
+			if Quests.stage(_camp_state, PastCity.ERRAND) != Quests.Stage.ACTIVE:
+				Quests.set_stage(_camp_state, PastCity.ERRAND, Quests.Stage.ACTIVE)
+				said = "The healer presses the crate into your arms: bandages, tinctures, bitter-moss. \"The stair down is by the fountain. Mind the cisterns.\" (New quest: Medicine for the Lower Ward.)"
+			else:
+				_past_map.finish()
+				Sounds.play(self, "stairs_down", -6.0, 0.0)
+				_go_to_area("past_cellars", Arrival.FROM_ABOVE)
+				return
+		"patrol":
+			_past_map.finish()
+			Sounds.play(self, "stairs_down", -6.0, 0.0)
+			_go_to_area("past_ward", Arrival.FROM_ABOVE)
+			return
+		"home":
+			_past_map.finish()
+			Sounds.play(self, "stairs_up", -6.0, 0.0)
+			_go_to_area("temple", Arrival.FROM_BELOW, "past")
+			return
+		_:
+			if not id.begins_with("buy:"):
+				return
+			var item: SupplyItem = PastCity.STALL[int(id.trim_prefix("buy:"))]
+			var price: int = maxi(1, item.price)
+			if supplies.gold < price or supplies.room_for(item) <= 0:
+				return
+			supplies.gold -= price
+			supplies.add(item)
+			Sounds.play(self, "coins", -8.0, 0.05)
+			said = "You buy %s." % item.display_name.to_lower()
+	supplies.changed.emit()
+	_refresh_cards()
+	_save_now()
+	_past_map.say(said, PastCity.sites(_camp_state, _party_state))
+
+
+## Beaten in the past (owner chose rule B, 2026-12-02): the watch carries the
+## party out to the Sanctuary, where they wake healed, unasked. The mission is
+## failed for good, and what it found is lost. Only those standing when it
+## began come back; the dead from before stay dead.
+func _carried_out() -> void:
+	var past: Dictionary = PastCity.state(_camp_state)
+	var was := _area
+	var standing: Array = past.get("standing", [])
+	for hero: Companion in _party_state.members:
+		if hero.health <= 0 and (hero.main_hero or hero.display_name in standing):
+			hero.health = 1
+	var lost: Array[String] = PastCity.lose_finds(_party_state.supplies, past.get("pack", {}))
+	var failed := ""
+	if was == "past_cellars" and Quests.stage(_camp_state, PastCity.ERRAND) == Quests.Stage.ACTIVE \
+			and not Quests.has_flag(_camp_state, PastCity.ERRAND, "delivered"):
+		Quests.set_flag(_camp_state, PastCity.ERRAND, "failed")
+		Quests.set_stage(_camp_state, PastCity.ERRAND, Quests.Stage.RESOLVED)
+		failed = " The medicine never reached the lower ward."
+	PastCity.renew(_party_state)
+	past["treatments"] += 1
+	past["carried"] += 1
+	_party.locked = false
+	_past_note = "The watch found you in %s and carried you up to the Sanctuary. You wake on clean linen, whole again. The attendant says you were lucky.%s%s" % [
+		Areas.area_name(was).replace("The ", "the "), failed, (" What you found down there is gone: %s." % ", ".join(PackedStringArray(lost))) if not lost.is_empty() else ""]
+	_refresh_cards()
+	_go_to_area("past", Arrival.FROM_BELOW, was)
+
+
 ## Keeps the HUD out from under the iPhone's camera cutout, rounded corners
 ## and home bar. On desktop there's nothing to avoid.
 func _apply_safe_area() -> void:
 	var insets := _safe_area_insets()
-	for menu in [_settings, _quest_log, _pause_menu]:
+	for menu in [_settings, _quest_log, _pause_menu, _past_map]:
 		if menu: menu.set_safe_area(insets)
 	for control: Control in [_safe_area, _full_map_margin, _pack.content, _combat.content, _results.content, _preparation.content, _chest.content, _camp.content]:
 		control.offset_left = insets.x

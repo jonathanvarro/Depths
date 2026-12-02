@@ -1177,8 +1177,14 @@ Templates > Download and Install; already installed on the owner's PC).
   and leave a bleed; in the Undercroft an open wound stirs wanderers (main
   `_smelt_blood`). Undercroft: `Spikes.MOST_IN`, Challenges "undercroft" (traps),
   `EventOutcome.bleed`, traps `trap_undercroft_wire`/`_slots`.
-  Past city crossing: proposal `docs/past-city-crossing-design.md` (owner decisions
-  pending, not built). ChatGPT art request: `docs/ruined-city-and-past-art-brief.md`.
+  ChatGPT art request: `docs/ruined-city-and-past-art-brief.md` (#352).
+- The past city, first slice (2026-12-02, `docs/past-city-crossing-design.md`): the
+  portal `leads` to area `past` (safe Square; its stair up opens the city map,
+  `scripts/past_city_screen.gd`), missions `past_cellars` (errand `past_errand`,
+  package `past_delivery`) and `past_ward` (patrol); `scripts/past_city.gd` and
+  `CampState.past`; Main `_past_arrival`/`_open_past_map`/`_past_site`; a wipe in the
+  past calls `_carried_out` (owner's rule B) instead of ending the expedition.
+  Challenges `rooms` caps a floor's rooms. `tools/past_city_check.gd`.
 - Shoves and spikes (2026-12-01): `EnemyType.shoves` (brutes, Executioner),
   `CombatState.Intent.SHOVE`/`_shove` (marked tile; `outcome["shove"]` = direction,
   Main `_shove_party`: back a cell keeping facing, or slam into rock/spikes);

@@ -1,7 +1,9 @@
 # The past city: crossing the portal
 
 Claude, 2026-12-02, at the owner's request ("Design the past city so the portal
-can be crossed"). **A design proposal for owner review, not built.** It follows the
+can be crossed"). **Owner approved the recommendations and the first slice
+(section 8) on 2026-12-02; that slice is built** (see "Built" below). Later chapters
+remain a proposal. It follows the
 [approved story](approved-relic-story.md) and the
 [beat map](playable-story-beat-map.md) (#305/#122) and settles the part the beat map
 asks for first: the **portal expedition contract**, which covers how a party crosses,
@@ -178,7 +180,26 @@ Small enough to playtest, and enough to say "the portal can be crossed":
 The donor discovery, renewal choices, factions and later chapters come after the
 owner has played this slice.
 
+## Built, 2026-12-02 (Claude): the first slice
+
+- `scripts/past_city.gd` (prices, the stall, renewal/lodging, the saved record
+  `CampState.past`) and `scripts/past_city_screen.gd` (the city map, a list of places
+  until the painted map arrives, #352 part B).
+- Areas `past` (the Square, safe), `past_cellars` (the errand) and `past_ward` (the
+  repeatable patrol), on short floors (Challenges `rooms`). The portal gate `leads`
+  to `past`; the Square's archway (its stair up) opens the map, which has the way home.
+- The errand, "Medicine for the Lower Ward" (quest `past_errand`, package
+  `past_delivery`): delivered pays 40 gold; failed stays failed.
+- Beaten in the past: Main `_carried_out` (rule B). Those standing when the mission
+  began wake whole in the Sanctuary; the mission's finds are lost; it counts as a
+  treatment. The Warden no longer returns to the temple once the portal is open.
+- Stand-ins: the City and Jail looks, existing City creatures, no painted map yet.
+  Not built: chapters 2–5, the donor reveal, renewal choices and factions.
+- `tools/past_city_check.gd`.
+
 ## Decisions for the owner
+
+**Approved 2026-12-02:** the owner took the recommendations for 2–5 ("Yes, build it").
 
 1. ~~When a party is beaten in the past~~ **Decided 2026-12-02: B, carried out.**
    Defenders bring the beaten party to the Sanctuary, healed by renewal unasked; the

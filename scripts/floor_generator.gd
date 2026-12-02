@@ -51,7 +51,7 @@ static func generate(seed_value: int, has_descent := true, depth := 1, area := "
 
 	var rooms: Array[Rect2i] = []
 	for attempt in ROOM_ATTEMPTS:
-		if rooms.size() >= MAX_ROOMS:
+		if rooms.size() >= int(Challenges.info(area).get("rooms", MAX_ROOMS)):  # short mission floors (2026-12-02)
 			break
 		var size := Vector2i(rng.randi_range(ROOM_MIN, ROOM_MAX), rng.randi_range(ROOM_MIN, ROOM_MAX))
 		var pos := Vector2i(rng.randi_range(1, WIDTH - size.x - 1), rng.randi_range(1, HEIGHT - size.y - 1))

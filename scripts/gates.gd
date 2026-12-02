@@ -60,8 +60,9 @@ const GATES := {
 		"seen": "At the temple's heart, a sealed archway, carved with the same marks as the records you carried here. The air near it hums.",
 		"shut": "The archway doesn't open to hands or tools. It hums louder when an Acolyte is near.",
 		"ask": "The archway's hum rises to meet your Acolytes' prayers. Pray it open? (%d)",
-		"opened": "Three voices, one prayer. The seal gives. Through the archway you see the square you crossed to get here, but whole: lamps lit, the fountain running, people talking. Then the picture wavers, and won't hold still enough to step into. Not yet.",
-		"beyond": "Through the archway: the city as it was, lit and alive. The picture wavers and won't hold still enough to step into. Not yet.",
+		"opened": "Three voices, one prayer. The seal gives. Through the archway you see the square you crossed to get here, but whole: lamps lit, the fountain running, people talking. The picture wavers, then steadies, and holds.",
+		"beyond": "Through the archway: the city as it was, lit and alive, and holding still. Step through?",
+		"leads": "past",  # the living city (2026-12-02, past_city.gd)
 		"time": 20,
 	},
 }

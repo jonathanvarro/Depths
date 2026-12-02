@@ -543,10 +543,13 @@ off the City streets:
   harder for it and leave the bitten bleeding; gravewax hides the scent. The Undercroft
   is built to bleed: many spiked walls, razor wire and slotted bleeding floors, and an
   open wound there can bring its vampires from afar.
-- Not built: passing through the portal. Its design is proposed in
-  `docs/past-city-crossing-design.md` (owner decisions pending). District art is
-  requested from ChatGPT in `docs/ruined-city-and-past-art-brief.md`. Vael's reaction at
-  camp.
+- **Crossing the portal (owner approved, first slice built 2026-12-02):** any party can
+  step through into the living city's Square: a city map with the Sanctuary (heals
+  everything, free for now), a lodging house, a stall, the errand "Medicine for the
+  Lower Ward", a repeatable patrol and the way home. A party beaten there is carried out
+  to the Sanctuary (the mission is lost). See `docs/past-city-crossing-design.md`.
+- Not built: later past-city chapters, district art (requested from ChatGPT in
+  `docs/ruined-city-and-past-art-brief.md`, #352), Vael's reaction at camp.
 
 ### Gates and the portal (#305)
 - **Formation bonus sizes:** keep the first guesses; adjust after playtesting.

@@ -24,6 +24,8 @@ const INFO := {
 	# The ruined city (owner's approved story, 2026-12-02): three districts'
 	# finds open the temple, where three Acolytes open the portal.
 	"temple_way": {"title": "The Sealed Temple", "giver": "", "floor": 7, "hidden": false},
+	# The past city's first errand (2026-12-02, past_city.gd).
+	"past_errand": {"title": "Medicine for the Lower Ward", "giver": "", "floor": 7, "hidden": false},
 }
 ## The ruined city's three finds (city_story.gd), in the order told.
 const TEMPLE_FINDS := ["preservation", "boundary", "routing"]
@@ -95,6 +97,12 @@ static func brief(camp, id: String) -> String:
 				return "The portal is open."
 			var found := TEMPLE_FINDS.filter(func(f): return has_flag(camp, id, f)).size()
 			return "Open the portal: three Acolytes." if found == 3 else "Search the city's districts (%d of 3)." % found
+		"past_errand":
+			if has_flag(camp, id, "failed"):
+				return "The medicine never arrived."
+			if has_flag(camp, id, "done"):
+				return "The lower ward has its medicine."
+			return "Back to the Square." if has_flag(camp, id, "delivered") else "Carry the medicine through the under-streets."
 	return ""
 
 
@@ -151,6 +159,10 @@ static func next_step(camp, id: String) -> String:
 			if has_flag(camp, id, "diverted"):
 				return "Tell Commander Vael what the reservoir was hiding."
 			return "Find the flow gate in the Black Reservoir, floor 6, and divert the water."
+		"past_errand":
+			if has_flag(camp, id, "delivered"):
+				return "The medicine is delivered. The healer will want to thank you in the Square."
+			return "In the living city: carry the lower ward's medicine from the Sanctuary through the under-streets to the ward's door."
 		"temple_way":
 			var missing: Array[String] = []
 			if not has_flag(camp, id, "preservation"):

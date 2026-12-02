@@ -13,6 +13,11 @@ Format:
 
 ---
 
+## 2026-12-02 – Claude (the past city: crossing the portal, first slice)
+- Did: owner chose rule B (carried out) and approved the other recommendations, then "build it". The opened archway now leads to the living city's Square (area `past`, safe). Its map (`past_city_screen.gd`) offers the Sanctuary (free, heals everything incl. injuries), a lodging house (12g, injuries stay), a stall (same gold), the errand "Medicine for the Lower Ward" (under-streets, guarded door, +40g) and a repeatable outer-ward patrol, plus the archway home. Beaten in the past: the watch carries those who were standing to the Sanctuary, the mission is failed and its finds lost (`_carried_out`). The Warden stays gone once the portal is open. Saved in `CampState.past`. `tools/past_city_check.gd`.
+- Next: owner playtest; ChatGPT art (#352, including the painted city map); then chapter 2 and the donor reveal (H03–H06), designed first.
+- Watch out: the city map is a list until its painting arrives. Missions use borrowed City/Jail looks and City creatures. The Square counts as lit (like a Hollows glow pocket): no oil burns there.
+
 ## 2026-12-02 – ChatGPT (compact portal rules and opening chapter, #305/#122)
 - Did: wrote `docs/past-city-expedition-rules.md` and `docs/past-city-opening-chapter.md`, linked from Claude's crossing proposal and the approved story. Builds on the recorded carried-out rescue choice; recommends finite one-per-story-mission-cycle renewal, no rescue stat bonus, entry-gear retention, incapacitation in past-city combat, surface roster changes and normal surface level resets. All new details are proposals.
 - Opening: four overview sites, attendant/mother-and-baby/civic worker, optional first renewal, one lower-channels rescue mission, and success/withdrawal/defeat outcomes. It establishes benefit and relationships before later donor discovery. Defers repeatable patrols, new market economy and later chapters.

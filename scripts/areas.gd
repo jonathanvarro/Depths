@@ -37,6 +37,12 @@ const AREAS := {
 	# The temple precinct: sealed until all three finds are in; its warden
 	# guards the archway (the portal, gates.gd), which three Acolytes open.
 	"temple": {"name": "The Temple Precinct", "depth": 7, "parent": "city", "main": "", "side": [], "theme": "temple", "lair": "warden", "groups": "city"},
+	# The past city (owner, 2026-12-02, docs/past-city-crossing-design.md):
+	# through the opened archway. Its Square is safe ground with the city map
+	# (past_city.gd); its missions are short floors below it.
+	"past": {"name": "The Living City", "depth": 7, "parent": "temple", "main": "", "side": ["past_cellars", "past_ward"], "theme": "past", "safe": true, "groups": "past", "past": true},
+	"past_cellars": {"name": "The Under-streets", "depth": 7, "parent": "past", "main": "", "side": [], "theme": "past_cellars", "groups": "past", "past": true},
+	"past_ward": {"name": "The Outer Ward", "depth": 7, "parent": "past", "main": "", "side": [], "theme": "past_ward", "groups": "past", "past": true},
 	"grove": {"name": "Grove", "depth": 3, "parent": "hollows", "main": "", "side": [], "theme": "fungal", "lair": "heartrot", "groups": "hollows", "wall_height": 3.2},
 }
 
@@ -120,6 +126,11 @@ static func children(id: String) -> Array:
 ## The depth a floor's encounter groups are drawn for.
 static func groups_depth(id: String) -> int:
 	return int(info(id).get("groups", depth(id)))
+
+
+## The living city behind the portal, and its missions (2026-12-02).
+static func in_past(id: String) -> bool:
+	return info(id).get("past", false)
 
 
 static func is_safe(id: String) -> bool:

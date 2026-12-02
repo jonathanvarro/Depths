@@ -53,6 +53,11 @@ const AREAS := {
 	# what lives there smells it.
 	"undercroft": {"leans": ["Fixer"], "hint": "Blades in the floor, spiked walls and things that smell blood: Sapper ground. Bind every wound.",
 		"content": {"T": 3}, "closed": 0.4},
+	# The past city's missions (2026-12-02): short floors ("rooms": the
+	# generator's room cap), lit like a lived-in place.
+	"past": {"leans": ["Mage"], "hint": "The living city: safe ground. The Sanctuary's attendants greet an Acolyte as one of their own.", "rooms": 6},
+	"past_cellars": {"leans": ["Scout"], "hint": "Cellars and cisterns under the streets, and things come up from below: Scout ground.", "rooms": 5, "lights": 1.0},
+	"past_ward": {"leans": ["Melee"], "hint": "The ward's cellars, with the watch: Soldier ground.", "rooms": 5, "lights": 1.0, "content": {"E": 2}},
 	"city": {"leans": ["Scout"], "hint": "Streets that all look alike, fallen lanes and shut houses: Scout ground.",
 		"blocked": 0.14, "lights": 0.3},
 	"galleries": {"leans": ["Fixer", "Scout"], "hint": "Floods, sluices and gates: Sapper and Scout ground.",

@@ -1,0 +1,28 @@
+[gd_resource type="Resource" script_class="RoomEvent" format=3]
+
+[ext_resource type="Script" path="res://scripts/event_choice.gd" id="choice"]
+[ext_resource type="Script" path="res://scripts/event_outcome.gd" id="outcome"]
+[ext_resource type="Script" path="res://scripts/room_event.gd" id="event"]
+[ext_resource type="PackedScene" path="res://art/props/buried-city-v1/city-doorway.tscn" id="prop"]
+
+[sub_resource type="Resource" id="o0_0"]
+script = ExtResource("outcome")
+text = "The door opens a crack, then all the way. A boy takes the crate in both arms and runs it inside, shouting for his mother. Behind him, a long room of cots, and people sitting up in them. Someone thanks you, then everyone does."
+quest = "past_errand"
+quest_flag = "delivered"
+
+[sub_resource type="Resource" id="c0"]
+script = ExtResource("choice")
+label = "Hand over the medicine"
+time_cost = 2
+outcomes = Array[ExtResource("outcome")]([SubResource("o0_0")])
+
+[resource]
+script = ExtResource("event")
+kind = 4
+title = "The lower ward's door"
+clue = "A cellar door with a painted healer's sign: an open hand over running water, the same sign as on the Sanctuary's steps. Behind it, coughing, and someone singing to keep a child quiet."
+choices = Array[ExtResource("choice")]([SubResource("c0")])
+min_depth = 99
+prop = ExtResource("prop")
+prop_on_wall = false

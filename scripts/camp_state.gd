@@ -535,6 +535,10 @@ func times_reached(depth: int) -> int:
 	return maxi(floors_reached.get(depth, 0), floor2_reached if depth == 2 else 0)
 
 
+## The past city behind the portal (2026-12-02): its chapter, the party's
+## mission there and what it has done (past_city.gd fills in the rest).
+var past := {}
+
 ## Formation gates (#305): seen (id -> true) and opened for good.
 var gates_seen := {}
 var gates_open := {}
