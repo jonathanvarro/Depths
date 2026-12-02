@@ -26,13 +26,13 @@
       "models": [],
       "aliases": [],
       "manifest": "art/props/cave-events-v1/catalog.json",
-      "thumbnail": "art/props/cave-events-v1/goblin-stash.png",
-      "thumbnail_role": "Painting / texture reference",
-      "source": "art/source/backlog96-v1/goblin-stash.png",
+      "thumbnail": "art/source/stash-city-v1/goblin-stash-closed.png",
+      "thumbnail_role": "Repainted source proposal, not a model render",
+      "source": "art/source/stash-city-v1/goblin-stash-closed.png",
       "approval": "Current binding is not a separate concept approval",
-      "action": "repaint_then_model",
+      "action": "model_from_source",
       "priority": 1,
-      "notes": "Live closed/empty container. Local TripoSG foundation exists in build/local-goblin-stash-v1; review only. Simplify bundle cords/frayed flaps before another generation, or hand-clean the existing mesh. Preserve searched state. See docs/local-3d-generation.md.",
+      "notes": "#343 supplies simplified closed and searched references. Reuse one cairn/post/cache foundation and author bag states; paintings are not registered geometry. Current scene and existing raw TripoSG trial remain unchanged. See docs/stash-city-source-art.md.",
       "evidence": [
         "data/events/chest_goblin_stash.tres",
         "scripts/main.gd"
@@ -1910,6 +1910,138 @@
       "binding_state": "unresolved",
       "dynamic_evidence": [],
       "retention": "Keep source, state variants and build inputs; alias does not authorize deletion."
+    },
+    {
+      "id": "city.structure.source.city-boundary-stone",
+      "name": "Broken buried boundary stone",
+      "category": "props",
+      "regions": [
+        "Buried City"
+      ],
+      "status": "source",
+      "format": "Source painting",
+      "scene": null,
+      "models": [],
+      "aliases": [],
+      "source": "art/source/city-ruined-v2/city-boundary-stone.png",
+      "thumbnail": "art/source/city-ruined-v2/city-boundary-stone.png",
+      "thumbnail_role": "Damaged/buried source proposal, not a model render",
+      "review": "art/concepts/city-ruined-v2/inspector.html",
+      "manifest": "art/source/city-ruined-v2/generation.json",
+      "approval": "Owner requested ruined/buried siblings and retention of cleaner art; new painting/model review remains.",
+      "action": "model_from_source",
+      "priority": 44,
+      "notes": "#343 current ruined-City source direction. Cleaner source retained unchanged at art/source/stash-city-v1/city-boundary-stone.png. Compare both in the linked gallery; possible later-story reuse is unassigned. No runtime binding. See docs/city-ruined-variants.md."
+    },
+    {
+      "id": "city.structure.source.city-fallen-masonry",
+      "name": "Buried collapsed masonry",
+      "category": "props",
+      "regions": [
+        "Buried City"
+      ],
+      "status": "source",
+      "format": "Source painting",
+      "scene": null,
+      "models": [],
+      "aliases": [],
+      "source": "art/source/city-ruined-v2/city-fallen-masonry.png",
+      "thumbnail": "art/source/city-ruined-v2/city-fallen-masonry.png",
+      "thumbnail_role": "Damaged/buried source proposal, not a model render",
+      "review": "art/concepts/city-ruined-v2/inspector.html",
+      "manifest": "art/source/city-ruined-v2/generation.json",
+      "approval": "Owner requested ruined/buried siblings and retention of cleaner art; new painting/model review remains.",
+      "action": "model_from_source",
+      "priority": 44,
+      "notes": "#343 current ruined-City source direction. Cleaner source retained unchanged at art/source/stash-city-v1/city-fallen-masonry.png. Compare both in the linked gallery; possible later-story reuse is unassigned. No runtime binding. See docs/city-ruined-variants.md."
+    },
+    {
+      "id": "city.structure.source.city-doorstep",
+      "name": "Partly buried broken doorstep",
+      "category": "props",
+      "regions": [
+        "Buried City"
+      ],
+      "status": "source",
+      "format": "Source painting",
+      "scene": null,
+      "models": [],
+      "aliases": [],
+      "source": "art/source/city-ruined-v2/city-doorstep.png",
+      "thumbnail": "art/source/city-ruined-v2/city-doorstep.png",
+      "thumbnail_role": "Damaged/buried source proposal, not a model render",
+      "review": "art/concepts/city-ruined-v2/inspector.html",
+      "manifest": "art/source/city-ruined-v2/generation.json",
+      "approval": "Owner requested ruined/buried siblings and retention of cleaner art; new painting/model review remains.",
+      "action": "model_from_source",
+      "priority": 44,
+      "notes": "#343 current ruined-City source direction. Cleaner source retained unchanged at art/source/stash-city-v1/city-doorstep.png. Compare both in the linked gallery; possible later-story reuse is unassigned. No runtime binding. See docs/city-ruined-variants.md."
+    },
+    {
+      "id": "city.structure.source.city-doorway-frame",
+      "name": "Ruined and half-buried doorway",
+      "category": "props",
+      "regions": [
+        "Buried City"
+      ],
+      "status": "source",
+      "format": "Source painting",
+      "scene": null,
+      "models": [],
+      "aliases": [],
+      "source": "art/source/city-ruined-v2/city-doorway-frame.png",
+      "thumbnail": "art/source/city-ruined-v2/city-doorway-frame.png",
+      "thumbnail_role": "Damaged/buried source proposal, not a model render",
+      "review": "art/concepts/city-ruined-v2/inspector.html",
+      "manifest": "art/source/city-ruined-v2/generation.json",
+      "approval": "Owner requested ruined/buried siblings and retention of cleaner art; new painting/model review remains.",
+      "action": "model_from_source",
+      "priority": 44,
+      "notes": "#343 current ruined-City source direction. Cleaner source retained unchanged at art/source/stash-city-v1/city-doorway-frame.png. Compare both in the linked gallery; possible later-story reuse is unassigned. No runtime binding. See docs/city-ruined-variants.md."
+    },
+    {
+      "id": "city.structure.source.city-door-leaf",
+      "name": "Ruined door leaf",
+      "category": "props",
+      "regions": [
+        "Buried City"
+      ],
+      "status": "source",
+      "format": "Source painting",
+      "scene": null,
+      "models": [],
+      "aliases": [],
+      "source": "art/source/city-ruined-v2/city-door-leaf.png",
+      "thumbnail": "art/source/city-ruined-v2/city-door-leaf.png",
+      "thumbnail_role": "Damaged/buried source proposal, not a model render",
+      "review": "art/concepts/city-ruined-v2/inspector.html",
+      "manifest": "art/source/city-ruined-v2/generation.json",
+      "approval": "Owner requested ruined/buried siblings and retention of cleaner art; new painting/model review remains.",
+      "action": "model_from_source",
+      "priority": 44,
+      "notes": "#343 current ruined-City source direction. Cleaner source retained unchanged at art/source/stash-city-v1/city-door-leaf.png. Compare both in the linked gallery; possible later-story reuse is unassigned. No runtime binding. See docs/city-ruined-variants.md."
+    },
+    {
+      "id": "city.structure.source.city-dry-fountain",
+      "name": "Ruined silt-filled fountain",
+      "category": "props",
+      "regions": [
+        "Buried City"
+      ],
+      "status": "source",
+      "format": "Source painting",
+      "scene": null,
+      "models": [],
+      "aliases": [],
+      "source": "art/source/city-ruined-v2/city-dry-fountain.png",
+      "thumbnail": "art/source/city-ruined-v2/city-dry-fountain.png",
+      "thumbnail_role": "Damaged/buried source proposal, not a model render",
+      "review": "art/concepts/city-ruined-v2/inspector.html",
+      "manifest": "art/source/city-ruined-v2/generation.json",
+      "approval": "Owner requested ruined/buried siblings and retention of cleaner art; new painting/model review remains.",
+      "action": "model_from_source",
+      "priority": 44,
+      "notes": "#343 current ruined-City source direction. Cleaner source retained unchanged at art/source/stash-city-v1/city-dry-fountain.png. Compare both in the linked gallery; possible later-story reuse is unassigned. No runtime binding. See docs/city-ruined-variants.md."
     },
     {
       "id": "props/cave-events-v1/abandoned-pack",
@@ -16881,6 +17013,58 @@
       "retention": "Keep until curated reconciliation."
     },
     {
+      "id": "concepts/city-ruined-v2",
+      "name": "City ruined",
+      "category": "concepts",
+      "regions": [
+        "Shared / review"
+      ],
+      "status": "review",
+      "format": "Library",
+      "scene": null,
+      "models": [],
+      "aliases": [],
+      "thumbnail": null,
+      "thumbnail_role": "Library sample",
+      "source": null,
+      "review": "art/concepts/city-ruined-v2/inspector.html",
+      "manifest": null,
+      "files": 2,
+      "bytes": 18799,
+      "action": "none",
+      "priority": 100,
+      "notes": "Browse the existing kit; a reference scan does not establish approval or obsolescence.",
+      "evidence": [],
+      "approval": "See selected concepts and provenance in the linked kit.",
+      "retention": "Keep until curated reconciliation."
+    },
+    {
+      "id": "source/city-ruined-v2",
+      "name": "City ruined",
+      "category": "source",
+      "regions": [
+        "Shared / review"
+      ],
+      "status": "source",
+      "format": "Library",
+      "scene": null,
+      "models": [],
+      "aliases": [],
+      "thumbnail": "art/source/city-ruined-v2/city-boundary-stone.png",
+      "thumbnail_role": "Library sample",
+      "source": "art/source/city-ruined-v2",
+      "review": null,
+      "manifest": "art/source/city-ruined-v2/generation.json",
+      "files": 9,
+      "bytes": 11851872,
+      "action": "none",
+      "priority": 100,
+      "notes": "Retained production inputs.",
+      "evidence": [],
+      "approval": "See selected concepts and provenance in the linked kit.",
+      "retention": "Keep until curated reconciliation."
+    },
+    {
       "id": "ui/coin-v1",
       "name": "Coin",
       "category": "ui",
@@ -21691,6 +21875,58 @@
       "retention": "Keep until curated reconciliation."
     },
     {
+      "id": "concepts/stash-city-v1",
+      "name": "Stash city",
+      "category": "concepts",
+      "regions": [
+        "Shared / review"
+      ],
+      "status": "review",
+      "format": "Library",
+      "scene": null,
+      "models": [],
+      "aliases": [],
+      "thumbnail": null,
+      "thumbnail_role": "Library sample",
+      "source": null,
+      "review": "art/concepts/stash-city-v1/inspector.html",
+      "manifest": null,
+      "files": 2,
+      "bytes": 20563,
+      "action": "none",
+      "priority": 100,
+      "notes": "Browse the existing kit; a reference scan does not establish approval or obsolescence.",
+      "evidence": [],
+      "approval": "See selected concepts and provenance in the linked kit.",
+      "retention": "Keep until curated reconciliation."
+    },
+    {
+      "id": "source/stash-city-v1",
+      "name": "Stash city",
+      "category": "source",
+      "regions": [
+        "Shared / review"
+      ],
+      "status": "source",
+      "format": "Library",
+      "scene": null,
+      "models": [],
+      "aliases": [],
+      "thumbnail": "art/source/stash-city-v1/city-boundary-stone.png",
+      "thumbnail_role": "Library sample",
+      "source": "art/source/stash-city-v1",
+      "review": null,
+      "manifest": "art/source/stash-city-v1/generation.json",
+      "files": 11,
+      "bytes": 13612420,
+      "action": "none",
+      "priority": 100,
+      "notes": "Retained production inputs.",
+      "evidence": [],
+      "approval": "See selected concepts and provenance in the linked kit.",
+      "retention": "Keep until curated reconciliation."
+    },
+    {
       "id": "concepts/static-dressing-v1",
       "name": "Static dressing",
       "category": "concepts",
@@ -22699,8 +22935,8 @@
     }
   ],
   "summary": {
-    "tracked_art_files": 8681,
-    "tracked_art_bytes": 1523944413,
+    "tracked_art_files": 8705,
+    "tracked_art_bytes": 1549448067,
     "world_scene_files": 527,
     "scene_objects_after_aliases": 459,
     "status_counts": {
@@ -22709,10 +22945,10 @@
       "current_2d": 36,
       "current_3d": 249,
       "current_art": 69,
-      "review": 284,
-      "source": 88
+      "review": 286,
+      "source": 96
     },
-    "conversion_queue": 44,
+    "conversion_queue": 50,
     "tracked_3d_exports": 358
   },
   "deliveries": [

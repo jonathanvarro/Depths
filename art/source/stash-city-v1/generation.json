@@ -1,0 +1,247 @@
+{
+  "issue": 343,
+  "date": "2026-12-01",
+  "method": "built-in image_gen",
+  "status": "Source proposals; new paintings await owner review",
+  "equipment": "Owner explicitly requests waiting for a specific City item list; no icons generated or gear definitions invented.",
+  "assets": [
+    {
+      "id": "goblin-stash-closed",
+      "name": "Goblin stash · closed",
+      "category": "stash",
+      "source": "art/source/stash-city-v1/goblin-stash-closed.png",
+      "references": [
+        "art/source/backlog96-v1/goblin-stash.png"
+      ],
+      "prompt": "Use case: stylized-concept. Repaint the attached existing goblin stash as a high-quality grounded dark fantasy 3D-generation source. Preserve its identity: one compact low cairn built of five or six large irregular grey moss-stained stones, sheltering a closed brown leather cache bundle at the front, and one short crooked wood marker post secured into the cairn at the right. A SINGLE chunky bone charm is firmly lashed directly against the post, NOT hanging free. Treat the whole cairn/cache/marker as ONE connected assembled object. Simplify the leather bundle to a solid thick satchel-like body with an intact broad folded flap and just TWO broad short snug binding straps, no fraying/torn flaps, loose loops or dangling cords. No loose pebbles separate from the cairn. Broad clean solid forms, tangible chipped stone and matte old leather with fine surface grain, restrained grey/umber/olive palette, no dithered pixel enlargement. Keep a clear shallow cache opening recess around the bundle, not a deep impossible tunnel. Original design derived from the reference; same recognizable modest size and rough goblin craftsmanship. Exactly one whole uncropped object in one clear three-quarter view, slightly above so stones and bundle readable. Centre within the middle 82 percent of canvas width AND height, with at least 9 percent truly transparent margin on ALL FOUR sides, including staff top and bottom stones. Genuine transparent alpha background. Neutral even diffuse illumination. No scenery, surrounding floor, ground plane, plinth, cast ground shadow, backdrop or gradient halo, scale figures, extra objects/views, labels/text, water, flames, glow, smoke or mist. This is a source painting for local image-to-3D; simplify thin details and keep all parts securely attached.",
+      "generated_path": "C:\\Users\\jonat\\.codex\\generated_images\\01a14858-bf41-7241-a1a3-335ffc204971\\exec-c37ac414-a691-4cef-996c-16b13d03ce9d.png",
+      "sha256": "f5e170e228c1b8fff6b73c94d3337eea97930b05b2195ac1425ae48589486d8e",
+      "reference_hashes": {
+        "art/source/backlog96-v1/goblin-stash.png": "3cbfecb70bc046d6738fca02cf35bd5909268032ae0aa4fe19ed183f8917b142"
+      },
+      "stage": "source_ready_for_review_and_conversion",
+      "image_size": [
+        1254,
+        1254
+      ],
+      "alpha_bbox_gt8": [
+        97,
+        232,
+        1121,
+        1069
+      ]
+    },
+    {
+      "id": "goblin-stash-empty",
+      "name": "Goblin stash · searched",
+      "category": "stash",
+      "source": "art/source/stash-city-v1/goblin-stash-empty.png",
+      "references": [
+        "art/source/stash-city-v1/goblin-stash-closed.png"
+      ],
+      "prompt": "Use case: precise-object-edit. Create the SEARCHED/EMPTY appearance of this exact goblin stash. Preserve the exact same cairn stones, moss, post, attached chunky bone charm, object scale, material colours, perspective and framing. Change ONLY the brown cache bundle: its two broad straps are released and remain as short thick tabs against the bag, the thick broad intact leather flap folds open toward the viewer onto the front lip, exposing one clearly EMPTY dark shallow interior. Keep a coherent solid bag shell, no holes through its bottom, no thin frayed flaps, dangling cords, loose coins, treasure or detached items. Do NOT remove the bag or alter the surrounding stones. One whole assembled object in the SAME three-quarter view on genuine transparent alpha, with all parts inside at least 9 percent clear transparent margin on all four sides. No scenery, surrounding floor, plinth, ground plane/shadow, painted backdrop/halo, scale figures, text, labels, second view, water, flames, glow, smoke or mist. High-quality muted worn painterly materials. This is a model-state reference; preserve the static environment's identity.",
+      "generated_path": "C:\\Users\\jonat\\.codex\\generated_images\\01a14858-bf41-7241-a1a3-335ffc204971\\exec-83b5a727-39e1-443b-91fd-ba68cfb7de8e.png",
+      "sha256": "2e80e2c93fd8344bb62daee3d9012f32ea4d99f33761d17dd335fa87d942f741",
+      "reference_hashes": {
+        "art/source/stash-city-v1/goblin-stash-closed.png": "f5e170e228c1b8fff6b73c94d3337eea97930b05b2195ac1425ae48589486d8e"
+      },
+      "stage": "source_ready_for_review_and_conversion",
+      "image_size": [
+        1254,
+        1254
+      ],
+      "alpha_bbox_gt8": [
+        94,
+        230,
+        1125,
+        1070
+      ]
+    },
+    {
+      "id": "city-doorway-frame",
+      "name": "City doorway frame and lintel",
+      "category": "city",
+      "source": "art/source/stash-city-v1/city-doorway-frame.png",
+      "references": [
+        "art/source/descent-surfaces-v1/buried-city-floor-master.png"
+      ],
+      "size_guidance_m": [
+        1.9,
+        2.35,
+        0.42
+      ],
+      "prompt": "Use case: stylized-concept. Original dark fantasy production source for Depths' Buried City, an ancient ruined settlement inside the cave. Input image is PALETTE/MATERIAL REFERENCE ONLY: pale grey-buff limestone, worn chisel margins and traces of old warm buff plaster. Create the described new solid object, not a texture tile. Subdued dust, mineral grime, broad readable chips and faint geometric stepped-diamond/recessed-band carving, no identifiable language, glowing runes or newly invented faction emblems. Quiet utilitarian ancient workmanship older than the goblin fortress, grounded hand-painted material detail, smooth solid form, no enlarged pixel dithering. One WHOLE uncropped object in ONE clear three-quarter view, neutral even diffuse light explaining its volume. Centre it in the middle 80 percent of BOTH canvas axes, leaving at least 10 percent completely TRANSPARENT margin on ALL FOUR sides. True alpha background. No scenery, walls extending beyond the object, surrounding floor/ground plane, display plinth, cast ground shadow, gradient backdrop/halo, scale figures, human silhouettes, extra objects, detached sample pieces, insets/extra views, text, labels, measurements, water, flames, glow, smoke or mist. Simplify fragile edges and keep all structural parts solid and attached for image-to-3D reconstruction.\nSubject: A single freestanding ancient stone doorway FRAME: two thick squared limestone jambs joined by one heavy rectangular lintel, with a shallow integral sill joining the bases. A clearly EMPTY tall rectangular door opening all the way through, showing transparency beyond, not black wall fill. Square proportions and strongly visible side depth. Shallow stepped-diamond relief above the lintel, faded plaster fragments at broad edges. No door leaf, arch curve, side wall panels, tower, roof or extra steps. Whole jamb feet/lintel top visible. A frame module, not a vignette or miniature house.",
+      "generated_path": "C:\\Users\\jonat\\.codex\\generated_images\\01a14858-bf41-7241-a1a3-335ffc204971\\exec-6e33f2e9-7774-4777-9256-81c9c180d613.png",
+      "sha256": "aa4bed8fdf2134e8e74f22e5c532d8df500075c262bd8a5d67cea570eae17e89",
+      "reference_hashes": {
+        "art/source/descent-surfaces-v1/buried-city-floor-master.png": "572733fc748246fa02da106f4b49b1d24c67bc762f7a5f49d0685fca554d413f"
+      },
+      "stage": "source_ready_for_review_and_conversion",
+      "image_size": [
+        1254,
+        1254
+      ],
+      "alpha_bbox_gt8": [
+        208,
+        52,
+        1042,
+        1203
+      ]
+    },
+    {
+      "id": "city-door-leaf",
+      "name": "City house door leaf",
+      "category": "city",
+      "source": "art/source/stash-city-v1/city-door-leaf.png",
+      "references": [
+        "art/source/descent-surfaces-v1/buried-city-floor-master.png"
+      ],
+      "size_guidance_m": [
+        1.35,
+        2.02,
+        0.12
+      ],
+      "prompt": "Use case: stylized-concept. Original dark fantasy production source for Depths' Buried City, an ancient ruined settlement inside the cave. Input image is PALETTE/MATERIAL REFERENCE ONLY: pale grey-buff limestone, worn chisel margins and traces of old warm buff plaster. Create the described new solid object, not a texture tile. Subdued dust, mineral grime, broad readable chips and faint geometric stepped-diamond/recessed-band carving, no identifiable language, glowing runes or newly invented faction emblems. Quiet utilitarian ancient workmanship older than the goblin fortress, grounded hand-painted material detail, smooth solid form, no enlarged pixel dithering. One WHOLE uncropped object in ONE clear three-quarter view, neutral even diffuse light explaining its volume. Centre it in the middle 80 percent of BOTH canvas axes, leaving at least 10 percent completely TRANSPARENT margin on ALL FOUR sides. True alpha background. No scenery, walls extending beyond the object, surrounding floor/ground plane, display plinth, cast ground shadow, gradient backdrop/halo, scale figures, human silhouettes, extra objects, detached sample pieces, insets/extra views, text, labels, measurements, water, flames, glow, smoke or mist. Simplify fragile edges and keep all structural parts solid and attached for image-to-3D reconstruction.\nSubject: A SINGLE rectangular closed door LEAF only, standing upright with visible thickness, made of broad dark aged timber boards with three plain tarnished-bronze reinforcing straps and one heavy solid ring pull near one edge. Two compact hinge plates firmly attached at the opposite edge, no separate loose hinges. Faint geometric diamond engraving in its broad bronze central plate. Flat square top, intact broad weathered edges, no glass, keyhole light or iron spikes. No stone frame, doorway surround, backing wall, freestanding stand or floor. It is a whole removable door slab; show both its front and right side thickness.",
+      "generated_path": "C:\\Users\\jonat\\.codex\\generated_images\\01a14858-bf41-7241-a1a3-335ffc204971\\exec-e50fc969-22f1-46eb-952b-b11b9c78e6cb.png",
+      "sha256": "671d0fb2be6172bc8dc7d66cb971e4001b797cbb0a2761e0a3b6eec4dadc6e58",
+      "reference_hashes": {
+        "art/source/descent-surfaces-v1/buried-city-floor-master.png": "572733fc748246fa02da106f4b49b1d24c67bc762f7a5f49d0685fca554d413f"
+      },
+      "stage": "source_ready_for_review_and_conversion",
+      "image_size": [
+        1145,
+        1374
+      ],
+      "alpha_bbox_gt8": [
+        222,
+        66,
+        920,
+        1313
+      ]
+    },
+    {
+      "id": "city-doorstep",
+      "name": "City worn doorstep",
+      "category": "city",
+      "source": "art/source/stash-city-v1/city-doorstep.png",
+      "references": [
+        "art/source/descent-surfaces-v1/buried-city-floor-master.png"
+      ],
+      "size_guidance_m": [
+        1.5,
+        0.24,
+        0.7
+      ],
+      "prompt": "Use case: stylized-concept. Original dark fantasy production source for Depths' Buried City, an ancient ruined settlement inside the cave. Input image is PALETTE/MATERIAL REFERENCE ONLY: pale grey-buff limestone, worn chisel margins and traces of old warm buff plaster. Create the described new solid object, not a texture tile. Subdued dust, mineral grime, broad readable chips and faint geometric stepped-diamond/recessed-band carving, no identifiable language, glowing runes or newly invented faction emblems. Quiet utilitarian ancient workmanship older than the goblin fortress, grounded hand-painted material detail, smooth solid form, no enlarged pixel dithering. One WHOLE uncropped object in ONE clear three-quarter view, neutral even diffuse light explaining its volume. Centre it in the middle 80 percent of BOTH canvas axes, leaving at least 10 percent completely TRANSPARENT margin on ALL FOUR sides. True alpha background. No scenery, walls extending beyond the object, surrounding floor/ground plane, display plinth, cast ground shadow, gradient backdrop/halo, scale figures, human silhouettes, extra objects, detached sample pieces, insets/extra views, text, labels, measurements, water, flames, glow, smoke or mist. Simplify fragile edges and keep all structural parts solid and attached for image-to-3D reconstruction.\nSubject: ONE low ancient stone doorstep module comprising two joined shallow broad rectangular limestone steps. Very worn subtly hollowed treads and chipped broad front lip, narrow incised geometric border. Common single mass with actual flat underside, enough side depth. No doorway, door, columns, wall, handrail, pedestal, inscription sign or loose rubble. Three-quarter view slightly above shows both treads and side profile. It is a humble threshold step, not an altar.",
+      "generated_path": "C:\\Users\\jonat\\.codex\\generated_images\\01a14858-bf41-7241-a1a3-335ffc204971\\exec-1a766a3d-f5a7-4018-bdb7-d8b12397efe0.png",
+      "sha256": "6c6651e0381b8ce906ceb6659ac70bbe1251c4f516a645025c7419b2de9f0d29",
+      "reference_hashes": {
+        "art/source/descent-surfaces-v1/buried-city-floor-master.png": "572733fc748246fa02da106f4b49b1d24c67bc762f7a5f49d0685fca554d413f"
+      },
+      "stage": "source_ready_for_review_and_conversion",
+      "image_size": [
+        1536,
+        1024
+      ],
+      "alpha_bbox_gt8": [
+        132,
+        196,
+        1403,
+        844
+      ]
+    },
+    {
+      "id": "city-fallen-masonry",
+      "name": "Fallen street masonry",
+      "category": "city",
+      "source": "art/source/stash-city-v1/city-fallen-masonry.png",
+      "references": [
+        "art/source/descent-surfaces-v1/buried-city-floor-master.png"
+      ],
+      "size_guidance_m": [
+        1.8,
+        1.15,
+        0.85
+      ],
+      "prompt": "Use case: stylized-concept. Original dark fantasy production source for Depths' Buried City, an ancient ruined settlement inside the cave. Input image is PALETTE/MATERIAL REFERENCE ONLY: pale grey-buff limestone, worn chisel margins and traces of old warm buff plaster. Create the described new solid object, not a texture tile. Subdued dust, mineral grime, broad readable chips and faint geometric stepped-diamond/recessed-band carving, no identifiable language, glowing runes or newly invented faction emblems. Quiet utilitarian ancient workmanship older than the goblin fortress, grounded hand-painted material detail, smooth solid form, no enlarged pixel dithering. One WHOLE uncropped object in ONE clear three-quarter view, neutral even diffuse light explaining its volume. Centre it in the middle 80 percent of BOTH canvas axes, leaving at least 10 percent completely TRANSPARENT margin on ALL FOUR sides. True alpha background. No scenery, walls extending beyond the object, surrounding floor/ground plane, display plinth, cast ground shadow, gradient backdrop/halo, scale figures, human silhouettes, extra objects, detached sample pieces, insets/extra views, text, labels, measurements, water, flames, glow, smoke or mist. Simplify fragile edges and keep all structural parts solid and attached for image-to-3D reconstruction.\nSubject: ONE connected compact heap of six or seven large fallen squared limestone masonry blocks, one broken lintel lying diagonally across them, all blocks in contact. A shallow worn stepped-diamond fragment on one block identifies former architecture. Broad fractured faces, dust and a little old buff plaster, not generic natural boulders. Low irregular blocking mass, no tall wall still standing, arch, roadway, detritus strips or scattered detached pebbles. Whole footprint visible with no ground disk/base slab beyond the connected stones.",
+      "generated_path": "C:\\Users\\jonat\\.codex\\generated_images\\01a14858-bf41-7241-a1a3-335ffc204971\\exec-66b9fd29-c9c0-4e7a-955d-a9bbbb0dc887.png",
+      "sha256": "aed07cb6708baed74a25672a93a866e968d00154cea6f0d392c0f6992501790c",
+      "reference_hashes": {
+        "art/source/descent-surfaces-v1/buried-city-floor-master.png": "572733fc748246fa02da106f4b49b1d24c67bc762f7a5f49d0685fca554d413f"
+      },
+      "stage": "source_ready_for_review_and_conversion",
+      "image_size": [
+        1536,
+        1024
+      ],
+      "alpha_bbox_gt8": [
+        94,
+        150,
+        1438,
+        909
+      ]
+    },
+    {
+      "id": "city-dry-fountain",
+      "name": "City dry fountain",
+      "category": "city",
+      "source": "art/source/stash-city-v1/city-dry-fountain.png",
+      "references": [
+        "art/source/descent-surfaces-v1/buried-city-floor-master.png"
+      ],
+      "size_guidance_m": [
+        1.5,
+        1.2,
+        1.5
+      ],
+      "prompt": "Use case: stylized-concept. Original dark fantasy production source for Depths' Buried City, an ancient ruined settlement inside the cave. Input image is PALETTE/MATERIAL REFERENCE ONLY: pale grey-buff limestone, worn chisel margins and traces of old warm buff plaster. Create the described new solid object, not a texture tile. Subdued dust, mineral grime, broad readable chips and faint geometric stepped-diamond/recessed-band carving, no identifiable language, glowing runes or newly invented faction emblems. Quiet utilitarian ancient workmanship older than the goblin fortress, grounded hand-painted material detail, smooth solid form, no enlarged pixel dithering. One WHOLE uncropped object in ONE clear three-quarter view, neutral even diffuse light explaining its volume. Centre it in the middle 80 percent of BOTH canvas axes, leaving at least 10 percent completely TRANSPARENT margin on ALL FOUR sides. True alpha background. No scenery, walls extending beyond the object, surrounding floor/ground plane, display plinth, cast ground shadow, gradient backdrop/halo, scale figures, human silhouettes, extra objects, detached sample pieces, insets/extra views, text, labels, measurements, water, flames, glow, smoke or mist. Simplify fragile edges and keep all structural parts solid and attached for image-to-3D reconstruction.\nSubject: ONE complete modest ancient DRY stone fountain: broad low octagonal limestone basin with thick continuous rim, a squat blunt central stone pedestal rising from its solid basin bottom, and one worn short square spout on the central pedestal. The basin is EMPTY and dry, matte dust only, no water, liquid reflection, moss garden, statue or detached broken pieces. Broad stepped geometric band around outer rim, no recognizable script. Entire integrated base and rim visible; base is part of fountain structure, not an added display plinth. Slightly elevated three-quarter view clearly reveals real basin hollow, thick walls and solid dry bottom.",
+      "generated_path": "C:\\Users\\jonat\\.codex\\generated_images\\01a14858-bf41-7241-a1a3-335ffc204971\\exec-00baa4c6-f5be-4d0f-84cf-a9524cfd846b.png",
+      "sha256": "cb148ec4fbf6dcd12960e0f52a382d9ad946ee4e200a463b63baaff4f8bcd9a1",
+      "reference_hashes": {
+        "art/source/descent-surfaces-v1/buried-city-floor-master.png": "572733fc748246fa02da106f4b49b1d24c67bc762f7a5f49d0685fca554d413f"
+      },
+      "stage": "source_ready_for_review_and_conversion",
+      "image_size": [
+        1312,
+        1199
+      ],
+      "alpha_bbox_gt8": [
+        45,
+        108,
+        1266,
+        1093
+      ]
+    },
+    {
+      "id": "city-boundary-stone",
+      "name": "City boundary stone",
+      "category": "city",
+      "source": "art/source/stash-city-v1/city-boundary-stone.png",
+      "references": [
+        "art/source/descent-surfaces-v1/buried-city-floor-master.png"
+      ],
+      "size_guidance_m": [
+        0.48,
+        1.25,
+        0.38
+      ],
+      "prompt": "Use case: stylized-concept. Original dark fantasy production source for Depths' Buried City, an ancient ruined settlement inside the cave. Input image is PALETTE/MATERIAL REFERENCE ONLY: pale grey-buff limestone, worn chisel margins and traces of old warm buff plaster. Create the described new solid object, not a texture tile. Subdued dust, mineral grime, broad readable chips and faint geometric stepped-diamond/recessed-band carving, no identifiable language, glowing runes or newly invented faction emblems. Quiet utilitarian ancient workmanship older than the goblin fortress, grounded hand-painted material detail, smooth solid form, no enlarged pixel dithering. One WHOLE uncropped object in ONE clear three-quarter view, neutral even diffuse light explaining its volume. Centre it in the middle 80 percent of BOTH canvas axes, leaving at least 10 percent completely TRANSPARENT margin on ALL FOUR sides. True alpha background. No scenery, walls extending beyond the object, surrounding floor/ground plane, display plinth, cast ground shadow, gradient backdrop/halo, scale figures, human silhouettes, extra objects, detached sample pieces, insets/extra views, text, labels, measurements, water, flames, glow, smoke or mist. Simplify fragile edges and keep all structural parts solid and attached for image-to-3D reconstruction.\nSubject: ONE upright ancient limestone boundary marker: a short heavy rectangular slightly tapering stele with a rounded-worn flat top and a flat planted foot. A bold shallow recessed stepped-diamond motif above three plain horizontal incised bands, heavily weathered, no letters or readable numbers. Tiny chipped corners and traces of old buff plaster; broad coherent solid body. Show front and right side depth. No attached wall, cairn, supporting pedestal, statue, chains, vegetation or surrounding ground. A modest wayfinding/boundary object, not a magical idol.",
+      "generated_path": "C:\\Users\\jonat\\.codex\\generated_images\\01a14858-bf41-7241-a1a3-335ffc204971\\exec-031c0573-a4d0-4799-a2b7-5b0febeaf8ac.png",
+      "sha256": "4603fab3526ed27d967eefa9daeb5049bb18a5f328f288d4adf122ebff11b18e",
+      "reference_hashes": {
+        "art/source/descent-surfaces-v1/buried-city-floor-master.png": "572733fc748246fa02da106f4b49b1d24c67bc762f7a5f49d0685fca554d413f"
+      },
+      "stage": "source_ready_for_review_and_conversion",
+      "image_size": [
+        1199,
+        1312
+      ],
+      "alpha_bbox_gt8": [
+        244,
+        127,
+        936,
+        1186
+      ]
+    }
+  ]
+}

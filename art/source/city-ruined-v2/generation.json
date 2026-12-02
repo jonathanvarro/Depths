@@ -1,0 +1,170 @@
+{
+  "issue": 343,
+  "date": "2026-12-01",
+  "method": "built-in image_gen",
+  "direction": "Owner requested damaged/partly buried siblings, explicitly preserve every cleaner original for possible later-story reuse.",
+  "assets": [
+    {
+      "id": "city-doorway-frame-ruined",
+      "original_id": "city-doorway-frame",
+      "name": "Ruined and half-buried doorway",
+      "category": "city",
+      "source": "art/source/city-ruined-v2/city-doorway-frame.png",
+      "references": [
+        "art/source/stash-city-v1/city-doorway-frame.png"
+      ],
+      "prompt": "Use case: precise-object-edit. Input is the existing cleaner City source; create a DAMAGED / PARTIALLY BURIED sibling while preserving its underlying identity, style, pale grey-buff limestone/timber/bronze materials and recognizable stepped geometric motif. This current City must read as buried and ruined at thumbnail size: visible missing mass, collapse, eroded carving and sediment, not merely superficial dirt or fine scratches. Sediment belongs tightly to this ONE object as broad solid attached deposits; no surrounding terrain vignette. Grounded painterly dark-fantasy materials, fine grain on broad solids, even diffuse neutral light. ONE whole uncropped object in a single three-quarter view, same basic viewpoint as reference, centered within middle 80 percent of canvas BOTH axes, at least 10 percent CLEAR TRANSPARENT margin on all four sides. True alpha transparency, including any open aperture. No scene/background, wall beyond object, surrounding floor/ground plane, added display plinth, cast ground shadow, gradient halo, figures/scale silhouettes, labels, lettering, measurements, extra views, additional objects, water, flames, glow, smoke or mist. No thin loose splinters, suspended pieces or fragile fringe; this is a single-object image-to-3D foundation. Retain the earlier design's identity instead of making an unrelated prop.\n\nSubject correction: Preserve this same rectangular stone doorway, lintel and stepped-diamond motif. Make it a convincing OLD RUIN: a large jagged portion of the lintel's upper-right corner has broken away, several jamb block faces have spalled deeply and lost most plaster, cracks have opened at joints. Keep enough lintel across the opening to remain connected. The LOWER THIRD of each jamb and sill is swallowed by compacted grey-brown silt and mineral crust, with broad solid sediment shoulders tightly attached to the stone feet, no separate ground disk. A modest sediment wedge intrudes across ONE bottom corner of the opening while the central aperture stays visibly open and transparent. Uneven worn silhouette, severe age rather than uniform hairline cracking. No extra wall or arch.",
+      "generated_path": "C:\\Users\\jonat\\.codex\\generated_images\\01a14858-bf41-7241-a1a3-335ffc204971\\exec-9410f171-9f00-4e80-9a00-2733df92f837.png",
+      "sha256": "5adba78154dc31fecb254213b18305d8c3f9d2d7b4b9f0f2ca4be6b248ff5eec",
+      "reference_hashes": {
+        "art/source/stash-city-v1/city-doorway-frame.png": "aa4bed8fdf2134e8e74f22e5c532d8df500075c262bd8a5d67cea570eae17e89"
+      },
+      "stage": "source_ready_for_review_and_conversion",
+      "image_size": [
+        1254,
+        1254
+      ],
+      "alpha_bbox_gt8": [
+        190,
+        79,
+        1063,
+        1200
+      ]
+    },
+    {
+      "id": "city-door-leaf-ruined",
+      "original_id": "city-door-leaf",
+      "name": "Ruined door leaf",
+      "category": "city",
+      "source": "art/source/city-ruined-v2/city-door-leaf.png",
+      "references": [
+        "art/source/stash-city-v1/city-door-leaf.png"
+      ],
+      "prompt": "Use case: precise-object-edit. Input is the existing cleaner City source; create a DAMAGED / PARTIALLY BURIED sibling while preserving its underlying identity, style, pale grey-buff limestone/timber/bronze materials and recognizable stepped geometric motif. This current City must read as buried and ruined at thumbnail size: visible missing mass, collapse, eroded carving and sediment, not merely superficial dirt or fine scratches. Sediment belongs tightly to this ONE object as broad solid attached deposits; no surrounding terrain vignette. Grounded painterly dark-fantasy materials, fine grain on broad solids, even diffuse neutral light. ONE whole uncropped object in a single three-quarter view, same basic viewpoint as reference, centered within middle 80 percent of canvas BOTH axes, at least 10 percent CLEAR TRANSPARENT margin on all four sides. True alpha transparency, including any open aperture. No scene/background, wall beyond object, surrounding floor/ground plane, added display plinth, cast ground shadow, gradient halo, figures/scale silhouettes, labels, lettering, measurements, extra views, additional objects, water, flames, glow, smoke or mist. No thin loose splinters, suspended pieces or fragile fringe; this is a single-object image-to-3D foundation. Retain the earlier design's identity instead of making an unrelated prop.\n\nSubject correction: Preserve this same timber door, three bronze straps, left hinges and ring pull. Make it long ABANDONED: large missing timber section at the lower-right corner, one short broad missing board area near top, warped broad boards, deep rot channels, battered bronze with dark green patina and a bent lower reinforcing strap. Keep one coherent door slab; no thin splinters, loose nails or dangling metal. Thick compacted dust/silt and mineral deposit crust clings to the lower quarter of the door and packs the surviving board gaps, suggesting formerly buried wood. Keep the ring attached and readable. No new frame or supporting stand.",
+      "generated_path": "C:\\Users\\jonat\\.codex\\generated_images\\01a14858-bf41-7241-a1a3-335ffc204971\\exec-c616485c-b416-4aee-a093-d7209b4d9f00.png",
+      "sha256": "0c3fbb499e3471a7188beacaec2301f4ab947eab4a51010bc3d7769960aecbf7",
+      "reference_hashes": {
+        "art/source/stash-city-v1/city-door-leaf.png": "671d0fb2be6172bc8dc7d66cb971e4001b797cbb0a2761e0a3b6eec4dadc6e58"
+      },
+      "stage": "source_ready_for_review_and_conversion",
+      "image_size": [
+        1145,
+        1374
+      ],
+      "alpha_bbox_gt8": [
+        211,
+        63,
+        930,
+        1307
+      ]
+    },
+    {
+      "id": "city-doorstep-ruined",
+      "original_id": "city-doorstep",
+      "name": "Partly buried broken doorstep",
+      "category": "city",
+      "source": "art/source/city-ruined-v2/city-doorstep.png",
+      "references": [
+        "art/source/stash-city-v1/city-doorstep.png"
+      ],
+      "prompt": "Use case: precise-object-edit. Input is the existing cleaner City source; create a DAMAGED / PARTIALLY BURIED sibling while preserving its underlying identity, style, pale grey-buff limestone/timber/bronze materials and recognizable stepped geometric motif. This current City must read as buried and ruined at thumbnail size: visible missing mass, collapse, eroded carving and sediment, not merely superficial dirt or fine scratches. Sediment belongs tightly to this ONE object as broad solid attached deposits; no surrounding terrain vignette. Grounded painterly dark-fantasy materials, fine grain on broad solids, even diffuse neutral light. ONE whole uncropped object in a single three-quarter view, same basic viewpoint as reference, centered within middle 80 percent of canvas BOTH axes, at least 10 percent CLEAR TRANSPARENT margin on all four sides. True alpha transparency, including any open aperture. No scene/background, wall beyond object, surrounding floor/ground plane, added display plinth, cast ground shadow, gradient halo, figures/scale silhouettes, labels, lettering, measurements, extra views, additional objects, water, flames, glow, smoke or mist. No thin loose splinters, suspended pieces or fragile fringe; this is a single-object image-to-3D foundation. Retain the earlier design's identity instead of making an unrelated prop.\n\nSubject correction: Preserve the same two-step limestone doorstep and stepped geometric band. Make it convincingly buried/ruined: roughly HALF the front-left tread corner has broken away in broad connected fractured faces, the carving is mostly abraded and interrupted, one upper tread corner deeply chipped. Dense compacted grey-brown silt occupies the lower recess and obscures much of the lower step, piled as a shallow solid attached wedge over ONE end of the surviving upper tread. The stone steps remain identifiable but no longer look cleanly usable. No loose pebble scatter, surrounding road/floor or disconnected fragments.",
+      "generated_path": "C:\\Users\\jonat\\.codex\\generated_images\\01a14858-bf41-7241-a1a3-335ffc204971\\exec-11d46483-3fec-46cb-bcfe-9081f35d008e.png",
+      "sha256": "ba21e920286990f3d8068d373c9cc84d8f88a821bbe3e1d4338e665c977f6b36",
+      "reference_hashes": {
+        "art/source/stash-city-v1/city-doorstep.png": "6c6651e0381b8ce906ceb6659ac70bbe1251c4f516a645025c7419b2de9f0d29"
+      },
+      "stage": "source_ready_for_review_and_conversion",
+      "image_size": [
+        1536,
+        1024
+      ],
+      "alpha_bbox_gt8": [
+        139,
+        199,
+        1401,
+        857
+      ]
+    },
+    {
+      "id": "city-fallen-masonry-ruined",
+      "original_id": "city-fallen-masonry",
+      "name": "Buried collapsed masonry",
+      "category": "city",
+      "source": "art/source/city-ruined-v2/city-fallen-masonry.png",
+      "references": [
+        "art/source/stash-city-v1/city-fallen-masonry.png"
+      ],
+      "prompt": "Use case: precise-object-edit. Input is the existing cleaner City source; create a DAMAGED / PARTIALLY BURIED sibling while preserving its underlying identity, style, pale grey-buff limestone/timber/bronze materials and recognizable stepped geometric motif. This current City must read as buried and ruined at thumbnail size: visible missing mass, collapse, eroded carving and sediment, not merely superficial dirt or fine scratches. Sediment belongs tightly to this ONE object as broad solid attached deposits; no surrounding terrain vignette. Grounded painterly dark-fantasy materials, fine grain on broad solids, even diffuse neutral light. ONE whole uncropped object in a single three-quarter view, same basic viewpoint as reference, centered within middle 80 percent of canvas BOTH axes, at least 10 percent CLEAR TRANSPARENT margin on all four sides. True alpha transparency, including any open aperture. No scene/background, wall beyond object, surrounding floor/ground plane, added display plinth, cast ground shadow, gradient halo, figures/scale silhouettes, labels, lettering, measurements, extra views, additional objects, water, flames, glow, smoke or mist. No thin loose splinters, suspended pieces or fragile fringe; this is a single-object image-to-3D foundation. Retain the earlier design's identity instead of making an unrelated prop.\n\nSubject correction: Preserve the pale limestone and geometric fragments, but change this neat stacked block pile into a convincing collapsed buried architectural heap: heavy blocks tipped at mismatched angles, broken through broad corners, the long carved lintel snapped with one surviving section lying diagonally embedded between stones. Most plaster gone, inscriptions/carvings interrupted by broad fractures. Solid compacted grey-brown silt and mineral dust fills LOWER gaps and partly swallows lower blocks, integrating tightly into the heap. Keep every block/fracture mass touching the assembly, with no floating parts, thin shards or disconnected pebble scatter. One irregular low collapsed mass, not a standing wall or neat stack.",
+      "generated_path": "C:\\Users\\jonat\\.codex\\generated_images\\01a14858-bf41-7241-a1a3-335ffc204971\\exec-4a439f9d-6fb2-4cb6-bc57-e3db0c53ff57.png",
+      "sha256": "1ed0631f1f536608e25e3e85f0a404cec678d08160da6eac3c711f701ec5ab1b",
+      "reference_hashes": {
+        "art/source/stash-city-v1/city-fallen-masonry.png": "aed07cb6708baed74a25672a93a866e968d00154cea6f0d392c0f6992501790c"
+      },
+      "stage": "source_ready_for_review_and_conversion",
+      "image_size": [
+        1536,
+        1024
+      ],
+      "alpha_bbox_gt8": [
+        71,
+        152,
+        1472,
+        918
+      ]
+    },
+    {
+      "id": "city-dry-fountain-ruined",
+      "original_id": "city-dry-fountain",
+      "name": "Ruined silt-filled fountain",
+      "category": "city",
+      "source": "art/source/city-ruined-v2/city-dry-fountain.png",
+      "references": [
+        "art/source/stash-city-v1/city-dry-fountain.png"
+      ],
+      "prompt": "Use case: precise-object-edit. Input is the existing cleaner City source; create a DAMAGED / PARTIALLY BURIED sibling while preserving its underlying identity, style, pale grey-buff limestone/timber/bronze materials and recognizable stepped geometric motif. This current City must read as buried and ruined at thumbnail size: visible missing mass, collapse, eroded carving and sediment, not merely superficial dirt or fine scratches. Sediment belongs tightly to this ONE object as broad solid attached deposits; no surrounding terrain vignette. Grounded painterly dark-fantasy materials, fine grain on broad solids, even diffuse neutral light. ONE whole uncropped object in a single three-quarter view, same basic viewpoint as reference, centered within middle 80 percent of canvas BOTH axes, at least 10 percent CLEAR TRANSPARENT margin on all four sides. True alpha transparency, including any open aperture. No scene/background, wall beyond object, surrounding floor/ground plane, added display plinth, cast ground shadow, gradient halo, figures/scale silhouettes, labels, lettering, measurements, extra views, additional objects, water, flames, glow, smoke or mist. No thin loose splinters, suspended pieces or fragile fringe; this is a single-object image-to-3D foundation. Retain the earlier design's identity instead of making an unrelated prop.\n\nSubject correction: Preserve the same recognizable octagonal limestone fountain, short central pedestal and stepped carved band. Make it an obvious ruin: a LARGE missing section of the front-right basin rim and upper wall, deep broken edges with broad thickness exposed, central pedestal snapped lower at an angle and its old spout broken to a blunt stub. The basin is HALF FILLED with dry compacted grey-brown silt and a few large attached architectural fragments, all one coherent mass; some remaining dry basin hollow must still be visible. Eroded carving and almost no intact plaster. Silt crust partly covers the outside bottom course, hugging the integral base only. No water or liquid reflections; no surrounding floor/rubble scenery or detached parts.",
+      "generated_path": "C:\\Users\\jonat\\.codex\\generated_images\\01a14858-bf41-7241-a1a3-335ffc204971\\exec-c826dd5f-69fe-4b0d-b817-d45e408aba02.png",
+      "sha256": "5b2f1caf98499705abd563e02608247a10ea704f9b47f0cd8775154285232501",
+      "reference_hashes": {
+        "art/source/stash-city-v1/city-dry-fountain.png": "cb148ec4fbf6dcd12960e0f52a382d9ad946ee4e200a463b63baaff4f8bcd9a1"
+      },
+      "stage": "source_ready_for_review_and_conversion",
+      "image_size": [
+        1312,
+        1199
+      ],
+      "alpha_bbox_gt8": [
+        42,
+        258,
+        1270,
+        1089
+      ]
+    },
+    {
+      "id": "city-boundary-stone-ruined",
+      "original_id": "city-boundary-stone",
+      "name": "Broken buried boundary stone",
+      "category": "city",
+      "source": "art/source/city-ruined-v2/city-boundary-stone.png",
+      "references": [
+        "art/source/stash-city-v1/city-boundary-stone.png"
+      ],
+      "prompt": "Use case: precise-object-edit. Input is the existing cleaner City source; create a DAMAGED / PARTIALLY BURIED sibling while preserving its underlying identity, style, pale grey-buff limestone/timber/bronze materials and recognizable stepped geometric motif. This current City must read as buried and ruined at thumbnail size: visible missing mass, collapse, eroded carving and sediment, not merely superficial dirt or fine scratches. Sediment belongs tightly to this ONE object as broad solid attached deposits; no surrounding terrain vignette. Grounded painterly dark-fantasy materials, fine grain on broad solids, even diffuse neutral light. ONE whole uncropped object in a single three-quarter view, same basic viewpoint as reference, centered within middle 80 percent of canvas BOTH axes, at least 10 percent CLEAR TRANSPARENT margin on all four sides. True alpha transparency, including any open aperture. No scene/background, wall beyond object, surrounding floor/ground plane, added display plinth, cast ground shadow, gradient halo, figures/scale silhouettes, labels, lettering, measurements, extra views, additional objects, water, flames, glow, smoke or mist. No thin loose splinters, suspended pieces or fragile fringe; this is a single-object image-to-3D foundation. Retain the earlier design's identity instead of making an unrelated prop.\n\nSubject correction: Preserve this same short tapered limestone boundary marker and recessed stepped-diamond motif above three bands. Make it convincingly ruined: the TOP THIRD has broken away on a steep jagged diagonal, cutting through part of the diamond so the symbol is incomplete; deep broad spalling down one side, most plaster abraded. The LOWEST THIRD is swallowed by compacted grey-brown silt/mineral encrustation fused closely around its foot, suggesting long burial, with a slight old lean but planted solid contact. One connected object, no detached cap, no broad added ground plane/base disk/pedestal.",
+      "generated_path": "C:\\Users\\jonat\\.codex\\generated_images\\01a14858-bf41-7241-a1a3-335ffc204971\\exec-566f3595-d894-4c08-b2ca-3c7948c91852.png",
+      "sha256": "812598000cc02d3a8b67bc5da5d61f87bc2986be6e58cd4c9c26cd91de986c0a",
+      "reference_hashes": {
+        "art/source/stash-city-v1/city-boundary-stone.png": "4603fab3526ed27d967eefa9daeb5049bb18a5f328f288d4adf122ebff11b18e"
+      },
+      "stage": "source_ready_for_review_and_conversion",
+      "image_size": [
+        1199,
+        1312
+      ],
+      "alpha_bbox_gt8": [
+        213,
+        154,
+        953,
+        1198
+      ]
+    }
+  ]
+}
