@@ -13,6 +13,12 @@ Format:
 
 ---
 
+## 2026-12-02 – Claude (texture sharpness audit)
+- Did: `tools/texture_audit/audit.gd` measures texture pixels per metre (or vertex-colour points per metre) for every surface the real level builds, in all 12 areas, plus wall/long-view captures on the hidden desktop. Report: `docs/texture-sharpness-audit.md`.
+- Found: three tiers of walls and floors. The Mines and Jail are at 12 px/m (64 px sharp, box-atlas walls) and the Fortress at 25. The deeper-cave family (Hollows, Grove, Galleries, Reservoir, City) is at about 60 px/m sharp. The painted 512 px set (Damp, Cavern, Rest, Execution) is at 170–256 px/m smooth. The Execution Halls ceiling is still the Jail's 64 px one. Flat-swatch props match the old tier.
+- Next: owner picks the target (recommended: the painted 512 px look). Then ChatGPT paints 512 px sets for Mines/Jail/Fortress first, then the deeper-cave family; Claude converts flat-swatch props to vertex colour + grain and fixes the Execution ceiling.
+- Watch out: no game files changed by the audit.
+
 ## 2026-12-02 – ChatGPT (playable story beat map, #305/#122)
 - Did: added `docs/playable-story-beat-map.md`, linked from the approved story and DESIGN. Maps present descent, ruined-city investigations, living-city recovery/reveal/siege, fixed burial and present sanctuary finale to player activities, evidence and consequences. Includes proposed overview states, recurring roles and cross-expedition continuity requirements.
 - Next: owner review; settle recovery and portal expedition contracts, then scope implementation tasks. H01–H07 is a suggested paper-design slice of benefit, donor discovery and informed reuse.
