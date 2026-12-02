@@ -49,6 +49,13 @@ high collars, no bat wings, no fangs as the whole design.
 
 ### A1. The three Court vampires (concepts → turnarounds → rigged models)
 
+**Owner direction update:** present-day survivors show centuries of decay and
+imperfect restoration, including badly fitted regenerated flesh and clothing
+reduced to remnants. A 500–800 year gap is a reasonable working range, not an
+exact date. This supersedes the pristine/immaculate presentation below. Rank
+survives through posture and fragments of dress/armour. See
+`docs/court-vampires-imperfect-renewal.md`; v2 concept approval remains pending.
+
 1. **Concept paintings** for the owner, one per creature, then a turnaround sheet
    once approved (as in #320).
    - **Court thrall:** a drained donor in servant's linen and a bronze collar;

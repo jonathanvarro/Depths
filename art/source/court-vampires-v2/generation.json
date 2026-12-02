@@ -1,0 +1,166 @@
+{
+  "tool": "built-in image_gen",
+  "issue": 352,
+  "status": "Imperfect renewal revision proposals; owner review pending",
+  "timeline": "500-800 years accepted as a reasonable working range, no fixed year",
+  "assets": [
+    {
+      "id": "court-thrall",
+      "name": "Court Thrall",
+      "role": "Common enemy / exhausted imperfect renewal",
+      "anchors": "Collapsed ribs and crooked elongated limbs; sparse linen; corroded donor collar",
+      "refs": [
+        "C:/Users/jonat/AppData/Local/Temp/codex-clipboard-5744b917-2427-4284-87c7-6b9a06dd5658.png"
+      ],
+      "detail": "The smallest rank, drained donor barely sustained. Much more wasted and anatomically wrong than image 1. Collapsed narrow ribcage over a deeply pinched waist, unnaturally elongated bent neck, one shoulder higher and one forearm visibly too long. Old dark parchment skin is pulled tight over some bones while smooth pale regenerated patches bridge the wrong contours at shoulder and jaw. A crooked asymmetric human face with hollow eyes, sparse short hair and a damaged mouth, still recognizably once a person. Bare crooked feet and long human hands, no gigantic claws. His ivory tunic has mostly rotted away: ONLY a broken shoulder strip and a few coarse waist/hip panels, no intact tunic or neat belt. Broad bronze collar survives but is deeply pitted green-black with one split. Slightly bent knees and hunched obedient posture; no healthy muscles, no intact handsome face. Two arms two legs.",
+      "prompt": "Paint a major revision of this original Depths character concept. Image 1 is OUR earlier design: retain rank, bronze/linen/oxblood ancient Court cultural identity, but substantially redesign anatomy, clothing condition and age. Other references are MOOD and anatomy direction only, do not copy their characters, costumes, poses or exact anatomy. Present-day ruined City, roughly 500-800 years after its fall. An uncanny power repeatedly restores people WRONG: decayed old tissue and fresh badly fitted repairs coexist. This must read through large silhouette and anatomy, NOT merely added grime or wrinkles. Dark gritty original painted fantasy horror, broad readable masses, tangible heavy materials. Exactly ONE whole adult humanoid, head and both feet uncropped, centered with at least 6 percent clear margin on all sides. ONE three-quarter view, limbs distinct, calm revealing stance. Transparent alpha background; no scenery, floor, pedestal, shadow, haze, glow, scale figures, inset views, labels or text. No wings, extra limbs, Victorian dress, pristine clothing, heroic glamour, elaborate weapons or skull ornaments. Cloth survives as a few broad sparse rotten fragments, not hundreds of thin fringe strands; simple hair and solid surviving fittings suitable for later modelling. Nonsexual, remnants cover pelvis. Keep bodily horror legible without exposed organs or spraying blood. The smallest rank, drained donor barely sustained. Much more wasted and anatomically wrong than image 1. Collapsed narrow ribcage over a deeply pinched waist, unnaturally elongated bent neck, one shoulder higher and one forearm visibly too long. Old dark parchment skin is pulled tight over some bones while smooth pale regenerated patches bridge the wrong contours at shoulder and jaw. A crooked asymmetric human face with hollow eyes, sparse short hair and a damaged mouth, still recognizably once a person. Bare crooked feet and long human hands, no gigantic claws. His ivory tunic has mostly rotted away: ONLY a broken shoulder strip and a few coarse waist/hip panels, no intact tunic or neat belt. Broad bronze collar survives but is deeply pitted green-black with one split. Slightly bent knees and hunched obedient posture; no healthy muscles, no intact handsome face. Two arms two legs.",
+      "reference_paths": [
+        "E:/GitHub/Depths/build/court-vampire-concepts-checkout/art/source/court-vampires-v1/court-thrall.png",
+        "C:/Users/jonat/AppData/Local/Temp/codex-clipboard-5744b917-2427-4284-87c7-6b9a06dd5658.png"
+      ],
+      "generated_path": "C:\\Users\\jonat\\.codex\\generated_images\\01a14858-bf41-7241-a1a3-335ffc204971\\exec-e599cb0b-b8f0-40ea-ae95-76c13425c69d.png",
+      "source": "art/source/court-vampires-v2/court-thrall.png",
+      "prior_source": "art/source/court-vampires-v1/court-thrall.png",
+      "prior_generated_path": "E:\\GitHub\\Depths\\build\\court-vampire-concepts-checkout\\art\\source\\court-vampires-v1\\court-thrall.png",
+      "sha256": "f6a3bd88c02e452a4ac986786b9971554f8629e528839ae27a1b9110eb902ddd",
+      "prior_sha256": "5948a18df64cd11c7c778814c7ef9d30506f39a92ef2e50bc5950cdd9929f974",
+      "size": [
+        1024,
+        1536
+      ],
+      "alpha_range": [
+        0,
+        254
+      ],
+      "body_bounds_alpha_gt128": [
+        228,
+        24,
+        750,
+        1517
+      ],
+      "approval": "Awaiting owner concept review; no turnaround, model or gameplay approval",
+      "reference_sha256": [
+        {
+          "path": "E:/GitHub/Depths/build/court-vampire-concepts-checkout/art/source/court-vampires-v1/court-thrall.png",
+          "sha256": "5948a18df64cd11c7c778814c7ef9d30506f39a92ef2e50bc5950cdd9929f974",
+          "role": "prior original"
+        },
+        {
+          "path": "C:/Users/jonat/AppData/Local/Temp/codex-clipboard-5744b917-2427-4284-87c7-6b9a06dd5658.png",
+          "sha256": "8f131f97902498ce2ce71de2abc0bdb0f041a4f8b7e3ffa2c890dea9d89eca2b",
+          "role": "owner mood reference, not redistributed"
+        }
+      ]
+    },
+    {
+      "id": "blood-starved-noble",
+      "name": "Blood-starved Noble",
+      "role": "Court enemy / excessive misplaced repair",
+      "anchors": "Excess folded skin; mismatched jaw; fragments of oxblood finery and bronze rings",
+      "refs": [
+        "C:/Users/jonat/AppData/Local/Temp/codex-clipboard-c81a3da3-78e8-4686-9d24-cb394911f2f1.png",
+        "C:/Users/jonat/AppData/Local/Temp/codex-clipboard-525f4493-1662-485c-8921-fd472dc4db8b.png"
+      ],
+      "detail": "Former privileged courtier. Main impossibility is excessive regenerated skin: heavy pale folds bunch diagonally across one side of the neck/chest and gather under an unequal shoulder, while the other side is dry and skeletal. Face retains a trace of noble profile but one cheek is sunken and the jaw has healed crooked and too long; hungry open mouth without an animal muzzle. Bony unequal long hands, a couple of corroded bronze rings now embedded snugly in swollen repaired knuckles. Sparse short dead hair. Oxblood mantle is mostly gone: one bronze clasp holds ONLY a broad torn shoulder fragment and a faded red hip panel with a small remnant of gold border; big bare gaps expose failed repairs, no complete clean tunic or mantle. Fragments of dark ancient undergarment cover hips. Bare or broken one-boot feet. Asymmetric reaching/listening neutral stance, not covering face. No fresh outfit. The bodily restoration and ragged scraps must dominate, not intact fashion.",
+      "prompt": "Paint a major revision of this original Depths character concept. Image 1 is OUR earlier design: retain rank, bronze/linen/oxblood ancient Court cultural identity, but substantially redesign anatomy, clothing condition and age. Other references are MOOD and anatomy direction only, do not copy their characters, costumes, poses or exact anatomy. Present-day ruined City, roughly 500-800 years after its fall. An uncanny power repeatedly restores people WRONG: decayed old tissue and fresh badly fitted repairs coexist. This must read through large silhouette and anatomy, NOT merely added grime or wrinkles. Dark gritty original painted fantasy horror, broad readable masses, tangible heavy materials. Exactly ONE whole adult humanoid, head and both feet uncropped, centered with at least 6 percent clear margin on all sides. ONE three-quarter view, limbs distinct, calm revealing stance. Transparent alpha background; no scenery, floor, pedestal, shadow, haze, glow, scale figures, inset views, labels or text. No wings, extra limbs, Victorian dress, pristine clothing, heroic glamour, elaborate weapons or skull ornaments. Cloth survives as a few broad sparse rotten fragments, not hundreds of thin fringe strands; simple hair and solid surviving fittings suitable for later modelling. Nonsexual, remnants cover pelvis. Keep bodily horror legible without exposed organs or spraying blood. Former privileged courtier. Main impossibility is excessive regenerated skin: heavy pale folds bunch diagonally across one side of the neck/chest and gather under an unequal shoulder, while the other side is dry and skeletal. Face retains a trace of noble profile but one cheek is sunken and the jaw has healed crooked and too long; hungry open mouth without an animal muzzle. Bony unequal long hands, a couple of corroded bronze rings now embedded snugly in swollen repaired knuckles. Sparse short dead hair. Oxblood mantle is mostly gone: one bronze clasp holds ONLY a broad torn shoulder fragment and a faded red hip panel with a small remnant of gold border; big bare gaps expose failed repairs, no complete clean tunic or mantle. Fragments of dark ancient undergarment cover hips. Bare or broken one-boot feet. Asymmetric reaching/listening neutral stance, not covering face. No fresh outfit. The bodily restoration and ragged scraps must dominate, not intact fashion.",
+      "reference_paths": [
+        "E:/GitHub/Depths/build/court-vampire-concepts-checkout/art/source/court-vampires-v1/blood-starved-noble.png",
+        "C:/Users/jonat/AppData/Local/Temp/codex-clipboard-c81a3da3-78e8-4686-9d24-cb394911f2f1.png",
+        "C:/Users/jonat/AppData/Local/Temp/codex-clipboard-525f4493-1662-485c-8921-fd472dc4db8b.png"
+      ],
+      "generated_path": "C:\\Users\\jonat\\.codex\\generated_images\\01a14858-bf41-7241-a1a3-335ffc204971\\exec-80d261d2-5b93-43a0-9000-ce33e70f796d.png",
+      "source": "art/source/court-vampires-v2/blood-starved-noble.png",
+      "prior_source": "art/source/court-vampires-v1/blood-starved-noble.png",
+      "prior_generated_path": "E:\\GitHub\\Depths\\build\\court-vampire-concepts-checkout\\art\\source\\court-vampires-v1\\blood-starved-noble.png",
+      "sha256": "d1d608261a123660d9f511c55b8c2f8b712d08645c444f39bee913823a1aae44",
+      "prior_sha256": "22855e3af1fa2bc004ad88e433aee6f36dacf7f2cd602cce483f8bd69c9d35e2",
+      "size": [
+        1024,
+        1536
+      ],
+      "alpha_range": [
+        0,
+        254
+      ],
+      "body_bounds_alpha_gt128": [
+        165,
+        13,
+        842,
+        1516
+      ],
+      "approval": "Awaiting owner concept review; no turnaround, model or gameplay approval",
+      "reference_sha256": [
+        {
+          "path": "E:/GitHub/Depths/build/court-vampire-concepts-checkout/art/source/court-vampires-v1/blood-starved-noble.png",
+          "sha256": "22855e3af1fa2bc004ad88e433aee6f36dacf7f2cd602cce483f8bd69c9d35e2",
+          "role": "prior original"
+        },
+        {
+          "path": "C:/Users/jonat/AppData/Local/Temp/codex-clipboard-c81a3da3-78e8-4686-9d24-cb394911f2f1.png",
+          "sha256": "21c77aa9ed9a0d264e3e701ad0fa29846e657d402542a892033e96f949948d73",
+          "role": "owner mood reference, not redistributed"
+        },
+        {
+          "path": "C:/Users/jonat/AppData/Local/Temp/codex-clipboard-525f4493-1662-485c-8921-fd472dc4db8b.png",
+          "sha256": "2342a4bb63290f081f772085dbdf4a2b5279d715ba4250aa1e1accbdf31a4675",
+          "role": "owner mood reference, not redistributed"
+        }
+      ]
+    },
+    {
+      "id": "pale-warden",
+      "name": "The Pale Warden",
+      "role": "Undercroft boss / authority survives bodily failure",
+      "anchors": "Commanding uneven armoured silhouette; missing plates; pale mantle remnants and misaligned healed flesh",
+      "refs": [
+        "C:/Users/jonat/AppData/Local/Temp/codex-clipboard-525f4493-1662-485c-8921-fd472dc4db8b.png",
+        "C:/Users/jonat/AppData/Local/Temp/codex-clipboard-c81a3da3-78e8-4686-9d24-cb394911f2f1.png"
+      ],
+      "detail": "Keep tall masculine commanding Court officer posture and broad shoulder silhouette, but he must look profoundly damaged by centuries, NOT an immaculate handsome knight. One half of the face retains severe aristocratic structure, the other has regrown as unnaturally smooth pale skin pulled diagonally across a collapsed cheek and distorted jaw; one eye sits too low. Neck rebuilt in asymmetric thick cords. Surviving dark iron and bronze officer breastplate is cracked and missing a broad side section revealing rib contour with pale repair tissue bulging around corroded metal; one shoulder plate and one greave entirely missing, remaining plates heavily pitted, verdigris and fractured rims. One long hand restored too large, no weapon. Pale mantle has disintegrated to only a short thick shoulder remnant and one broad ragged strip behind a hip, dark red lining scarcely survives, NO whole pristine cape. Broken dark leather/tunic scraps cover hips. An uneven but deliberately upright balanced stance, authority conveyed by gesture and eye focus despite severe damage. Few strong forms, no long thin fringes. Best sustained rank, still unmistakably monstrous and ancient.",
+      "prompt": "Paint a major revision of this original Depths character concept. Image 1 is OUR earlier design: retain rank, bronze/linen/oxblood ancient Court cultural identity, but substantially redesign anatomy, clothing condition and age. Other references are MOOD and anatomy direction only, do not copy their characters, costumes, poses or exact anatomy. Present-day ruined City, roughly 500-800 years after its fall. An uncanny power repeatedly restores people WRONG: decayed old tissue and fresh badly fitted repairs coexist. This must read through large silhouette and anatomy, NOT merely added grime or wrinkles. Dark gritty original painted fantasy horror, broad readable masses, tangible heavy materials. Exactly ONE whole adult humanoid, head and both feet uncropped, centered with at least 6 percent clear margin on all sides. ONE three-quarter view, limbs distinct, calm revealing stance. Transparent alpha background; no scenery, floor, pedestal, shadow, haze, glow, scale figures, inset views, labels or text. No wings, extra limbs, Victorian dress, pristine clothing, heroic glamour, elaborate weapons or skull ornaments. Cloth survives as a few broad sparse rotten fragments, not hundreds of thin fringe strands; simple hair and solid surviving fittings suitable for later modelling. Nonsexual, remnants cover pelvis. Keep bodily horror legible without exposed organs or spraying blood. Keep tall masculine commanding Court officer posture and broad shoulder silhouette, but he must look profoundly damaged by centuries, NOT an immaculate handsome knight. One half of the face retains severe aristocratic structure, the other has regrown as unnaturally smooth pale skin pulled diagonally across a collapsed cheek and distorted jaw; one eye sits too low. Neck rebuilt in asymmetric thick cords. Surviving dark iron and bronze officer breastplate is cracked and missing a broad side section revealing rib contour with pale repair tissue bulging around corroded metal; one shoulder plate and one greave entirely missing, remaining plates heavily pitted, verdigris and fractured rims. One long hand restored too large, no weapon. Pale mantle has disintegrated to only a short thick shoulder remnant and one broad ragged strip behind a hip, dark red lining scarcely survives, NO whole pristine cape. Broken dark leather/tunic scraps cover hips. An uneven but deliberately upright balanced stance, authority conveyed by gesture and eye focus despite severe damage. Few strong forms, no long thin fringes. Best sustained rank, still unmistakably monstrous and ancient.",
+      "reference_paths": [
+        "E:/GitHub/Depths/build/court-vampire-concepts-checkout/art/source/court-vampires-v1/pale-warden.png",
+        "C:/Users/jonat/AppData/Local/Temp/codex-clipboard-525f4493-1662-485c-8921-fd472dc4db8b.png",
+        "C:/Users/jonat/AppData/Local/Temp/codex-clipboard-c81a3da3-78e8-4686-9d24-cb394911f2f1.png"
+      ],
+      "generated_path": "C:\\Users\\jonat\\.codex\\generated_images\\01a14858-bf41-7241-a1a3-335ffc204971\\exec-b90d92a7-cb9d-4018-b630-d9676db8783e.png",
+      "source": "art/source/court-vampires-v2/pale-warden.png",
+      "prior_source": "art/source/court-vampires-v1/pale-warden.png",
+      "prior_generated_path": "E:\\GitHub\\Depths\\build\\court-vampire-concepts-checkout\\art\\source\\court-vampires-v1\\pale-warden.png",
+      "sha256": "d416cdeef2c51f26e7c8d389f561d43838a3c67f0876f7e5f184558a896f4af1",
+      "prior_sha256": "99c59d50a24ef53f5afbf37d2e41102255b5d2d0bab6b0f42a316e165c43f3f0",
+      "size": [
+        1024,
+        1536
+      ],
+      "alpha_range": [
+        0,
+        254
+      ],
+      "body_bounds_alpha_gt128": [
+        178,
+        16,
+        867,
+        1520
+      ],
+      "approval": "Awaiting owner concept review; no turnaround, model or gameplay approval",
+      "reference_sha256": [
+        {
+          "path": "E:/GitHub/Depths/build/court-vampire-concepts-checkout/art/source/court-vampires-v1/pale-warden.png",
+          "sha256": "99c59d50a24ef53f5afbf37d2e41102255b5d2d0bab6b0f42a316e165c43f3f0",
+          "role": "prior original"
+        },
+        {
+          "path": "C:/Users/jonat/AppData/Local/Temp/codex-clipboard-525f4493-1662-485c-8921-fd472dc4db8b.png",
+          "sha256": "2342a4bb63290f081f772085dbdf4a2b5279d715ba4250aa1e1accbdf31a4675",
+          "role": "owner mood reference, not redistributed"
+        },
+        {
+          "path": "C:/Users/jonat/AppData/Local/Temp/codex-clipboard-c81a3da3-78e8-4686-9d24-cb394911f2f1.png",
+          "sha256": "21c77aa9ed9a0d264e3e701ad0fa29846e657d402542a892033e96f949948d73",
+          "role": "owner mood reference, not redistributed"
+        }
+      ]
+    }
+  ]
+}

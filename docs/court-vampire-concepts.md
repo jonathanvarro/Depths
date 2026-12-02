@@ -1,5 +1,9 @@
 # Court vampire concepts (#352 A1)
 
+**Latest review:** [imperfect renewal v2](court-vampires-imperfect-renewal.md)
+responds to the owner's feedback that this first set looked too perfect after
+centuries. The paintings and provenance below remain unchanged comparisons.
+
 [Review the trio](../art/concepts/court-vampires-v1/inspector.html).
 [Exact built-in image_gen prompts, paths and hashes](../art/source/court-vampires-v1/generation.json).
 

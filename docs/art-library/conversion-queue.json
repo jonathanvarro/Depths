@@ -9,15 +9,15 @@
     ],
     "status": "concept",
     "format": "Original transparent character painting",
-    "source": "art/source/court-vampires-v1/blood-starved-noble.png",
-    "thumbnail": "art/source/court-vampires-v1/blood-starved-noble.png",
+    "source": "art/source/court-vampires-v2/blood-starved-noble.png",
+    "thumbnail": "art/source/court-vampires-v2/blood-starved-noble.png",
     "thumbnail_role": "Concept proposal, not a model",
-    "manifest": "art/source/court-vampires-v1/generation.json",
-    "review": "art/concepts/court-vampires-v1/inspector.html",
+    "manifest": "art/source/court-vampires-v2/generation.json",
+    "review": "art/concepts/court-vampires-v2/inspector.html",
     "approval": "Owner concept review pending; turnarounds/models not approved",
     "action": "review",
     "priority": 20,
-    "notes": "#352 A1. Whole three-quarter source. Initials retained. See docs/court-vampire-concepts.md."
+    "notes": "#352 A1 v2 imperfect renewal proposal. Owner found v1 too perfect; v1 sources/gallery retained unchanged. See docs/court-vampires-imperfect-renewal.md."
   },
   {
     "id": "court.vampires.court-thrall",
@@ -29,15 +29,15 @@
     ],
     "status": "concept",
     "format": "Original transparent character painting",
-    "source": "art/source/court-vampires-v1/court-thrall.png",
-    "thumbnail": "art/source/court-vampires-v1/court-thrall.png",
+    "source": "art/source/court-vampires-v2/court-thrall.png",
+    "thumbnail": "art/source/court-vampires-v2/court-thrall.png",
     "thumbnail_role": "Concept proposal, not a model",
-    "manifest": "art/source/court-vampires-v1/generation.json",
-    "review": "art/concepts/court-vampires-v1/inspector.html",
+    "manifest": "art/source/court-vampires-v2/generation.json",
+    "review": "art/concepts/court-vampires-v2/inspector.html",
     "approval": "Owner concept review pending; turnarounds/models not approved",
     "action": "review",
     "priority": 20,
-    "notes": "#352 A1. Whole three-quarter source. Initials retained. See docs/court-vampire-concepts.md."
+    "notes": "#352 A1 v2 imperfect renewal proposal. Owner found v1 too perfect; v1 sources/gallery retained unchanged. See docs/court-vampires-imperfect-renewal.md."
   },
   {
     "id": "court.vampires.pale-warden",
@@ -49,15 +49,15 @@
     ],
     "status": "concept",
     "format": "Original transparent character painting",
-    "source": "art/source/court-vampires-v1/pale-warden.png",
-    "thumbnail": "art/source/court-vampires-v1/pale-warden.png",
+    "source": "art/source/court-vampires-v2/pale-warden.png",
+    "thumbnail": "art/source/court-vampires-v2/pale-warden.png",
     "thumbnail_role": "Concept proposal, not a model",
-    "manifest": "art/source/court-vampires-v1/generation.json",
-    "review": "art/concepts/court-vampires-v1/inspector.html",
+    "manifest": "art/source/court-vampires-v2/generation.json",
+    "review": "art/concepts/court-vampires-v2/inspector.html",
     "approval": "Owner concept review pending; turnarounds/models not approved",
     "action": "review",
     "priority": 20,
-    "notes": "#352 A1. Whole three-quarter source. Initials retained. See docs/court-vampire-concepts.md."
+    "notes": "#352 A1 v2 imperfect renewal proposal. Owner found v1 too perfect; v1 sources/gallery retained unchanged. See docs/court-vampires-imperfect-renewal.md."
   },
   {
     "id": "jail.execution.sharp-v2.05-false-king",

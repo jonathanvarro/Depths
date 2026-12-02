@@ -285,15 +285,15 @@
       ],
       "status": "concept",
       "format": "Original transparent character painting",
-      "source": "art/source/court-vampires-v1/blood-starved-noble.png",
-      "thumbnail": "art/source/court-vampires-v1/blood-starved-noble.png",
+      "source": "art/source/court-vampires-v2/blood-starved-noble.png",
+      "thumbnail": "art/source/court-vampires-v2/blood-starved-noble.png",
       "thumbnail_role": "Concept proposal, not a model",
-      "manifest": "art/source/court-vampires-v1/generation.json",
-      "review": "art/concepts/court-vampires-v1/inspector.html",
+      "manifest": "art/source/court-vampires-v2/generation.json",
+      "review": "art/concepts/court-vampires-v2/inspector.html",
       "approval": "Owner concept review pending; turnarounds/models not approved",
       "action": "review",
       "priority": 20,
-      "notes": "#352 A1. Whole three-quarter source. Initials retained. See docs/court-vampire-concepts.md."
+      "notes": "#352 A1 v2 imperfect renewal proposal. Owner found v1 too perfect; v1 sources/gallery retained unchanged. See docs/court-vampires-imperfect-renewal.md."
     },
     {
       "id": "court.vampires.court-thrall",
@@ -305,15 +305,15 @@
       ],
       "status": "concept",
       "format": "Original transparent character painting",
-      "source": "art/source/court-vampires-v1/court-thrall.png",
-      "thumbnail": "art/source/court-vampires-v1/court-thrall.png",
+      "source": "art/source/court-vampires-v2/court-thrall.png",
+      "thumbnail": "art/source/court-vampires-v2/court-thrall.png",
       "thumbnail_role": "Concept proposal, not a model",
-      "manifest": "art/source/court-vampires-v1/generation.json",
-      "review": "art/concepts/court-vampires-v1/inspector.html",
+      "manifest": "art/source/court-vampires-v2/generation.json",
+      "review": "art/concepts/court-vampires-v2/inspector.html",
       "approval": "Owner concept review pending; turnarounds/models not approved",
       "action": "review",
       "priority": 20,
-      "notes": "#352 A1. Whole three-quarter source. Initials retained. See docs/court-vampire-concepts.md."
+      "notes": "#352 A1 v2 imperfect renewal proposal. Owner found v1 too perfect; v1 sources/gallery retained unchanged. See docs/court-vampires-imperfect-renewal.md."
     },
     {
       "id": "hollows.fairy-light",
@@ -357,15 +357,15 @@
       ],
       "status": "concept",
       "format": "Original transparent character painting",
-      "source": "art/source/court-vampires-v1/pale-warden.png",
-      "thumbnail": "art/source/court-vampires-v1/pale-warden.png",
+      "source": "art/source/court-vampires-v2/pale-warden.png",
+      "thumbnail": "art/source/court-vampires-v2/pale-warden.png",
       "thumbnail_role": "Concept proposal, not a model",
-      "manifest": "art/source/court-vampires-v1/generation.json",
-      "review": "art/concepts/court-vampires-v1/inspector.html",
+      "manifest": "art/source/court-vampires-v2/generation.json",
+      "review": "art/concepts/court-vampires-v2/inspector.html",
       "approval": "Owner concept review pending; turnarounds/models not approved",
       "action": "review",
       "priority": 20,
-      "notes": "#352 A1. Whole three-quarter source. Initials retained. See docs/court-vampire-concepts.md."
+      "notes": "#352 A1 v2 imperfect renewal proposal. Owner found v1 too perfect; v1 sources/gallery retained unchanged. See docs/court-vampires-imperfect-renewal.md."
     },
     {
       "id": "hollows.shelfbound",
@@ -17681,6 +17681,32 @@
       "retention": "Keep until curated reconciliation."
     },
     {
+      "id": "concepts/court-vampires-v2",
+      "name": "Court vampires",
+      "category": "concepts",
+      "regions": [
+        "Shared / review"
+      ],
+      "status": "review",
+      "format": "Library",
+      "scene": null,
+      "models": [],
+      "aliases": [],
+      "thumbnail": null,
+      "thumbnail_role": "Library sample",
+      "source": null,
+      "review": "art/concepts/court-vampires-v2/inspector.html",
+      "manifest": null,
+      "files": 2,
+      "bytes": 11241,
+      "action": "none",
+      "priority": 100,
+      "notes": "Browse the existing kit; a reference scan does not establish approval or obsolescence.",
+      "evidence": [],
+      "approval": "See selected concepts and provenance in the linked kit.",
+      "retention": "Keep until curated reconciliation."
+    },
+    {
       "id": "source/court-vampires-v1",
       "name": "Court vampires",
       "category": "source",
@@ -17699,6 +17725,32 @@
       "manifest": "art/source/court-vampires-v1/generation.json",
       "files": 9,
       "bytes": 10427650,
+      "action": "none",
+      "priority": 100,
+      "notes": "Retained production inputs.",
+      "evidence": [],
+      "approval": "See selected concepts and provenance in the linked kit.",
+      "retention": "Keep until curated reconciliation."
+    },
+    {
+      "id": "source/court-vampires-v2",
+      "name": "Court vampires",
+      "category": "source",
+      "regions": [
+        "Shared / review"
+      ],
+      "status": "source",
+      "format": "Library",
+      "scene": null,
+      "models": [],
+      "aliases": [],
+      "thumbnail": "art/source/court-vampires-v2/blood-starved-noble.png",
+      "thumbnail_role": "Library sample",
+      "source": "art/source/court-vampires-v2",
+      "review": null,
+      "manifest": "art/source/court-vampires-v2/generation.json",
+      "files": 6,
+      "bytes": 5869937,
       "action": "none",
       "priority": 100,
       "notes": "Retained production inputs.",
@@ -23541,8 +23593,8 @@
     }
   ],
   "summary": {
-    "tracked_art_files": 8796,
-    "tracked_art_bytes": 1577348982,
+    "tracked_art_files": 8804,
+    "tracked_art_bytes": 1583230160,
     "world_scene_files": 539,
     "scene_objects_after_aliases": 470,
     "status_counts": {
@@ -23551,8 +23603,8 @@
       "current_2d": 35,
       "current_3d": 260,
       "current_art": 71,
-      "review": 289,
-      "source": 98
+      "review": 290,
+      "source": 99
     },
     "conversion_queue": 45,
     "tracked_3d_exports": 371

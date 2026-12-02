@@ -16,6 +16,7 @@ sources, superseded comparisons and material needing review have separate views.
 - [Ruined/buried City siblings and retained cleaner comparisons](concepts/city-ruined-v2/inspector.html)
 - [City roof and waterworks valve/culvert source paintings](concepts/regional-architecture-v1/inspector.html)
 - [Court vampire concept trio: Thrall, Noble and Pale Warden](concepts/court-vampires-v1/inspector.html)
+- [Court vampires v2: centuries of decay and imperfect renewal](concepts/court-vampires-v2/inspector.html)
 
 Existing game paths remain authoritative. An old version number does not mean
 the asset is unused: sprite fallbacks, state variants, masters and build inputs

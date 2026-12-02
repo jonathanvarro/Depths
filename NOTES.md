@@ -13,6 +13,11 @@ Format:
 
 ---
 
+## 2026-12-02 – ChatGPT (Court imperfect renewal revision, #352 A1)
+- Did: repainted the three present-day Court survivors with asymmetric failed renewal and centuries of deterioration. Thrall: wasted crooked frame, split collar; Noble: excessive regrowth and finery scraps; Warden: missing corroded armour and poorly restored flesh. V1 paintings remain byte-identical. Transparent single-character three-quarter v2 sources/prompts/hashes and comparison gallery supplied.
+- Checks: 28 source/hash verification, 10 browser and 7 native Mobile checks / four dark-light phone-size captures pass; private desktop, clean stderr. Owner art and physical iPhone review remain.
+- Next: owner feedback before turnarounds/model approval. 500–800 years is a supported working range, not a precise canonical date. Read `docs/court-vampires-imperfect-renewal.md`. No gameplay or live bindings changed.
+
 ## 2026-12-02 – ChatGPT (Court vampire concept trio, #352 A1)
 - Did: original transparent full-body three-quarter Court Thrall, Blood-starved Noble and Pale Warden paintings, with retained initials, exact prompts/hashes and review gallery. Shared bronze/linen/oxblood Court culture; hunched servant, starving courtier and upright officer silhouettes. No live bindings.
 - Checks: 22 first-intake source checks, 10 Edge gallery checks, 7 native Mobile checks / 4 dark-light phone-size captures. Native private desktop stayed off foreground, stderr clean. Source alpha composited correctly; do not treat near-opaque generated bodies as production material or reconstruction mask certification.
