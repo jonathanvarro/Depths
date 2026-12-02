@@ -14,6 +14,15 @@ unseal the Temple Precinct, and three Acolytes open the sealed archway there onc
 Through it the party sees the city alive, but "can't step into it yet". This design
 is what happens when they can.
 
+## Companion proposals for this review
+
+The [compact expedition rules](past-city-expedition-rules.md) collect the decisions
+and recommend precise treatment-cycle, incapacitation, loot and roster behaviour.
+The [opening chapter](past-city-opening-chapter.md) develops H01–H02 around that
+contract. Both are proposals, not built; the owner's carried-out choice below remains
+approved. Where recommendations differ (notably repeatable patrols in the first slice),
+use the compact proposal for the next review rather than silently implementing both.
+
 ## The shape of it in one paragraph
 
 The opened archway becomes a two-way door. Stepping through puts the party in the

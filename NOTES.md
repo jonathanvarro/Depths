@@ -13,6 +13,12 @@ Format:
 
 ---
 
+## 2026-12-02 – ChatGPT (compact portal rules and opening chapter, #305/#122)
+- Did: wrote `docs/past-city-expedition-rules.md` and `docs/past-city-opening-chapter.md`, linked from Claude's crossing proposal and the approved story. Builds on the recorded carried-out rescue choice; recommends finite one-per-story-mission-cycle renewal, no rescue stat bonus, entry-gear retention, incapacitation in past-city combat, surface roster changes and normal surface level resets. All new details are proposals.
+- Opening: four overview sites, attendant/mother-and-baby/civic worker, optional first renewal, one lower-channels rescue mission, and success/withdrawal/defeat outcomes. It establishes benefit and relationships before later donor discovery. Defers repeatable patrols, new market economy and later chapters.
+- Next: review compact contract (especially permanent death and recovery/loss rules), then scope implementation. No runtime, assets, character stats or save schema changed.
+- Watch out: existing one-time Acolyte opening and carried-out decision are approved; suggested +2 HP, service costs, recipient rules and fail-forward bookkeeping are not. Do not conflate this chapter design with a playable build or start later chapters from it.
+
 ## 2026-12-02 – Claude (Execution Halls blood decals; enemy painted grain, #339/#350)
 - Did: the three approved blood decals are live in the Execution Halls: `scripts/execution_dressing.gd` (theme dresser) lays pools across the arena, drag trails down the approach (tails into the arena) and wall smears, as alpha quads (runtime copies by `tools/execution_blood/make_decals.py`). Floor blood draws after the low mist. Looks only. Also: enemy, leader, rat and party-figure palettes now use the 512 px painted grain (062b5e4b). Docs: `docs/execution-blood-tiles.md`, `docs/texture-sharpness-audit.md`.
 - Checks: `tools/execution_blood/live_check.gd` 143 checks with native captures; area_network, enemy_models, named_elites, named_cast pass.

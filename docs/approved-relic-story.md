@@ -206,6 +206,12 @@ a mandatory sequence of bosses; encounter roles and alternatives remain open.
 
 ## Delivering the story through play
 
+Follow-up proposals: [compact portal rules](past-city-expedition-rules.md) and
+[opening chapter, The Open Fountain](past-city-opening-chapter.md). The crossing
+design records the owner's carried-out rescue choice; permanent-death, equipment,
+renewal limits and chapter-specific implementation details still need review.
+
+
 The [playable story beat map](playable-story-beat-map.md) develops this direction
 into proposed missions, revelations, city states and consequences. It is a draft for
 review, not approval of those specific mechanics or implementation.
