@@ -78,7 +78,7 @@ func _initialize() -> void:
 	await process_frame
 	check("...and turning back stays put", main._area == "jail")
 	main._go_to_area("execution", main.Arrival.FROM_ABOVE)
-	check("the Execution Halls have their own blood-stained stone", main.environment_theme == main.EXECUTION_THEME and main.environment_theme.wall_material.resource_path.ends_with("execution-blood-v1/stained-masonry.tres") and main.environment_theme.floor_material.resource_path.ends_with("execution-blood-v1/stained-flagstones.tres"))
+	check("the Execution Halls have their own blood-stained stone", main.environment_theme == main.EXECUTION_THEME and main.environment_theme.wall_material.resource_path.ends_with("execution-blood-v1/stained-masonry.tres") and main.environment_theme.floor_material.resource_path.ends_with("execution-blood-v1/stained-flagstones.tres") and main.environment_theme.ceiling_material.resource_path.ends_with("execution-blood-v1/vault-ceiling.tres"))
 	var boss: Vector2i = main._map.marks.get("boss", Vector2i(-1, -1))
 	var group: Array = main._map.fight_groups.get(boss, [])
 	check("the Execution Halls hold the Headsman (placeholder) and his guards", not group.is_empty() and group[0].display_name == "The Headsman", group.map(func(t): return t.display_name))

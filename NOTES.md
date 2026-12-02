@@ -13,6 +13,12 @@ Format:
 
 ---
 
+## 2026-12-02 – Claude (painted everywhere: decision, brief, Execution ceiling, #350)
+- Owner decided: every area gets the painted 512 px look (about 170–260 px/m, smooth filtering). Tracked in #350.
+- Did: brief for ChatGPT `docs/painted-surfaces-brief.md`. Batch 1: Mines, Jail, Fortress, Execution vault ceiling. Batch 2: Hollows/Grove, Galleries, Reservoir, City, water. The Execution Halls ceiling is now darkened stained masonry (`art/textures/execution-blood-v1/vault-ceiling.tres`, 256 px/m) until the painted vault arrives; `area_network_check` checks it.
+- Next: **ChatGPT** paints batch 1 per the brief (new folders, unmodified PNGs, 512 px imports, full-face wall scale 2 m × 2.4 m). Claude: convert flat-swatch props to vertex colour + grain; hook up the surface sets as they land; re-run the audit.
+- Watch out: don't edit or delete the old 64/128 px textures; other things may still reference them.
+
 ## 2026-12-02 – ChatGPT (approved severance rule, #305/#122)
 - Did: recorded the owner's explicit approval: lasting gains remain, sacrifices remain, severance stops future support without rewriting the past. Clarified completed repair/stat gains versus ongoing renewal versus dependent life in `docs/approved-relic-story.md`; linked the clarification into DESIGN and the playable map.
 - Also preserved: owner direction on tempting surviving-character permanent buffs, initially hidden personal costs (mother/baby example need not become a rescue), escalating donor/companion costs and proposed bounded mission progression. Numerical values, sacrifice/consent rules and defeat-to-overview mechanics remain open.

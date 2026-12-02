@@ -77,6 +77,13 @@ Templates > Download and Install; already installed on the owner's PC).
   valve trial is not approved. No model, placement, interaction,
   lore, save or equipment changes. City equipment icons still wait for a list.
 
+- Texture resolution (owner, 2026-12-02, #350): **painted everywhere**. Walls,
+  floors and ceilings target about 170–260 texture px per metre with smooth
+  filtering (512 px imports, full-face wall UVs); props use painted textures
+  or vertex colour plus grain. Audit tool `tools/texture_audit/audit.gd` and
+  report `docs/texture-sharpness-audit.md`. ChatGPT's surface brief is
+  `docs/painted-surfaces-brief.md`. Don't add new 64/128 px sharp surfaces.
+
 - Buried City ruins in 3D (Claude, 2026-12-02): `art/props/buried-city-v1` has
   nine TripoSG props from #343's ruined City and #345's roof/valve/culvert
   paintings. City shut/opened doors (`city-doorway.tscn`: the frame fills the

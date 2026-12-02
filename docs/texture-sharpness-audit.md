@@ -1,5 +1,9 @@
 # Texture sharpness audit (2026-12-02)
 
+**Owner decision (2026-12-02): painted everywhere.** Tracked in #350. The painting brief is
+`docs/painted-surfaces-brief.md`. The Execution Halls ceiling now uses darkened stained masonry
+(256 px/m) until its painted vault arrives.
+
 The owner asked for a check that the game has a consistent resolution feel. `tools/texture_audit/audit.gd` builds every
 area in real Main and, for every surface on screen (walls, floors, ceilings, doors, stairs, props
 and dressing), measures **how many texture pixels cover one metre of the world**. It uses each
@@ -31,7 +35,7 @@ linear filtering with mipmaps.
 | Damp Caves | damp | 240 smooth (512 px) | 256 smooth | 256 smooth | painted, smooth |
 | Cavern | cavern | 256 smooth | 256 smooth (ledges) | — (open rift) | painted, smooth |
 | Rest Area | cavern | 173 smooth | 256 smooth | 256 smooth | painted, smooth |
-| Execution Halls | execution | 240 smooth | 256 smooth | **32** sharp (Jail's) | painted, one old ceiling |
+| Execution Halls | execution | 240 smooth | 256 smooth | 32 sharp (Jail's), now 256 smooth (interim vault) | painted |
 
 There are three tiers. The sharpest walls are about **20 times** as detailed as the coarsest.
 
