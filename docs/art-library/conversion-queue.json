@@ -1,5 +1,65 @@
 [
   {
+    "id": "court.vampires.blood-starved-noble",
+    "name": "Blood-starved Noble",
+    "category": "enemies",
+    "regions": [
+      "Buried City",
+      "Court Undercroft"
+    ],
+    "status": "concept",
+    "format": "Original transparent character painting",
+    "source": "art/source/court-vampires-v1/blood-starved-noble.png",
+    "thumbnail": "art/source/court-vampires-v1/blood-starved-noble.png",
+    "thumbnail_role": "Concept proposal, not a model",
+    "manifest": "art/source/court-vampires-v1/generation.json",
+    "review": "art/concepts/court-vampires-v1/inspector.html",
+    "approval": "Owner concept review pending; turnarounds/models not approved",
+    "action": "review",
+    "priority": 20,
+    "notes": "#352 A1. Whole three-quarter source. Initials retained. See docs/court-vampire-concepts.md."
+  },
+  {
+    "id": "court.vampires.court-thrall",
+    "name": "Court Thrall",
+    "category": "enemies",
+    "regions": [
+      "Buried City",
+      "Court Undercroft"
+    ],
+    "status": "concept",
+    "format": "Original transparent character painting",
+    "source": "art/source/court-vampires-v1/court-thrall.png",
+    "thumbnail": "art/source/court-vampires-v1/court-thrall.png",
+    "thumbnail_role": "Concept proposal, not a model",
+    "manifest": "art/source/court-vampires-v1/generation.json",
+    "review": "art/concepts/court-vampires-v1/inspector.html",
+    "approval": "Owner concept review pending; turnarounds/models not approved",
+    "action": "review",
+    "priority": 20,
+    "notes": "#352 A1. Whole three-quarter source. Initials retained. See docs/court-vampire-concepts.md."
+  },
+  {
+    "id": "court.vampires.pale-warden",
+    "name": "The Pale Warden",
+    "category": "enemies",
+    "regions": [
+      "Buried City",
+      "Court Undercroft"
+    ],
+    "status": "concept",
+    "format": "Original transparent character painting",
+    "source": "art/source/court-vampires-v1/pale-warden.png",
+    "thumbnail": "art/source/court-vampires-v1/pale-warden.png",
+    "thumbnail_role": "Concept proposal, not a model",
+    "manifest": "art/source/court-vampires-v1/generation.json",
+    "review": "art/concepts/court-vampires-v1/inspector.html",
+    "approval": "Owner concept review pending; turnarounds/models not approved",
+    "action": "review",
+    "priority": 20,
+    "notes": "#352 A1. Whole three-quarter source. Initials retained. See docs/court-vampire-concepts.md."
+  },
+  {
     "id": "jail.execution.sharp-v2.05-false-king",
     "name": "False King · source",
     "category": "enemies",

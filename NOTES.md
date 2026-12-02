@@ -13,6 +13,11 @@ Format:
 
 ---
 
+## 2026-12-02 – ChatGPT (Court vampire concept trio, #352 A1)
+- Did: original transparent full-body three-quarter Court Thrall, Blood-starved Noble and Pale Warden paintings, with retained initials, exact prompts/hashes and review gallery. Shared bronze/linen/oxblood Court culture; hunched servant, starving courtier and upright officer silhouettes. No live bindings.
+- Checks: 22 first-intake source checks, 10 Edge gallery checks, 7 native Mobile checks / 4 dark-light phone-size captures. Native private desktop stayed off foreground, stderr clean. Source alpha composited correctly; do not treat near-opaque generated bodies as production material or reconstruction mask certification.
+- Next: owner concept review, then approved turnarounds and metric scale before models/animations/audio. Read `docs/court-vampire-concepts.md`. No approval inferred from generation prompt wording.
+
 ## 2026-12-02 – Claude (Execution Halls playtest: soft mist, veiled blood)
 - Did: owner played the private Execution save and loved the look and music. Fixed their two quick points: the exploration mist (`art/effects/exploration-mist-v1/mist.gdshader`) now reads the depth texture and fades over its last 0.45 m before walls, steps, props and floor, so its sheets no longer cut hard light lines (every area); floor blood decals draw under the mist again (`render_priority = -1`). `tools/execution_blood/live_check.gd` 143 checks pass with native captures.
 - Next: the owner's remaining notes are listed in `docs/jail-and-execution-direction.md` ("Owner playtest"): 3D ceiling dressings, torch flame, rubble texture, goblin animations, boss-fight proposals (bigger fading danger border, combat area, varied wind-up answers, push into spikes) and torture chambers along the approach.

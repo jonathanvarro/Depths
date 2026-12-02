@@ -1,0 +1,100 @@
+{
+  "tool": "built-in image_gen",
+  "issue": 352,
+  "status": "concept proposals; owner review pending; no model or live approval",
+  "assets": [
+    {
+      "id": "court-thrall",
+      "name": "Court Thrall",
+      "role": "Common enemy / drained donor",
+      "anchors": "Hunched narrow body; plain linen tunic; broad bronze donor collar",
+      "detail": "A drained donor kept as an obedient servant. Adult gaunt grey humanoid, visibly starved with hollow cheeks, prominent collarbones and wiry thin limbs; shoulders folded slightly inward, head tilted forward as if listening for an order. Short simple tangled dark hair. Plain dirty ivory servant linen tunic above knees, practical worn wrap belt and bare feet. One broad solid tarnished bronze collar, institutional rather than decorative. Hands long but human, slightly hooked and held forward without hiding torso. Mouth almost closed with a hint of unhealthy gums, dull focused eyes, no glowing eyes. Disturbing depletion and obedience rather than aggressive zombie gore. No open wounds, restraints, extra objects or weapons. Smallest and poorest rank; let the body and collar carry the design.",
+      "prompt": "Edit this exact approved-for-refinement design only for clean transparency; preserve the character's identity, face, anatomy, clothes, pose, colours and whole uncropped framing. Remove ALL brown/grey ambient haze, vignette, aura and soft background pixels surrounding the silhouette. Output exactly this ONE full character on a genuinely empty transparent alpha canvas. The character body/clothing must be solid and opaque; every pixel outside its physical silhouette fully transparent, apart from minimal edge antialiasing. No ambient backdrop, no ground plane or floor shadow. Retain clear margins, one three-quarter view. Do not add any background glow or coloured haze behind the subject.",
+      "generated_path": "C:\\Users\\jonat\\.codex\\generated_images\\01a14858-bf41-7241-a1a3-335ffc204971\\exec-b2734038-76ba-4b53-b51c-7d3f55c12f32.png",
+      "source": "art/source/court-vampires-v1/court-thrall.png",
+      "initial_generated_path": "C:\\Users\\jonat\\.codex\\generated_images\\01a14858-bf41-7241-a1a3-335ffc204971\\exec-985e7474-c85a-45b2-815b-8cf3ea452991.png",
+      "initial_prompt": "Original painted dark-fantasy character concept for Depths, a gritty first-person dungeon crawler. Exactly ONE adult character, whole and uncropped from head to feet, centered with generous clear transparent margins, ONE three-quarter view, calm neutral standing pose with both arms separated slightly from torso and hands visible. Genuine transparent alpha background. No scenery, ground plane, cast shadow, plinth, scale figures, labels, text, measurements, additional views or detached parts. Fine painterly material work but broad readable shadow masses and a distinctive silhouette that works at phone size. Muted dirty ivory, cold grey skin, tarnished bronze and dried dark-red cloth; antiquity-influenced fantasy tunics/mantles, not literal Roman uniforms. Tangible flesh, weighted cloth and solid metal. Simple cloth hems, cords and hair, no intricate loose fringe. Even clear lighting explaining form, no flames, glow, particles or mist. These vampires are the city's ancient Court culture corrupted by preserving youth at others' expense, not animal monsters or romantic vampires. No bat wings, Victorian dress, high-collared vampire cape, modern clothing, cartoon proportions, erotic pose or ornate fantasy weapons. A drained donor kept as an obedient servant. Adult gaunt grey humanoid, visibly starved with hollow cheeks, prominent collarbones and wiry thin limbs; shoulders folded slightly inward, head tilted forward as if listening for an order. Short simple tangled dark hair. Plain dirty ivory servant linen tunic above knees, practical worn wrap belt and bare feet. One broad solid tarnished bronze collar, institutional rather than decorative. Hands long but human, slightly hooked and held forward without hiding torso. Mouth almost closed with a hint of unhealthy gums, dull focused eyes, no glowing eyes. Disturbing depletion and obedience rather than aggressive zombie gore. No open wounds, restraints, extra objects or weapons. Smallest and poorest rank; let the body and collar carry the design.",
+      "initial_source": "art/source/court-vampires-v1/retained/court-thrall-initial.png",
+      "lineage": "Transparency refinement of retained initial; concept design unchanged in intent",
+      "sha256": "5948a18df64cd11c7c778814c7ef9d30506f39a92ef2e50bc5950cdd9929f974",
+      "initial_sha256": "e4ab8f611e39d8a2e9e39834d24487509d49d3d386948df95ff447898aed0aa1",
+      "size": [
+        1024,
+        1536
+      ],
+      "alpha_range": [
+        0,
+        254
+      ],
+      "body_bounds_alpha_gt128": [
+        240,
+        21,
+        716,
+        1522
+      ],
+      "approval": "Awaiting owner concept review; no turnaround, model or gameplay approval"
+    },
+    {
+      "id": "blood-starved-noble",
+      "name": "Blood-starved Noble",
+      "role": "Court enemy / failing preservation",
+      "anchors": "Angular aristocratic silhouette; asymmetric oxblood mantle; overextended mouth",
+      "detail": "An adult male ancient courtier whose preserved youth is failing between feedings. Tall but reed-thin, one side of face retains refined youthful aristocratic beauty while cheeks and temples have dried into taut grey parchment over bone. The dominant anatomical wrongness is the mouth: visibly opens too far vertically in a controlled hungry gape, stretched jaw and corners, recognizably human structure, no huge animal muzzle, no exposed organs. Long thin hands, a few solid bronze finger rings. Layered faded oxblood and umber antiquity-style asymmetric mantle with broad clear folded masses over a dark worn fitted knee-length tunic, simple narrow boots. Bronze shoulder clasp; tarnished narrow bronze waist band. Mantle shorter and asymmetric rather than a floor length cape, no shredded fringe. Slightly inclined searching posture, not a combat lunge. Show privilege gone threadbare and hunger under social composure; no weapon or detached accessory.",
+      "prompt": "Edit this exact approved-for-refinement design only for clean transparency; preserve the character's identity, face, anatomy, clothes, pose, colours and whole uncropped framing. Remove ALL brown/grey ambient haze, vignette, aura and soft background pixels surrounding the silhouette. Output exactly this ONE full character on a genuinely empty transparent alpha canvas. The character body/clothing must be solid and opaque; every pixel outside its physical silhouette fully transparent, apart from minimal edge antialiasing. No ambient backdrop, no ground plane or floor shadow. Retain clear margins, one three-quarter view. Do not add any background glow or coloured haze behind the subject.",
+      "generated_path": "C:\\Users\\jonat\\.codex\\generated_images\\01a14858-bf41-7241-a1a3-335ffc204971\\exec-99e7a365-e8bd-47af-a7ac-e1026ef058e7.png",
+      "source": "art/source/court-vampires-v1/blood-starved-noble.png",
+      "initial_generated_path": "C:\\Users\\jonat\\.codex\\generated_images\\01a14858-bf41-7241-a1a3-335ffc204971\\exec-acc17c47-fe43-4617-8986-a0874682987c.png",
+      "initial_prompt": "Original painted dark-fantasy character concept for Depths, a gritty first-person dungeon crawler. Exactly ONE adult character, whole and uncropped from head to feet, centered with generous clear transparent margins, ONE three-quarter view, calm neutral standing pose with both arms separated slightly from torso and hands visible. Genuine transparent alpha background. No scenery, ground plane, cast shadow, plinth, scale figures, labels, text, measurements, additional views or detached parts. Fine painterly material work but broad readable shadow masses and a distinctive silhouette that works at phone size. Muted dirty ivory, cold grey skin, tarnished bronze and dried dark-red cloth; antiquity-influenced fantasy tunics/mantles, not literal Roman uniforms. Tangible flesh, weighted cloth and solid metal. Simple cloth hems, cords and hair, no intricate loose fringe. Even clear lighting explaining form, no flames, glow, particles or mist. These vampires are the city's ancient Court culture corrupted by preserving youth at others' expense, not animal monsters or romantic vampires. No bat wings, Victorian dress, high-collared vampire cape, modern clothing, cartoon proportions, erotic pose or ornate fantasy weapons. An adult male ancient courtier whose preserved youth is failing between feedings. Tall but reed-thin, one side of face retains refined youthful aristocratic beauty while cheeks and temples have dried into taut grey parchment over bone. The dominant anatomical wrongness is the mouth: visibly opens too far vertically in a controlled hungry gape, stretched jaw and corners, recognizably human structure, no huge animal muzzle, no exposed organs. Long thin hands, a few solid bronze finger rings. Layered faded oxblood and umber antiquity-style asymmetric mantle with broad clear folded masses over a dark worn fitted knee-length tunic, simple narrow boots. Bronze shoulder clasp; tarnished narrow bronze waist band. Mantle shorter and asymmetric rather than a floor length cape, no shredded fringe. Slightly inclined searching posture, not a combat lunge. Show privilege gone threadbare and hunger under social composure; no weapon or detached accessory.",
+      "initial_source": "art/source/court-vampires-v1/retained/blood-starved-noble-initial.png",
+      "lineage": "Transparency refinement of retained initial; concept design unchanged in intent",
+      "sha256": "22855e3af1fa2bc004ad88e433aee6f36dacf7f2cd602cce483f8bd69c9d35e2",
+      "initial_sha256": "015604727aa5dafd4d5092545d52fa40faed1b0b8df33c0e5d0aa0387553c194",
+      "size": [
+        1024,
+        1536
+      ],
+      "alpha_range": [
+        0,
+        254
+      ],
+      "body_bounds_alpha_gt128": [
+        207,
+        10,
+        772,
+        1523
+      ],
+      "approval": "Awaiting owner concept review; no turnaround, model or gameplay approval"
+    },
+    {
+      "id": "pale-warden",
+      "name": "The Pale Warden",
+      "role": "Undercroft boss / Court officer",
+      "anchors": "Upright broad-armoured silhouette; pale mantle; bronze officer armour",
+      "detail": "The adult masculine Undercroft keeper, tall, unnaturally composed and still beautiful, the most dangerous person in the room. Face nearly immaculate pale stone-grey with subtle blue-grey veins and unwavering light-sensitive dark eyes; no glow. Restrained small hungry mouth, clear human face and severe short swept-back dark hair. Strong upright officer posture, square shoulders and hands held calmly away from body, open fingers suggest deliberate command. Old Court officer armour: broad dark fitted breastplate with restrained antique bronze framing, solid bronze shoulder plates, articulated forearm guards and greaves over a charcoal tunic; no excessive spikes or skull ornaments. A clean pale ivory asymmetric mantle lies over one shoulder and down behind the upper arms, stops above ankles, with a single broad faded dark-red lining glimpse and simple bronze clasp. Dignified ancient authority with preservation that feels wrong, not a shining hero. Strong dark armour silhouette under pale cloth; few large metal shapes, not filigree noise. Unarmed so the bite remains the threat; no sword, staff, shield or crown.",
+      "prompt": "Edit this exact approved-for-refinement design only for clean transparency; preserve the character's identity, face, anatomy, clothes, pose, colours and whole uncropped framing. Remove ALL brown/grey ambient haze, vignette, aura and soft background pixels surrounding the silhouette. Output exactly this ONE full character on a genuinely empty transparent alpha canvas. The character body/clothing must be solid and opaque; every pixel outside its physical silhouette fully transparent, apart from minimal edge antialiasing. No ambient backdrop, no ground plane or floor shadow. Retain clear margins, one three-quarter view. Do not add any background glow or coloured haze behind the subject.",
+      "generated_path": "C:\\Users\\jonat\\.codex\\generated_images\\01a14858-bf41-7241-a1a3-335ffc204971\\exec-1e1197ae-49ff-4e6a-9bee-6ff7d7c488c6.png",
+      "source": "art/source/court-vampires-v1/pale-warden.png",
+      "initial_generated_path": "C:\\Users\\jonat\\.codex\\generated_images\\01a14858-bf41-7241-a1a3-335ffc204971\\exec-59f5e2b5-900a-464e-893e-4b4beb617133.png",
+      "initial_prompt": "Original painted dark-fantasy character concept for Depths, a gritty first-person dungeon crawler. Exactly ONE adult character, whole and uncropped from head to feet, centered with generous clear transparent margins, ONE three-quarter view, calm neutral standing pose with both arms separated slightly from torso and hands visible. Genuine transparent alpha background. No scenery, ground plane, cast shadow, plinth, scale figures, labels, text, measurements, additional views or detached parts. Fine painterly material work but broad readable shadow masses and a distinctive silhouette that works at phone size. Muted dirty ivory, cold grey skin, tarnished bronze and dried dark-red cloth; antiquity-influenced fantasy tunics/mantles, not literal Roman uniforms. Tangible flesh, weighted cloth and solid metal. Simple cloth hems, cords and hair, no intricate loose fringe. Even clear lighting explaining form, no flames, glow, particles or mist. These vampires are the city's ancient Court culture corrupted by preserving youth at others' expense, not animal monsters or romantic vampires. No bat wings, Victorian dress, high-collared vampire cape, modern clothing, cartoon proportions, erotic pose or ornate fantasy weapons. The adult masculine Undercroft keeper, tall, unnaturally composed and still beautiful, the most dangerous person in the room. Face nearly immaculate pale stone-grey with subtle blue-grey veins and unwavering light-sensitive dark eyes; no glow. Restrained small hungry mouth, clear human face and severe short swept-back dark hair. Strong upright officer posture, square shoulders and hands held calmly away from body, open fingers suggest deliberate command. Old Court officer armour: broad dark fitted breastplate with restrained antique bronze framing, solid bronze shoulder plates, articulated forearm guards and greaves over a charcoal tunic; no excessive spikes or skull ornaments. A clean pale ivory asymmetric mantle lies over one shoulder and down behind the upper arms, stops above ankles, with a single broad faded dark-red lining glimpse and simple bronze clasp. Dignified ancient authority with preservation that feels wrong, not a shining hero. Strong dark armour silhouette under pale cloth; few large metal shapes, not filigree noise. Unarmed so the bite remains the threat; no sword, staff, shield or crown.",
+      "initial_source": "art/source/court-vampires-v1/retained/pale-warden-initial.png",
+      "lineage": "Transparency refinement of retained initial; concept design unchanged in intent",
+      "sha256": "99c59d50a24ef53f5afbf37d2e41102255b5d2d0bab6b0f42a316e165c43f3f0",
+      "initial_sha256": "a129513f77125aa2c9e29f3768c524a081eec8af27ed2701583fb2cdb87d8807",
+      "size": [
+        1024,
+        1536
+      ],
+      "alpha_range": [
+        0,
+        254
+      ],
+      "body_bounds_alpha_gt128": [
+        124,
+        11,
+        832,
+        1522
+      ],
+      "approval": "Awaiting owner concept review; no turnaround, model or gameplay approval"
+    }
+  ]
+}

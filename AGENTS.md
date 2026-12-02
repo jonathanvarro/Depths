@@ -59,6 +59,15 @@ Templates > Download and Install; already installed on the owner's PC).
 
 ## Project structure
 
+- #352 A1 concept trio: original whole three-quarter Court Thrall,
+  Blood-starved Noble and Pale Warden paintings in `art/source/court-vampires-v1`.
+  Review `art/concepts/court-vampires-v1/inspector.html`; exact prompts, hashes,
+  retained initials and lineage included. Owner concept approval is pending;
+  turnarounds/models/sounds and live assignment are not supplied or approved.
+  Transparent cutouts composited cleanly in browser/native Mobile phone-size
+  review; source body alpha peaks at 254, not a runtime material/mask contract.
+  Read `docs/court-vampire-concepts.md` before reconstruction. No game changes.
+
 - **Approved story, 2026-12-02:** `docs/approved-relic-story.md` is the current
   narrative handoff (#305/#122); it supersedes conflicting earlier portal/relic
   proposals. Connected relic, donor amplification/corruption, three flawed factions,
