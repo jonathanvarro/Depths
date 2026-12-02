@@ -39,6 +39,47 @@ Permanent connections create a second danger. Even gentle extraction distributed
 across many people strengthens the god's connection to waking minds and bodies.
 The network can awaken it. Whether the god deliberately encourages this is unknown.
 
+## Renewal and severance — owner clarification, 2026-12-02
+
+**Approved rule: lasting gains remain, sacrifices remain, and severance ends future
+dependence rather than rewriting the past.** Here, ending dependence means stopping
+the supply/support, not curing a dependent person of their need for it.
+
+| Condition | On severance |
+|---|---|
+| Completed healing or bodily strengthening | The repair and lasting stat gain remain. They belong to the surviving character across expeditions, not automatically to replacement recruits. |
+| Ongoing renewal, including extended longevity | Further renewal stops. A viable body continues living and ageing without it; do not automatically apply centuries of instant ageing. |
+| Life dependent on continuous relic support | Support stops; someone unable to live independently dies unless another support solution has actually been established. Stasis-only survival is a separate case. |
+| Donor vitality permanently transferred to another person | The recipient retains the completed gain and the donor retains the loss. Severance does not refund either side. |
+| A person sacrificed to power the process | They remain dead. Severance is not resurrection, restitution or a moral reset. |
+
+The ending therefore lets a strengthened hero leave with benefits others paid for.
+Stopping future harm does not erase complicity or past benefits. Maintaining existing
+support while refusing new extraction is a different candidate policy from complete
+severance; its viability, fuel needs and awakening risk still require design.
+
+**Owner's late-game treatment direction:** make renewal exceptionally tempting through
+small permanent increases, with greater costs as the story advances. Numerical examples
+(+2 maximum HP, or +4 to a hero at a named companion's permanent -2) are illustrative,
+not approved balance values. Opportunities should be bounded by intervening quest
+missions plus a finite set of gains and/or rising costs. A final named-companion
+sacrifice is a possibility to develop, not an implemented compulsory event.
+
+The owner supports initially hidden costs: discovering who paid after receiving a
+benefit is part of putting the player in the Court's position. Consequences must arise
+from a consistent process, but need not all be warned about beforehand. A proposed
+mother-and-baby sequence first shows genuine healing and ordinary personal interaction,
+then reveals their later sacrifice through records, belongings or absence; no depicted
+deaths are needed. Their survival is not required to become a rescue branch: their
+role is to make the cost personal. Exact causal triggers and final fate remain scene
+design, not a secret victim assigned to each earlier treatment click.
+
+The owner also proposed quest failure advancing the siege, with the party waking at
+the city overview and a district/rescue lost. Recovery from defeat versus actual death,
+party survival and loss rules remain unresolved; do not infer free resurrection or
+replace the existing expedition rules. Companion consent/refusal and sacrifice effects
+also remain to be designed.
+
 ## City and factions
 
 The city is mixed, with a human majority and older elven foundations. The Keepers

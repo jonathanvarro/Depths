@@ -499,6 +499,11 @@ Answers to the open-decisions list. Proposals marked "(Claude)" still need the o
 The owner approved [the consolidated relic story](docs/approved-relic-story.md).
 A [playable beat map](docs/playable-story-beat-map.md) now proposes how to deliver it;
 the map's specific missions, recovery choices and chapter rules remain for review.
+**Severance clarification (owner, 2026-12-02):** completed character gains remain,
+permanent donor losses/deaths remain, and severance stops ongoing renewal/support;
+it neither reverses benefits nor cures dependent people. See the working story for
+the distinction between completed repair, renewal and life support. Exact treatment
+values, sacrifices and portal defeat/recovery rules still need design.
 This supersedes earlier conflicting proposals below and the retained 2026-12-01 outline.
 The relic is an instrument connected to a sleeping god, potentially a living fragment.
 Keepers used regulated power for healing/longevity; human amplification draws from

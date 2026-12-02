@@ -90,6 +90,26 @@ This rule is proposed, not an implemented campaign timer.
 | F04 — The present confrontation | Reach the instrument before the Court, Keeper commander, Vael or wizard imposes a solution. | Each position now has a tangible beneficiary and victim. The Keeper commander seeks final severance; Vael seeks control; the wizard advocates shared connection. | Resolve obstruction through encounter choices still to design. Their motives do not guarantee every representative survives or can be persuaded. |
 | F05 — Decide and return | Choose a feasible disposition of the relic and carry surviving people/evidence out. | Explain known effects on dependent survivors, Keeper longevity and awakening risk before the choice. Show consequences through those people and the surface camp. | Containment, severance, limited use and concentrated control remain candidate endings; prerequisites and costs need design. Do not hide a universally best answer behind collecting every record. |
 
+## Owner clarification after this draft, 2026-12-02
+
+The [approved renewal/severance rule](approved-relic-story.md#renewal-and-severance--owner-clarification-2026-12-02)
+now governs F03–F05: completed gains stay with surviving characters; permanent donor
+losses and deaths remain; severance stops ongoing support without reversing history.
+Dependent lives may end. Do not present severance as undoing purchased upgrades.
+
+Extend H01–H06 with bounded permanent-renewal opportunities and escalating personal
+costs. The owner's mother/baby example illustrates real healing followed by discovery
+of their sacrifice; it does not require a rescue branch or a warning before the early
+benefit. Later known costs can include a named companion's lasting vitality loss or,
+near the conclusion, a possible permanent sacrifice. Exact numbers, consent and
+triggers remain open. The donor discovery must follow coherent causality, even where
+the player initially lacks the information to predict it.
+
+A mission-failure-to-overview loop with an advancing siege is an owner proposal to
+resolve alongside the portal expedition contract. Do not interpret it as approved
+resurrection, loss immunity or a new reset rule. Update the individual beat mechanics
+when that contract is agreed rather than treating this draft as implementation-ready.
+
 ## 5. People and facts carried across the acts
 
 Use a small recurring cast rather than a new narrator for every revelation. These are

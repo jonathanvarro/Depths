@@ -13,6 +13,12 @@ Format:
 
 ---
 
+## 2026-12-02 – ChatGPT (approved severance rule, #305/#122)
+- Did: recorded the owner's explicit approval: lasting gains remain, sacrifices remain, severance stops future support without rewriting the past. Clarified completed repair/stat gains versus ongoing renewal versus dependent life in `docs/approved-relic-story.md`; linked the clarification into DESIGN and the playable map.
+- Also preserved: owner direction on tempting surviving-character permanent buffs, initially hidden personal costs (mother/baby example need not become a rescue), escalating donor/companion costs and proposed bounded mission progression. Numerical values, sacrifice/consent rules and defeat-to-overview mechanics remain open.
+- Next: design renewal opportunities and the portal defeat/recovery contract before implementing them.
+- Watch out: severance does not cure dependence, refund donor losses, resurrect sacrifices or strip completed upgrades. No live mechanics, character stats, saves or assets changed.
+
 ## 2026-12-02 – Claude (texture sharpness audit)
 - Did: `tools/texture_audit/audit.gd` measures texture pixels per metre (or vertex-colour points per metre) for every surface the real level builds, in all 12 areas, plus wall/long-view captures on the hidden desktop. Report: `docs/texture-sharpness-audit.md`.
 - Found: three tiers of walls and floors. The Mines and Jail are at 12 px/m (64 px sharp, box-atlas walls) and the Fortress at 25. The deeper-cave family (Hollows, Grove, Galleries, Reservoir, City) is at about 60 px/m sharp. The painted 512 px set (Damp, Cavern, Rest, Execution) is at 170–256 px/m smooth. The Execution Halls ceiling is still the Jail's 64 px one. Flat-swatch props match the old tier.
