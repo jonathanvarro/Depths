@@ -40,35 +40,37 @@
       "source": "art/source/story-slice-v1/iron-seam-master.png",
       "thumbnail": "art/props/story-slice-v1/iron-seam.png",
       "priority": 3,
-      "action": "hookup_review",
-      "notes": "Existing fresh/worked 3D seam in the Cavern/Rest kit. The older quest resource still points to the painted scene; check actual runtime dispatch and saved worked state before changing a binding. Do not commission a duplicate model."
+      "action": "none",
+      "notes": "Live 3D since 2026-12-01: quest_iron_seam binds the Cavern/Rest kit's fresh/worked seam as a wall prop (prop_on_wall); Main's empty state shows it worked, so saved finished quests restore correctly. The painted story-slice scene is retained."
     },
     {
       "id": "prop.lower-water-gate",
       "name": "Lower water gate",
-      "scene": "art/props/fortress-waterworks-3d-v1/flow-gate.tscn",
-      "aliases": [
-        "art/props/story-slice-v1/lower-water-gate.tscn"
-      ],
+      "scene": "art/props/story-slice-v1/lower-water-gate.tscn",
+      "aliases": [],
       "regions": [
         "Goblin Fortress",
         "Drowned Galleries"
       ],
       "thumbnail": "art/props/story-slice-v1/lower-water-gate.png",
       "priority": 4,
-      "action": "hookup_review",
-      "notes": "A live 3D flow-gate fitting already exists; the lower-gate quest also retains a painted scene. Audit its puzzle dispatch, opening states and replacement stair before treating it as new modelling work."
+      "action": "repaint_then_model",
+      "notes": "Still the painted billboard. The 3D flow-gate (art/props/fortress-waterworks-3d-v1/flow-gate.tscn) is a 2.3m wall fitting and does not fit: the quest puts the gate mid-room on the floor and that cell becomes the stairs down when opened. Needs a new single-object source painting of a floor grate in an old stone kerb (no water), then TripoSG: #341."
     },
     {
       "id": "prop.lamp-eaters-lamp",
       "name": "Lamp-eaters' lamp",
-      "scene": "art/props/traps-lamps-v1/lamp.tscn",
+      "scene": "art/props/traps-lamps-v1/lamp-store-3d.tscn",
       "regions": [
-        "Shared / review"
+        "Abandoned Mines",
+        "Damp Caves"
       ],
       "priority": 5,
-      "action": "adapt_existing_model",
-      "notes": "The territory event still binds the flat closed/used lamp. Existing standing/hanging/held lantern models provide candidates, not a verified drop-in replacement. Match its floor registration and states before integration."
+      "action": "none",
+      "notes": "Live 3D since 2026-12-01: territory_lamp_eaters binds a dry ('mine' variant) wrapper of the damp-dressing-v1 lamp store; in the Damp Caves Main.DAMP_PROPS swaps to the wet original. Closed/empty states map to fresh/used. The flat lamp.tscn is retained.",
+      "aliases": [
+        "art/props/traps-lamps-v1/lamp.tscn"
+      ]
     },
     {
       "id": "prop.fallen-traveller-a",
@@ -83,8 +85,8 @@
       ],
       "thumbnail": "art/props/opening-bodies-v1/fallen-a.png",
       "priority": 6,
-      "action": "hookup_review",
-      "notes": "Main's tutorial/recovery bodies already use the anonymous clothed 3D version. Keeper/left-behind quest resources retain the older picture. Review those contexts and identity before reusing the anonymous model; no new corpse model requested."
+      "action": "none",
+      "notes": "Live 3D: Main's tutorial/recovery bodies and, since 2026-12-01, quest_left_behind_fallen use the anonymous clothed model. quest_keeper (a living wounded elf) still borrows the old painted body until her own seated model exists (#341). That seated keeper needs a new painting, then TripoSG; this anonymous body is not her."
     },
     {
       "id": "prop.fallen-traveller-b",
@@ -99,8 +101,8 @@
       ],
       "thumbnail": "art/props/opening-bodies-v1/fallen-b.png",
       "priority": 7,
-      "action": "hookup_review",
-      "notes": "Main already binds the 3D version. The left-behind packs event retains a painted body binding; confirm intended prop and saved search state rather than generating another body."
+      "action": "none",
+      "notes": "Live 3D: Main's bodies and, since 2026-12-01, quest_left_behind_packs use the anonymous clothed model. Search state is unchanged. The painted scene is retained."
     },
     {
       "id": "dressing.corner-web",
