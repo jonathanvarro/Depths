@@ -1,0 +1,337 @@
+{
+  "issue": 350,
+  "method": "built-in image_gen",
+  "stage": "painted candidates; Claude seam repair and integration pending",
+  "assets": [
+    {
+      "id": "mine-wall",
+      "area": "mines",
+      "role": "wall",
+      "reference": "art/textures/cave-v1/wall.png",
+      "prompt": "Use case: precise-object-edit. Recompose the attached surface painting into a strictly SQUARE 1:1 full-bleed opaque canvas, keeping its material, colours, painting quality and block/rock scale. Do not add a border or stretch/crop the bitmap: repaint the full surface so it is square. The eventual 2m by 2.4m wall mapping is a UV stretch, NOT the output aspect ratio. Continue stone forms naturally at all four edges for periodic tiling. No perspective, objects, labels, shadows or vignette. Output square texture only. REQUIRED OUTPUT: a square 1:1 image.",
+      "roughness": 0.94,
+      "specular": 0.13,
+      "initial_path": "C:\\Users\\jonat\\.codex\\generated_images\\01a14858-bf41-7241-a1a3-335ffc204971\\exec-cc5b0a3a-093e-4542-8b54-7e81964c54a5.png",
+      "initial_prompt": "Use case: stylized-concept. Paint ONE square full-bleed opaque ALBEDO surface for Depths, a grounded dark dungeon crawler. Flat front-on orthographic texture, no perspective, object thickness, scene, objects, figures, text, labels, border, vignette or effects. Hand-painted worn material at full detail, not enlarged pixel art. Neutral even pigment colour, no baked directional shadows, highlights, ambient occlusion or light sources. Readable under warm torchlight. Aim exactly periodic opposite edges in stone geometry, joints and colour; anything crossing an edge continues opposite. No dominant centered motif. Preserve the reference's material/colour identity. Dry irregular fractured brown-grey mine rock with broad shallow angular strata, muted umber earth seams, occasional restrained rusty mineral traces. Whole painting maps to 2m wide by 2.4m high wall; a few broad rock masses, fine pores secondary.",
+      "generated_path": "C:\\Users\\jonat\\.codex\\generated_images\\01a14858-bf41-7241-a1a3-335ffc204971\\exec-16dd74a0-ce35-4197-83e8-18f843a09025.png",
+      "source": "art/textures/painted-batch1-v1/mines/mine-wall.png",
+      "sha256": "ef2b27b522a65c3d1e474fe4c2ce9a1681e3c37be1aab781b331dbeb882d234d",
+      "reference_sha256": "827892c54d82e7f712e50b2d971a3cb164dc1f22bf40c0e278502f4d70fcf5c8",
+      "retained_trial": "art/source/painted-batch1-v1/mine-wall-portrait-trial.png",
+      "trial_sha256": "376f64f8676b207dc45744b1fa910d711066a08d53cd7ae9059f47e5d04e48b5",
+      "size": [
+        1254,
+        1254
+      ],
+      "seams": {
+        "left_right_mae": 7.220095693779904,
+        "top_bottom_mae": 8.294258373205741,
+        "status": "Claude minimum-error-cut repair/repeat approval pending"
+      },
+      "mapping_metres": [
+        2,
+        2.4
+      ]
+    },
+    {
+      "id": "jail-wall",
+      "area": "jail",
+      "role": "wall",
+      "reference": "art/textures/stone-v1/wall_plain.png",
+      "prompt": "Use case: precise-object-edit. Recompose the attached surface painting into a strictly SQUARE 1:1 full-bleed opaque canvas, keeping its material, colours, painting quality and block/rock scale. Do not add a border or stretch/crop the bitmap: repaint the full surface so it is square. The eventual 2m by 2.4m wall mapping is a UV stretch, NOT the output aspect ratio. Continue stone forms naturally at all four edges for periodic tiling. No perspective, objects, labels, shadows or vignette. Output square texture only. REQUIRED OUTPUT: a square 1:1 image.",
+      "roughness": 0.96,
+      "specular": 0.12,
+      "initial_path": "C:\\Users\\jonat\\.codex\\generated_images\\01a14858-bf41-7241-a1a3-335ffc204971\\exec-a565485f-8d49-4f68-a3ed-383ffc1c41c8.png",
+      "initial_prompt": "Use case: stylized-concept. Paint ONE square full-bleed opaque ALBEDO surface for Depths, a grounded dark dungeon crawler. Flat front-on orthographic texture, no perspective, object thickness, scene, objects, figures, text, labels, border, vignette or effects. Hand-painted worn material at full detail, not enlarged pixel art. Neutral even pigment colour, no baked directional shadows, highlights, ambient occlusion or light sources. Readable under warm torchlight. Aim exactly periodic opposite edges in stone geometry, joints and colour; anything crossing an edge continues opposite. No dominant centered motif. Preserve the reference's material/colour identity. Cold blue-grey worked prison masonry, rough broad staggered rectangular stone blocks and thin dirty mortar. About six courses over 2.4m height, 2m width; subtle chips and rubbed edges. No bars/chains/objects or blood.",
+      "generated_path": "C:\\Users\\jonat\\.codex\\generated_images\\01a14858-bf41-7241-a1a3-335ffc204971\\exec-363e0ec5-d3e2-4df2-a927-e2340dba9245.png",
+      "source": "art/textures/painted-batch1-v1/jail/jail-wall.png",
+      "sha256": "d4eb97942176d8be8d93fd67ebe872c8ca81a0a61e6b7721f16be694f5dbd57a",
+      "reference_sha256": "8286d5d11263641e68481bb33db39b0a0df7eb88bcf5457f18a7ef77bb81f087",
+      "retained_trial": "art/source/painted-batch1-v1/jail-wall-portrait-trial.png",
+      "trial_sha256": "851029771d79b44d14bb3da87b951ba3480859bd6a91058dc37d22fac22f7f72",
+      "size": [
+        1254,
+        1254
+      ],
+      "seams": {
+        "left_right_mae": 4.668527379053695,
+        "top_bottom_mae": 7.280967570441255,
+        "status": "Claude minimum-error-cut repair/repeat approval pending"
+      },
+      "mapping_metres": [
+        2,
+        2.4
+      ]
+    },
+    {
+      "id": "fortress-wall",
+      "area": "fortress",
+      "role": "wall",
+      "reference": "art/textures/fortress-v1/wall.png",
+      "prompt": "Use case: stylized-concept. Paint ONE square full-bleed opaque ALBEDO surface for Depths, a grounded dark dungeon crawler. Flat front-on orthographic texture, no perspective, object thickness, scene, objects, figures, text, labels, border, vignette or effects. Hand-painted worn material at full detail, not enlarged pixel art. Neutral even pigment colour, no baked directional shadows, highlights, ambient occlusion or light sources. Readable under warm torchlight. Aim exactly periodic opposite edges in stone geometry, joints and colour; anything crossing an edge continues opposite. No dominant centered motif. Preserve the reference's material/colour identity. Rough goblin-held masonry: weathered charcoal-brown rectangular stone blocks in staggered courses, ochre-brown grime and chipped corners. Six courses in a 2m by 2.4m wall, broad solid blocks. Dry, no banners, bones or objects.",
+      "roughness": 0.94,
+      "specular": 0.15,
+      "generated_path": "C:\\Users\\jonat\\.codex\\generated_images\\01a14858-bf41-7241-a1a3-335ffc204971\\exec-bfb7f1d1-95d2-497a-9714-9d47381684e6.png",
+      "source": "art/textures/painted-batch1-v1/fortress/fortress-wall.png",
+      "sha256": "e0affaf29e2239c0c2a378ae8c0f4efac8a939ea989cd0638f7e4a1a7251512f",
+      "reference_sha256": "deee3d0f0d589941c5c4a1972a8d55bc127f15fd67ae485c80be97614d2b3c02",
+      "size": [
+        1254,
+        1254
+      ],
+      "seams": {
+        "left_right_mae": 5.773524720893142,
+        "top_bottom_mae": 22.27591706539075,
+        "status": "Claude minimum-error-cut repair/repeat approval pending"
+      },
+      "mapping_metres": [
+        2,
+        2.4
+      ]
+    },
+    {
+      "id": "mine-floor",
+      "area": "mines",
+      "role": "floor",
+      "reference": "art/textures/cave-v1/floor.png",
+      "prompt": "Use case: stylized-concept. Paint ONE square full-bleed opaque ALBEDO surface for Depths, a grounded dark dungeon crawler. Flat front-on orthographic texture, no perspective, object thickness, scene, objects, figures, text, labels, border, vignette or effects. Hand-painted worn material at full detail, not enlarged pixel art. Neutral even pigment colour, no baked directional shadows, highlights, ambient occlusion or light sources. Readable under warm torchlight. Aim exactly periodic opposite edges in stone geometry, joints and colour; anything crossing an edge continues opposite. No dominant centered motif. Preserve the reference's material/colour identity. Top-down dry compacted brown-grey earth and flat exposed fractured rock, small embedded angular stones and uneven gritty soil. One 2m by 2m footprint. No separate pebbles casting shadows, rails, footprints or props. REQUIRED OUTPUT: square 1:1 canvas.",
+      "roughness": 0.98,
+      "specular": 0.1,
+      "generated_path": "C:\\Users\\jonat\\.codex\\generated_images\\01a14858-bf41-7241-a1a3-335ffc204971\\exec-41155981-9025-4507-8782-882ba830a03d.png",
+      "source": "art/textures/painted-batch1-v1/mines/mine-floor.png",
+      "sha256": "2aef761980e5da1917661e52cec803bd06e8fcc17af560faca56f2b98b9bf9ec",
+      "reference_sha256": "ad5178b69d670d74ee43a324a79aa1c8502626b336aa7a5703fe1726ddccbbdc",
+      "size": [
+        1254,
+        1254
+      ],
+      "seams": {
+        "left_right_mae": 7.211323763955343,
+        "top_bottom_mae": 6.8971291866028706,
+        "status": "Claude minimum-error-cut repair/repeat approval pending"
+      },
+      "mapping_metres": [
+        2,
+        2
+      ]
+    },
+    {
+      "id": "mine-ceiling",
+      "area": "mines",
+      "role": "ceiling",
+      "reference": "art/textures/cave-v1/ceiling.png",
+      "prompt": "Use case: stylized-concept. Paint ONE square full-bleed opaque ALBEDO surface for Depths, a grounded dark dungeon crawler. Flat front-on orthographic texture, no perspective, object thickness, scene, objects, figures, text, labels, border, vignette or effects. Hand-painted worn material at full detail, not enlarged pixel art. Neutral even pigment colour, no baked directional shadows, highlights, ambient occlusion or light sources. Readable under warm torchlight. Aim exactly periodic opposite edges in stone geometry, joints and colour; anything crossing an edge continues opposite. No dominant centered motif. Preserve the reference's material/colour identity. Dry overhead mine rock: interlocked broad dark grey-brown fractured plates with earth-coloured joints, muted mineral strata. One 2m by 2m flat surface, no hanging stalactites, beams or depth shadows. REQUIRED OUTPUT: square 1:1 canvas.",
+      "roughness": 0.98,
+      "specular": 0.1,
+      "generated_path": "C:\\Users\\jonat\\.codex\\generated_images\\01a14858-bf41-7241-a1a3-335ffc204971\\exec-a724cf6d-65a3-4855-b57d-4e8dc5b4f33b.png",
+      "source": "art/textures/painted-batch1-v1/mines/mine-ceiling.png",
+      "sha256": "43640940d9cffe2cdedad9fb7e375c249a87c09ba0c67b88573317bd1b6fabd2",
+      "reference_sha256": "153cdb8e51e0681ccd30da04dad72b5e6beb5e47ed08713612f566f9ab3218eb",
+      "size": [
+        1254,
+        1254
+      ],
+      "seams": {
+        "left_right_mae": 8.47953216374269,
+        "top_bottom_mae": 9.087985114300904,
+        "status": "Claude minimum-error-cut repair/repeat approval pending"
+      },
+      "mapping_metres": [
+        2,
+        2
+      ]
+    },
+    {
+      "id": "jail-floor",
+      "area": "jail",
+      "role": "floor",
+      "reference": "art/textures/stone-v1/floor.png",
+      "prompt": "Use case: stylized-concept. Paint ONE square full-bleed opaque ALBEDO surface for Depths, a grounded dark dungeon crawler. Flat front-on orthographic texture, no perspective, object thickness, scene, objects, figures, text, labels, border, vignette or effects. Hand-painted worn material at full detail, not enlarged pixel art. Neutral even pigment colour, no baked directional shadows, highlights, ambient occlusion or light sources. Readable under warm torchlight. Aim exactly periodic opposite edges in stone geometry, joints and colour; anything crossing an edge continues opposite. No dominant centered motif. Preserve the reference's material/colour identity. Top-down cold grey worn prison paving, dirty mortar, sparse flattened ochre straw scraps and packed dusty dirt lodged in joints. Mostly visible broad worn square/rectangular stone slabs. One 2m by 2m surface, straw painted flat, no hay mound, props, bodies or blood. REQUIRED OUTPUT: square 1:1 canvas.",
+      "roughness": 0.98,
+      "specular": 0.1,
+      "generated_path": "C:\\Users\\jonat\\.codex\\generated_images\\01a14858-bf41-7241-a1a3-335ffc204971\\exec-952847f3-7366-458a-a55e-9baa9985f656.png",
+      "source": "art/textures/painted-batch1-v1/jail/jail-floor.png",
+      "sha256": "11f37a4d8579c1b412c7024d2c8f43eaaf0c9fcc637e6b7bbe1ff0132782aae3",
+      "reference_sha256": "20825584a789c4f212c5e918af776fa48281c2a269752c331a6e881bcc507cac",
+      "size": [
+        1254,
+        1254
+      ],
+      "seams": {
+        "left_right_mae": 5.837320574162679,
+        "top_bottom_mae": 6.402179691653376,
+        "status": "Claude minimum-error-cut repair/repeat approval pending"
+      },
+      "mapping_metres": [
+        2,
+        2
+      ]
+    },
+    {
+      "id": "jail-ceiling",
+      "area": "jail",
+      "role": "ceiling",
+      "reference": "art/textures/stone-v1/ceiling.png",
+      "prompt": "Use case: stylized-concept. Paint ONE square full-bleed opaque ALBEDO surface for Depths, a grounded dark dungeon crawler. Flat front-on orthographic texture, no perspective, object thickness, scene, objects, figures, text, labels, border, vignette or effects. Hand-painted worn material at full detail, not enlarged pixel art. Neutral even pigment colour, no baked directional shadows, highlights, ambient occlusion or light sources. Readable under warm torchlight. Aim exactly periodic opposite edges in stone geometry, joints and colour; anything crossing an edge continues opposite. No dominant centered motif. Preserve the reference's material/colour identity. Cold dark blue-grey overhead rough fitted stone plates, irregular angular broad faces and narrow dull mortar, old dust and subdued mineral weathering. One 2m by 2m flat overhead texture. No arches in perspective or shadows. REQUIRED OUTPUT: square 1:1 canvas.",
+      "roughness": 0.98,
+      "specular": 0.1,
+      "generated_path": "C:\\Users\\jonat\\.codex\\generated_images\\01a14858-bf41-7241-a1a3-335ffc204971\\exec-33669622-dd52-4013-8e26-d77ad8d7b06d.png",
+      "source": "art/textures/painted-batch1-v1/jail/jail-ceiling.png",
+      "sha256": "d66f8112d2b4d91fc649fab0fc67fb756b7b11ddf97bc1ca7715ea8db64ae6ac",
+      "reference_sha256": "eac4d5d1f0846f061d025face44e4eec480676e2353e776432134c36e88e9ae6",
+      "size": [
+        1254,
+        1254
+      ],
+      "seams": {
+        "left_right_mae": 4.313131313131313,
+        "top_bottom_mae": 3.9718234981392877,
+        "status": "Claude minimum-error-cut repair/repeat approval pending"
+      },
+      "mapping_metres": [
+        2,
+        2
+      ]
+    },
+    {
+      "id": "fortress-floor",
+      "area": "fortress",
+      "role": "floor",
+      "reference": "art/textures/fortress-v1/floor.png",
+      "prompt": "Use case: stylized-concept. Paint ONE square full-bleed opaque ALBEDO surface for Depths, a grounded dark dungeon crawler. Flat front-on orthographic texture, no perspective, object thickness, scene, objects, figures, text, labels, border, vignette or effects. Hand-painted worn material at full detail, not enlarged pixel art. Neutral even pigment colour, no baked directional shadows, highlights, ambient occlusion or light sources. Readable under warm torchlight. Aim exactly periodic opposite edges in stone geometry, joints and colour; anything crossing an edge continues opposite. No dominant centered motif. Preserve the reference's material/colour identity. Top-down broad irregular charcoal-brown worn paving slabs, chipped corners, ochre earth in narrow joints, slight scuffing and muted grime. One 2m by 2m footprint, no footprints, loose objects or blood. REQUIRED OUTPUT: square 1:1 canvas.",
+      "roughness": 0.96,
+      "specular": 0.13,
+      "generated_path": "C:\\Users\\jonat\\.codex\\generated_images\\01a14858-bf41-7241-a1a3-335ffc204971\\exec-b13f1509-ea38-4a24-b2c5-7f225d706a9f.png",
+      "source": "art/textures/painted-batch1-v1/fortress/fortress-floor.png",
+      "sha256": "483802e87645fa08e8fda3ca0f906f32bddaf3f233bdb3e1e7f44a5ca4b7692f",
+      "reference_sha256": "82a36850d25d41157d245cdce88da0a8b783b07058e0533699743c9752829907",
+      "size": [
+        1254,
+        1254
+      ],
+      "seams": {
+        "left_right_mae": 5.677299308878256,
+        "top_bottom_mae": 7.164274322169059,
+        "status": "Claude minimum-error-cut repair/repeat approval pending"
+      },
+      "mapping_metres": [
+        2,
+        2
+      ]
+    },
+    {
+      "id": "fortress-ceiling",
+      "area": "fortress",
+      "role": "ceiling",
+      "reference": "art/textures/fortress-v1/ceiling.png",
+      "prompt": "Use case: stylized-concept. Paint ONE square full-bleed opaque ALBEDO surface for Depths, a grounded dark dungeon crawler. Flat front-on orthographic texture, no perspective, object thickness, scene, objects, figures, text, labels, border, vignette or effects. Hand-painted worn material at full detail, not enlarged pixel art. Neutral even pigment colour, no baked directional shadows, highlights, ambient occlusion or light sources. Readable under warm torchlight. Aim exactly periodic opposite edges in stone geometry, joints and colour; anything crossing an edge continues opposite. No dominant centered motif. Preserve the reference's material/colour identity. Flat overhead texture of heavy aged dark brown horizontal wooden planks, broad coarse grain, worn uneven joints and occasional dark knot, muted umber tones. One 2m by 2m footprint. No inset ceiling scene, brackets, holes to sky, casts of shadows or metal fittings. REQUIRED OUTPUT: square 1:1 canvas.",
+      "roughness": 0.94,
+      "specular": 0.16,
+      "generated_path": "C:\\Users\\jonat\\.codex\\generated_images\\01a14858-bf41-7241-a1a3-335ffc204971\\exec-cedbaae3-3f8e-4e4d-bbda-94382e8ae1de.png",
+      "source": "art/textures/painted-batch1-v1/fortress/fortress-ceiling.png",
+      "sha256": "a7cf7e0687c01cc38b387d653a475aba7aebd70df0e83a6c629b7f5170861e2d",
+      "reference_sha256": "a3dd9253800551b5ac208bf076e45a7c49c912801b7549083d26a349a61a9d90",
+      "size": [
+        1254,
+        1254
+      ],
+      "seams": {
+        "left_right_mae": 5.892610313662945,
+        "top_bottom_mae": 6.666400850611377,
+        "status": "Claude minimum-error-cut repair/repeat approval pending"
+      },
+      "mapping_metres": [
+        2,
+        2
+      ]
+    },
+    {
+      "id": "execution-ceiling",
+      "area": "execution",
+      "role": "ceiling",
+      "reference": "art/source/jail-execution-sharp-v2/12-stained-masonry.png",
+      "prompt": "Use case: stylized-concept. Paint ONE square full-bleed opaque ALBEDO surface for Depths, a grounded dark dungeon crawler. Flat front-on orthographic texture, no perspective, object thickness, scene, objects, figures, text, labels, border, vignette or effects. Hand-painted worn material at full detail, not enlarged pixel art. Neutral even pigment colour, no baked directional shadows, highlights, ambient occlusion or light sources. Readable under warm torchlight. Aim exactly periodic opposite edges in stone geometry, joints and colour; anything crossing an edge continues opposite. No dominant centered motif. Preserve the reference's material/colour identity. Dark overhead masonry vault lining matching the cold charcoal-grey chipped blocks of the reference, broad rough rectangular stone courses with mineral soot and dusty burgundy-brown residual discoloration, little or NO blood. Flat unwrapped vault albedo, NOT a picture of an arch or room. One 2m by 2m ceiling footprint; no coffers, unique keystone, bones or props. REQUIRED OUTPUT: a square 1:1 image.",
+      "roughness": 0.96,
+      "specular": 0.12,
+      "generated_path": "C:\\Users\\jonat\\.codex\\generated_images\\01a14858-bf41-7241-a1a3-335ffc204971\\exec-0200ad42-886f-4b14-b864-20908f135448.png",
+      "source": "art/textures/painted-batch1-v1/execution/execution-ceiling.png",
+      "sha256": "c017a5373e5c0392b9fb6303a5675b34c6e1f32d6a7f0ab5eb8c0e1e5ba1239f",
+      "reference_sha256": "2cc2f45a475a455948405f3ece9089b490beedcd28e7b432be12a56442092bbd",
+      "size": [
+        1254,
+        1254
+      ],
+      "seams": {
+        "left_right_mae": 14.318979266347688,
+        "top_bottom_mae": 19.413343965975546,
+        "status": "Claude minimum-error-cut repair/repeat approval pending"
+      },
+      "mapping_metres": [
+        2,
+        2
+      ]
+    },
+    {
+      "id": "jail-wall-worn",
+      "area": "jail",
+      "role": "variant",
+      "reference": "art/textures/stone-v1/wall_worn.png",
+      "prompt": "Use case: precise-object-edit. Edit the attached NEW BASE surface, retaining its square 1:1 dimensions, every masonry course, lighting and colour. Do not change the OUTER QUARTER of the image on any side: it must meet the base wall at identical edges. Use case: stylized-concept. Paint ONE square full-bleed opaque ALBEDO surface for Depths, a grounded dark dungeon crawler. Flat front-on orthographic texture, no perspective, object thickness, scene, objects, figures, text, labels, border, vignette or effects. Hand-painted worn material at full detail, not enlarged pixel art. Neutral even pigment colour, no baked directional shadows, highlights, ambient occlusion or light sources. Readable under warm torchlight. Aim exactly periodic opposite edges in stone geometry, joints and colour; anything crossing an edge continues opposite. No dominant centered motif. Preserve the reference's material/colour identity. Preserve the NEW base wall's outer quarter on all sides and exact block courses, colour, mortar edge positions. Change central half only: broader spalling, eroded mortar and shallow weathered cracks on the cold grey stones. No new openings, symbols, blood or objects. Output a strictly SQUARE opaque full-bleed albedo painting, no extra views.",
+      "roughness": 0.96,
+      "specular": 0.12,
+      "new_base": "jail-wall",
+      "base_path": "C:\\Users\\jonat\\.codex\\generated_images\\01a14858-bf41-7241-a1a3-335ffc204971\\exec-363e0ec5-d3e2-4df2-a927-e2340dba9245.png",
+      "generated_path": "C:\\Users\\jonat\\.codex\\generated_images\\01a14858-bf41-7241-a1a3-335ffc204971\\exec-2eca2ffd-ec74-446b-99e0-dceff84ffec5.png",
+      "source": "art/textures/painted-batch1-v1/jail/jail-wall-worn.png",
+      "base_reference": "art/textures/painted-batch1-v1/jail/jail-wall.png",
+      "sha256": "fc03e304a8cd008146ff75a355c8b4456351c99aab9648cc0d2409d9551f4ce6",
+      "reference_sha256": "2a8e78e67d49def025db57f9f46701c326986234f49382c3f7bf6b9d81bffbec",
+      "base_reference_sha256": "d4eb97942176d8be8d93fd67ebe872c8ca81a0a61e6b7721f16be694f5dbd57a",
+      "size": [
+        1254,
+        1254
+      ],
+      "seams": {
+        "left_right_mae": 4.9024455077086655,
+        "top_bottom_mae": 9.76555023923445,
+        "status": "Claude minimum-error-cut repair/repeat approval pending"
+      },
+      "base_edge_mae": 3.4006512493354597,
+      "mapping_metres": [
+        2,
+        2.4
+      ]
+    },
+    {
+      "id": "fortress-wall-timber",
+      "area": "fortress",
+      "role": "variant",
+      "reference": "art/textures/fortress-v1/wall-timber.png",
+      "prompt": "Use case: precise-object-edit. Edit the attached NEW BASE surface, retaining its square 1:1 dimensions, every masonry course, lighting and colour. Do not change the OUTER QUARTER of the image on any side: it must meet the base wall at identical edges. Use case: stylized-concept. Paint ONE square full-bleed opaque ALBEDO surface for Depths, a grounded dark dungeon crawler. Flat front-on orthographic texture, no perspective, object thickness, scene, objects, figures, text, labels, border, vignette or effects. Hand-painted worn material at full detail, not enlarged pixel art. Neutral even pigment colour, no baked directional shadows, highlights, ambient occlusion or light sources. Readable under warm torchlight. Aim exactly periodic opposite edges in stone geometry, joints and colour; anything crossing an edge continues opposite. No dominant centered motif. Preserve the reference's material/colour identity. Preserve the NEW base wall's outer quarter on all sides and exact stone courses/mortar/edge colours. Add to central half only a battered dark oak vertical reinforcing post crossed by one stout horizontal tie, broad dark iron straps/rivets, all painted flat in surface. Timber ends disappear into masonry well before the outer quarter. Same 2m by 2.4m scale, no standalone door, window or plaque. Output a strictly SQUARE opaque full-bleed albedo painting, no extra views.",
+      "roughness": 0.94,
+      "specular": 0.15,
+      "new_base": "fortress-wall",
+      "base_path": "C:\\Users\\jonat\\.codex\\generated_images\\01a14858-bf41-7241-a1a3-335ffc204971\\exec-bfb7f1d1-95d2-497a-9714-9d47381684e6.png",
+      "generated_path": "C:\\Users\\jonat\\.codex\\generated_images\\01a14858-bf41-7241-a1a3-335ffc204971\\exec-84c0c6fa-7a36-4cc8-9c8d-16cd40829901.png",
+      "source": "art/textures/painted-batch1-v1/fortress/fortress-wall-timber.png",
+      "base_reference": "art/textures/painted-batch1-v1/fortress/fortress-wall.png",
+      "sha256": "40cf9ed78c8df1b447efd99e13963213c420897d1a8c5887dd5312ce1aad0b10",
+      "reference_sha256": "537f70893b720aaa62a970a127fd023faf9ddb752502d56198865b5551c4aa81",
+      "base_reference_sha256": "e0affaf29e2239c0c2a378ae8c0f4efac8a939ea989cd0638f7e4a1a7251512f",
+      "size": [
+        1254,
+        1254
+      ],
+      "seams": {
+        "left_right_mae": 6.690590111642743,
+        "top_bottom_mae": 24.198830409356724,
+        "status": "Claude minimum-error-cut repair/repeat approval pending"
+      },
+      "base_edge_mae": 2.926767676767677,
+      "mapping_metres": [
+        2,
+        2.4
+      ]
+    }
+  ]
+}
