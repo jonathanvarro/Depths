@@ -13,6 +13,11 @@ Format:
 
 ---
 
+## 2026-12-01 – Claude (safeguards audit, #188)
+- Did: audited the #188 checklist against the live game: `docs/safeguards-audit.md`. One real loophole fixed: retreating reset a fight (fresh or full-strength group), while kills before the retreat still paid purses, mastery, contract counts and journal kills. Now the room keeps only the starting group's survivors (summons and fled foes dropped); if none survive, it's clear. Owner decision: wanderers' purses ×0.34, chest gold doubled (common 6+4/floor, silver 20+10, gilded 60+24). Everything else was already safe (reasons in the doc). New `tools/safeguards_check.gd`.
+- Next: owner playtest; when the brainstorm items (spike, Echo, Gravewax, strain prayer) are built, follow the rules at the end of the audit.
+- Watch out: after a retreat, the remembered room counts as a set group, so a Scout no longer "hears it first" (they know you're there). Lairs, elites, gates, the King and the opening still reset as before.
+
 ## 2026-12-01 – Claude (Rest Area camp quest, #189)
 - Did: the Rest Area is bare until established: meagre fire (`data/events/refuge_bare.tres`), no store, no scouts' route; the Overlook's Mine target offers the way back to camp. Garran's Routes tab funds the camp (120 gold, coal ×3, spider silk ×2); builders Hob and Wenna follow the next expedition (HUD line above the cards), can be struck by blows aimed at the back row or reaching (35%), heal on any rest, and establish the camp on reaching the Rest Area. A death ends the escort (rehire 40 gold); a wipe loses them. New `tools/rest_camp_check.gd`; batch, damp_and_rest and the native cavern_live fixture updated for the new rule.
 - Next: owner playtest of the escort and the numbers. Builders have no art yet (text only); a later art task could add two worker figures following and a built-up Overlook.

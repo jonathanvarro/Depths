@@ -1890,8 +1890,7 @@ func _start_combat(cell: Vector2i, types: Array[EnemyType] = []) -> void:
 			_check_opening_exit()
 		CombatState.Result.RETREAT:
 			_party.locked = false
-			_map.triggered.erase(cell)  # they're still there, at full strength
-			_map_fight_over(false)
+			_after_retreat(state, cell)
 			_expedition.retreats += 1
 			if state.escaped:  # by moving, on the map (#171)
 				_show_message("You got away.")
@@ -1906,6 +1905,23 @@ func _start_combat(cell: Vector2i, types: Array[EnemyType] = []) -> void:
 		CombatState.Result.DEFEAT:
 			_end_expedition(Expedition.Ending.WIPED)
 	_fight_kind = ""
+
+
+## A retreat (#188): the dead stay dead. The room keeps only who survived
+## (wounds healed); if none of the starting group did, it's clear. Set
+## fights, lairs, elites and the opening keep their own rules.
+func _after_retreat(state, cell: Vector2i) -> void:
+	var left: Array[EnemyType] = state.survivors()
+	var remember: bool = _fight_kind == "" and not _in_opening and not (_engaged != null and _engaged.named != "")
+	if remember and left.is_empty():
+		_map_fight_over(true)  # all who started it are dead: the room is clear
+		return
+	if remember:
+		_map.fight_groups[cell] = left
+		if _engaged != null:
+			_engaged.types = left
+	_map.triggered.erase(cell)  # they're still there
+	_map_fight_over(false)
 
 
 # --- Experience (#47) ---------------------------------------------------
@@ -2795,12 +2811,18 @@ func _loot_purse(foe) -> void:
 		Sounds.play(self, "coins")
 
 
+## Wanderers carry a smaller purse (owner, 2026-12-01, #188): treasure is
+## found by exploring, not by waiting at the stairs for them.
+const WANDER_PURSE := 0.34
+
 ## Takes a beaten enemy's purse into the pack. Returns the coins.
 func _take_purse(foe) -> int:
 	var purse: Vector2i = foe.type.purse
 	if purse.y <= 0:
 		return 0
 	var coins := randi_range(purse.x, purse.y)
+	if _fight_kind == "wander":
+		coins = roundi(coins * WANDER_PURSE)
 	_party_state.supplies.gold += coins
 	_party_state.supplies.changed.emit()
 	_expedition.gold_found += coins

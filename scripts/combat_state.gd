@@ -288,8 +288,25 @@ var _snared_this_round := {}  # who's acting last now, for the card's mark
 var events: PackedStringArray = []
 
 
+## The kinds the fight started with, in order (foes[i] is base_types[i]):
+## summons join after them.
+var base_types: Array[EnemyType] = []
+
+
+## Who from the starting group is still standing (not fled), as their own
+## unscaled kinds: what a room holds after a retreat (#188: the dead stay
+## dead, so a retreat can't reset a fight for more purses and mastery).
+func survivors() -> Array[EnemyType]:
+	var left: Array[EnemyType] = []
+	for i in mini(base_types.size(), foes.size()):
+		if foes[i].is_alive() and not foes[i].fled:
+			left.append(base_types[i])
+	return left
+
+
 func _init(party_state, enemy_types: Array[EnemyType]) -> void:
 	party = party_state
+	base_types = enemy_types.duplicate()
 	rng.randomize()
 	var seen := {}
 	for type in enemy_types:

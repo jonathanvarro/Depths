@@ -1072,6 +1072,11 @@ Templates > Download and Install; already installed on the owner's PC).
   (Main `_wall_height()`). Fairy lights in `mine_life.gd`; rooted remains in
   `fungal_dressing._dress_remains`; `FoeView.model_pose` tries "wind_up"
   spellings and `MODEL_ALIASES`. `tools/hollows_creatures_check.gd`.
+- Safeguards (#188, 2026-12-01): `docs/safeguards-audit.md`. A retreat keeps
+  only the starting group's survivors (`CombatState.base_types`/`survivors`,
+  Main `_after_retreat`; set fights/lairs/elites/opening excluded); wanderers'
+  purses ×0.34 (`Main.WANDER_PURSE`); chest gold doubled (`ChestTiers.LOOT`).
+  `tools/safeguards_check.gd`.
 - Rest Area camp (#189, 2026-12-01): CampState `rest_camp` (BARE/FUNDED/
   ESTABLISHED), `fund_rest_camp`, `builders` (escort dicts, saved),
   `set_out_builders`/`builders_after_fight`/`builders_arrived`/`builders_home`,

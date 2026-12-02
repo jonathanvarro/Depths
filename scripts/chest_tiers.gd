@@ -29,9 +29,10 @@ const HOARD_EVENT := "res://data/events/chest_%s_hoard.tres"
 
 ## What each tier adds on top of the chest's own contents.
 const LOOT := {
-	"common": {"find_chance": 0.35, "gold": 3, "gold_per_floor": 2},
-	"silver": {"finds": [1], "gold": 10, "gold_per_floor": 5, "trinket": 0.35},
-	"gold": {"finds": [2, 1], "gold": 30, "gold_per_floor": 12, "trinket": 0.7},
+	# Gold doubled (owner, 2026-12-01, #188): exploring pays better than farming wanderers.
+	"common": {"find_chance": 0.35, "gold": 6, "gold_per_floor": 4},
+	"silver": {"finds": [1], "gold": 20, "gold_per_floor": 10, "trinket": 0.35},
+	"gold": {"finds": [2, 1], "gold": 60, "gold_per_floor": 24, "trinket": 0.7},
 }
 ## The old containers keep their own kinds of loot (owner, 2026-11-22),
 ## below a chest's: by event file name, a chance of one more thing from the
