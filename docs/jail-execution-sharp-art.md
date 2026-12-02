@@ -9,18 +9,20 @@ prompts, dimensions, input/output SHA-256 hashes and framing iterations are in
 The owner accepted the six earlier role concepts, explicitly preferring the
 original references' spikes and elongated sharp metal, and commissioned this
 revision followed by Execution Halls dressing and blood surfaces. These new
-paintings await visual review; they are source art, not approved models or
+paintings are owner-approved source art; they are not approved models or
 live game assets. The six earlier PNGs are retained unchanged as before/after
-references. No character has been assigned dialogue, hostility or a new identity.
+references. Owner feedback confirms The Executioner's name and special-boss
+role for the Jail area and The Caged's hostile undead direction. False King's
+identity/dialogue remain undecided.
 
 | Source | Revision / purpose |
 | --- | --- |
-| Shackled | Low reaching adult prisoner; sharp yoke ends and cuff flanges. |
+| Shackled | Low reaching diseased/undead adult prisoner; ashen mottled skin, grime, sharp yoke ends and cuff flanges. |
 | Gaoler | Compact goblin guard; shield spikes, pointed helm and pauldrons. Shield left, cleaver right. |
 | Goblin Overseer | Lean prison authority; long pointed cell-bar staff finial and metal fittings. |
-| Caged Witness | Quiet seated adult; tall narrow head cage with long outward crown points. |
+| The Caged | Owner-approved hostile skeletal undead encounter; hunched standing pose, reaching hand and tall spiked head cage. |
 | False King | Proud elderly prisoner; elongated crown prongs, pointed half-mask, stocks and downward blade. |
-| Headsman | Massive apron-clad executioner; tall sharp iron hood, shoulder spikes and broad pointed axe. |
+| The Executioner | Owner-approved Jail special boss, formerly labelled Headsman. Massive build, tall sharp hood/axe and cadaverous grey-green skin. |
 | Execution block | Stained oak block, neck-rest recess, iron straps and stable feet. |
 | Gallows frame | Whole braced fixture, pointed iron caps and one simplified rope/noose. |
 | Pike fixture | Three fixed long lancet pikes on one integral stand. |
@@ -41,6 +43,34 @@ Generated alpha may contain tiny quantisation values; do not flatten onto black.
 
 ## Conversion handoff
 
+### Owner feedback, 2026-12-01
+
+The Shackled silhouette was accepted but the skin read too clean/healthy.
+The selected revision adds cold ash-grey/yellow-green mottling, bruised joints,
+dark veins, small dry lesions, wasted tendons and ingrained dirt. The previous
+sharp source remains linked in the gallery, unchanged. New source PNGs and
+exact prompts are in art/source/jail-execution-sharp-v3; selected hashes are
+also checked by the pack's generation.json. The owner has approved the new skin
+tones and all selected artwork on 2026-12-01.
+
+The owner replaced the passive Caged Witness direction with **The Caged**, a
+hostile horror encounter. The approved revision has a weathered skull inside
+the tall pointed cage, skeletal/decaying limbs, a hunched standing stance and
+one reaching hand. The stool is removed. The non-hostile conversation proposal
+is superseded, not a remaining design decision. Enemy stats/moves and live
+bindings are later integration work; no rescue/recruitment quest is implied.
+
+The owner has named the former Headsman **The Executioner**, the Jail area's
+special boss. The existing route plan puts the Execution Halls lair off the Jail;
+this art feedback does not relocate it. The new skin study tests muted corpse-grey
+with a green cast, bruising and disease while retaining the boss's powerful mass.
+The owner approved that skin treatment. The current live placeholder calls him
+a goblin; the approved cadaverous appearance does not define new undead combat
+rules. Historical filenames/record IDs keep headsman and caged-witness for
+provenance; use The Executioner and The Caged as the current character names.
+Live display-name/copy and model bindings still need the coordinated integration
+pass. The five regional equipment pictures are separate.
+
 Coordinate one production pass with Claude; do not build a parallel duplicate.
 For props, use the current local generation workflow and verify object-alpha
 mask polarity. Retain raw foundations and editable Blender masters separately.
@@ -52,9 +82,9 @@ shared opaque materials and mobile draw/triangle budgets remain production work.
 
 Character sources are appearance references. Reconstruction alone does not
 deliver a rig or animation. Follow the existing animation/base contracts for
-anatomy, separate weapons/shield, seated contact, authored clips, floor origin
-and explicit cached fades. Normal bodies must remain opaque. Resolve the
-Witness's cage clearance and hand/stocks interaction before rigging.
+anatomy, separate weapons/shield, authored clips, floor origin and explicit
+cached fades. Normal bodies must remain opaque. Resolve The Caged's standing
+cage/hand clearance and False King's hand/stocks interaction before rigging.
 No metric heights or movement envelopes are approved by these paintings.
 
 ## Blood surfaces
@@ -103,7 +133,7 @@ and verifies all images, category filters, earlier plates, repeat previews,
 light/dark backgrounds and desktop/phone overflow. Runtime/GPU/iPhone testing
 belongs to later model/material integration.
 
-Delivery verification: 145 source/reference/hash/alpha/framing checks, 15
+Delivery verification: 148 source/reference/hash/alpha/framing checks, 15
 headless gallery checks and all 10 catalogue regressions pass. All sixteen
 selected masters and six earlier plates were visually inspected. Private
 gallery captures: build/local-execution-art-v2. No visible browser was opened.

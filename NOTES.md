@@ -13,6 +13,12 @@ Format:
 
 ---
 
+## 2026-12-01 – ChatGPT (owner-approved Jail character feedback, #339 / PR #340)
+- Decision: owner approves selected source art, diseased/undead Shackled skin, cadaverous grey-green Executioner skin and The Caged's new hostile skeletal direction. The Executioner is the confirmed name and Jail special boss, replacing Headsman as the current display name. The existing Execution Halls lair remains off the Jail; no route move requested.
+- Did: three built-in image_gen revisions in art/source/jail-execution-sharp-v3; exact prompts/reference/output hashes retained. The Caged now stands hunched and reaches beneath the spiked head cage; skull replaces living face, stool removed. The passive witness/conversation proposal is superseded. Selected sixteen-piece gallery and registry updated; older sources retained unchanged and linked. No models/live enemy rules or bindings changed.
+- Next: one coordinated conversion/rigging/integration pass with Claude using these approved sources, including live names/copy. Keep The Caged hostile; do not restore the prisoner conversation proposal. Current runtime Executioner placeholder is a goblin; appearance approval does not define new undead combat rules. False King's story role remains open. Blood tile seam repair still required before runtime tiling.
+- Validation: 148 source checks, 15 headless gallery checks and 10 catalogue regressions pass. Review: art/concepts/jail-execution-sharp-v2/inspector.html; handoff: docs/jail-execution-sharp-art.md. Owner model review/physical iPhone remain later.
+
 ## 2026-12-01 – ChatGPT (sharper Jail/Execution source art, #339)
 - Did: six character revisions restore long tapered metal and spikes; five modular Execution props (block, gallows, pikes, rack, gutter), two opaque blood/stone albedo candidates and three alpha decals. Built-in image_gen originals/prompts/reference and output hashes in art/source/jail-execution-sharp-v2. Six accepted older plates retained unchanged. Gallery: art/concepts/jail-execution-sharp-v2/inspector.html; handoff: docs/jail-execution-sharp-art.md. Added sixteen truthful source-stage catalogue records. No models, live bindings, rules or arena layout changed.
 - Next: owner source/style review, then one coordinated Claude conversion pass; character anatomy/rig/held props require the existing animation contracts. Preserve long spike silhouettes with solid deliberate geometry; check cage, rope loop, rack separation and gutter cavity. Keep normal bodies opaque. Avoid duplicate parallel modelling (#337/#338 decision).

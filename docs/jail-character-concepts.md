@@ -1,5 +1,13 @@
 # Jail and Execution Halls character concepts
 
+Owner feedback, 2026-12-01: the historical Headsman label below is now
+**The Executioner**, the Jail area's special boss. See the selected
+[diseased/undead Shackled revision and Executioner skin study](jail-execution-sharp-art.md).
+The owner has replaced Caged Witness with **The Caged**, a hostile skeletal
+undead encounter. New skin tones and The Caged's revised direction are approved.
+The role table below describes the historical plates, retained unchanged;
+it does not override the selected revisions in the linked handoff.
+
 The owner supplied eight visual references and endorsed the proposed role
 allocation, then requested original concept art. Six draft plates are retained
 in `art/concepts/jail-execution-v1`. Review `inspector.html`; exact prompts,

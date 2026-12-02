@@ -1,0 +1,102 @@
+{
+  "issue": 339,
+  "pr": 340,
+  "method": "built-in image_gen",
+  "date": "2026-12-01",
+  "approval": "Owner approved selected source artwork, new skin tones and hostile The Caged direction on 2026-12-01",
+  "assets": [
+    {
+      "id": "01-shackled",
+      "title": "Shackled · diseased undead revision",
+      "category": "character",
+      "transparent": true,
+      "reference": "E:\\GitHub\\Depths\\build\\execution-art-checkout\\art\\source\\jail-execution-sharp-v2\\01-shackled.png",
+      "prompt": "Use case: precise-object-edit. Edit target: the attached Shackled character. Preserve the powerful accepted silhouette EXACTLY: crouching long-forearmed adult humanoid, sack-covered face, sharply spiked timber shoulder yoke, short pointed iron wrist cuffs, rough modest knee-length cloth and one ankle weight on short chunky chain. Preserve coherent anatomy of two arms/two legs and five fingers each hand. Change ONLY exposed body condition and surface wear to unmistakably diseased UNDEAD. The current figure looks too clean and healthy: replace warm pink healthy skin with cold ashen grey, sickly desaturated yellow-green mottling, bruised purple pooling at joints, dark branching superficial veins, a few small dry crusted lesions, blackened nails and ingrained filth. Make forearms/shoulders subtly more wasted and tendon-bound, hands skeletal, but keep pose/proportions and bony crouching strength. No exposed viscera or large open wounds, no cartoon zombie, no glow. Dirty sweat-darkened cloth and sack, grime under cuffs and around ankles. Retain fine grounded painterly material quality and readable dark fantasy form, matte skin, rusty iron, charcoal brown timber, oatmeal rags. One WHOLE uncropped character in one three-quarter view on TRUE transparent alpha. Every spike tip, foot, finger and weight fully visible with at least 5 percent clear margin on all sides. No background, scenery, ground plane, ground shadow, gradient halo, text, scale figure, inset, second view, flames, mist or magical effects.",
+      "generated_path": "C:\\Users\\jonat\\.codex\\generated_images\\01a14858-bf41-7241-a1a3-335ffc204971\\exec-479717ba-e33a-4ffc-9ca4-8d000fec6263.png",
+      "source": "art/source/jail-execution-sharp-v3/01-shackled-diseased.png",
+      "status": "source_art_approved",
+      "sha256": "ba6558580ee2dead448746123c928c9e442bc80d7889ac30df622618b1eda720",
+      "reference_workspace": "art/source/jail-execution-sharp-v2/01-shackled.png",
+      "reference_sha256": "6b2557c059734e732e2cc27033ffbc91f31cdd068497f7ba7cf801e5e93b0a06",
+      "image_size": [
+        1536,
+        1024
+      ],
+      "alpha_bbox_gt8": [
+        180,
+        9,
+        1363,
+        1017
+      ],
+      "supersedes_source": "art/source/jail-execution-sharp-v2/01-shackled.png",
+      "review_note": "Owner approved diseased/undead skin and source",
+      "approval": {
+        "by": "owner",
+        "date": "2026-12-01",
+        "scope": "2D source art and selected character appearances; not models or combat rules"
+      }
+    },
+    {
+      "id": "04-caged-witness",
+      "title": "The Caged",
+      "category": "character",
+      "transparent": true,
+      "reference": "E:\\GitHub\\Depths\\build\\execution-art-checkout\\art\\source\\jail-execution-sharp-v2\\04-caged-witness.png",
+      "prompt": "Use case: precise-object-edit. Use the attached character as a reference for its tall spiked iron head cage, worn prison coat, shackles and material quality. REIMAGINE its role from passive seated human witness into THE CAGED, a hostile skeletal UNDEAD Jail encounter. ONE whole full-body adult undead creature in a single three-quarter view. Remove stool completely. Change pose to standing with bent knees, hunched shoulders and an ominous forward lean, weight planted on both feet; one bony hand reaching toward the viewer and the other clawlike hand gripping an outer cage bar. Coherent skeleton anatomy, exactly two arms/two legs and five fingers on each hand. The head is a clearly recognizable weathered yellow-grey human SKULL inside the cage, hollow deep black sockets, exposed teeth and crooked slightly open jaw; no living human face or hair. Tall narrow cylindrical iron cage with long severe lancet-pointed crown uprights, thick iron collar and broad attachment roots; preserve conspicuous elongated sharp metal. Filthy torn dark umber knee-length coat over rough oatmeal prisoner rags and decayed grey-green scraps of skin, skeletal wrists/hands, worn wrapped feet with exposed bony toes. Short heavy rusty cuffs and one short broken ankle chain, no floating chains or thin fringe. Readable gothic dungeon horror, tangible grounded painterly materials, cold bone and matte cadaverous skin, dark rust and grime, no shiny collectible aesthetic. No fresh injury scene, blood spray or viscera, no glowing eyes or magic effects. Whole creature completely UNCROPPED, all spike tips, fingertips, feet and chain within generous at least 5 percent clear margin. TRUE transparent alpha background, no backdrop, gradient halo, ground plane, cast ground shadow, scenery, scale figure, text, labels, extra objects, rear view or second figure. Entire assembled subject suitable as a local 3D foundation; no separate skull beside it.",
+      "generated_path": "C:\\Users\\jonat\\.codex\\generated_images\\01a14858-bf41-7241-a1a3-335ffc204971\\exec-32b7bb0d-e4f2-4160-927d-d94fdc81bdce.png",
+      "source": "art/source/jail-execution-sharp-v3/04-the-caged-undead.png",
+      "status": "source_art_approved",
+      "sha256": "b0fbcb37067c24246fedab86306fb1c9e788054ae8c527f34c662a44c280df7c",
+      "reference_workspace": "art/source/jail-execution-sharp-v2/04-caged-witness.png",
+      "reference_sha256": "ae68b75a8ced8f69343d74a593dafc3dae970be12f2368ccdc4408a919f82a59",
+      "image_size": [
+        1024,
+        1536
+      ],
+      "alpha_bbox_gt8": [
+        93,
+        7,
+        898,
+        1522
+      ],
+      "supersedes_source": "art/source/jail-execution-sharp-v2/04-caged-witness.png",
+      "review_note": "Owner approved The Caged as hostile skeletal undead",
+      "approval": {
+        "by": "owner",
+        "date": "2026-12-01",
+        "scope": "2D source art and selected character appearances; not models or combat rules"
+      }
+    },
+    {
+      "id": "06-headsman",
+      "title": "The Executioner · undead skin study",
+      "category": "character",
+      "transparent": true,
+      "reference": "E:\\GitHub\\Depths\\build\\execution-art-checkout\\art\\source\\jail-execution-sharp-v2\\06-headsman.png",
+      "prompt": "Use case: precise-object-edit. Edit target: the attached massive executioner boss character, now called THE EXECUTIONER. Preserve EXACT accepted silhouette, massive working strength and gear: tall tapered sharp iron hood with side flanges and narrow grille, broad shoulders and two deliberate long shoulder spikes, coarse shoulder mantle, oxblood-stained leather apron, belt, boots, gloves and one huge broad pointed two-handed axe held low across body. Preserve anatomy, strong arms, coherent hand grips and all metal design. This is a SKIN PALETTE STUDY: replace healthy pink/tan exposed arms and upper chest with diseased UNDEAD flesh, cold corpse-grey with muted desaturated green undertone, patchy yellowed pallor, purplish bruised veins, a few small dry crusted lesions and embedded soot. Clearly cadaverous without losing boss mass; thick dead powerful muscle rather than skinny zombie or bloated comic monster. No bright goblin green, no change into orc/goblin, no exposed viscera/large wounds. Worn matte skin, no bright specular skin sheen or eye glow. Keep existing leather, iron and blood palette, high quality grounded painterly dark fantasy. SINGLE whole uncropped character in one three-quarter view on TRUE alpha transparency, no background, scenery, ground plane or shadow, gradient halo, labels/text, scale figures, other views, flames/glow/mist. Keep complete axe haft/blade, boots and tallest hood tip inside generous 5 percent clear margin on EVERY side. No lettering in picture.",
+      "generated_path": "C:\\Users\\jonat\\.codex\\generated_images\\01a14858-bf41-7241-a1a3-335ffc204971\\exec-5e97b37c-d5e7-4697-96d9-13ed944811b2.png",
+      "source": "art/source/jail-execution-sharp-v3/06-executioner-undead-study.png",
+      "status": "source_art_approved",
+      "sha256": "46af46b440db85807c43659475041a31befa70fc8f392ce0db7b5038b97f5ee0",
+      "reference_workspace": "art/source/jail-execution-sharp-v2/06-headsman.png",
+      "reference_sha256": "d254e2d39c82978c4bf53104c1227fb06f920a86d4133b862b6ea1ff1f1ee7ad",
+      "image_size": [
+        1024,
+        1536
+      ],
+      "alpha_bbox_gt8": [
+        13,
+        8,
+        1016,
+        1529
+      ],
+      "supersedes_source": "art/source/jail-execution-sharp-v2/06-headsman.png",
+      "review_note": "Owner approved The Executioner name, Jail boss role and undead skin",
+      "approval": {
+        "by": "owner",
+        "date": "2026-12-01",
+        "scope": "2D source art and selected character appearances; not models or combat rules"
+      }
+    }
+  ]
+}

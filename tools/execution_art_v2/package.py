@@ -3,6 +3,7 @@ import argparse
 import hashlib
 import html
 import json
+import posixpath
 import shutil
 from pathlib import Path
 from PIL import Image, ImageStat
@@ -52,7 +53,7 @@ for r in data['assets']:
             prior['source'] = iteration.relative_to(ROOT).as_posix()
             prior['sha256'] = digest(iteration)
             r['reference_workspace'] = prior['source']
-        elif r.get('reference'):
+        elif r.get('reference') and not r.get('reference_workspace'):
             r['reference_workspace'] = 'art/concepts/jail-execution-v1/' + Path(r['reference']).name
         if r.get('reference_workspace'):
             r['reference_sha256'] = digest(ROOT / r['reference_workspace'])
@@ -62,7 +63,7 @@ for r in data['assets']:
     if ingest:
         r['image_size'] = list(im.size)
     check(list(im.size) == r['image_size'], 'Recorded dimensions: ' + r['id'])
-    check(bool(r['prompt']) and 'pending' in r['status'], 'Prompt and source-review stage: ' + r['id'])
+    check(bool(r['prompt']) and ('pending' in r['status'] or r['status'] == 'source_art_approved'), 'Prompt and source-review stage: ' + r['id'])
     if r.get('reference_workspace'):
         check(digest(ROOT / r['reference_workspace']) == r['reference_sha256'], 'Reference hash: ' + r['id'])
     if r.get('original_generation'):
@@ -97,7 +98,7 @@ for r in data['assets']:
         if ingest:
             r['seam_review'] = seam
         check(r['seam_review'] == seam, 'Recorded seam diagnostics: ' + r['id'])
-    src = '../../source/jail-execution-sharp-v2/' + target.name
+    src = posixpath.relpath(r['source'], GALLERY.relative_to(ROOT).as_posix())
     comparison = ''
     if r['category'] == 'character':
         old = '../jail-execution-v1/' + r['id'] + '.png'
@@ -106,7 +107,16 @@ for r in data['assets']:
     if r['category'] == 'surface':
         repeat = f'<details><summary>2 × 2 tiling review — candidate only</summary><div class="repeat" style="background-image:url({src})"></div><p>Not certified seamless. Review/repair boundary blocks and stains before runtime tiling.</p></details>'
     label = {'character':'Character revision · conversion review pending','prop':'Single prop source · conversion review pending','surface':'Opaque albedo candidate · seam review pending','decal':'Alpha decal master · material review pending'}[r['category']]
+    if r['status'] == 'source_art_approved':
+        label = {'character':'Approved character source · conversion next','prop':'Approved prop source · conversion next','surface':'Approved albedo art · seam repair required','decal':'Approved alpha decal art · material integration next'}[r['category']]
+    if r.get('review_note'):
+        label += ' · ' + html.escape(r['review_note'])
+    if r.get('supersedes_source'):
+        previous = posixpath.relpath(r['supersedes_source'], GALLERY.relative_to(ROOT).as_posix())
+        comparison += f'<p><a href="{previous}">Previous sharp revision (retained)</a></p>'
     cards.append(f'<article data-category="{r["category"]}"><h2>{html.escape(r["title"])}</h2><p>{label}</p><a href="{src}"><img class="master" src="{src}" alt="{html.escape(r["title"])} new source master"></a>{comparison}{repeat}<details><summary>Exact prompt and provenance</summary><p>{html.escape(r["prompt"])}</p><p>SHA-256: <code>{r["sha256"]}</code></p></details></article>')
+for r in data.get('retained_selections', []):
+    check(digest(ROOT / r['source']) == r['sha256'], 'Earlier sharp source unchanged: ' + r['id'])
 if ingest:
     MANIFEST.write_text(json.dumps(data, indent=2, ensure_ascii=False)+'\n', encoding='utf-8')
 SOURCE.mkdir(parents=True, exist_ok=True)
@@ -115,6 +125,6 @@ GALLERY.mkdir(parents=True, exist_ok=True)
 (GALLERY / '.gdignore').touch()
 page = '''<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Depths · Sharper Jail and Execution Halls art</title><style>
 *{box-sizing:border-box}body{max-width:1450px;margin:auto;padding:24px;background:#151916;color:#e6dcc6;font:17px/1.5 system-ui}h1,h2{font-family:Georgia;font-weight:400;color:#d2b37a}h2{margin:0}main{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,350px),1fr));gap:18px}article{min-width:0;background:#222823;padding:18px;border:1px solid #746a4c}img{width:100%;height:360px;object-fit:contain;background:#343d35}a{color:#dbc18e}button,select{min-height:44px;padding:8px;font:inherit;color:inherit;background:#303b32;border:1px solid #847654}summary{cursor:pointer;min-height:44px}details p{font-size:14px;white-space:pre-wrap;overflow-wrap:anywhere}code{overflow-wrap:anywhere}body.light img{background:#cbc6b8}.repeat{height:400px;background-size:50% 50%;background-repeat:repeat}[hidden]{display:none}
-</style><header><h1>Sharper Jail / Execution Halls</h1><p>Six character revisions, five modular props and five blood-surface masters. Original 2D source proposals for review and local conversion. The earlier character plates are retained below each revision.</p><p><a href="../../../docs/jail-execution-sharp-art.md">Conversion and surface handoff</a> · <a href="../../source/jail-execution-sharp-v2/generation.json">Exact prompts and hashes</a></p><label>Show <select id="category"><option value="">All 16 pieces</option><option value="character">Characters · 6</option><option value="prop">Props · 5</option><option value="surface">Albedo candidates · 2</option><option value="decal">Alpha decals · 3</option></select></label> <button id="backdrop">Switch preview background</button></header><main>'''+''.join(cards)+'''</main><script>document.querySelector('#category').onchange=e=>document.querySelectorAll('article').forEach(a=>a.hidden=!!e.target.value&&a.dataset.category!==e.target.value);document.querySelector('#backdrop').onclick=()=>document.body.classList.toggle('light');</script></html>'''
+</style><header><h1>Sharper Jail / Execution Halls</h1><p>Six character revisions, five modular props and five blood-surface masters. Owner-approved 2D source art for local conversion. The earlier character plates are retained below each revision.</p><p><a href="../../../docs/jail-execution-sharp-art.md">Conversion and surface handoff</a> · <a href="../../source/jail-execution-sharp-v2/generation.json">Exact prompts and hashes</a></p><label>Show <select id="category"><option value="">All 16 pieces</option><option value="character">Characters · 6</option><option value="prop">Props · 5</option><option value="surface">Albedo candidates · 2</option><option value="decal">Alpha decals · 3</option></select></label> <button id="backdrop">Switch preview background</button></header><main>'''+''.join(cards)+'''</main><script>document.querySelector('#category').onchange=e=>document.querySelectorAll('article').forEach(a=>a.hidden=!!e.target.value&&a.dataset.category!==e.target.value);document.querySelector('#backdrop').onclick=()=>document.body.classList.toggle('light');</script></html>'''
 (GALLERY / 'inspector.html').write_text(page, encoding='utf-8', newline='\n')
 print(f'EXECUTION_ART {checks} checks passed; {GALLERY / "inspector.html"}')
