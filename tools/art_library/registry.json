@@ -8,11 +8,12 @@
         "Abandoned Mines",
         "Goblin Fortress"
       ],
-      "source": "art/source/backlog96-v1/goblin-stash.png",
-      "thumbnail": "art/props/cave-events-v1/goblin-stash.png",
+      "source": "art/source/stash-city-v1/goblin-stash-closed.png",
+      "thumbnail": "art/source/stash-city-v1/goblin-stash-closed.png",
       "priority": 1,
-      "action": "repaint_then_model",
-      "notes": "Live closed/empty container. Local TripoSG foundation exists in build/local-goblin-stash-v1; review only. Simplify bundle cords/frayed flaps before another generation, or hand-clean the existing mesh. Preserve searched state. See docs/local-3d-generation.md."
+      "action": "model_from_source",
+      "notes": "#343 supplies simplified closed and searched references. Reuse one cairn/post/cache foundation and author bag states; paintings are not registered geometry. Current scene and existing raw TripoSG trial remain unchanged. See docs/stash-city-source-art.md.",
+      "thumbnail_role": "Repainted source proposal, not a model render"
     },
     {
       "id": "prop.ancient-stonework",
@@ -731,6 +732,138 @@
       "action": "none",
       "priority": 40,
       "notes": "#334 source; converted 2026-12-01 to art/dressing/regional-variety-v1/waterworks-mooring-post.tscn (1200 triangles, floor mount). Placement: scripts/static_dressing_variety.gd regional pools."
+    },
+    {
+      "id": "city.structure.source.city-doorway-frame",
+      "name": "City doorway frame and lintel",
+      "category": "props",
+      "regions": [
+        "Buried City"
+      ],
+      "status": "source",
+      "format": "Source painting",
+      "scene": null,
+      "models": [],
+      "aliases": [],
+      "source": "art/source/stash-city-v1/city-doorway-frame.png",
+      "thumbnail": "art/source/stash-city-v1/city-doorway-frame.png",
+      "thumbnail_role": "New three-quarter source proposal, not a model render",
+      "review": "art/concepts/stash-city-v1/inspector.html",
+      "manifest": "art/source/stash-city-v1/generation.json",
+      "approval": "Source requested; new artwork/model review remains. Proposed dimensions are not measured.",
+      "action": "model_from_source",
+      "priority": 44,
+      "notes": "#343 source only. Claude coordinates conversion/fitting; frame/leaf/step must share a production aperture. No live binding or game rule. See docs/stash-city-source-art.md."
+    },
+    {
+      "id": "city.structure.source.city-door-leaf",
+      "name": "City house door leaf",
+      "category": "props",
+      "regions": [
+        "Buried City"
+      ],
+      "status": "source",
+      "format": "Source painting",
+      "scene": null,
+      "models": [],
+      "aliases": [],
+      "source": "art/source/stash-city-v1/city-door-leaf.png",
+      "thumbnail": "art/source/stash-city-v1/city-door-leaf.png",
+      "thumbnail_role": "New three-quarter source proposal, not a model render",
+      "review": "art/concepts/stash-city-v1/inspector.html",
+      "manifest": "art/source/stash-city-v1/generation.json",
+      "approval": "Source requested; new artwork/model review remains. Proposed dimensions are not measured.",
+      "action": "model_from_source",
+      "priority": 44,
+      "notes": "#343 source only. Claude coordinates conversion/fitting; frame/leaf/step must share a production aperture. No live binding or game rule. See docs/stash-city-source-art.md."
+    },
+    {
+      "id": "city.structure.source.city-doorstep",
+      "name": "City worn doorstep",
+      "category": "props",
+      "regions": [
+        "Buried City"
+      ],
+      "status": "source",
+      "format": "Source painting",
+      "scene": null,
+      "models": [],
+      "aliases": [],
+      "source": "art/source/stash-city-v1/city-doorstep.png",
+      "thumbnail": "art/source/stash-city-v1/city-doorstep.png",
+      "thumbnail_role": "New three-quarter source proposal, not a model render",
+      "review": "art/concepts/stash-city-v1/inspector.html",
+      "manifest": "art/source/stash-city-v1/generation.json",
+      "approval": "Source requested; new artwork/model review remains. Proposed dimensions are not measured.",
+      "action": "model_from_source",
+      "priority": 44,
+      "notes": "#343 source only. Claude coordinates conversion/fitting; frame/leaf/step must share a production aperture. No live binding or game rule. See docs/stash-city-source-art.md."
+    },
+    {
+      "id": "city.structure.source.city-fallen-masonry",
+      "name": "Fallen street masonry",
+      "category": "props",
+      "regions": [
+        "Buried City"
+      ],
+      "status": "source",
+      "format": "Source painting",
+      "scene": null,
+      "models": [],
+      "aliases": [],
+      "source": "art/source/stash-city-v1/city-fallen-masonry.png",
+      "thumbnail": "art/source/stash-city-v1/city-fallen-masonry.png",
+      "thumbnail_role": "New three-quarter source proposal, not a model render",
+      "review": "art/concepts/stash-city-v1/inspector.html",
+      "manifest": "art/source/stash-city-v1/generation.json",
+      "approval": "Source requested; new artwork/model review remains. Proposed dimensions are not measured.",
+      "action": "model_from_source",
+      "priority": 44,
+      "notes": "#343 source only. Claude coordinates conversion/fitting; frame/leaf/step must share a production aperture. No live binding or game rule. See docs/stash-city-source-art.md."
+    },
+    {
+      "id": "city.structure.source.city-dry-fountain",
+      "name": "City dry fountain",
+      "category": "props",
+      "regions": [
+        "Buried City"
+      ],
+      "status": "source",
+      "format": "Source painting",
+      "scene": null,
+      "models": [],
+      "aliases": [],
+      "source": "art/source/stash-city-v1/city-dry-fountain.png",
+      "thumbnail": "art/source/stash-city-v1/city-dry-fountain.png",
+      "thumbnail_role": "New three-quarter source proposal, not a model render",
+      "review": "art/concepts/stash-city-v1/inspector.html",
+      "manifest": "art/source/stash-city-v1/generation.json",
+      "approval": "Source requested; new artwork/model review remains. Proposed dimensions are not measured.",
+      "action": "model_from_source",
+      "priority": 44,
+      "notes": "#343 source only. Claude coordinates conversion/fitting; frame/leaf/step must share a production aperture. No live binding or game rule. See docs/stash-city-source-art.md."
+    },
+    {
+      "id": "city.structure.source.city-boundary-stone",
+      "name": "City boundary stone",
+      "category": "props",
+      "regions": [
+        "Buried City"
+      ],
+      "status": "source",
+      "format": "Source painting",
+      "scene": null,
+      "models": [],
+      "aliases": [],
+      "source": "art/source/stash-city-v1/city-boundary-stone.png",
+      "thumbnail": "art/source/stash-city-v1/city-boundary-stone.png",
+      "thumbnail_role": "New three-quarter source proposal, not a model render",
+      "review": "art/concepts/stash-city-v1/inspector.html",
+      "manifest": "art/source/stash-city-v1/generation.json",
+      "approval": "Source requested; new artwork/model review remains. Proposed dimensions are not measured.",
+      "action": "model_from_source",
+      "priority": 44,
+      "notes": "#343 source only. Claude coordinates conversion/fitting; frame/leaf/step must share a production aperture. No live binding or game rule. See docs/stash-city-source-art.md."
     }
   ],
   "deliveries": [

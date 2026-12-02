@@ -255,6 +255,12 @@ Flower Knight. No model or gameplay replacement is delivered in this concept tas
 
 ## 13. Buried City — beyond the Sappers' bridge (added 2026-11-27)
 
+Source-art delivery #343 now supplies frame/lintel, door leaf, doorstep, fallen
+masonry, dry fountain and boundary stone: [gallery and conversion handoff](stash-city-source-art.md).
+These are new 2D proposals for model production, not live replacements. Existing
+relief/niche/incision sources remain reusable. Owner explicitly wants City
+equipment icons to wait for a specific item list; no gear is defined by this art.
+
 Reached only by crossing the chasm a full Sapper party bridges in the Black
 Reservoir (#305's first formation gate). Built so far (Claude): area `city`
 (depth 7), a street-grid floor (`scripts/city_generator.gd`: streets, one

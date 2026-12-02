@@ -59,6 +59,16 @@ Templates > Download and Install; already installed on the owner's PC).
 
 ## Project structure
 
+- #343 adds eight source proposals in art/source/stash-city-v1: closed/searched
+  goblin stash (simple solid leather/straps and fixed bone), and six City
+  structures (frame/lintel, door leaf, step, fallen masonry, dry fountain,
+  boundary stone). Exact built-in prompts and immutable hashes retained.
+  Review: art/concepts/stash-city-v1/inspector.html; docs/stash-city-source-art.md.
+  No models or live bindings. Frame/leaf/step need a shared measured aperture;
+  stash states need one common model, not independent matched reconstructions.
+  Owner explicitly says WAIT for a specific City item list before equipment
+  icons; none generated or bound. Claude coordinates later conversion.
+
 - #334 supplies nine original single-object source paintings for regional
   dressing in `art/source/regional-dressing-v1`: Hollows cup/bole/pendant lobe,
   Jail ration bowl/headrest/blanket, waterworks ceramic elbow/fish trap/mooring
