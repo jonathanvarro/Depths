@@ -49,7 +49,7 @@ func run() -> void:
 		check(material.detail_blend_mode == BaseMaterial3D.BLEND_MODE_MUL, "Cave grain multiplication")
 		check(material.uv2_world_triplanar and material.uv2_triplanar, "World-space cave grain")
 		check(material.albedo_texture.get_size() == Vector2(256, 256), "Small shared atlas")
-		check(material.texture_filter == BaseMaterial3D.TEXTURE_FILTER_NEAREST_WITH_MIPMAPS, "Crisp material filter")
+		check(material.texture_filter == BaseMaterial3D.TEXTURE_FILTER_LINEAR_WITH_MIPMAPS and material.detail_albedo.resource_path.ends_with("painted-grain-v1/grain.png"), "Smooth filter and the shared 512 px painted grain (#350)")
 	var scene_triangles := {}
 	for index in app.props.size():
 		var triangles := 0

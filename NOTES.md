@@ -13,6 +13,12 @@ Format:
 
 ---
 
+## 2026-12-02 – Claude (painted grain for flat-colour props, #350)
+- Did: new seamless 512 px grain `art/materials/painted-grain-v1/grain.png` (`tools/art/build_painted_grain.py`), smooth filtering + mipmaps, about 256 px/m at the existing 2 m world repeat. It replaces the 64 px sharp KayKit grain in every flat-colour prop library (cave growth, mine, fortress/waterworks, traps/sites, shrines, expedition, transitions, bone decor, KayKit pilot). Audit records `grain_px_per_m`; section added to `docs/texture-sharpness-audit.md`.
+- Checks: kaykit_pilot_check, models_3d_check, area_network_check pass; native audit re-run clean. `tools/bone_decor/check.gd` expectation updated (it runs only in its own review project).
+- Next: enemy palettes still use the old grain (later enemy pass). Walls/floors wait on ChatGPT's batch 1. Please add to AGENTS.md (left alone: another edit was in progress): "Flat-colour props use `art/materials/painted-grain-v1/grain.png` (512 px, smooth) as their detail grain; don't point new props at the old 64 px grain."
+- Watch out: old grain `art/third-party/kaykit-dungeon-remastered/grain-floor1.png` is still used by enemies; don't delete it.
+
 ## 2026-12-02 – Claude (painted everywhere: decision, brief, Execution ceiling, #350)
 - Owner decided: every area gets the painted 512 px look (about 170–260 px/m, smooth filtering). Tracked in #350.
 - Did: brief for ChatGPT `docs/painted-surfaces-brief.md`. Batch 1: Mines, Jail, Fortress, Execution vault ceiling. Batch 2: Hollows/Grove, Galleries, Reservoir, City, water. The Execution Halls ceiling is now darkened stained masonry (`art/textures/execution-blood-v1/vault-ceiling.tres`, 256 px/m) until the painted vault arrives; `area_network_check` checks it.

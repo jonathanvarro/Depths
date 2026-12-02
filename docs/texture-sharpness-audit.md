@@ -85,3 +85,18 @@ the outliers. That direction contradicts the recent art and isn't the recommenda
 
 Characters, creatures, the camp painting and the interface are not covered here; this audit is the
 3D world.
+
+## Update: flat-colour props now use a painted grain (2026-12-02, #350)
+
+The palette-swatch props keep their flat colours but are multiplied by a shared grain laid over
+them in world space (one repeat per 2 m). That grain was a 64 px sharp KayKit texture, about
+32 px/m, which is why these props matched the old pixel tier. It is now
+`art/materials/painted-grain-v1/grain.png`: a seamless 512 px greyscale grain (soft mottling,
+fine grain, speckle and a few pits, same average brightness as before) with smooth filtering and
+mipmaps, about **256 px/m**. Made by `tools/art/build_painted_grain.py` (seeded, reproducible).
+
+Swapped in the shared materials of cave-growth-3d-v1, mine-3d-v1, fortress-waterworks-3d-v1,
+traps-sites-3d-v1, shrine-events-3d-v1, expedition-3d-v1, transitions-3d-v1, bone-decor-v1 (both
+materials) and the KayKit pilot (`scripts/kaykit_pilot.gd`). No models, scenes, colours or hashes
+changed. The audit now records `grain_px_per_m` for these rows. Enemy palettes (combat roster,
+field creatures, named leaders, rat) still use the old grain; they move with a later enemy pass.

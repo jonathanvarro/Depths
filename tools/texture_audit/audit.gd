@@ -19,6 +19,12 @@ func _material(mi: MeshInstance3D, s: int) -> Material:
 	var m := mi.get_surface_override_material(s)
 	return m if m else mi.mesh.surface_get_material(s)
 
+## Texture pixels per metre of a world-space multiplied grain (detail layer), or 0.
+func _grain_px(m: Material) -> float:
+	if m is BaseMaterial3D and m.detail_enabled and m.detail_albedo and m.uv2_triplanar and m.uv2_world_triplanar:
+		return m.detail_albedo.get_width()*m.uv2_scale.x
+	return 0.0
+
 ## [texture, uv_scale, filter, kind] for a material.
 func _texture_of(m: Material) -> Array:
 	if m is StandardMaterial3D or m is ORMMaterial3D:
@@ -78,7 +84,7 @@ func measure(main) -> Dictionary:
 			var tex: Texture2D=t[0]
 			var key:=role+" | "+(m.resource_path if m.resource_path!="" else m.resource_name)
 			var g: Dictionary=groups.get(key,{"role":role,"material":m.resource_path if m.resource_path!="" else m.resource_name,"kind":t[3],"filter":t[2],
-				"texture":tex.resource_path if tex else "","texture_px":[tex.get_width(),tex.get_height()] if tex else [],"instances":0,"world_m2":0.0,"px_area":0.0,"verts":0,"vertex_colour":false})
+				"texture":tex.resource_path if tex else "","texture_px":[tex.get_width(),tex.get_height()] if tex else [],"grain_px_per_m":_grain_px(m),"instances":0,"world_m2":0.0,"px_area":0.0,"verts":0,"vertex_colour":false})
 			g.instances+=1; g.world_m2+=ar[0]; g.verts+=ar[2]; g.vertex_colour=g.vertex_colour or ar[3]
 			if tex:
 				var px: float=float(tex.get_width()*tex.get_height())*t[1].x*t[1].y
