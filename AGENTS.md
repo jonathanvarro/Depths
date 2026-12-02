@@ -1197,7 +1197,8 @@ Templates > Download and Install; already installed on the owner's PC).
   `tools/push_and_items_check.gd`.
   Executioner fight (owner playtest, 2026-12-02): `EnemyType.windups`,
   `CombatState.WINDUPS` (step left/right/back or Brace; `Foe.extra_marks`,
-  `marks()`), field action Shove (`unit_shove`, `Intent.PINNED`, `spiked`),
+  `marks()`, sweeps hit his own: `_cleave`), walking into a foe shoves it
+  (`unit_shove(dir)`, `CombatScreen.field_shove`, `Intent.PINNED`, `spiked`),
   lair arena only (Main `_arena_fight`/`_field_hold`), sidesteps `step_left`/
   `step_right` (Q/E, pad). `tools/execution_fight_check.gd`;
   `docs/jail-and-execution-direction.md`.

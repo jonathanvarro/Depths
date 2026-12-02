@@ -13,6 +13,11 @@ Format:
 
 ---
 
+## 2026-12-02 – Claude (Executioner follow-up: shove by walking, cleaving, no wall rule)
+- Did: owner's notes on the fight. No Shove button: walking into a foe on the map (any movement key) is the shove and the party's action (before, it only bumped). His wind-ups no longer avoid walls: positioning is the player's job. His sweep hits any of his own goblins standing on a marked tile.
+- Checks: `tools/execution_fight_check.gd` 50 pass with native captures; push_and_items, map_fights, safeguards, area_network, fortress, named_elites pass.
+- Next: owner plays it again; remaining playtest notes in `docs/jail-and-execution-direction.md`.
+
 ## 2026-12-02 – Claude (the Executioner's fight: wind-ups, Shove, arena, sidesteps)
 - Did: from the owner's playtest. His heavy blow is now one of four wind-ups (step left, step right, back away, or Brace), the swept tiles marked red and the answer named; Shove (new field action) drives the foe ahead back a cell, and onto a spiked wall pins it for two turns taking double damage (works on any foe); in a lair the boss fights only inside the arena and goes back to his post if you leave; Q/E and pad buttons sidestep; the danger edge is a wide fading red glow. Renamed "The Headsman" to "Executioner" (file id unchanged). Details: `docs/jail-and-execution-direction.md`.
 - Checks: `tools/execution_fight_check.gd` 44 pass (native captures in `build/local-execution-fight-v1`); push_and_items, map_fights, area_network, safeguards, rows, fortress, hollows_creatures, city_temple, named_elites, early_floor_view, quest_sites, jail_key and the Halls' live check pass. Private Execution save rebuilt.

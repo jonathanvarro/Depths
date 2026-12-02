@@ -84,16 +84,28 @@ func run() -> void:
 		var expected := [state.party_cell, left, right, back].filter(func(c): return c not in safe)
 		check("%s: it sweeps every tile but the answer" % kind, foe.windup == kind and marked.size() == expected.size() and expected.all(func(c): return c in marked), [kind, marked])
 		check("%s: its words say what to do" % kind, CombatState.intent_text(foe) == CombatState.WINDUPS[kind][0])
-	var walled = board(headsman, {left: true})
-	var ever_left := false
-	for i in 60:
-		ever_left = ever_left or wind_up(walled) == "left"
-	check("an answer into rock is never asked for", not ever_left)
 	var boxed = board(headsman, {left: true, right: true, back: true})
-	var only := {}
-	for i in 30:
-		only[wind_up(boxed)] = true
-	check("boxed in, the only wind-up is the one you Brace for", only.keys() == ["brace"], only.keys())
+	var any := {}
+	for i in 60:
+		any[wind_up(boxed)] = true
+	check("walls don't change his choice: positioning is the party's own risk", any.size() == 4, any.keys())
+
+	# His sweep cuts his own side on the swept tiles.
+	var crowd = CombatState.new(party_of(2), [sure, brute, brute] as Array[EnemyType])
+	crowd.field = true
+	crowd.party_cell = Vector2i(4, 4)
+	crowd.facing = Vector2i.UP
+	crowd.open_cell = func(c: Vector2i) -> bool: return true
+	crowd.foes[0].cell = Vector2i(4, 3)
+	crowd.foes[1].cell = Vector2i(3, 4)  # on the party's left
+	crowd.foes[2].cell = Vector2i(5, 3)  # beside him: never swept
+	wind_up(crowd, "back")
+	crowd.party_cell = Vector2i(4, 5)  # the right answer
+	var before_hp: int = crowd.foes[1].health
+	var cut: Dictionary = crowd.enemy_act(crowd.foes[0])
+	check("a goblin on a swept tile takes the blow", crowd.foes[1].health < before_hp and not cut.get("cleaved", []).is_empty(), cut.get("text"))
+	check("...one off the swept tiles doesn't", crowd.foes[2].health == crowd.foes[2].type.max_health)
+	check("...and the party that stepped clear is untouched", cut.get("dodged", false))
 
 	# Landing: the answer is safe; anywhere else it lands.
 	for kind: String in ["left", "right", "back"]:
@@ -129,7 +141,7 @@ func run() -> void:
 	var boss = spiked_state.foes[0]
 	boss.intent = CombatState.Intent.RECOVER
 	var health: int = boss.health
-	var shove: Dictionary = spiked_state.unit_shove()
+	var shove: Dictionary = spiked_state.unit_shove(Vector2i.UP)
 	check("a foe catching its breath always goes; onto spikes it's pinned", shove["pinned"] and boss.pinned == CombatState.PINNED_TURNS and boss.health == health - CombatState.SHOVE_SPIKE_DAMAGE, shove["text"])
 	check("...its plan is to hang there, marking nothing", boss.intent == CombatState.Intent.PINNED and boss.marked_cells().is_empty())
 	var hero: Companion = spiked_state.party.members[0]
@@ -173,7 +185,12 @@ func run() -> void:
 	check("set and ready, the Executioner rarely budges", budged > 50 and budged < 160, budged)
 	var none = board(headsman)
 	none.foes[0].cell = Vector2i(6, 6)
-	check("no one ahead: nothing to shove", none.unit_shove()["foe"] == null)
+	check("no one there: nothing to shove", none.unit_shove(Vector2i.UP)["foe"] == null)
+	var side = board(headsman)
+	side.foes[0].cell = Vector2i(5, 4)
+	side.foes[0].intent = CombatState.Intent.RECOVER
+	shove = side.unit_shove(Vector2i.RIGHT)
+	check("sidestepping into a foe shoves it sideways", shove["moved"] and side.foes[0].cell == Vector2i(6, 4))
 
 	# --- Getting away ----------------------------------------------------------
 	var two = CombatState.new(party_of(2), [headsman, brute] as Array[EnemyType])
@@ -261,5 +278,25 @@ func run() -> void:
 		for f in 30: await process_frame
 		await RenderingServer.frame_post_draw
 		root.get_texture().get_image().save_png(out_dir.path_join("fight-panel.png"))
+		if live:
+			# Walk into whichever foe stands beside the party.
+			var beside = live.foes[0]
+			var front: Vector2i = main._party.cell + Vector2i.UP
+			if live.living_foes().all(func(f): return f.cell != front) and map.is_passable(front):
+				beside.cell = front  # he steps up to the party
+				main._lift_field_foes()
+			else:
+				for f in live.living_foes():
+					if absi(f.cell.x - main._party.cell.x) + absi(f.cell.y - main._party.cell.y) == 1:
+						beside = f
+			check("someone stands beside the party to shove", beside != null, [main._party.cell, live.foes.map(func(f): return f.cell)])
+			if beside:
+				beside.intent = CombatState.Intent.RECOVER  # off balance: it always goes
+				var was: Vector2i = beside.cell
+				var hp: int = beside.health
+				var answer: String = main._party.step_check.call(was)
+				for f in 90: await process_frame
+				check("walking into a foe is a shove, the party's action", answer == "shove", answer)
+				check("...and it moves it, pins it or slams it", beside.cell != was or beside.pinned > 0 or beside.health < hp, [was, beside.cell, beside.health, main._message_label.text])
 	print("EXECUTION_FIGHT ", checks, " failures=", fails)
 	quit(0 if fails == 0 else 1)

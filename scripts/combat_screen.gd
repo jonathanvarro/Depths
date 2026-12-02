@@ -188,6 +188,15 @@ func field_stepped() -> void:
 		_action_chosen.emit({"kind": "step"})
 
 
+## The party walked into a foe (owner, 2026-12-02): that's a shove, its
+## action this round. Returns false when it isn't the party's turn.
+func field_shove(dir: Vector2i) -> bool:
+	if not awaiting_field_action:
+		return false
+	_action_chosen.emit({"kind": "shove", "dir": dir})
+	return true
+
+
 func _field_foes_turn() -> void:
 	var order: Array = _state.living_foes()
 	order.sort_custom(func(a, b): return a.type.initiative > b.type.initiative)
@@ -238,7 +247,7 @@ func _field_action(action: Dictionary) -> void:
 			for o in _state.unit_shoot(target):
 				await _show_attack(o["hero"], target, o)
 		"shove":
-			outcome = _state.unit_shove()
+			outcome = _state.unit_shove(action.get("dir", Vector2i.ZERO))
 			var pushed = outcome["foe"]
 			if pushed != null:
 				var at := _foe_point(pushed)
@@ -285,7 +294,7 @@ func _update_field_buttons() -> void:
 		return
 	for button: Button in _field_buttons.get_children():
 		match button.text:
-			"Strike", "Shove":
+			"Strike":
 				button.disabled = _state.foe_ahead() == null
 			"Shoot":
 				button.disabled = _state.shooters(_target).is_empty()
@@ -559,6 +568,14 @@ func _enemy_action(foe) -> void:
 		# A lamp-eater drinks the light (#141's pop, over the held light).
 		_fx.icon(Vector2(size.x * 0.66, size.y * 0.78), LIGHT_DRAINED, 56.0)
 	_show_enemy_outcome(foe, intent, outcome, was_webbed)
+	for cut in outcome.get("cleaved", []):  # his sweep caught his own (owner, 2026-12-02)
+		var other = cut[0]
+		_fx.slash(_foe_point(other), true)
+		_fx.number(_foe_point(other) + Vector2(70, -50), str(cut[1]), CombatFx.COLOR_DAMAGE, CombatFx.NUMBER_SIZE, 0.12)
+		if other.is_alive():
+			_play(other, "hurt", 0.35)
+		else:
+			_fade_out(other)
 	_refresh()
 	await get_tree().create_timer(0.5).timeout
 
@@ -1296,7 +1313,7 @@ func _build() -> void:
 	# stairs, a door shut behind you, or out of their sight.
 	# No Wait in a fight (owner, 2026-11-25: it adds little next to Brace);
 	# Wait stays on the exploration pad, where a beat passes.
-	for spec in [["Strike", "strike"], ["Shove", "shove"], ["Shoot", "shoot"], ["Brace", "brace"], ["Cast", "cast"], ["Item", ""]]:
+	for spec in [["Strike", "strike"], ["Shoot", "shoot"], ["Brace", "brace"], ["Cast", "cast"], ["Item", ""]]:
 		var button := _button(spec[0])
 		var kind: String = spec[1]
 		if kind == "cast":
@@ -1308,7 +1325,6 @@ func _build() -> void:
 			button.pressed.connect(func(): _action_chosen.emit({"kind": kind}))
 		_field_buttons.add_child(button)
 	var tips := {"Strike": "Your front row strikes the enemy you face. Turning is free.",
-		"Shove": "Your front row shoves the enemy you face back a step. One catching its breath always goes; onto a spiked wall, it hangs there helpless.",
 		"Shoot": "Your back row's reach attacks the chosen enemy, along the line you face.",
 		"Brace": "Everyone defends: heavy blows are turned aside.",
 		"Cast": "Your Acolyte prays: a few casts each trip."}

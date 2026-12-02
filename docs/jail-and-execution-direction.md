@@ -87,14 +87,19 @@ Still to do (owner's notes, in their order):
   of four, each marking the tiles it sweeps around the party (relative to the party facing him)
   and naming its answer in the intent line: cut across your right (step left), across your left
   (step right), low and wide (back away), or a shoulder charge through everything (Brace).
-  Never the same twice running; an answer into rock or a foe is never asked for. A committed
+  Never the same twice running. It ignores the walls: standing with rock at your side or back
+  is the party's own risk (owner, 2026-12-02). A committed
   wind-up swings whatever the party does, so a step the wrong way still takes it. Bracing
   turns aside only the charge; against the others it softens the blow as a normal guard.
-- **Shove** (field action, `CombatState.unit_shove`): the front row drives the foe ahead back a
-  cell. A brute catching its breath always goes; set and ready, big foes (threat 10+, or
+  The sweep hits his own goblins too: any other foe on a marked tile takes a heavy blow
+  (`CombatState._cleave`).
+- **Shove** (`CombatState.unit_shove(dir)`): no button (owner, 2026-12-02): walking into a foe
+  on the map, with any movement key, is the party's action and drives it a cell that way
+  (Main's field `step_check` -> `CombatScreen.field_shove`). A brute catching its breath always goes; set and ready, big foes (threat 10+, or
   shovers) budge 25% of the time, others 70%. Open floor: it staggers back. Rock: 2 damage.
   A spiked wall: 5 damage and it hangs there, pinned (`Intent.PINNED`) for two of its turns,
-  doing nothing and taking double from every blow. Works on any foe on the map.
+  doing nothing and taking double from every blow. Works on any foe on the map; before,
+  walking into a foe only bumped.
   The Execution Halls get 10 spiked faces (`Spikes.MOST_IN`), mostly round the arena.
 - **The arena** (Main `_arena_fight`, `_field_hold`, `ARENA_LEAVE`): in a lair's boss fight
   the boss and his guards fight only inside the arena room. Step out and they hold; stay out
@@ -106,5 +111,5 @@ Still to do (owner's notes, in their order):
   way in) that fades in when you stand on a marked tile, in place of the thin border.
 - His name is now **Executioner** (`data/enemies/headsman.tres`; the file keeps its id).
 
-Check: `tools/execution_fight_check.gd` (44 checks; with an output folder on the hidden
+Check: `tools/execution_fight_check.gd` (50 checks; with an output folder on the hidden
 desktop it also captures a wind-up and the real fight panel).

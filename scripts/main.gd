@@ -2649,7 +2649,8 @@ func _begin_field_fight(state, leader_cell: Vector2i) -> void:
 		if not _combat.awaiting_field_action:
 			return "busy"
 		if _occupied(state).has(target):
-			return "blocked_by_foe"
+			# Walking into a foe shoves it (owner, 2026-12-02): the party's action.
+			return "shove" if _combat.field_shove(target - _party.cell) else "blocked_by_foe"
 		return ""
 
 

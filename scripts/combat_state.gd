@@ -476,6 +476,19 @@ func plan(foe: Foe) -> void:
 		_wind_up(foe)
 
 
+## A wind-up sweeps its tiles whoever stands there (owner, 2026-12-02): any
+## other foe on them takes the blow too. Returns [[Foe, damage], ...].
+func _cleave(foe: Foe) -> Array:
+	var out := []
+	for other in living_foes():
+		if other != foe and foe.marks(other.cell):
+			var damage := rng.randi_range(foe.type.damage_min, foe.type.damage_max) * HEAVY_MULTIPLIER
+			damage = maxi(1, damage - other.type.armour)
+			other.health = maxi(0, other.health - damage)
+			out.append([other, damage])
+	return out
+
+
 ## The party's left and right, standing where it does and facing `foe`.
 func _sides(foe: Foe) -> Array[Vector2i]:
 	var toward := foe.cell - party_cell
@@ -484,17 +497,9 @@ func _sides(foe: Foe) -> Array[Vector2i]:
 	return [Vector2i(toward.y, -toward.x), Vector2i(-toward.y, toward.x)]
 
 
-## Whether the party could step from where it stands into `cell`.
-func _can_step_to(cell: Vector2i) -> bool:
-	if open_cell.is_valid() and not open_cell.call(cell):
-		return false
-	if linked_cell.is_valid() and not linked_cell.call(party_cell, cell):
-		return false
-	return not living_foes().any(func(f: Foe): return f.cell == cell)
-
-
-## Picks one of WINDUPS whose answer is open (never the same twice running)
-## and marks the tiles it sweeps.
+## Picks one of WINDUPS (never the same twice running) and marks the tiles it
+## sweeps. It doesn't care where the walls are: standing with rock at your
+## side or back is the party's own risk (owner, 2026-12-02).
 func _wind_up(foe: Foe) -> void:
 	var sides := _sides(foe)
 	var left: Vector2i = party_cell + sides[0]
@@ -504,10 +509,8 @@ func _wind_up(foe: Foe) -> void:
 	var safe := {"left": left, "right": right, "back": back}
 	var choices: Array[String] = []
 	for kind: String in WINDUPS:
-		if kind != foe.last_windup and (kind == "brace" or _can_step_to(safe[kind])):
+		if kind != foe.last_windup:
 			choices.append(kind)
-	if choices.is_empty():
-		choices.append("brace")
 	var kind: String = choices[rng.randi_range(0, choices.size() - 1)]
 	foe.windup = kind
 	foe.last_windup = kind
@@ -1117,14 +1120,19 @@ func unit_strike() -> Array:
 	return outcomes
 
 
-## Shove (owner playtest, 2026-12-02): the front row puts its shoulders
-## into the foe ahead. Returns {"foe", "moved", "pinned", "damage", "text"};
+## Shove (owner playtest, 2026-12-02): walking into a foe on the map puts the
+## front row's shoulders into it, driving it the way the party stepped. Returns {"foe", "moved", "pinned", "damage", "text"};
 ## an empty "foe" when there's no one ahead. A brute catching its breath
 ## always goes; big foes otherwise rarely. Behind it: open floor (it staggers
 ## back a cell), rock (it slams into it) or spikes (it hangs there, pinned).
-func unit_shove() -> Dictionary:
+func unit_shove(dir := Vector2i.ZERO) -> Dictionary:
+	if dir == Vector2i.ZERO:
+		dir = facing
 	var out := {"foe": null, "moved": false, "pinned": false, "damage": 0, "text": ""}
-	var foe := foe_ahead()
+	var foe: Foe = null
+	for f in living_foes():
+		if f.cell == party_cell + dir and (not linked_cell.is_valid() or linked_cell.call(party_cell, f.cell)):
+			foe = f
 	if foe == null or not party.living_members().any(func(h: Companion): return hero_in_front(h) and not is_grabbed(h)):
 		return out
 	out["foe"] = foe
@@ -1134,14 +1142,14 @@ func unit_shove() -> Dictionary:
 	if not off_balance and rng.randf() >= chance:
 		out["text"] = "You throw your weight into the %s. It doesn't budge." % who
 		return out
-	var behind := foe.cell + facing
+	var behind := foe.cell + dir
 	var open: bool = (not open_cell.is_valid() or open_cell.call(behind)) and (not linked_cell.is_valid() or linked_cell.call(foe.cell, behind)) 			and not living_foes().any(func(f: Foe): return f.cell == behind) and behind != party_cell
 	out["from"] = foe.cell
 	if open:
 		foe.cell = behind
 		out["moved"] = true
 		out["text"] = "You drive the %s back a step." % who
-	elif spiked.is_valid() and spiked.call(foe.cell, facing):
+	elif spiked.is_valid() and spiked.call(foe.cell, dir):
 		foe.health = maxi(0, foe.health - SHOVE_SPIKE_DAMAGE)
 		foe.pinned = PINNED_TURNS
 		out["pinned"] = true
@@ -1237,6 +1245,10 @@ func enemy_act(foe: Foe) -> Dictionary:
 		seen_moves[foe].append(acted)
 	var standing: Array = party.members.filter(func(h): return h.is_alive())
 	var outcome := _carry_out(foe)
+	var cleaved: Array = outcome.get("cleaved", [])
+	if not cleaved.is_empty() and not outcome.get("dodged", false):
+		outcome["text"] = str(outcome.get("text", "")) + " The sweep carves into %s too!" % " and ".join(cleaved.map(func(c): return "the " + c[0].name.to_lower()))
+		_check_end()
 	foe.turns += 1
 	if foe.is_alive() and foe.elite == "" and floor_depth >= taste_from and standing.any(func(h): return not h.is_alive()):
 		var was_name := foe.name.to_lower()
@@ -1462,12 +1474,16 @@ func _carry_out(foe: Foe) -> Dictionary:
 	var heavy := foe.intent == Intent.HEAVY
 	var reaching := foe.intent == Intent.REACH
 	var thrusting := foe.intent == Intent.THRUST
+	var cleaved := _cleave(foe) if heavy and field and foe.windup != "" else []
 	if field and foe.marked_cell != Vector2i(-1, -1) and not foe.marks(party_cell):
 		var missed := "The %s's %s smashes into the empty stone where you stood." % [foe.name.to_lower(), "lunge" if reaching else "blow"]
+		if not cleaved.is_empty():
+			missed = "The %s's blow misses you and carves into %s!" % [foe.name.to_lower(), " and ".join(cleaved.map(func(c): return "the " + c[0].name.to_lower()))]
 		foe.marked_cell = Vector2i(-1, -1)
-		return {"target": null, "hit": false, "damage": 0, "injury": null, "text": missed, "dodged": true}
+		_check_end()
+		return {"target": null, "hit": false, "damage": 0, "injury": null, "text": missed, "dodged": true, "cleaved": cleaved}
 	var target := _choose_target(foe)
-	var outcome := {"target": target, "hit": false, "damage": 0, "injury": null}
+	var outcome := {"target": target, "hit": false, "damage": 0, "injury": null, "cleaved": cleaved}
 	if target == null:
 		return outcome
 	var on_builder := _hit_escort(foe, target, reaching or thrusting)
