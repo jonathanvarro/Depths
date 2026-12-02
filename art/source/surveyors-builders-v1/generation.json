@@ -1,0 +1,94 @@
+{
+  "method": "built-in image_gen",
+  "date": "2026-12-02",
+  "scope": "2D source concepts only; owner review and coordinated conversion pending",
+  "assets": [
+    {
+      "id": "surveyors-climb-unsecured",
+      "name": "Surveyors’ climb — old pegs",
+      "kind": "prop",
+      "prompt": "Use case: stylized-concept. Original dark grounded fantasy source painting for Depths, prepared for local image-to-3D reconstruction. Exactly ONE whole subject, uncropped and centered in ONE three-quarter view, generous clear transparent margins on every side. Genuine transparent alpha background. Detailed but restrained hand-painted worn materials, crisp readable broad construction, neutral even illumination that explains solid forms. No scenery, ground plane, plinth, cast shadow, figure for scale, extra subjects, insets, turnaround panels, captions, text, watermark, flame, glow, smoke, mist or magic. Keep dangling ropes, hair, fringe and cloth edges simple and solid. Subject: one tall narrow self-contained broken grey cavern rock wall module containing an old surveyors' climbing route. A shallow thick slab-like natural rock fragment, noticeably taller than wide, rough chipped outer silhouette, a narrow jagged vertical fissure running upward through its middle. Crack is recessed dark rock, not a doorway or black painted stripe. Six substantial iron climbing pegs driven into alternate sides of the fissure, staggered at usable-looking hand/foot intervals; most are rusted and two are broken short, no floating pegs. A few small shallow scratched chevron survey marks cut directly beside the pegs, not writing or magical symbols. Muted cold grey slate rock, brown mineral staining and sparse old ochre survey traces, rusty dark iron. Surviving stout upper iron eye anchor near the top. The wall fragment alone, no freestanding floor, trail, chest, ropes, ladders, vegetation, people or other props. Show enough side thickness and bevelled broken top/bottom to explain a solid wall-mounted object. This is a climb UP a tight rock crack, not a horizontal pass-through or staircase. Full upper anchor and lowest peg visible.",
+      "generated_path": "C:/Users/jonat/.codex/generated_images/01a14858-bf41-7241-a1a3-335ffc204971/exec-fb920f50-be45-4fcb-92e9-9ec2c8497adf.png",
+      "source": "art/source/surveyors-builders-v1/surveyors-climb-unsecured.png",
+      "approval": "pending owner review",
+      "handoff": "One wall-mounted climb foundation; match the existing Cavern cell/floor/ceiling envelope. Existing gate rules remain authoritative.",
+      "sha256": "cb2eb98c858898ffa722b70619b895d0cf3945d2033c7326f673a243849727cd",
+      "image_size": [
+        1024,
+        1536
+      ],
+      "alpha_bbox_gt8": [
+        207,
+        9,
+        774,
+        1527
+      ]
+    },
+    {
+      "id": "surveyors-climb-secured",
+      "name": "Surveyors’ climb — secured rope",
+      "kind": "prop",
+      "reference": "art/source/surveyors-builders-v1/surveyors-climb-unsecured.png",
+      "reference_generated": "C:/Users/jonat/.codex/generated_images/01a14858-bf41-7241-a1a3-335ffc204971/exec-fb920f50-be45-4fcb-92e9-9ec2c8497adf.png",
+      "prompt": "Use case: precise-object-edit. Edit the supplied Surveyors' climb painting to show the SAME rock module after the route has been secured. Keep the identical outer rock silhouette, crack, viewpoint, iron ring, all six pegs including two broken stubs, scratch marks, colours, lighting, whole-object framing and true transparent background. Add only ONE stout plain ochre hemp climbing rope tied securely through the existing upper iron ring with a compact simple knot, hanging in a very gentle curve down the right side of the central crack to end just above the bottom rock edge. One short tucked end, no frayed strands, tangles, coils, floor, scenery, people, labels, additional equipment or extra views. Rope clear of the surviving peg tops so those still read as holds; substantial solid rope silhouette for reconstruction. No glow, effects, cast shadow or background. This is an appearance state of the same object, not a redesign.",
+      "generated_path": "C:/Users/jonat/.codex/generated_images/01a14858-bf41-7241-a1a3-335ffc204971/exec-fac2e9fe-411a-41de-994f-6b0e85def08d.png",
+      "source": "art/source/surveyors-builders-v1/surveyors-climb-secured.png",
+      "approval": "pending owner review",
+      "handoff": "Appearance reference for the same foundation plus one separately authored rope. Do not independently reconstruct two states or imply repaired pegs.",
+      "sha256": "08bd9da6789cafbe9295844b6a47cad33641ab5475ef0520cc86865597ac2e04",
+      "reference_sha256": "cb2eb98c858898ffa722b70619b895d0cf3945d2033c7326f673a243849727cd",
+      "image_size": [
+        1024,
+        1536
+      ],
+      "alpha_bbox_gt8": [
+        203,
+        7,
+        780,
+        1529
+      ]
+    },
+    {
+      "id": "hob",
+      "name": "Hob — builder concept",
+      "kind": "character",
+      "prompt": "Use case: stylized-concept. Original dark grounded fantasy source painting for Depths, prepared for local image-to-3D reconstruction. Exactly ONE whole subject, uncropped and centered in ONE three-quarter view, generous clear transparent margins on every side. Genuine transparent alpha background. Detailed but restrained hand-painted worn materials, crisp readable broad construction, neutral even illumination that explains solid forms. No scenery, ground plane, plinth, cast shadow, figure for scale, extra subjects, insets, turnaround panels, captions, text, watermark, flame, glow, smoke, mist or magic. Keep dangling ropes, hair, fringe and cloth edges simple and solid. Subject: one adult human male camp builder, Hob, a proposed original character appearance. Middle-aged around fifty, short sturdy stocky working build with powerful forearms, broad weathered kindly face, cropped dark hair grey at temples and a compact short grey-brown beard. Practical quiet competence, alert neutral expression, no smile caricature. Faded rust-brown rolled-sleeve linen shirt under a worn charcoal-brown sleeveless leather work jerkin, short heavy ochre canvas apron with broad solid pockets, dark patched work trousers, plain heavy scuffed brown boots. A small stout carpenter's hammer secured tightly at his belt, no carried bundle, weapon or loose tools. Broad folded work gloves tucked flush into apron waistband, no dangling cords. No knight armour, medals, backpack or fantasy jewellery. Whole figure top of head to soles, three-quarter view, calm neutral standing pose with both feet planted, arms relaxed slightly clear of torso and hands visible, weight balanced for later rigging. Do not create an animation/action scene. Simple intact cloth edges, no long fringe.",
+      "generated_path": "C:/Users/jonat/.codex/generated_images/01a14858-bf41-7241-a1a3-335ffc204971/exec-e941d69e-d3b7-4961-adc9-ecd4abdf0631.png",
+      "source": "art/source/surveyors-builders-v1/hob.png",
+      "approval": "pending owner review",
+      "handoff": "Proposed builder identity only. Standing concept, not a rig, portrait set or escort implementation. Keep hammer/gloves separate from deforming limbs in future rigging.",
+      "sha256": "de20f37e91e744b632550713d11bf7218f36613a4b0d1ef668881f1900af7f79",
+      "image_size": [
+        1024,
+        1536
+      ],
+      "alpha_bbox_gt8": [
+        162,
+        12,
+        841,
+        1530
+      ]
+    },
+    {
+      "id": "wenna",
+      "name": "Wenna — builder concept",
+      "kind": "character",
+      "prompt": "Use case: stylized-concept. Original dark grounded fantasy source painting for Depths, prepared for local image-to-3D reconstruction. Exactly ONE whole subject, uncropped and centered in ONE three-quarter view, generous clear transparent margins on every side. Genuine transparent alpha background. Detailed but restrained hand-painted worn materials, crisp readable broad construction, neutral even illumination that explains solid forms. No scenery, ground plane, plinth, cast shadow, figure for scale, extra subjects, insets, turnaround panels, captions, text, watermark, flame, glow, smoke, mist or magic. Keep dangling ropes, hair, fringe and cloth edges simple and solid. Subject: one adult human female camp builder, Wenna, a proposed original character appearance. Around forty, taller lean sturdy working build with strong shoulders and forearms, warm dark-brown skin, angular weathered face, focused calm neutral expression. Dark tightly braided hair coiled into one compact low bun, no loose wisps or dangling braids. A muted slate-blue rolled-sleeve work tunic over dull oatmeal linen undersleeves, a short worn umber leather work apron with broad reinforced pockets and one simple broad belt, practical charcoal work trousers with reinforced knees, plain scuffed dark brown boots. One small solid wooden-handled stone chisel sheathed securely and flush at belt, no separate samples, blueprint, weapon, backpack, jewellery or magical symbols. Dust and old repair patches, no active injury or glamor pose. Whole figure top of head to soles, three-quarter view, calm neutral standing pose with both feet planted, arms relaxed slightly clear of torso and hands visible, balanced for later rigging. Hands empty. Distinct silhouette and slate-blue clothing distinguish her from a short broad rust-and-ochre male coworker; show ONLY her in this image. Cloth intact, simple hems, no fringes.",
+      "generated_path": "C:/Users/jonat/.codex/generated_images/01a14858-bf41-7241-a1a3-335ffc204971/exec-acf627f2-50db-43a1-8dcd-85559496cb66.png",
+      "source": "art/source/surveyors-builders-v1/wenna.png",
+      "approval": "pending owner review",
+      "handoff": "Proposed builder identity only. Standing concept, not a rig, portrait set or escort implementation. Keep apron/chisel clear of future limb deformation.",
+      "sha256": "8bf176079b58323a4adc228e12e17f60baafdcd88084221694efc1d9475d37d6",
+      "image_size": [
+        1024,
+        1536
+      ],
+      "alpha_bbox_gt8": [
+        257,
+        25,
+        777,
+        1520
+      ]
+    }
+  ]
+}

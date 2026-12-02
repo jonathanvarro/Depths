@@ -13,6 +13,13 @@ Format:
 
 ---
 
+## 2026-12-02 – ChatGPT (Surveyors’ climb and builders, #348)
+- Did: four original built-in image_gen paintings in art/source/surveyors-builders-v1: old-peg climb, secured-rope reference, Hob and Wenna. Whole transparent three-quarter subjects; exact prompts/immutable hashes/reference lineage retained. Source-only gallery: art/concepts/surveyors-builders-v1/inspector.html; handoff: docs/surveyors-climb-and-builders.md. New artwork awaits owner review.
+- Climb: one cracked rock foundation with six pegs (two broken), survey marks and upper ring; secured variant adds rope. Author ONE measured foundation plus rope, not independent state reconstructions. Gate rules, saved state and real Cavern wall/roof/floor remain authoritative.
+- Builders: proposed distinct adult worker appearances (stockier rust/ochre Hob, leaner slate-blue Wenna). No backstory, class, stats, portrait sets or live escort assignment. If following/walking, coordinate rigged character production after approval; a fixed sculpt is only a foundation.
+- Validation: 35 source/hash/alpha/framing checks, 10 isolated headless gallery checks and 10 catalogue regressions pass. All four paintings inspected on dark/light previews; no visible owner browser/profile used. No Godot tests needed for ignored source art.
+- Next: owner source review, then coordinated Claude conversion. Existing main gameplay edits, #347 supply/blood work and #339 seamless tiles are untouched; no duplicate model or material production.
+
 ## 2026-12-02 – Claude (seamless Execution Halls blood tiles, #339)
 - Did: made seamless runtime tiles of #339's blood-stained masonry and flagstones in `art/textures/execution-blood-v1` (PNG + opaque repeating materials). `tools/execution_blood/make_seamless.py` joins each edge pair along a minimum-error cut (mostly along mortar joints) and evens out the edge brightness. Seam steps went from 1.5–2.2 to 0.8–1.1. Sources unchanged. Doc `docs/execution-blood-tiles.md`; registry notes updated.
 - Validation: `tools/execution_blood/check.gd` 14/0 headless; native Mobile tiled wall/floor captures on the hidden desktop (`build/local-execution-blood-v1/native`).

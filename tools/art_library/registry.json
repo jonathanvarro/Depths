@@ -684,6 +684,96 @@
       "action": "none",
       "notes": "Converted to 3D (Claude, 2026-12-02): local TripoSG shape, painting-sampled vertex colour. Wall-foot culvert mouth in Galleries rooms only (1 m deep would crowd a corridor). Looks only: no passage, dig or blockage rule. docs/buried-city-props-3d.md",
       "approval": "Source painting approved; 3D model awaits owner review (2026-12-02)"
+    },
+    {
+      "id": "surveyors-builders.source.surveyors-climb-unsecured",
+      "name": "Surveyors’ climb — old pegs",
+      "category": "props",
+      "regions": [
+        "Cavern"
+      ],
+      "status": "source",
+      "format": "Source painting",
+      "scene": null,
+      "models": [],
+      "aliases": [],
+      "source": "art/source/surveyors-builders-v1/surveyors-climb-unsecured.png",
+      "thumbnail": "art/source/surveyors-builders-v1/surveyors-climb-unsecured.png",
+      "thumbnail_role": "Source appearance proposal, not a model render",
+      "review": "art/concepts/surveyors-builders-v1/inspector.html",
+      "manifest": "art/source/surveyors-builders-v1/generation.json",
+      "approval": "Owner requested source concepts; individual artwork/model review remains.",
+      "action": "review",
+      "priority": 46,
+      "notes": "#348. One wall-mounted climb foundation; match the existing Cavern cell/floor/ceiling envelope. Existing gate rules remain authoritative. Source approval before coordinated conversion; no new rules or live assignment. See docs/surveyors-climb-and-builders.md."
+    },
+    {
+      "id": "surveyors-builders.source.surveyors-climb-secured",
+      "name": "Surveyors’ climb — secured rope",
+      "category": "props",
+      "regions": [
+        "Cavern"
+      ],
+      "status": "source",
+      "format": "Source painting",
+      "scene": null,
+      "models": [],
+      "aliases": [],
+      "source": "art/source/surveyors-builders-v1/surveyors-climb-secured.png",
+      "thumbnail": "art/source/surveyors-builders-v1/surveyors-climb-secured.png",
+      "thumbnail_role": "Source appearance proposal, not a model render",
+      "review": "art/concepts/surveyors-builders-v1/inspector.html",
+      "manifest": "art/source/surveyors-builders-v1/generation.json",
+      "approval": "Owner requested source concepts; individual artwork/model review remains.",
+      "action": "review",
+      "priority": 46,
+      "notes": "#348. Appearance reference for the same foundation plus one separately authored rope. Do not independently reconstruct two states or imply repaired pegs. Source approval before coordinated conversion; no new rules or live assignment. See docs/surveyors-climb-and-builders.md."
+    },
+    {
+      "id": "surveyors-builders.source.hob",
+      "name": "Hob — builder concept",
+      "category": "characters",
+      "regions": [
+        "Camp",
+        "Rest Area"
+      ],
+      "status": "source",
+      "format": "Source painting",
+      "scene": null,
+      "models": [],
+      "aliases": [],
+      "source": "art/source/surveyors-builders-v1/hob.png",
+      "thumbnail": "art/source/surveyors-builders-v1/hob.png",
+      "thumbnail_role": "Source appearance proposal, not a model render",
+      "review": "art/concepts/surveyors-builders-v1/inspector.html",
+      "manifest": "art/source/surveyors-builders-v1/generation.json",
+      "approval": "Owner requested source concepts; individual artwork/model review remains.",
+      "action": "review",
+      "priority": 46,
+      "notes": "#348. Proposed builder identity only. Standing concept, not a rig, portrait set or escort implementation. Keep hammer/gloves separate from deforming limbs in future rigging. Source approval before coordinated conversion; no new rules or live assignment. See docs/surveyors-climb-and-builders.md."
+    },
+    {
+      "id": "surveyors-builders.source.wenna",
+      "name": "Wenna — builder concept",
+      "category": "characters",
+      "regions": [
+        "Camp",
+        "Rest Area"
+      ],
+      "status": "source",
+      "format": "Source painting",
+      "scene": null,
+      "models": [],
+      "aliases": [],
+      "source": "art/source/surveyors-builders-v1/wenna.png",
+      "thumbnail": "art/source/surveyors-builders-v1/wenna.png",
+      "thumbnail_role": "Source appearance proposal, not a model render",
+      "review": "art/concepts/surveyors-builders-v1/inspector.html",
+      "manifest": "art/source/surveyors-builders-v1/generation.json",
+      "approval": "Owner requested source concepts; individual artwork/model review remains.",
+      "action": "review",
+      "priority": 46,
+      "notes": "#348. Proposed builder identity only. Standing concept, not a rig, portrait set or escort implementation. Keep apron/chisel clear of future limb deformation. Source approval before coordinated conversion; no new rules or live assignment. See docs/surveyors-climb-and-builders.md."
     }
   ],
   "concepts": [
