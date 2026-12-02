@@ -13,6 +13,12 @@ Format:
 
 ---
 
+## 2026-12-02 – Claude (story props in 3D: water gate, wounded keeper, goblin stash, #341/#343)
+- Did: converted #341's lower water gate and seated keeper and #343's closed/searched goblin stash into `art/props/story-props-3d-v1` and bound them: `quest_lower_gate.tres` (and `tools/story/build_packages.gd`), `quest_keeper.tres` (replacing the borrowed fallen traveller), `chest_goblin_stash.tres`. The stash is one scene with both models and the container `state` API, so looted stashes show searched; `Main.DAMP_PROPS` maps the new path to the wet stash too. TripoSG shattered the gate (160–300 separate shells over four seeds and octree 9), so its shape is authored in Blender from bevelled blocks (`tools/story_props_3d/build_gate.py`) with per-piece colours measured from the painting. Keeper uses a new plain matte surface (`plain.tres`). Old scenes retained. Registry updated; doc `docs/story-props-3d.md`.
+- Validation: `tools/story_props_3d/check.gd` headless 54/0; native Mobile on the hidden desktop 71/0 with 17 captures (`build/local-story-props-v1/native`). `damp_sites_check`, `quest_sites_check`, `event_prep_check` pass.
+- Next: owner review of the three models (the gate's carved meander pattern isn't modelled). #343's City structures still need a measured door aperture before conversion; #343 stays open for City icons.
+- Watch out: the keeper's package cell has no wall beside it, so she sits mid-cell facing the entrance (+Z); not rigged.
+
 ## 2026-12-01 – Claude (Execution Halls props in 3D, #339)
 - Did: converted #339's five approved prop paintings with local TripoSG + `tools/execution_props/finish_meshes.py` into `art/props/execution-halls-v1`: execution block, gallows (stretched 20% taller so the noose clears a 2.4 m room), pike fixture, tool rack, and a 1 m modular blood gutter (exact length, flat centred ends). One opaque shared Wood/Iron/Stone draw each, 2,396–3,000 tris, painted blood carried in vertex colour. New: colour is projected from each painting's fitted viewpoint (turn/elevation matching the painted outline), which fixed red smearing over the gutter's stone rim; no smoothing pass for hard-edged pieces. Registry rows added (action `place_when_arena_approved`), source rows marked converted. Doc: `docs/execution-halls-props-3d.md`.
 - Validation: `tools/execution_props/check.gd` headless 62/0; native Mobile on the hidden desktop 83/0 with 21 captures (`build/local-execution-props-v1/native`, with raws, masters and clay renders). Catalogue tests 10/10.

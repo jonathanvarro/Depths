@@ -3577,6 +3577,7 @@ func _add_room_props() -> void:
 ## In the Damp Caves some props have wet versions of their own (#302).
 const DAMP_PROPS := {
 	"res://art/props/cave-events-v1/goblin-stash.tscn": "res://art/dressing/damp-dressing-v1/goblin-stash.tscn",
+	"res://art/props/story-props-3d-v1/goblin-stash.tscn": "res://art/dressing/damp-dressing-v1/goblin-stash.tscn",
 	"res://art/props/traps-lamps-v1/lamp.tscn": "res://art/dressing/damp-dressing-v1/lamp-store.tscn",
 	"res://art/props/traps-lamps-v1/lamp-store-3d.tscn": "res://art/dressing/damp-dressing-v1/lamp-store.tscn",
 }

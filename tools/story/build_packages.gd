@@ -131,7 +131,7 @@ func _initialize() -> void:
 			"An iron water gate set into stone far older than the fortress. Below the grate, black water slides away down carved channels, into the dark.",
 			[_choice("Look down through the grate", [_outcome("Far below, the channels open into flooded galleries - worked stone, pillars, the glint of something that is not water. The way down goes on.",
 					{"quest": "lower_gate", "quest_stage": R, "quest_flag": "seen"})], 1)],
-			4, "res://art/props/story-slice-v1/lower-water-gate.tscn")
+			4, "res://art/props/story-props-3d-v1/lower-water-gate.tscn")
 	_package("lower_gate", Vector2i(4, 4), "lower_gate", [A], ["seen"], [
 		"#######",
 		"#,,,,,#",

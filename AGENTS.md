@@ -87,6 +87,12 @@ Templates > Download and Install; already installed on the owner's PC).
   hashes/earlier iterations retained. Review: art/concepts/story-props-3d-v1/inspector.html;
   handoff: docs/story-prop-sources.md. Paintings only; Claude converts/cleans/binds.
   No runtime state/rule/portrait changes. New source/model review remains.
+  Converted and live (Claude, 2026-12-02): `art/props/story-props-3d-v1`
+  lower-water-gate (shape authored in Blender, `tools/story_props_3d/build_gate.py`,
+  because TripoSG shattered it), static seated keeper (TripoSG, plain matte
+  surface) and #343's goblin stash (one scene, closed/empty models, container
+  `state` API). Bound in quest_lower_gate/quest_keeper/chest_goblin_stash; Damp
+  Caves still swap in the wet stash. See `docs/story-props-3d.md`.
 
 - #343 adds eight source proposals in art/source/stash-city-v1: closed/searched
   goblin stash (simple solid leather/straps and fixed bone), and six City

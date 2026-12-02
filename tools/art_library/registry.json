@@ -3,7 +3,7 @@
     {
       "id": "prop.goblin-stash",
       "name": "Goblin stash",
-      "scene": "art/props/cave-events-v1/goblin-stash.tscn",
+      "scene": "art/props/story-props-3d-v1/goblin-stash.tscn",
       "regions": [
         "Abandoned Mines",
         "Goblin Fortress"
@@ -11,9 +11,9 @@
       "source": "art/source/stash-city-v1/goblin-stash-closed.png",
       "thumbnail": "art/source/stash-city-v1/goblin-stash-closed.png",
       "priority": 1,
-      "action": "model_from_source",
-      "notes": "#343 supplies simplified closed and searched references. Reuse one cairn/post/cache foundation and author bag states; paintings are not registered geometry. Current scene and existing raw TripoSG trial remain unchanged. See docs/stash-city-source-art.md.",
-      "thumbnail_role": "Repainted source proposal, not a model render"
+      "action": "none",
+      "notes": "Converted to 3D (Claude, 2026-12-02): closed and searched TripoSG models in one scene with the container state API; live via chest_goblin_stash. Damp Caves still swap in the wet stash. The old sprite scene art/props/cave-events-v1/goblin-stash.tscn is retained. Owner review remains. docs/story-props-3d.md.",
+      "thumbnail_role": "Source painting, not a model render"
     },
     {
       "id": "prop.ancient-stonework",
@@ -47,7 +47,7 @@
     {
       "id": "prop.lower-water-gate",
       "name": "Lower water gate",
-      "scene": "art/props/story-slice-v1/lower-water-gate.tscn",
+      "scene": "art/props/story-props-3d-v1/lower-water-gate.tscn",
       "aliases": [],
       "regions": [
         "Goblin Fortress",
@@ -55,8 +55,8 @@
       ],
       "thumbnail": "art/source/story-props-3d-v1/lower-water-gate.png",
       "priority": 4,
-      "action": "model_from_source",
-      "notes": "#341 floor-grate source delivered; Claude converts/cleans/binds. Still the existing painted billboard at runtime. Closed/open/stair replacement remains caller-owned. Do not substitute the wall flow-gate. See docs/story-prop-sources.md.",
+      "action": "none",
+      "notes": "Converted to 3D (Claude, 2026-12-02): TripoSG shattered this painting, so the shape is authored in Blender from bevelled blocks in its proportions, coloured from the painting. Live via quest_lower_gate; opening still turns the cell into the stair. Old billboard retained. Owner review remains. docs/story-props-3d.md.",
       "source": "art/source/story-props-3d-v1/lower-water-gate.png",
       "thumbnail_role": "New three-quarter source painting, not a model render"
     },
@@ -481,6 +481,20 @@
       "action": "place_when_arena_approved",
       "priority": 43,
       "notes": "Static opaque TripoSG prop (local, shape only) with painting-sampled vertex colour. Not placed: Execution Halls arena composition is held for the owner. docs/execution-halls-props-3d.md."
+    },
+    {
+      "id": "prop.wounded-keeper-seated",
+      "name": "Wounded keeper (seated)",
+      "scene": "art/props/story-props-3d-v1/wounded-keeper-seated.tscn",
+      "regions": [
+        "Drowned Galleries"
+      ],
+      "source": "art/source/story-props-3d-v1/wounded-keeper-seated.png",
+      "thumbnail": "art/source/story-props-3d-v1/wounded-keeper-seated.png",
+      "thumbnail_role": "Source painting, not a model render",
+      "action": "none",
+      "priority": 9,
+      "notes": "Static TripoSG figure (local, shape only), 6,000 triangles, painting-sampled vertex colour on a plain matte surface. Live via quest_keeper in place of the borrowed fallen traveller. Not rigged. Owner review remains. docs/story-props-3d.md."
     }
   ],
   "concepts": [
@@ -1186,9 +1200,9 @@
       "review": "art/concepts/story-props-3d-v1/inspector.html",
       "manifest": "art/source/story-props-3d-v1/generation.json",
       "approval": "Requested portrait-matched source; new whole-body art awaits visual review.",
-      "action": "model_from_source",
+      "action": "none",
       "priority": 8,
-      "notes": "#341: living wounded dark elf woman; not the anonymous fallen traveller. Claude converts and binds quest_keeper. Standalone source record avoids aliasing her to the currently borrowed dead-body scene. See docs/story-prop-sources.md."
+      "notes": "#341: living wounded dark elf woman; not the anonymous fallen traveller. Claude converts and binds quest_keeper. Standalone source record avoids aliasing her to the currently borrowed dead-body scene. See docs/story-prop-sources.md. Converted to 3D (Claude, 2026-12-02): art/props/story-props-3d-v1/wounded-keeper-seated.tscn."
     },
     {
       "id": "city.structure.source.city-doorway-frame",

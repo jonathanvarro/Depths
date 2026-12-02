@@ -20,25 +20,28 @@
         "Abandoned Mines",
         "Goblin Fortress"
       ],
-      "status": "current_2d",
-      "format": "2D",
-      "scene": "art/props/cave-events-v1/goblin-stash.tscn",
-      "models": [],
+      "status": "current_3d",
+      "format": "3D",
+      "scene": "art/props/story-props-3d-v1/goblin-stash.tscn",
+      "models": [
+        "art/props/story-props-3d-v1/goblin-stash-closed.glb",
+        "art/props/story-props-3d-v1/goblin-stash-empty.glb"
+      ],
       "aliases": [],
-      "manifest": "art/props/cave-events-v1/catalog.json",
+      "manifest": "art/props/story-props-3d-v1/catalog.json",
       "thumbnail": "art/source/stash-city-v1/goblin-stash-closed.png",
-      "thumbnail_role": "Repainted source proposal, not a model render",
+      "thumbnail_role": "Source painting, not a model render",
       "source": "art/source/stash-city-v1/goblin-stash-closed.png",
       "approval": "Current binding is not a separate concept approval",
-      "action": "model_from_source",
+      "action": "none",
       "priority": 1,
-      "notes": "#343 supplies simplified closed and searched references. Reuse one cairn/post/cache foundation and author bag states; paintings are not registered geometry. Current scene and existing raw TripoSG trial remain unchanged. See docs/stash-city-source-art.md.",
+      "notes": "Converted to 3D (Claude, 2026-12-02): closed and searched TripoSG models in one scene with the container state API; live via chest_goblin_stash. Damp Caves still swap in the wet stash. The old sprite scene art/props/cave-events-v1/goblin-stash.tscn is retained. Owner review remains. docs/story-props-3d.md.",
       "evidence": [
         "data/events/chest_goblin_stash.tres",
         "scripts/main.gd"
       ],
       "active_paths": [
-        "art/props/cave-events-v1/goblin-stash.tscn"
+        "art/props/story-props-3d-v1/goblin-stash.tscn"
       ],
       "binding_state": "canonical_referenced",
       "dynamic_evidence": [],
@@ -121,24 +124,26 @@
         "Goblin Fortress",
         "Drowned Galleries"
       ],
-      "status": "current_2d",
-      "format": "2D",
-      "scene": "art/props/story-slice-v1/lower-water-gate.tscn",
-      "models": [],
+      "status": "current_3d",
+      "format": "3D",
+      "scene": "art/props/story-props-3d-v1/lower-water-gate.tscn",
+      "models": [
+        "art/props/story-props-3d-v1/lower-water-gate.glb"
+      ],
       "aliases": [],
-      "manifest": "art/props/story-slice-v1/catalog.json",
+      "manifest": "art/props/story-props-3d-v1/catalog.json",
       "thumbnail": "art/source/story-props-3d-v1/lower-water-gate.png",
       "thumbnail_role": "New three-quarter source painting, not a model render",
       "source": "art/source/story-props-3d-v1/lower-water-gate.png",
       "approval": "Current binding is not a separate concept approval",
-      "action": "model_from_source",
+      "action": "none",
       "priority": 4,
-      "notes": "#341 floor-grate source delivered; Claude converts/cleans/binds. Still the existing painted billboard at runtime. Closed/open/stair replacement remains caller-owned. Do not substitute the wall flow-gate. See docs/story-prop-sources.md.",
+      "notes": "Converted to 3D (Claude, 2026-12-02): TripoSG shattered this painting, so the shape is authored in Blender from bevelled blocks in its proportions, coloured from the painting. Live via quest_lower_gate; opening still turns the cell into the stair. Old billboard retained. Owner review remains. docs/story-props-3d.md.",
       "evidence": [
         "data/events/quest_lower_gate.tres"
       ],
       "active_paths": [
-        "art/props/story-slice-v1/lower-water-gate.tscn"
+        "art/props/story-props-3d-v1/lower-water-gate.tscn"
       ],
       "binding_state": "canonical_referenced",
       "dynamic_evidence": [],
@@ -170,13 +175,11 @@
       "priority": 6,
       "notes": "Live 3D: Main's tutorial/recovery bodies and, since 2026-12-01, quest_left_behind_fallen use the anonymous clothed model. quest_keeper (a living wounded elf) still borrows the old painted body until her own seated model exists (#341). That seated keeper needs a new painting, then TripoSG; this anonymous body is not her.",
       "evidence": [
-        "data/events/quest_keeper.tres",
         "data/events/quest_left_behind_fallen.tres",
         "scripts/main.gd"
       ],
       "active_paths": [
-        "art/props/opening-bodies-3d-v1/fallen-a.tscn",
-        "art/props/opening-bodies-v1/fallen-a.tscn"
+        "art/props/opening-bodies-3d-v1/fallen-a.tscn"
       ],
       "binding_state": "canonical_referenced",
       "dynamic_evidence": [],
@@ -236,9 +239,41 @@
       "review": "art/concepts/story-props-3d-v1/inspector.html",
       "manifest": "art/source/story-props-3d-v1/generation.json",
       "approval": "Requested portrait-matched source; new whole-body art awaits visual review.",
-      "action": "model_from_source",
+      "action": "none",
       "priority": 8,
-      "notes": "#341: living wounded dark elf woman; not the anonymous fallen traveller. Claude converts and binds quest_keeper. Standalone source record avoids aliasing her to the currently borrowed dead-body scene. See docs/story-prop-sources.md."
+      "notes": "#341: living wounded dark elf woman; not the anonymous fallen traveller. Claude converts and binds quest_keeper. Standalone source record avoids aliasing her to the currently borrowed dead-body scene. See docs/story-prop-sources.md. Converted to 3D (Claude, 2026-12-02): art/props/story-props-3d-v1/wounded-keeper-seated.tscn."
+    },
+    {
+      "id": "prop.wounded-keeper-seated",
+      "name": "Wounded keeper (seated)",
+      "category": "props",
+      "regions": [
+        "Drowned Galleries"
+      ],
+      "status": "current_3d",
+      "format": "3D",
+      "scene": "art/props/story-props-3d-v1/wounded-keeper-seated.tscn",
+      "models": [
+        "art/props/story-props-3d-v1/wounded-keeper-seated.glb"
+      ],
+      "aliases": [],
+      "manifest": "art/props/story-props-3d-v1/catalog.json",
+      "thumbnail": "art/source/story-props-3d-v1/wounded-keeper-seated.png",
+      "thumbnail_role": "Source painting, not a model render",
+      "source": "art/source/story-props-3d-v1/wounded-keeper-seated.png",
+      "approval": "Current binding is not a separate concept approval",
+      "action": "none",
+      "priority": 9,
+      "notes": "Static TripoSG figure (local, shape only), 6,000 triangles, painting-sampled vertex colour on a plain matte surface. Live via quest_keeper in place of the borrowed fallen traveller. Not rigged. Owner review remains. docs/story-props-3d.md.",
+      "evidence": [
+        "data/events/quest_keeper.tres"
+      ],
+      "active_paths": [
+        "art/props/story-props-3d-v1/wounded-keeper-seated.tscn"
+      ],
+      "binding_state": "canonical_referenced",
+      "dynamic_evidence": [],
+      "retention": "Keep source, state variants and build inputs; alias does not authorize deletion."
     },
     {
       "id": "hollows.fairy-light",
@@ -7132,6 +7167,36 @@
       "retention": "Keep source, state variants and build inputs; alias does not authorize deletion."
     },
     {
+      "id": "props/cave-events-v1/goblin-stash",
+      "name": "Goblin stash",
+      "category": "props",
+      "regions": [
+        "Shared / review"
+      ],
+      "status": "current_2d",
+      "format": "2D",
+      "scene": "art/props/cave-events-v1/goblin-stash.tscn",
+      "models": [],
+      "aliases": [],
+      "manifest": "art/props/cave-events-v1/catalog.json",
+      "thumbnail": "art/props/cave-events-v1/goblin-stash.png",
+      "thumbnail_role": "Painting / texture reference",
+      "source": null,
+      "approval": "Current binding is not a separate concept approval",
+      "action": "review",
+      "priority": 90,
+      "notes": "",
+      "evidence": [
+        "scripts/main.gd"
+      ],
+      "active_paths": [
+        "art/props/cave-events-v1/goblin-stash.tscn"
+      ],
+      "binding_state": "canonical_referenced",
+      "dynamic_evidence": [],
+      "retention": "Keep source, state variants and build inputs; alias does not authorize deletion."
+    },
+    {
       "id": "dressing/cave-v1/goblin-torch-base",
       "name": "Goblin torch base",
       "category": "dressing",
@@ -9062,6 +9127,32 @@
         "art/props/puzzle-fittings-v1/locked-door.tscn"
       ],
       "binding_state": "canonical_referenced",
+      "dynamic_evidence": [],
+      "retention": "Keep source, state variants and build inputs; alias does not authorize deletion."
+    },
+    {
+      "id": "props/story-slice-v1/lower-water-gate",
+      "name": "Lower water gate",
+      "category": "props",
+      "regions": [
+        "Shared / review"
+      ],
+      "status": "review",
+      "format": "2D",
+      "scene": "art/props/story-slice-v1/lower-water-gate.tscn",
+      "models": [],
+      "aliases": [],
+      "manifest": "art/props/story-slice-v1/catalog.json",
+      "thumbnail": "art/props/story-slice-v1/lower-water-gate.png",
+      "thumbnail_role": "Painting / texture reference",
+      "source": null,
+      "approval": "Current binding is not a separate concept approval",
+      "action": "none",
+      "priority": 90,
+      "notes": "No resolved production path in this static scan. Dynamic references and library/test use require review.",
+      "evidence": [],
+      "active_paths": [],
+      "binding_state": "unresolved",
       "dynamic_evidence": [],
       "retention": "Keep source, state variants and build inputs; alias does not authorize deletion."
     },
@@ -22844,7 +22935,7 @@
         "art/props/loot-chests-v2/prop.gd",
         "art/props/opening-bodies-3d-v1/body.gd",
         "art/props/puzzle-fittings-v1/prop.gd",
-        "scripts/elevated_geometry.gd"
+        "art/props/story-props-3d-v1/presentation.gd"
       ],
       "approval": "See selected concepts and provenance in the linked kit.",
       "retention": "Keep until curated reconciliation."
@@ -22935,21 +23026,21 @@
     }
   ],
   "summary": {
-    "tracked_art_files": 8705,
-    "tracked_art_bytes": 1549448067,
-    "world_scene_files": 527,
-    "scene_objects_after_aliases": 459,
+    "tracked_art_files": 8724,
+    "tracked_art_bytes": 1550406351,
+    "world_scene_files": 530,
+    "scene_objects_after_aliases": 462,
     "status_counts": {
       "archive": 1,
       "concept": 16,
-      "current_2d": 36,
-      "current_3d": 249,
+      "current_2d": 35,
+      "current_3d": 252,
       "current_art": 69,
-      "review": 286,
+      "review": 287,
       "source": 96
     },
-    "conversion_queue": 50,
-    "tracked_3d_exports": 358
+    "conversion_queue": 48,
+    "tracked_3d_exports": 362
   },
   "deliveries": [
     {

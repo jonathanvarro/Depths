@@ -1,0 +1,206 @@
+{
+  "issues": [
+    341,
+    343
+  ],
+  "assets": [
+    {
+      "id": "lower-water-gate",
+      "mount": "floor",
+      "model": "res://art/props/story-props-3d-v1/lower-water-gate.glb",
+      "source": "art/source/story-props-3d-v1/lower-water-gate.png",
+      "source_sha256": "1a2dc58e6c5bc7b08261330a63c5863c3256e29e244f56975a2f547529a9e1f7",
+      "shape": "authored in Blender (tools/story_props_3d/build_gate.py)",
+      "raw_file": "lower-water-gate_story_raw.glb",
+      "raw_sha256": "e74cdee2c3e7b8520312a0509ca5bfe580f4d760d8de2973717103a8eed4cc7d",
+      "raw_triangles": 2340,
+      "triangles": 2432,
+      "budget": 3000,
+      "surfaces": [
+        "Stone"
+      ],
+      "draws": 1,
+      "envelope": [
+        1.6,
+        0.62,
+        1.6
+      ],
+      "min": [
+        -0.800000011920929,
+        0.0,
+        -0.800000011920929
+      ],
+      "max": [
+        0.800000011920929,
+        0.5738621354103088,
+        0.800000011920929
+      ],
+      "sha256": "a2bf9a4a774df99a95016b82d0fbc4be78941dc92bf354b9ec30e4ae88058df1",
+      "modular_length_m": null,
+      "stretch_up": 1,
+      "cleanup": {
+        "components": 1288,
+        "removed_vertices": 0,
+        "contact_cut_metres": 0.009600000000000001,
+        "smooth_iterations": 0,
+        "voxel_remesh_m": null,
+        "decimation": "Blender collapse",
+        "colour": "per-piece colours measured from the painting (stone, iron, ring, pit)",
+        "painting_view": null,
+        "uv": "physical metres (wood follows the long axis) + UV2 phase"
+      }
+    },
+    {
+      "id": "wounded-keeper-seated",
+      "mount": "floor",
+      "model": "res://art/props/story-props-3d-v1/wounded-keeper-seated.glb",
+      "source": "art/source/story-props-3d-v1/wounded-keeper-seated.png",
+      "source_sha256": "c524f178b68f5e6cdb64bc7b98b414d8d92277802302cbecf971b5e82c510e6d",
+      "shape": "local TripoSG, shape only",
+      "raw_file": "wounded-keeper-seated_story_raw.glb",
+      "raw_sha256": "432ceea5125643c9e96f19b41755e5411ac2e9cefb3abb3881a54629af3626c0",
+      "raw_triangles": 396562,
+      "triangles": 6000,
+      "budget": 6000,
+      "surfaces": [
+        "Plain"
+      ],
+      "draws": 1,
+      "envelope": [
+        1.5,
+        1.05,
+        1.0
+      ],
+      "min": [
+        -0.6316062211990356,
+        0.0,
+        -0.49355190992355347
+      ],
+      "max": [
+        0.6320477724075317,
+        1.0409212112426758,
+        0.492751806974411
+      ],
+      "sha256": "cf6333dfed60edd3b47f52c55d3b3994041d6d863dad2ac54f120293668d4155",
+      "modular_length_m": null,
+      "stretch_up": 1,
+      "cleanup": {
+        "components": 50,
+        "removed_vertices": 542,
+        "contact_cut_metres": 0.009000000000000001,
+        "smooth_iterations": 0,
+        "voxel_remesh_m": null,
+        "decimation": "Blender collapse",
+        "colour": "softened source painting projected from the fitted painting view into opaque vertex colour",
+        "painting_view": {
+          "turn_degrees": 0,
+          "elevation_degrees": 5,
+          "outline_iou": 0.881
+        },
+        "uv": "physical metres (wood follows the long axis) + UV2 phase"
+      }
+    },
+    {
+      "id": "goblin-stash-closed",
+      "mount": "floor",
+      "model": "res://art/props/story-props-3d-v1/goblin-stash-closed.glb",
+      "source": "art/source/stash-city-v1/goblin-stash-closed.png",
+      "source_sha256": "f5e170e228c1b8fff6b73c94d3337eea97930b05b2195ac1425ae48589486d8e",
+      "shape": "local TripoSG, shape only",
+      "raw_file": "goblin-stash-closed_story_raw.glb",
+      "raw_sha256": "abdf2acd87b3899071e453725ccc0e37f7656b330c8ae7447dd79173723816b4",
+      "raw_triangles": 405066,
+      "triangles": 3000,
+      "budget": 3000,
+      "surfaces": [
+        "Stone"
+      ],
+      "draws": 1,
+      "envelope": [
+        0.95,
+        0.75,
+        0.85
+      ],
+      "min": [
+        -0.4760761559009552,
+        0.0,
+        -0.3310854136943817
+      ],
+      "max": [
+        0.47684788703918457,
+        0.6869770884513855,
+        0.32987290620803833
+      ],
+      "sha256": "293732f006f6db64ad7308d82c728584ecc5c2652751887192206b26ee5ebd18",
+      "modular_length_m": null,
+      "stretch_up": 1,
+      "cleanup": {
+        "components": 23,
+        "removed_vertices": 166,
+        "contact_cut_metres": 0.0057,
+        "smooth_iterations": 0,
+        "voxel_remesh_m": null,
+        "decimation": "Blender collapse",
+        "colour": "softened source painting projected from the fitted painting view into opaque vertex colour",
+        "painting_view": {
+          "turn_degrees": 10,
+          "elevation_degrees": 15,
+          "outline_iou": 0.908
+        },
+        "uv": "physical metres (wood follows the long axis) + UV2 phase"
+      }
+    },
+    {
+      "id": "goblin-stash-empty",
+      "mount": "floor",
+      "model": "res://art/props/story-props-3d-v1/goblin-stash-empty.glb",
+      "source": "art/source/stash-city-v1/goblin-stash-empty.png",
+      "source_sha256": "2e80e2c93fd8344bb62daee3d9012f32ea4d99f33761d17dd335fa87d942f741",
+      "shape": "local TripoSG, shape only",
+      "raw_file": "goblin-stash-empty_story_raw.glb",
+      "raw_sha256": "a8f60b39fe627776ee06cad4b954c68727eaf22653660eb2740118e5f44218b9",
+      "raw_triangles": 480396,
+      "triangles": 3000,
+      "budget": 3000,
+      "surfaces": [
+        "Stone"
+      ],
+      "draws": 1,
+      "envelope": [
+        0.95,
+        0.75,
+        0.85
+      ],
+      "min": [
+        -0.4751017093658447,
+        0.0003749258175957948,
+        -0.41880473494529724
+      ],
+      "max": [
+        0.4752747714519501,
+        0.666910707950592,
+        0.41702958941459656
+      ],
+      "sha256": "7a82cc5c344578a429a1bf01f81a80c285a9f029803fc4ac024dbd0cc5a13033",
+      "modular_length_m": null,
+      "stretch_up": 1,
+      "cleanup": {
+        "components": 24,
+        "removed_vertices": 290,
+        "contact_cut_metres": 0.0057,
+        "smooth_iterations": 0,
+        "voxel_remesh_m": null,
+        "decimation": "Blender collapse",
+        "colour": "softened source painting projected from the fitted painting view into opaque vertex colour",
+        "painting_view": {
+          "turn_degrees": 0,
+          "elevation_degrees": 20,
+          "outline_iou": 0.91
+        },
+        "uv": "physical metres (wood follows the long axis) + UV2 phase"
+      }
+    }
+  ],
+  "source": "Built-in ImageGen paintings (#341, #343) -> local TripoSG shape-only -> Blender cleanup. No AI texturer.",
+  "runtime": "Opaque shared micro-texture materials over painting-sampled vertex colour; metric floor/ceiling origin; no lights/colliders/gameplay."
+}
