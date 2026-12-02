@@ -1072,6 +1072,14 @@ Templates > Download and Install; already installed on the owner's PC).
   (Main `_wall_height()`). Fairy lights in `mine_life.gd`; rooted remains in
   `fungal_dressing._dress_remains`; `FoeView.model_pose` tries "wind_up"
   spellings and `MODEL_ALIASES`. `tools/hollows_creatures_check.gd`.
+- Rest Area camp (#189, 2026-12-01): CampState `rest_camp` (BARE/FUNDED/
+  ESTABLISHED), `fund_rest_camp`, `builders` (escort dicts, saved),
+  `set_out_builders`/`builders_after_fight`/`builders_arrived`/`builders_home`,
+  `rehire_builders`; `route_open(3)` needs it established. Bare fire is
+  `Refuge.BARE` (`data/events/refuge_bare.tres`); Overlook "mine" offers the
+  way home. `CombatState.escort`/`_hit_escort`; `PartyState.rested` heals
+  them; Main `_refresh_escort`/`_builders_after_fight`. Garran's Routes tab
+  funds/rehires. `tools/rest_camp_check.gd`.
 - Quest sites (2026-11-24): `marks["sites"]` (every package's Rect2i),
   `DungeonMap.in_story_site()` keeps other placements out; `_missing_quest_site`
   checks the package events too and `_restore` rebuilds a floor missing one;

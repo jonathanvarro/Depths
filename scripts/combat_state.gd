@@ -1082,6 +1082,33 @@ func enemy_act(foe: Foe) -> Dictionary:
 	return outcome
 
 
+## Builders escorted to the Rest Area (#189): CampState.builders, shared.
+## They huddle behind the back row: a blow aimed at the back row, or from a
+## foe that reaches over the front, finds one of them this often instead.
+var escort: Array = []
+const ESCORT_HIT := 0.35
+
+
+## A blow meant for `target` lands on a builder instead, or {} if not.
+func _hit_escort(foe: Foe, target: Companion, reaching: bool) -> Dictionary:
+	var standing: Array = escort.filter(func(b): return int(b["health"]) > 0)
+	if standing.is_empty() or not (not hero_in_front(target) or reaching or foe.type.reach_back):
+		return {}
+	if rng.randf() >= ESCORT_HIT:
+		return {}
+	var builder: Dictionary = standing[rng.randi_range(0, standing.size() - 1)]
+	var damage := rng.randi_range(foe.type.damage_min, foe.type.damage_max)
+	if foe.enraged:
+		damage += ENRAGED_DAMAGE
+	if foe.intent == Intent.HEAVY:
+		damage *= HEAVY_MULTIPLIER
+	builder["health"] = int(builder["health"]) - damage
+	var text := "The %s gets past the party to %s the builder, for %d" % [foe.name.to_lower(), builder["name"], damage]
+	text += (". %s falls!" % builder["name"]) if int(builder["health"]) <= 0 else " (%d/%d)." % [int(builder["health"]), int(builder["max"])]
+	_check_end()
+	return {"target": null, "hit": true, "damage": damage, "injury": null, "text": text, "builder": builder["name"]}
+
+
 func _carry_out(foe: Foe) -> Dictionary:
 	match foe.intent:
 		Intent.DART:
@@ -1188,6 +1215,9 @@ func _carry_out(foe: Foe) -> Dictionary:
 	var outcome := {"target": target, "hit": false, "damage": 0, "injury": null}
 	if target == null:
 		return outcome
+	var on_builder := _hit_escort(foe, target, reaching or thrusting)
+	if not on_builder.is_empty():
+		return on_builder
 	if rng.randf() < _foe_accuracy(foe):
 		var damage := rng.randi_range(foe.type.damage_min, foe.type.damage_max)
 		if foe.enraged:

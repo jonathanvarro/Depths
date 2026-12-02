@@ -169,7 +169,9 @@ func _initialize() -> void:
 	scouts.record_depth(4)
 	check("two trips to floor 3 don't open the Rest Area's route (2026-11-26)", scouts.open_routes() == [2], str(scouts.open_routes()))
 	scouts.rest_secured = true
-	check("...reaching the Rest Area does", scouts.open_routes() == [2, 3], str(scouts.open_routes()))
+	check("...nor does reaching the Rest Area, bare (#189)", scouts.open_routes() == [2], str(scouts.open_routes()))
+	scouts.rest_camp = scouts.RestCamp.ESTABLISHED
+	check("...establishing its camp does", scouts.open_routes() == [2, 3], str(scouts.open_routes()))
 	check("deeper routes cost more", scouts.route_price(2) < scouts.route_price(3) and scouts.route_price(3) < scouts.route_price(4))
 	var purse = ps.get_script().new()
 	purse.supplies.gold = 30

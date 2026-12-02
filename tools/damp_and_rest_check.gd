@@ -52,7 +52,9 @@ func _initialize() -> void:
 	# The Rest Area: an earned route.
 	check("no route to the Rest Area before it's reached", not main._camp_state.route_open(3))
 	main._go_to_area("rest", main.Arrival.FROM_ABOVE)
-	check("reaching the Rest Area opens the route there", main._camp_state.rest_secured and main._camp_state.route_open(3) and main.Areas.route_area(3) == "rest")
+	check("reaching the Rest Area finds it; its route waits for the camp (#189)", main._camp_state.rest_secured and not main._camp_state.route_open(3) and main.Areas.route_area(3) == "rest")
+	main._camp_state.rest_camp = main._camp_state.RestCamp.ESTABLISHED
+	check("...and opens once the camp is established", main._camp_state.route_open(3))
 
 	# The Sapper.
 	var sapper: Companion = load("res://scripts/recruits.gd").make(RandomNumberGenerator.new(), [], [], 1, "Fixer")

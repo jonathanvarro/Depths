@@ -8,6 +8,7 @@ extends RefCounted
 
 const Classes := preload("res://scripts/classes.gd")
 signal changed
+signal rested  # a rest finished: the builders' escort heals too (#189)
 signal brew_revealed  # a revealing brew was drunk: show the floor's rooms (#175)
 
 const GearModel := preload("res://scripts/gear_model.gd")
@@ -420,6 +421,7 @@ func rest() -> void:
 	for member in living_members():
 		member.change_strain(StrainRules.RESTING, true)
 		Hollows.cure(member)  # a rest clears spore sickness (#304)
+	rested.emit()
 
 
 func living_members() -> Array[Companion]:

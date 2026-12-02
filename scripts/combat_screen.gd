@@ -560,6 +560,8 @@ func _show_enemy_outcome(foe, intent: int, outcome: Dictionary, was_webbed: Dict
 				_fx.icon(_card_point(target), MARKS["webbed"] if stuck else MARKS["miss"], 64.0)
 			return
 	if target == null:
+		if outcome.has("builder"):
+			Sounds.play(self, "hit", -4.0)  # a builder struck (#189)
 		_show_health_changes()
 		return
 	var card_at := _card_point(target)

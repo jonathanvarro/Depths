@@ -1,0 +1,31 @@
+[gd_resource type="Resource" script_class="RoomEvent" format=3]
+
+[ext_resource type="Script" path="res://scripts/room_event.gd" id="event"]
+[ext_resource type="PackedScene" path="res://art/props/cavern-rest-v1/refuge-marker.tscn" id="prop"]
+[ext_resource type="Script" path="res://scripts/event_choice.gd" id="choice"]
+[ext_resource type="Script" path="res://scripts/event_outcome.gd" id="outcome"]
+
+[sub_resource type="Resource" id="o0_0"]
+script = ExtResource("outcome")
+weight = 1
+text = "You coax a small fire from the scouts' last kindling and sleep badly on bare rock, in turns. It takes the edge off, no more. A proper camp here would need builders, and Garran's backing."
+target = 1
+strain = -15.0
+rest = true
+
+[sub_resource type="Resource" id="c0"]
+script = ExtResource("choice")
+label = "Rest a while (40 time)"
+time_cost = 40
+outcomes = Array[EventOutcome]([SubResource("o0_0")])
+
+[resource]
+script = ExtResource("event")
+prop = ExtResource("prop")
+kind = 5
+title = "The bare shelter"
+clue = "A ring of cold stones under a low shelf of rock, and a royal mark scratched beside it: the king's scouts stop here before the fortress. Nothing else. No bedrolls, no store, barely enough kindling for one small fire."
+choices = Array[EventChoice]([SubResource("c0")])
+min_depth = 99
+max_depth = 99
+weight = 1

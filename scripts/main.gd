@@ -400,6 +400,8 @@ enum Arrival { OPENING, FROM_ABOVE, FROM_BELOW }
 var _site_seed := 0
 var _first_seed := 0  # the site seed on day 1
 var _camp_state = CampState.new()  # day, stash, recovery (#40)
+var _escort_label: Label  # the builders' escort (#189)
+var _camp_state_note := ""  # a line for the results screen (#189)
 var _camp: Control  # camp_screen.gd
 var _active_cell := Vector2i(-1, -1)  # a fight or event in progress (redone after loading)
 ## The game as it stood when that fight or event began (#113). Saving
@@ -1006,7 +1008,10 @@ func _go_to_area(id: String, arrival: Arrival, from_area := "") -> void:
 	# The Rest Area reached (#300): the scouts mark the way from camp.
 	if id == "rest" and not _camp_state.rest_secured and not use_debug_layout:
 		_camp_state.rest_secured = true
-		_show_message("The Rest Area: a scouts' camp, safe from the dark. From now on the quartermaster can send you straight here.")
+		_show_message("The Rest Area: a bare scouts' shelter, safe from the dark. Quartermaster Garran could make it a real camp.")
+	if id == "rest" and _camp_state.builders_arrived():  # the escort made it (#189)
+		_refresh_escort()
+		_show_message("Hob and Wenna set down their tools: the Rest Area camp is established. A full rest, a store, and the scouts' route straight here.")
 	if not _in_opening and _party_state.members.size() > 1:
 		_tip("row_tap", "Tap a hero's front/back tag on their card any time to change rows. Front heroes take the blows; back heroes need reach (a spear, a sling, a prayer) to strike.")
 	_save_now()  # autosave on every floor change (#45)
@@ -1596,6 +1601,8 @@ func _run_event(cell: Vector2i, at_overlook := false) -> void:
 	if event == Refuge.EVENT and not at_overlook:
 		_open_overlook(cell)
 		return
+	if event == Refuge.EVENT and not _camp_state.rest_established() and not use_debug_layout:
+		event = Refuge.BARE  # a meagre rest until the camp is built (#189)
 	if at_overlook:
 		_map.enter(cell)
 	_party.locked = true
@@ -1709,14 +1716,23 @@ func _overlook_target(target: String) -> void:
 				return
 			_choose("The fire has burned down to ash.", [["Back", _open_overlook.bind(cell)]])
 		"stash":
-			_overlook_stash.open(_camp_state, _party_state)
+			if _camp_state.rest_established() or use_debug_layout:
+				_overlook_stash.open(_camp_state, _party_state)
+			else:
+				_choose("Nothing is stored here yet. Once the camp is established, your tent chest's things can be reached from here.", [["Back", _open_overlook.bind(cell)]])
 		"survey":
 			_choose("The scouts' notes place the fortress just below the refuge.",
 				[["Back", _open_overlook.bind(cell)]])
-		"mine", "onward":
+		"mine":
+			# The scouts' marked path home (#189): ends the expedition.
+			_choose("Follow the scouts' marks back up to camp? This ends the expedition.",
+				[["Back to camp", func():
+					_party.locked = false
+					_end_expedition(Expedition.Ending.RETURNED)],
+				["Stay", func(): _party.locked = false]])
+		"onward":
 			_party.locked = false
-			if target == "onward":
-				_show_message("The way to the hold is down the nearby stair.")
+			_show_message("The way to the hold is down the nearby stair.")
 
 
 ## A fight (#14): enemies appear ahead in the first-person view and the
@@ -1729,6 +1745,7 @@ func _start_combat(cell: Vector2i, types: Array[EnemyType] = []) -> void:
 	if types.is_empty():
 		types.assign(encounter_pool(_groups_depth(), _party_state.living_members().size()).pick_random())
 	var state = CombatState.new(_party_state, types)
+	state.escort = _camp_state.builders  # the builders huddle behind (#189)
 	if not _in_opening:
 		state.beaten = _camp_state.bestiary.keys().filter(func(k): return int(_camp_state.bestiary[k].get("killed", 0)) > 0)  # elites only of kinds already beaten (#226)
 		state.prepare(_depth, _fight_kind)  # deeper is tougher (#140)
@@ -1802,6 +1819,7 @@ func _start_combat(cell: Vector2i, types: Array[EnemyType] = []) -> void:
 		hero.fight_ended()  # fight-long boons and banes count down (#133)
 	_fight_memories(state, result)
 	_award_mastery(state, result)
+	_builders_after_fight()
 	if not _in_opening:
 		Bestiary.record(_camp_state, state, _depth)  # the monster journal (#176)
 	for foe in state.foes:
@@ -2831,6 +2849,11 @@ func _end_expedition(ending: int) -> void:
 		Expedition.Ending.WIPED: "The party fell in the %s, and everything they carried is lost. %s at camp, badly hurt.%s" % [Areas.area_name(_area), _who_wakes(), " The others lie where they fell: a later trip can carry them home to the priest." if _party_state.members.any(func(h): return not h.main_hero) else ""],
 		Expedition.Ending.REACHED_BOTTOM: "You stood where the others fell, and lived to climb back.",
 	}
+	var escorting: String = " and ".join(PackedStringArray(_camp_state.builders.map(func(b): return b["name"])))
+	if _camp_state.builders_home(ending == Expedition.Ending.WIPED):  # #189
+		_refresh_escort()
+		if ending != Expedition.Ending.WIPED:
+			_camp_state_note = "%s go back to Garran's tent, ready for another try." % escorting
 	if ending == Expedition.Ending.WIPED:
 		_leave_the_bodies()
 		_main_heroes_wake_at_camp()
@@ -2846,6 +2869,9 @@ func _end_expedition(ending: int) -> void:
 		var note: String = notes[ending]
 		if ending != Expedition.Ending.WIPED:
 			note += "\nAt camp, the quartermaster tops your pack back up: %s." % _camp_state.issue_text()
+		if _camp_state_note != "":
+			note += "\n" + _camp_state_note
+			_camp_state_note = ""
 		_remember_the_fallen()
 		_results.show_results(ending, _expedition, _party_state, note, _homecoming_lines())
 	_trip_memories.clear()
@@ -2943,6 +2969,8 @@ func _camp_loop(reward := 0, note := "") -> void:
 	for hero: Companion in _party_state.members:
 		Progression.reset(hero)  # a fresh expedition starts at level 1 (#172)
 	_party_state.set_out_formation()  # who goes now makes the trip's formation (#305)
+	var following: Array = _camp_state.set_out_builders()  # the Rest Area's builders (#189)
+	_refresh_escort()
 	_formation_id = _party_state.formation().get("id", "")
 	Brews.shuffle(_party_state.supplies, _rng.randi())  # new looks for the brews (#175)
 	_expedition = Expedition.new(_party_state, _expedition.number + 1)
@@ -2964,6 +2992,8 @@ func _camp_loop(reward := 0, note := "") -> void:
 		_show_message("Expedition %d: back into the mine." % _expedition.number)
 	if _formation_id != "":
 		_show_message("They go down as %s." % _party_state.formation()["name"])
+	if not following.is_empty():
+		_show_message("%s follow with their tools. Bring them to the Rest Area alive." % " and ".join(PackedStringArray(following)))
 	_light_torch_if_dark()
 
 
@@ -3386,6 +3416,7 @@ func _restore(data: Dictionary) -> void:
 	_camp_state.fallen.assign(data.get("fallen", []).map(func(i): return people[i]))  # carried home (#180)
 	_camp_state.lost_bodies.assign(data.get("lost_bodies", []).map(func(p): return {"hero": people[p[0]], "depth": p[1]}))
 	_camp_state.carried.assign(data.get("carried", []).map(func(i): return people[i]))
+	_refresh_escort.call_deferred()  # builders mid-escort (#189)
 	_camp_state.recovering = {}
 	for pair in data["recovering"]:
 		_camp_state.recovering[people[pair[0]]] = pair[1]
@@ -6335,6 +6366,42 @@ func _build_party_cards(ui: Control) -> void:
 		card.row_tapped.connect(_swap_row)
 	_party_state.changed.connect(_refresh_cards)
 	_refresh_cards()
+	# The builders' escort (#189): who follows, and how hurt, above the cards.
+	_escort_label = Label.new()
+	_escort_label.set_anchors_and_offsets_preset(Control.PRESET_BOTTOM_LEFT)
+	_escort_label.grow_vertical = Control.GROW_DIRECTION_BEGIN
+	_escort_label.mouse_filter = Control.MOUSE_FILTER_IGNORE
+	_escort_label.add_theme_font_size_override("font_size", 16)
+	_escort_label.add_theme_color_override("font_color", Color(0.93, 0.78, 0.5))
+	_escort_label.add_theme_color_override("font_outline_color", Color.BLACK)
+	_escort_label.add_theme_constant_override("outline_size", 6)
+	ui.add_child(_escort_label)
+	_party_state.rested.connect(func():
+		_camp_state.rest_builders()
+		_refresh_escort())
+	_refresh_escort()
+
+
+## The builders' line above the party cards, sat just over the cards.
+func _refresh_escort() -> void:
+	if not is_instance_valid(_escort_label):
+		return
+	var text: String = _camp_state.builders_text()
+	_escort_label.text = "Builders: " + text if text != "" else ""
+	_escort_label.visible = text != ""
+	var cards_top := 0.0
+	if not _cards.is_empty() and is_instance_valid(_cards[0]):
+		cards_top = _cards[0].get_parent().get_parent().size.y
+	_escort_label.offset_left = 20
+	_escort_label.offset_bottom = -maxf(cards_top, 140.0) - 2
+
+
+## After a fight (#189): a builder who fell ends the escort.
+func _builders_after_fight() -> void:
+	var fallen: Array = _camp_state.builders_after_fight()
+	_refresh_escort()
+	if not fallen.is_empty():
+		_show_message("%s is dead. The other builder won't go on, and slips back up the scouts' marks. Garran will need new builders." % " and ".join(PackedStringArray(fallen)))
 
 
 func _refresh_cards() -> void:

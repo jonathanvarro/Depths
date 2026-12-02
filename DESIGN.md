@@ -550,6 +550,22 @@ Answers to the open-decisions list. Proposals marked "(Claude)" still need the o
 - **Establishing it is a quest:** invest gold or resources at the surface, then do a task,
   for example **escort two builders** to the camp without them dying. Once established,
   it gives a full rest and fast travel there.
+- **Built 2026-12-01 (Claude, `tools/rest_camp_check.gd`; numbers are first guesses):**
+  - **Bare** once found: the fire is a meagre rest (40 time, strain −15, no full heal, no oil
+    or torch), the Overlook's store is empty, and the scouts' route isn't offered. The
+    Overlook's **Mine** target now offers the scouts' marks **back to camp** (ends the
+    expedition, as climbing out does).
+  - **Funding:** Garran's Routes tab, "Build the Rest Area camp": **120 gold, coal ×3,
+    spider silk ×2**, from the pack or the tent chest.
+  - **The escort:** builders **Hob and Wenna** (12 health each) follow the next expedition
+    from the mine entrance or a scouts' route; their health shows above the party cards.
+    They huddle behind the back row: a blow aimed at the back row, or a reaching one,
+    finds a builder 35% of the time. Any rest heals them.
+  - **A builder dies:** the escort ends (the other slips home); Garran hires new ones for
+    **40 gold**. Back home alive, they wait for another try; a wipe loses them.
+  - **Brought to the Rest Area alive:** the camp is established: the full scouts' fire,
+    the store, and the route straight there (35 gold a trip, as before).
+  - Older saves that already had the Rest Area route now need the camp built first.
 
 ## Map and dungeon progression
 

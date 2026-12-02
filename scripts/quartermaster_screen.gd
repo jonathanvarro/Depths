@@ -9,6 +9,7 @@ const TOPICS:={
 	"job":["What do you do here?","I count what goes down, and who comes back. The merchant sells; I keep the camp's issue ready and arrange the scouts. Start with enough light to find your way home."],
 	"issue":["Why not take every spare torch?","Because the next party needs light too. Your issue is an allowance, not another full bundle each time you ask. What you've put in your chest counts. Improve the issue once, and every later return benefits."],
 	"routes":["How do the scouts' routes work?","Reach a floor on two expeditions and the scouts can mark a way through the upper workings. Their fee is for that trip. Choose where you're going; we settle their pay only when you enter the mine."],
+	"camp":["What about the Rest Area?","The scouts' shelter down there is bare rock and a fire ring. Fund it, and I'll send two builders down with your next party, Hob and Wenna. Get them there breathing and they'll make it a proper camp: beds, a store, and a route straight to it. Lose one, and I'll need paying for another."],
 	"advice":["Any advice before we leave?","Count the torches. Check who can stand, and who needs the priest. Then choose a depth the party can return from. A full pack is no use if nobody brings it home."]
 }
 var camp
@@ -142,11 +143,13 @@ func _routes() -> void:
 	if not recovering.is_empty():_rows.add_child(text_label("Staying with the priest: "+", ".join(PackedStringArray(recovering.map(func(hero):return "%s (%s)"%[hero.display_name,_nights(camp.ready_on(hero)-camp.day)]))),17,Kit.MUTED))  # how long, as before (#296 merge)
 	var quest: String=QUESTS.current(camp)
 	if quest!="":_rows.add_child(text_label(QUESTS.INFO[quest]["title"]+" · "+QUESTS.brief(camp,quest),17,Kit.MUTED))
+	_rest_camp()
 	var standard:=_route_button(1,"Floor 1 · Mine entrance","Free. Descend through the workings yourself.",true)
 	standard.tooltip_text="Start at the mine entrance without a guide fee."
 	for depth: int in CAMP.ROUTE_PRICES:
 		var earned: bool=camp.route_open(depth)
 		var detail: String="Scouts guide you past the upper floors. %d gold for this trip."%camp.route_price(depth) if earned else "Reach this floor on two expeditions. Surveyed %d/%d."%[mini(camp.times_reached(depth),CAMP.ROUTE_AFTER),CAMP.ROUTE_AFTER]
+		if depth==3 and not earned:detail="Find the Rest Area first." if not camp.rest_secured else "Establish the Rest Area camp first (above)."
 		_route_button(depth,"%s · Scouts' route"%Areas.area_name(Areas.route_area(depth)),detail,earned)  # by area name, as at the fire (#300)
 	var price: int=0 if selected_depth==1 else camp.route_price(selected_depth)
 	var can_pay: bool=price==0 or camp.can_afford(party,price)
@@ -156,6 +159,36 @@ func _routes() -> void:
 	if not can_pay:
 		var shortage: int=maxi(0,price-party.supplies.gold-camp.stash.gold)
 		_fee.text="Need %d more gold for the scouts."%shortage
+
+## The Rest Area camp (#189): fund it, rehire builders, or see it done.
+func _rest_camp() -> void:
+	if not camp.rest_secured:return
+	match camp.rest_camp:
+		CAMP.RestCamp.BARE:
+			var box:=_card("Build the Rest Area camp · permanent")
+			box.add_child(text_label("The scouts' shelter is bare: a meagre rest, no store, no route. Fund it, then bring my two builders down there alive on your next expedition.",18))
+			var fund:=action_button("Fund the camp · "+camp.rest_camp_price());fund.disabled=camp.rest_camp_shortfall(party)!="" or party.members.is_empty()
+			fund.pressed.connect(func():
+				_notice="Paid. Hob and Wenna will go down with your next expedition." if camp.fund_rest_camp(party) else camp.rest_camp_shortfall(party)
+				_refresh())
+			box.add_child(fund)
+			var missing: String=camp.rest_camp_shortfall(party)
+			if missing!="":box.add_child(text_label(missing,17,Kit.AMBER))
+			box.add_child(text_label("Gold and materials may come from your pack or the tent chest.",16,Kit.MUTED))
+		CAMP.RestCamp.FUNDED:
+			var box:=_card("The Rest Area camp · builders")
+			if camp.builders_lost:
+				box.add_child(text_label("A builder died on the way. The materials are still down there; I need new hands.",18))
+				var hire:=action_button("Hire new builders · %d gold"%CAMP.BUILDER_REHIRE);hire.disabled=not camp.can_afford(party,CAMP.BUILDER_REHIRE)
+				hire.pressed.connect(func():
+					_notice="Hired. Hob and Wenna's replacements go down with your next expedition." if camp.rehire_builders(party) else "Not enough gold."
+					_refresh())
+				box.add_child(hire)
+			else:
+				box.add_child(text_label("Hob and Wenna go down with your next expedition, from the mine entrance or a scouts' route. Keep them behind you: anything that reaches past your front row can reach them. A rest heals them.",18))
+		CAMP.RestCamp.ESTABLISHED:
+			var box:=_card("The Rest Area camp")
+			box.add_child(text_label("Established: a full rest, your tent chest's things to hand, and the scouts' route straight there.",18,Kit.MUTED))
 
 func _nights(count: int) -> String:
 	return "a night" if count <= 1 else "%d nights"%count
