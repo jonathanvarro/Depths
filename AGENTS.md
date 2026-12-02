@@ -80,6 +80,14 @@ Templates > Download and Install; already installed on the owner's PC).
   Not placed: arena composition is held for the owner. Finisher/check:
   `tools/execution_props/`; see `docs/execution-halls-props-3d.md`.
 
+- #341 supplies two original whole three-quarter source paintings in
+  art/source/story-props-3d-v1: lower-water-gate.png (ancient floor grate, not
+  a wall gate) and wounded-keeper-seated.png (living dark elf, portrait-matched,
+  crossed wound hand and right-side arrow case). Exact prompts/unmodified PNG
+  hashes/earlier iterations retained. Review: art/concepts/story-props-3d-v1/inspector.html;
+  handoff: docs/story-prop-sources.md. Paintings only; Claude converts/cleans/binds.
+  No runtime state/rule/portrait changes. New source/model review remains.
+
 - #334 supplies nine original single-object source paintings for regional
   dressing in `art/source/regional-dressing-v1`: Hollows cup/bole/pendant lobe,
   Jail ration bowl/headrest/blanket, waterworks ceramic elbow/fish trap/mooring
