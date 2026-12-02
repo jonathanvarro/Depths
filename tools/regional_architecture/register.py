@@ -11,9 +11,9 @@ for asset in assets:
     record = dict(id=ident, name=asset['name'], category='props',
         regions=[asset['region']], status='source', format='Source painting',
         scene=None, models=[], aliases=[], source=asset['source'],
-        thumbnail=asset['source'], thumbnail_role='Unapproved source proposal, not a model render',
+        thumbnail=asset['source'], thumbnail_role='Owner-approved 2D source, not a model render',
         review='art/concepts/regional-architecture-v1/inspector.html',
-        manifest=manifest, approval='Owner selected a 2D batch; individual source/model review remains.',
+        manifest=manifest, approval='Owner approved all three selected 2D paintings on 2026-12-01; model/gameplay review remains.',
         action='model_from_source', priority=48,
         notes=asset['handoff'] + ' Coordinated Claude conversion only. See docs/regional-architecture-sources.md.')
     existing = next((r for r in registry['objects'] if r['id'] == ident), None)

@@ -28,7 +28,10 @@ as an explicitly unselected source; the selected sibling gives it more margin.
 Generated PNG bytes and alpha are copied unchanged, never cropped or repainted.
 Very low alpha edge noise is retained; recorded silhouette bounds use alpha > 8.
 
-Owner visual approval and coordinated Claude conversion remain pending.
+Owner approved all three selected 2D paintings on 2026-12-01 ("Approved").
+The unselected valve framing trial remains unapproved. Coordinated Claude
+conversion is next; this records source-art approval, not approval of future
+models, placements or gameplay.
 Do not launch duplicate model production. Follow `local-3d-generation.md`:
 explicit object-mask polarity, measured mounts/floor origins, opaque materials,
 physical UVs and mobile budgets. Major breaks need deliberate geometry;

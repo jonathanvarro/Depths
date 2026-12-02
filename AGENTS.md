@@ -65,8 +65,9 @@ Templates > Download and Install; already installed on the owner's PC).
   three-quarter views with unchanged alpha; exact prompts/hashes and a retained
   unselected valve framing trial are recorded. Review
   `art/concepts/regional-architecture-v1/inspector.html`; handoff
-  `docs/regional-architecture-sources.md`. Source proposals only; owner review
-  and coordinated Claude conversion remain. No model, placement, interaction,
+  `docs/regional-architecture-sources.md`. Owner approved all three selected
+  2D sources on 2026-12-01; coordinated Claude conversion remains. The unselected
+  valve trial is not approved. No model, placement, interaction,
   lore, save or equipment changes. City equipment icons still wait for a list.
 
 - #339 adds source-only sharper Jail/Execution art: six character revisions,

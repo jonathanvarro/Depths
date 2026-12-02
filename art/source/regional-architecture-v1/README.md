@@ -1,8 +1,9 @@
 # Architectural source paintings
 
 Three selected original built-in image_gen sources for the ruined City and
-waterworks. These are source proposals awaiting review and conversion, not
-models or gameplay bindings. The valve framing trial is retained but unselected.
+waterworks. Owner approved all three selected paintings on 2026-12-01.
+Coordinated Claude conversion remains; model/gameplay approval is separate.
+The valve framing trial is retained but unselected and unapproved.
 
 [Review gallery](../../concepts/regional-architecture-v1/inspector.html) ·
 [Production handoff](../../../docs/regional-architecture-sources.md) ·

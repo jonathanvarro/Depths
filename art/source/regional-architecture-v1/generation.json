@@ -1,6 +1,6 @@
 {
   "method": "built-in image_gen",
-  "stage": "source proposals; owner review and Claude conversion pending",
+  "stage": "owner-approved 2D sources; coordinated Claude conversion pending",
   "assets": [
     {
       "id": "city-collapsed-roof",
@@ -20,7 +20,8 @@
         116,
         1481,
         939
-      ]
+      ],
+      "source_approval": "approved 2026-12-01"
     },
     {
       "id": "waterworks-valve",
@@ -50,7 +51,8 @@
         84,
         1188,
         929
-      ]
+      ],
+      "source_approval": "approved 2026-12-01"
     },
     {
       "id": "waterworks-silt-culvert",
@@ -70,7 +72,13 @@
         79,
         1375,
         975
-      ]
+      ],
+      "source_approval": "approved 2026-12-01"
     }
-  ]
+  ],
+  "source_approval": {
+    "date": "2026-12-01",
+    "evidence": "Owner replied Approved after the three-source delivery",
+    "scope": "Three selected 2D paintings only; not unselected valve trial, models, placements or gameplay"
+  }
 }

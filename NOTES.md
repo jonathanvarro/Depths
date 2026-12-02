@@ -13,6 +13,10 @@ Format:
 
 ---
 
+## 2026-12-01 – ChatGPT (architectural source approval, PR #345)
+- Owner approved the collapsed City roof, corroded waterworks valve and silt-choked culvert 2D sources. Recorded approval in manifest, catalogue, gallery and handoff. Selected PNG hashes remain unchanged; the unselected valve trial is not approved.
+- Next: coordinated Claude conversion; model, placement and gameplay review remain separate. City equipment icons still wait for a specific list (#343).
+
 ## 2026-12-01 – ChatGPT (City and waterworks architectural sources)
 
 Owner selected another 2D batch. Added three original built-in image_gen

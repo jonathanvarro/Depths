@@ -21178,7 +21178,7 @@
       "review": "art/concepts/regional-architecture-v1/inspector.html",
       "manifest": null,
       "files": 2,
-      "bytes": 7035,
+      "bytes": 7120,
       "action": "none",
       "priority": 100,
       "notes": "Browse the existing kit; a reference scan does not establish approval or obsolescence.",
@@ -21204,7 +21204,7 @@
       "review": null,
       "manifest": "art/source/regional-architecture-v1/generation.json",
       "files": 7,
-      "bytes": 8809246,
+      "bytes": 8809696,
       "action": "none",
       "priority": 100,
       "notes": "Retained production inputs.",
@@ -22988,7 +22988,7 @@
   ],
   "summary": {
     "tracked_art_files": 8714,
-    "tracked_art_bytes": 1558264091,
+    "tracked_art_bytes": 1558264626,
     "world_scene_files": 527,
     "scene_objects_after_aliases": 459,
     "status_counts": {
