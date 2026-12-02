@@ -127,6 +127,10 @@ a mandatory sequence of bosses; encounter roles and alternatives remain open.
 
 ## Delivering the story through play
 
+The [playable story beat map](playable-story-beat-map.md) develops this direction
+into proposed missions, revelations, city states and consequences. It is a draft for
+review, not approval of those specific mechanics or implementation.
+
 Use the established bird's-eye landing-zone language for a navigable city overview,
 with dialogue locations and entrances to compact first-person missions. Show fragile
 normality giving way to displaced residents, treatment queues, checkpoints and lost

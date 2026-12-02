@@ -497,6 +497,8 @@ Answers to the open-decisions list. Proposals marked "(Claude)" still need the o
 ### Approved working story — 2026-12-02 (#305, #122)
 
 The owner approved [the consolidated relic story](docs/approved-relic-story.md).
+A [playable beat map](docs/playable-story-beat-map.md) now proposes how to deliver it;
+the map's specific missions, recovery choices and chapter rules remain for review.
 This supersedes earlier conflicting proposals below and the retained 2026-12-01 outline.
 The relic is an instrument connected to a sleeping god, potentially a living fragment.
 Keepers used regulated power for healing/longevity; human amplification draws from

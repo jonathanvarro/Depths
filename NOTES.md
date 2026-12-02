@@ -13,6 +13,11 @@ Format:
 
 ---
 
+## 2026-12-02 – ChatGPT (playable story beat map, #305/#122)
+- Did: added `docs/playable-story-beat-map.md`, linked from the approved story and DESIGN. Maps present descent, ruined-city investigations, living-city recovery/reveal/siege, fixed burial and present sanctuary finale to player activities, evidence and consequences. Includes proposed overview states, recurring roles and cross-expedition continuity requirements.
+- Next: owner review; settle recovery and portal expedition contracts, then scope implementation tasks. H01–H07 is a suggested paper-design slice of benefit, donor discovery and informed reuse.
+- Watch out: this is a proposed delivery map, not new approved mechanics or built quests. Preserve optional side routes, full-Acolyte once-only opening/any-party later access, fixed fall, meaningful sanctuary survivors, underground level continuity and surface level-1 departures. No runtime, assets or saves changed.
+
 ## 2026-12-02 – Claude (Execution Halls theme, #339)
 - Did: `themes/execution-halls.tres` gives the Execution Halls their own look: blood-stained masonry walls (one tile per wall face) and flagstone floor from `art/textures/execution-blood-v1`, the Jail ceiling, stone stairs. It keeps the Fortress hall doors and barred gate with new wording. Main `EXECUTION_THEME` is picked when `_area == "execution"`.
 - Validation: `area_network_check` passes with a new theme check; `tools/execution_blood/live_check.gd` native first-person captures (`build/local-execution-blood-v1/live`).
