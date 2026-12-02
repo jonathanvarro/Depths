@@ -1,5 +1,9 @@
 # Court vampires: imperfect renewal revision (#352 A1)
 
+**Owner review, 2026-12-02:** Thrall and Noble v2 concepts are approved. The
+Warden direction is not accepted; hold further Warden revisions until the owner
+has considered it. This approves concepts only, not turnarounds or models.
+
 [Review v2](../art/concepts/court-vampires-v2/inspector.html) ·
 [Earlier trio, retained unchanged](../art/concepts/court-vampires-v1/inspector.html) ·
 [Exact built-in prompts and hashes](../art/source/court-vampires-v2/generation.json).
@@ -10,8 +14,8 @@ year is fixed. Their sustaining power restores them incorrectly. New skin over
 collapsed structure, asymmetric regrowth and failing repairs should coexist with
 ancient decay. Surviving objects and posture carry rank; complete fresh outfits
 and immaculate heroic beauty do not. This supersedes the initial immaculate
-Warden direction for present-day concepts. These are revision proposals awaiting
-owner review, not approved models or a decision about historical counterparts.
+Warden direction for present-day concepts. Thrall and Noble are approved concepts; the Warden remains on hold. None are
+approved models or a decision about historical counterparts.
 
 | Character | Visible revision |
 | --- | --- |
@@ -44,4 +48,5 @@ Local evidence: `build/local-court-vampires-v2`. Reproduce with
 `native.gd` on the private desktop, passing the v2 source and output directories.
 
 No models, turnarounds, sounds, live creature bindings, rules or saves changed.
-Next: owner concept feedback, then approved turnarounds and metric proportions.
+Next: develop Thrall/Noble turnarounds when commissioned; hold Warden design.
+Metric proportions and models still require their own review.

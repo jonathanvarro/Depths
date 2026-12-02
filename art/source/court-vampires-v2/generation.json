@@ -1,7 +1,7 @@
 {
   "tool": "built-in image_gen",
   "issue": 352,
-  "status": "Imperfect renewal revision proposals; owner review pending",
+  "status": "Thrall and Noble v2 concepts approved; Warden direction held for owner",
   "timeline": "500-800 years accepted as a reasonable working range, no fixed year",
   "assets": [
     {
@@ -38,7 +38,7 @@
         750,
         1517
       ],
-      "approval": "Awaiting owner concept review; no turnaround, model or gameplay approval",
+      "approval": "Owner approved v2 concept on 2026-12-02; no turnaround/model/gameplay approval implied",
       "reference_sha256": [
         {
           "path": "E:/GitHub/Depths/build/court-vampire-concepts-checkout/art/source/court-vampires-v1/court-thrall.png",
@@ -88,7 +88,7 @@
         842,
         1516
       ],
-      "approval": "Awaiting owner concept review; no turnaround, model or gameplay approval",
+      "approval": "Owner approved v2 concept on 2026-12-02; no turnaround/model/gameplay approval implied",
       "reference_sha256": [
         {
           "path": "E:/GitHub/Depths/build/court-vampire-concepts-checkout/art/source/court-vampires-v1/blood-starved-noble.png",
@@ -143,7 +143,7 @@
         867,
         1520
       ],
-      "approval": "Awaiting owner concept review; no turnaround, model or gameplay approval",
+      "approval": "Owner has not accepted v2 direction; hold further Warden design work pending owner thought",
       "reference_sha256": [
         {
           "path": "E:/GitHub/Depths/build/court-vampire-concepts-checkout/art/source/court-vampires-v1/pale-warden.png",

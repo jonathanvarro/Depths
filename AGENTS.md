@@ -63,8 +63,8 @@ Templates > Download and Install; already installed on the owner's PC).
   centuries of decay and imperfect regeneration, rotted clothing, surviving rank
   markers. Owner found v1 too perfect; v1 PNGs remain byte-identical comparisons.
   Exact prompts/reference/output hashes in `art/source/court-vampires-v2`.
-  500–800 years is a supported working range, not a fixed date. V2 concept approval,
-  turnarounds and models remain pending. Read `docs/court-vampires-imperfect-renewal.md`.
+  500–800 years is a supported working range, not a fixed date. Owner approved Thrall and Noble v2 concepts; hold further Warden design pending
+  owner direction. Turnaround/model approval remains pending. Read `docs/court-vampires-imperfect-renewal.md`.
   No live bindings/rules changed. Phone-size native Mobile previews pass.
 
 - #352 A1 concept trio: original whole three-quarter Court Thrall,

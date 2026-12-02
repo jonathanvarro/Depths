@@ -13,6 +13,9 @@ Format:
 
 ---
 
+## 2026-12-02 – Owner (Court concept review, #352 A1)
+- Approved the v2 Thrall and Noble concepts. Warden direction needs further thought; hold further Warden revisions. No turnaround/model/gameplay approval implied. Source PNGs unchanged.
+
 ## 2026-12-02 – ChatGPT (Court imperfect renewal revision, #352 A1)
 - Did: repainted the three present-day Court survivors with asymmetric failed renewal and centuries of deterioration. Thrall: wasted crooked frame, split collar; Noble: excessive regrowth and finery scraps; Warden: missing corroded armour and poorly restored flesh. V1 paintings remain byte-identical. Transparent single-character three-quarter v2 sources/prompts/hashes and comparison gallery supplied.
 - Checks: 28 source/hash verification, 10 browser and 7 native Mobile checks / four dark-light phone-size captures pass; private desktop, clean stderr. Owner art and physical iPhone review remain.
