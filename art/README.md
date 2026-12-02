@@ -11,6 +11,7 @@ sources, superseded comparisons and material needing review have separate views.
 - [Source-painting and local 3D generation workflow](../docs/local-3d-generation.md)
 - [Regional dressing sources: Hollows, Jail and waterworks](concepts/regional-dressing-v1/inspector.html)
 - [Goblin stash repaint and Buried City structural sources (#343)](concepts/stash-city-v1/inspector.html)
+- [Ruined/buried City siblings and retained cleaner comparisons](concepts/city-ruined-v2/inspector.html)
 
 Existing game paths remain authoritative. An old version number does not mean
 the asset is unused: sprite fallbacks, state variants, masters and build inputs

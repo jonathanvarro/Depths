@@ -260,6 +260,9 @@ masonry, dry fountain and boundary stone: [gallery and conversion handoff](stash
 These are new 2D proposals for model production, not live replacements. Existing
 relief/niche/incision sources remain reusable. Owner explicitly wants City
 equipment icons to wait for a specific item list; no gear is defined by this art.
+Owner feedback adds [ruined/partly buried siblings](city-ruined-variants.md) as
+the current City source direction. Preserve every cleaner source for possible
+later-story reuse; no particular story placement for them is assigned yet.
 
 Reached only by crossing the chasm a full Sapper party bridges in the Black
 Reservoir (#305's first formation gate). Built so far (Claude): area `city`

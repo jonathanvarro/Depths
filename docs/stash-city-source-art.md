@@ -1,5 +1,9 @@
 # Goblin stash and Buried City source art (#343)
 
+Owner feedback now requests [damaged/partly buried City siblings](city-ruined-variants.md)
+for the current ruin. All six cleaner structural sources below remain unchanged
+for possible later-story reuse. Both sets are linked in the comparison gallery.
+
 [Open the eight-painting gallery](../art/concepts/stash-city-v1/inspector.html).
 The owner requested stash repaint → City structures → City equipment icons.
 During the work, the owner explicitly chose **wait for a specific item list**

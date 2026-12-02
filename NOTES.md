@@ -13,6 +13,12 @@ Format:
 
 ---
 
+## 2026-12-01 – ChatGPT (ruined City siblings; originals retained, #343 / PR #344)
+- Owner direction: make the City assets visibly damaged/partly buried, and explicitly KEEP the cleaner originals because they may be reused later in the story. No particular future story assignment inferred. Equipment icons still wait for the specific item list.
+- Did: six built-in image_gen sibling edits in art/source/city-ruined-v2 with missing mass, collapse, rot, eroded motifs and attached dry sediment. Original PNGs/prompts/reference/output hashes retained. Comparison gallery: art/concepts/city-ruined-v2/inspector.html; handoff: docs/city-ruined-variants.md. Registry now selects the ruined source proposals and links cleaner alternatives. All eight prior stash-city PNGs remain unchanged; no files deleted, moved, renamed or overwritten. No model/live/rule changes.
+- Next: source review and one coordinated Claude conversion pass, retaining both appearance families. Frame/leaf/step still need metric fitting; sediment does not imply changed collision, digging or traversal. Rebuild current source selection with register_ruined.py after the initial register.py. Tiny pitting belongs in materials, broad missing mass in geometry.
+- Validation: 65 ruined-source/preservation checks, 75 earlier-source checks, 12 isolated headless comparison-gallery checks and 10 catalogue regressions pass. Six new masters and light-background gallery visually inspected. Captures: build/local-city-ruined-v2; no visible browser or owner profile used. All eight earlier PNG hashes match, with no original source-folder diff.
+
 ## 2026-12-01 – ChatGPT (stash repaint and City structural sources, #343)
 - Did: built-in image_gen painted eight whole-object transparent three-quarter sources in art/source/stash-city-v1: stash closed/searched plus City doorway frame/lintel, separate door leaf, doorstep, fallen masonry, dry fountain and boundary stone. Exact prompts, reference/output hashes and original PNG bytes retained. Stash simplifies frayed leather/cords into broad solid folds/straps and a bone fixed to its post. City follows existing limestone/buff-plaster colours and a shared stepped geometric motif. Gallery: art/concepts/stash-city-v1/inspector.html; handoff: docs/stash-city-source-art.md.
 - Owner decision: City equipment icons must WAIT for a specific item list (explicit answer during this task). None generated; no gear definitions, stats, bindings or modifier ideas invented. #343 stays open for this pending stage.

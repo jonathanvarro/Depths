@@ -68,6 +68,11 @@ Templates > Download and Install; already installed on the owner's PC).
   stash states need one common model, not independent matched reconstructions.
   Owner explicitly says WAIT for a specific City item list before equipment
   icons; none generated or bound. Claude coordinates later conversion.
+  Owner then requested more damage/burial: six siblings in art/source/city-ruined-v2,
+  comparison art/concepts/city-ruined-v2/inspector.html. All eight earlier PNGs
+  remain byte-identical; cleaner City sources are retained for possible later
+  story reuse. Read docs/city-ruined-variants.md; registry selects ruined sources
+  via tools/stash_city_art/register_ruined.py after the initial register.py.
 
 - #334 supplies nine original single-object source paintings for regional
   dressing in `art/source/regional-dressing-v1`: Hollows cup/bole/pendant lobe,
