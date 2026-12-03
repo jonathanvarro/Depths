@@ -59,6 +59,13 @@ Templates > Download and Install; already installed on the owner's PC).
 
 ## Project structure
 
+- Living-city character follow-up: two original full-figure ivory/blue concepts
+  in art/source/living-city-characters-v1; review
+  art/concepts/living-city-characters-v1/inspector.html. Owner specified human
+  Attendant and dark-elf maintenance worker. Appearance/clothing await review;
+  early reversed-pairing renders are retained only as edit inputs. No names,
+  portrait/model/live assignments changed. Read docs/living-city-character-concepts.md.
+
 - Living-city overview follow-up: original opaque 1672 × 941 painting in
   art/source/living-city-overview-v1, exact prompt/hashes in generation.json;
   review art/concepts/living-city-overview-v1/inspector.html. Extends selected C

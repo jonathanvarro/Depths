@@ -13,6 +13,11 @@ Format:
 
 ---
 
+## 2026-12-02 – ChatGPT (living-city character concepts)
+- Did: human Sanctuary Attendant and dark-elf maintenance worker per owner pairing, in proposed ivory/blue civic clothing with everyday wear. Full-body source PNGs, exact prompts/hashes and edit inputs retained; offline gallery has dark/light/checker backgrounds. docs/living-city-character-concepts.md.
+- Checks: 12 source/hash/alpha/framing, 9 gallery and 6 native Mobile source checks/4 phone-size captures pass; private desktop, never foreground, clean stderr. Physical iPhone remains.
+- Next: owner appearance/costume review, then coordinated portrait/model production with Claude. No names, live assignments, rules or approved-portrait replacements.
+
 ## 2026-12-02 – owner / ChatGPT (overview approval)
 - Owner accepted the living-city overview painting and associated its atmosphere with Ureh from Diablo: The Kingdom of Shadow. Recorded as an atmosphere reference, not imported lore or geography. Painting approval is recorded in manifest, gallery and catalogue; live alignment remains separate.
 

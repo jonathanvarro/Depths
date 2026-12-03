@@ -2185,6 +2185,40 @@
       "review": "art/concepts/living-city-overview-v1/inspector.html",
       "approval": "Owner accepted overview painting, 2026-12-02; live map alignment and interaction implementation remain separate",
       "notes": "Seven proposed sites; no runtime assignment or measured geography. docs/living-city-overview-art.md."
+    },
+    {
+      "id": "city.character.01-sanctuary-attendant",
+      "name": "Sanctuary Attendant · Human",
+      "category": "characters",
+      "format": "Character concept painting",
+      "status": "concept",
+      "action": "keep_2d",
+      "regions": [
+        "Past City"
+      ],
+      "source": "art/source/living-city-characters-v1/01-sanctuary-attendant.png",
+      "thumbnail": "art/source/living-city-characters-v1/01-sanctuary-attendant.png",
+      "manifest": "art/source/living-city-characters-v1/generation.json",
+      "review": "art/concepts/living-city-characters-v1/inspector.html",
+      "approval": "Proposed character appearance and costume; owner review pending",
+      "notes": "Human Attendant / dark-elf worker pairing specified by owner. Ivory/blue costume proposal. docs/living-city-character-concepts.md."
+    },
+    {
+      "id": "city.character.02-civic-maintenance-worker",
+      "name": "Civic maintenance worker · Dark elf",
+      "category": "characters",
+      "format": "Character concept painting",
+      "status": "concept",
+      "action": "keep_2d",
+      "regions": [
+        "Past City"
+      ],
+      "source": "art/source/living-city-characters-v1/02-civic-maintenance-worker.png",
+      "thumbnail": "art/source/living-city-characters-v1/02-civic-maintenance-worker.png",
+      "manifest": "art/source/living-city-characters-v1/generation.json",
+      "review": "art/concepts/living-city-characters-v1/inspector.html",
+      "approval": "Proposed character appearance and costume; owner review pending",
+      "notes": "Human Attendant / dark-elf worker pairing specified by owner. Ivory/blue costume proposal. docs/living-city-character-concepts.md."
     }
   ],
   "deliveries": [

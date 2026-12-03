@@ -19,6 +19,7 @@ sources, superseded comparisons and material needing review have separate views.
 
 - [Living-city alternatives: dark-elf foundations and human occupation](concepts/living-city-elf-v2/inspector.html)
 - [Living-city overview painting with proposed site overlay](concepts/living-city-overview-v1/inspector.html)
+- [Living-city characters: human Attendant and dark-elf worker](concepts/living-city-characters-v1/inspector.html)
 
 Existing game paths remain authoritative. An old version number does not mean
 the asset is unused: sprite fallbacks, state variants, masters and build inputs

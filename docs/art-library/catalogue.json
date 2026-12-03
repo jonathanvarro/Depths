@@ -18091,6 +18091,23 @@
       "retention": "Keep until curated reconciliation."
     },
     {
+      "id": "city.character.02-civic-maintenance-worker",
+      "name": "Civic maintenance worker · Dark elf",
+      "category": "characters",
+      "format": "Character concept painting",
+      "status": "concept",
+      "action": "keep_2d",
+      "regions": [
+        "Past City"
+      ],
+      "source": "art/source/living-city-characters-v1/02-civic-maintenance-worker.png",
+      "thumbnail": "art/source/living-city-characters-v1/02-civic-maintenance-worker.png",
+      "manifest": "art/source/living-city-characters-v1/generation.json",
+      "review": "art/concepts/living-city-characters-v1/inspector.html",
+      "approval": "Proposed character appearance and costume; owner review pending",
+      "notes": "Human Attendant / dark-elf worker pairing specified by owner. Ivory/blue costume proposal. docs/living-city-character-concepts.md."
+    },
+    {
       "id": "ui/coin-v1",
       "name": "Coin",
       "category": "ui",
@@ -20633,6 +20650,58 @@
       "retention": "Keep until curated reconciliation."
     },
     {
+      "id": "concepts/living-city-characters-v1",
+      "name": "Living city characters",
+      "category": "concepts",
+      "regions": [
+        "Shared / review"
+      ],
+      "status": "review",
+      "format": "Library",
+      "scene": null,
+      "models": [],
+      "aliases": [],
+      "thumbnail": null,
+      "thumbnail_role": "Library sample",
+      "source": null,
+      "review": "art/concepts/living-city-characters-v1/inspector.html",
+      "manifest": null,
+      "files": 2,
+      "bytes": 11918,
+      "action": "none",
+      "priority": 100,
+      "notes": "Browse the existing kit; a reference scan does not establish approval or obsolescence.",
+      "evidence": [],
+      "approval": "See selected concepts and provenance in the linked kit.",
+      "retention": "Keep until curated reconciliation."
+    },
+    {
+      "id": "source/living-city-characters-v1",
+      "name": "Living city characters",
+      "category": "source",
+      "regions": [
+        "Shared / review"
+      ],
+      "status": "source",
+      "format": "Library",
+      "scene": null,
+      "models": [],
+      "aliases": [],
+      "thumbnail": "art/source/living-city-characters-v1/01-sanctuary-attendant.png",
+      "thumbnail_role": "Library sample",
+      "source": "art/source/living-city-characters-v1",
+      "review": null,
+      "manifest": "art/source/living-city-characters-v1/generation.json",
+      "files": 6,
+      "bytes": 7734082,
+      "action": "none",
+      "priority": 100,
+      "notes": "Retained production inputs.",
+      "evidence": [],
+      "approval": "See selected concepts and provenance in the linked kit.",
+      "retention": "Keep until curated reconciliation."
+    },
+    {
       "id": "concepts/living-city-elf-v2",
       "name": "Living city elf",
       "category": "concepts",
@@ -23053,6 +23122,23 @@
       "retention": "Keep until curated reconciliation."
     },
     {
+      "id": "city.character.01-sanctuary-attendant",
+      "name": "Sanctuary Attendant · Human",
+      "category": "characters",
+      "format": "Character concept painting",
+      "status": "concept",
+      "action": "keep_2d",
+      "regions": [
+        "Past City"
+      ],
+      "source": "art/source/living-city-characters-v1/01-sanctuary-attendant.png",
+      "thumbnail": "art/source/living-city-characters-v1/01-sanctuary-attendant.png",
+      "manifest": "art/source/living-city-characters-v1/generation.json",
+      "review": "art/concepts/living-city-characters-v1/inspector.html",
+      "approval": "Proposed character appearance and costume; owner review pending",
+      "notes": "Human Attendant / dark-elf worker pairing specified by owner. Ivory/blue costume proposal. docs/living-city-character-concepts.md."
+    },
+    {
       "id": "concepts/shepherd-gate-v1",
       "name": "Shepherd gate",
       "category": "concepts",
@@ -24272,18 +24358,18 @@
     }
   ],
   "summary": {
-    "tracked_art_files": 8861,
-    "tracked_art_bytes": 1663711830,
+    "tracked_art_files": 8869,
+    "tracked_art_bytes": 1671457830,
     "world_scene_files": 539,
     "scene_objects_after_aliases": 470,
     "status_counts": {
       "archive": 1,
-      "concept": 20,
+      "concept": 22,
       "current_2d": 35,
       "current_3d": 260,
       "current_art": 71,
-      "review": 292,
-      "source": 131
+      "review": 293,
+      "source": 132
     },
     "conversion_queue": 60,
     "tracked_3d_exports": 371
