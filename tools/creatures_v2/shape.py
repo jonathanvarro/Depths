@@ -36,6 +36,9 @@ HEIGHT = spec['height']; BUDGET = spec.get('budget', 4000)
 # for the holes filled where the old part is cut away, out of the body's share.
 TUBES = sum((r.get('rings', 16) - 1) * r.get('sides', 8) * 2 + r.get('sides', 8) for r in spec.get('rebuild', []) if r.get('path'))
 if TUBES: BUDGET = int(BUDGET - TUBES - 0.02 * BUDGET)
+# Carried things are built later too, from their own paintings: "prop_reserve" (triangles; build.py
+# prints what they really took) comes out of the body's share as well.
+BUDGET -= spec.get('prop_reserve', 0)
 
 bpy.ops.wm.read_factory_settings(use_empty=True)
 bpy.ops.import_scene.gltf(filepath=str(rel(spec['raw'])))

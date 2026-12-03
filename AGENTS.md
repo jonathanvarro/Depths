@@ -59,6 +59,34 @@ Templates > Download and Install; already installed on the owner's PC).
 
 ## Project structure
 
+- #356 base goblin source set: body-front/back plus separate knife/buckler in
+  art/source/creature-remake-v1/goblin. Written-only original front/props, back
+  references new front; no third-party inputs. All four owner-approved 2026-12-03.
+  Review art/concepts/goblin-remake-v1/inspector.html; exact prompts/hashes kept.
+  16 source copy/alpha/framing checks pass, no model/runtime changes. Owner
+  authorised painting while Claude processes rats. Converted and live 2026-12-03.
+  docs/goblin-remake-source.md.
+
+- #356 Starved Rat and Old Whisker each have new side/top source proposals in
+  art/source/creature-remake-v1/starved-rat and old-whisker. Review all four at
+  art/concepts/rat-remake-final-pairs-v1/inspector.html; exact built-in prompts,
+  output/reference hashes retained. Both pairs owner-approved 2026-12-03; Claude conversion/model/play review
+  remains. Old Whisker remains ash-grey female leader; glow separate, whiskers omitted.
+  Approved Common/Great Rat sources unchanged. docs/remaining-rat-remake-sources.md.
+
+- #356 Great Rat side/top sources, owner-approved 2026-12-03, are supplied at
+  art/source/creature-remake-v1/great-rat (exact built-in prompts/hashes retained).
+  Review art/concepts/great-rat-remake-v1/inspector.html. Both approved; Claude
+  conversion/model review next. Common rat approved sources remain unchanged.
+  Read docs/great-rat-remake-source.md for lineage and alignment caveats.
+
+- #356 common rat primary side source was owner-approved on 2026-12-03:
+  art/source/creature-remake-v1/rat/body-side.png, exact built-in prompt/hash in
+  generation.json; review art/concepts/rat-remake-v1/inspector.html. Written-only
+  original, left-facing profile, four feet down, continuous tail, no whiskers.
+  Matching body-top.png also approved 2026-12-03; Claude conversion/model review next.
+  Source-only, existing models/rules untouched. docs/rat-remake-source.md.
+
 - **Story endings outline (2026-12-03):** `docs/story-endings-outline.md`. Endings come
   from mission outcomes, relic use and a few decisive acts; candidates include the
   owner's last descent to the sleeping god. Story missions in the past are one
@@ -121,6 +149,10 @@ Templates > Download and Install; already installed on the owner's PC).
   `art/enemies/remake-v1/<id>` (rat, great rat, starved rat, Old Whisker); bound in rat/great_rat/
   starved_rat.tres (the tutorial's first fight is now 3D), `mine_life.gd` MOUSE and elites.gd
   whisker. Old rat folders kept. Results and fixes: pipeline doc, "Rats: converted".
+  Base goblin live (Claude, 2026-12-03): `art/enemies/remake-v1/goblin` from its approved front/
+  back, knife and buckler paintings, bound in `data/enemies/goblin.tres`. Specs can set
+  `prop_reserve` (shape keeps triangles for props) and builds over budget now fail (`max_tris`).
+  Pipeline doc "Goblin: converted". The other eight goblins wait for paintings.
 
 - The Executioner in 3D (Claude, 2026-12-02): his own skinned model from the approved #339
   painting, `art/enemies/executioner-v1` (TripoSG shape, axe rebuilt, colours from the painting,

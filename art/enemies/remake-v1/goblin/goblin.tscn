@@ -1,0 +1,15 @@
+[gd_scene load_steps=4 format=3]
+
+[ext_resource type="Script" path="res://art/enemies/creatures-v2/actor.gd" id="1"]
+[ext_resource type="Material" path="res://art/enemies/remake-v1/goblin/goblin.tres" id="2"]
+[ext_resource type="PackedScene" path="res://art/enemies/remake-v1/goblin/goblin.glb" id="3"]
+
+[node name="Goblin" type="Node3D"]
+script = ExtResource("1")
+palette_material = ExtResource("2")
+pose_bounds = {"attack": AABB(-0.3375, -0.0003, -0.3232, 0.6900, 1.3604, 0.9138), "fall": AABB(-0.3714, -0.0003, -1.2636, 0.7227, 1.2614, 1.5525), "hurt": AABB(-0.3135, -0.0004, -0.2671, 0.6648, 1.2688, 0.6044), "idle": AABB(-0.3135, -0.0003, -0.1738, 0.6648, 1.2643, 0.4779), "walk": AABB(-0.3135, -0.0002, -0.2286, 0.6648, 1.2608, 0.6431)}
+tag_gap = 0.12
+metadata/visual_height = 1.26
+metadata/board_tag_clearance = 0.4
+
+[node name="Model" parent="." instance=ExtResource("3")]

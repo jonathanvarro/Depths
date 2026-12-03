@@ -1,0 +1,135 @@
+{
+  "tool": "built-in image_gen",
+  "issue": 356,
+  "id": "goblin",
+  "name": "Base goblin · body front/back and separate knife/buckler",
+  "approval": "All four source paintings owner-approved 2026-12-03. Claude conversion and model review remain.",
+  "assets": [
+    {
+      "id": "body-front",
+      "source": "art/source/creature-remake-v1/goblin/body-front.png",
+      "generated_path": "C:/Users/jonat/.codex/generated_images/01a14858-bf41-7241-a1a3-335ffc204971/exec-3ed6b919-d551-45c6-b33c-dae2d0e336bc.png",
+      "prompt": "Original source painting for Depths #356 dark gritty dungeon crawler. Written descriptions only, no third-party image inputs. Sharp fine painterly material realism: worn muted colours, grime, coarse cloth, aged leather/wood and rusted iron. Even neutral diffuse illumination suitable for colour projection, no dramatic shadow/rim light/glow. Exactly ONE whole uncropped subject, centered with generous true transparent margins. TRUE ALPHA transparency; no background, scenery, ground plane, cast/contact shadow, vignette, labels, text, scale figures, border, extra view, inset or detached parts. No flames, smoke, mist, water or magical effects. No cartoon/plush look, photoreal studio photograph or low-poly render.\nOne original adult COMMON GOBLIN, the wiry rank-and-file base for the future goblin family. Straight FRONT view, at most 5 degrees turn, camera level/orthographic-like, both sides readable. Whole bare head and feet in frame. Short wiry sinewy body, modest low hunch, broad long pointed ears, angular narrow face, slightly hooked long nose, deep-set watchful brown-amber eyes, strong narrow jaw and small uneven worn teeth just visible at a mostly closed lip. Weathered muted dirty olive-green skin with grey/brown undertones, natural creases, elbows/knees rough, no bright neon green, zombie lesions or severe mutation. Sparse close dark scalp hair or nearly bare head, no long floating strands or beard. Recognisable physically plausible goblin, clever/guarded expression, no attack snarl. Not a brute, king or child. Proportionally slightly long working forearms and large dexterous hands, coherent five digits with thumb, short dirty nails, legs anatomically clear.\nCalm neutral standing pose: two feet flat apart at same ground height, knees softly bent, empty open/loosely curled hands a full hand-width clear of hips/body, forearms slightly out so no arm/torso fusing. Hands hold NOTHING. No knife, shield, weapon, tool, staff, shield-shaped accessory or holstered item on this body source.\nSimple coarse clothing: worn dark umber leather short sleeveless waistcoat with open neckline over a thin dirty oatmeal chest wrap, a plain narrow waist belt, short ragged but solid-edged brown/charcoal cloth skirt panels over simple knee-length trousers, sparse sturdy forearm bindings and ankle wraps, bare rough feet with solid grouped toes. Keep arms/shoulders largely exposed, no helmet, heavy armour, shoulder spikes, fancy jewellery, complicated dangling cords or trophy clutter. Wrappings close to limbs, fringes short and solid. Clothing simple enough to recognise the body anatomy and later adapt roles. Every finger/ear tip/foot fully inside generous framing margins.",
+      "references": [],
+      "approval": "Owner-approved source painting 2026-12-03; model review remains",
+      "sha256": "732cd50196ffa092671b5603e2839718b05ba26920acff16c8955e451d58fe3d",
+      "reference_hashes": {},
+      "size": [
+        1024,
+        1536
+      ],
+      "alpha_range": [
+        0,
+        254
+      ],
+      "corner_alpha": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "alpha_bbox_128": [
+        123,
+        22,
+        876,
+        1517
+      ]
+    },
+    {
+      "id": "body-back",
+      "source": "art/source/creature-remake-v1/goblin/body-back.png",
+      "generated_path": "C:/Users/jonat/.codex/generated_images/01a14858-bf41-7241-a1a3-335ffc204971/exec-d98d35bb-ac18-4683-9b4b-ed1583e24caa.png",
+      "prompt": "Use case: precise-object-edit / matching rear-view colour source. Create the STRAIGHT BACK VIEW of the EXACT SAME COMMON GOBLIN in the attached original front painting for Depths #356 body-back.png. This is a camera change in the same neutral pose, NOT another goblin or redesigned outfit.\nWhole bare head, ear tips, hands and feet uncropped with clear transparent margins. Camera directly behind, orthographic-like and level, no three-quarter turn or glance over shoulder. Same wiry sinewy short adult build, modest hunch, long pointed broad ears, nearly bare scalp with sparse short dark hair, weathered dirty olive-green skin with grey/brown undertones. Back of head/ears/neck, back of shoulders and upper arms visible. NO duplicated face/eyes/nose/mouth on back.\nKeep arms/legs/feet and all clothing in EXACT corresponding stance: two feet flat apart at same height, knees relaxed, arms slightly away with empty hands at least one hand-width clear of hips, natural five fingers/thumb, both hands hold NOTHING. From rear show hand backs/knuckles, heel/ankle surfaces and back of feet, not front-facing palms/toes pasted behind.\nSame sleeveless umber leather waistcoat: back is one coherent worn leather panel with a simple centre seam, stitching and modest irregular wear, no front opening or front chest wrap printed onto back. Dirty oatmeal underwrap only visible naturally at neck/waist edges. Narrow leather belt rear with simple loops and seam, no repeated big front buckle. Same short rough brown/charcoal cloth/leather skirt panels over baggy coarse knee-length trousers, same solid short torn hems, forearm wrappings and ankle wraps. Cloth rear folds follow buttocks/knee anatomy, not duplicate front lap folds. Bare feet, solid toes and coherent soles/heels. No tail, cape, backpack, sheath, holstered weapon, shield, helmet, armour, extra spike or new jewellery.\nMatch front image's fine sharp gritty painterly material realism, leathery grain, cloth weave, natural mottled skin and muted palette. Original project reference only; no third-party visual input. Even neutral diffuse lighting for projection, not a darkened mirrored front or glossy 3D studio render.\nONE whole figure in ONE rear view, true transparent alpha background, no floor, cast/contact shadow, backdrop, halo, vignette, text, labels, border, inset, scale figure, props, effects or other characters. No weapon carried on or near the body: knife/buckler are separate paintings.",
+      "references": [
+        "art/source/creature-remake-v1/goblin/body-front.png"
+      ],
+      "approval": "Owner-approved source painting 2026-12-03; model review remains",
+      "sha256": "43ff6e86fd70444b339fe302cf21f590ff78e33742eba18958ce7b2f2f0ee88b",
+      "reference_hashes": {
+        "art/source/creature-remake-v1/goblin/body-front.png": "732cd50196ffa092671b5603e2839718b05ba26920acff16c8955e451d58fe3d"
+      },
+      "size": [
+        1024,
+        1536
+      ],
+      "alpha_range": [
+        0,
+        254
+      ],
+      "corner_alpha": [
+        0,
+        0,
+        1,
+        0
+      ],
+      "alpha_bbox_128": [
+        106,
+        22,
+        899,
+        1509
+      ]
+    },
+    {
+      "id": "knife",
+      "source": "art/source/creature-remake-v1/goblin/knife.png",
+      "generated_path": "C:/Users/jonat/.codex/generated_images/01a14858-bf41-7241-a1a3-335ffc204971/exec-2053f3ae-f803-4530-9b11-75b4a4a7d376.png",
+      "prompt": "Original source painting for Depths #356 dark gritty dungeon crawler. Written descriptions only, no third-party image inputs. Sharp fine painterly material realism: worn muted colours, grime, coarse cloth, aged leather/wood and rusted iron. Even neutral diffuse illumination suitable for colour projection, no dramatic shadow/rim light/glow. Exactly ONE whole uncropped subject, centered with generous true transparent margins. TRUE ALPHA transparency; no background, scenery, ground plane, cast/contact shadow, vignette, labels, text, scale figures, border, extra view, inset or detached parts. No flames, smoke, mist, water or magical effects. No cartoon/plush look, photoreal studio photograph or low-poly render.\nOne goblin's short working/fighting KNIFE, held by nobody. Straight-on broad FLAT SIDE of blade facing viewer, full object vertical with blade point UP and grip/pommel DOWN, minimal perspective so outline can be traced. A single crude but functional asymmetrical iron blade with gently forward-curved cutting belly and sharp tapered point, dark hammered steel, patchy restrained rust away from edge and a clear worn cutting bevel. Short sturdy dark brown wood/leather-wrapped grip, one modest iron stop/guard and solid plain pommel, no separated pieces. Coherent tang/handle construction, suitable for a small goblin hand. Primitive practical worn craft, no modern tactical serrations, fantasy giant cleaver, skull motifs, jewels, fresh gore, flames, sheath, hands or floating hardware. No fine dangling straps. Full tip, guard and handle in frame with at least five percent clear margin. This is a separate prop painting, not attached to goblin.",
+      "references": [],
+      "approval": "Owner-approved source painting 2026-12-03; model review remains",
+      "sha256": "75d4e3a1a346209d32491a078be4bf8641e76b1ae3e6509bb7c2723d4131309e",
+      "reference_hashes": {},
+      "size": [
+        1024,
+        1536
+      ],
+      "alpha_range": [
+        0,
+        255
+      ],
+      "corner_alpha": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "alpha_bbox_128": [
+        316,
+        23,
+        691,
+        1504
+      ]
+    },
+    {
+      "id": "buckler",
+      "source": "art/source/creature-remake-v1/goblin/buckler.png",
+      "generated_path": "C:/Users/jonat/.codex/generated_images/01a14858-bf41-7241-a1a3-335ffc204971/exec-1916877d-39aa-4b6c-9132-ccb83774931e.png",
+      "prompt": "Original source painting for Depths #356 dark gritty dungeon crawler. Written descriptions only, no third-party image inputs. Sharp fine painterly material realism: worn muted colours, grime, coarse cloth, aged leather/wood and rusted iron. Even neutral diffuse illumination suitable for colour projection, no dramatic shadow/rim light/glow. Exactly ONE whole uncropped subject, centered with generous true transparent margins. TRUE ALPHA transparency; no background, scenery, ground plane, cast/contact shadow, vignette, labels, text, scale figures, border, extra view, inset or detached parts. No flames, smoke, mist, water or magical effects. No cartoon/plush look, photoreal studio photograph or low-poly render.\nOne SMALL ROUND WOODEN BUCKLER for common goblin, straight FRONT view with decorated/impact face broad and flat toward camera, circular silhouette, minimal perspective. Three or four coarse dark weathered wooden planks joined inside a narrow rusted iron rim, one simple domed iron central boss and a few large functional rivets. Worn pale scrape marks and small chips, warm umber grain, slight irregularity of handmade construction but a solid intact shield. Compact lightweight defensive tool, much smaller than future guard's full shield; no scale figure or measurement label. No heraldic crest, rune, spikes, skulls, chains, fancy trim, leather hanging straps, hands, arm, owner or extra rear-view inset. Rear handle is not visible from front; don't invent a handle projecting through the boss. One complete assembled subject with all rim in generous transparent margins. Original functional goblin craft, not a shiny medieval knight shield.",
+      "references": [],
+      "approval": "Owner-approved source painting 2026-12-03; model review remains",
+      "sha256": "b97333e6c112509957406ca2bffaa2ddb7f08cab6bedffff45a6ac40a57b5939",
+      "reference_hashes": {},
+      "size": [
+        1261,
+        1247
+      ],
+      "alpha_range": [
+        0,
+        255
+      ],
+      "corner_alpha": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "alpha_bbox_128": [
+        56,
+        55,
+        1177,
+        1191
+      ]
+    }
+  ],
+  "scope": "Front/props from written descriptions only; rear uses original newly painted front. No third-party visual inputs, new model/rig/live rules.",
+  "next": "Owner approval, then Claude creatures_v2 conversion. Current brief 1.26m height and rank-and-file budget are later model targets, not measured from painting."
+}

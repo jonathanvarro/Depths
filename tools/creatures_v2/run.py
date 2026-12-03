@@ -47,7 +47,7 @@ for step in STEPS[start:]:
     else:
         code, log = blender(step + '.py', spec_arg, *(against if step == 'measure' else []))
     logs[step] = log
-    keep = [l for l in log.splitlines() if l.startswith((marks[step], 'REBUILD ', 'FAIL', 'FLOOR GUARD', '   against', 'Traceback', '  File', 'PROP ', 'MOUNTED')) or 'Error:' in l]
+    keep = [l for l in log.splitlines() if l.startswith((marks[step], 'REBUILD ', 'FAIL', 'FLOOR GUARD', '   against', 'Traceback', '  File', 'PROP ', 'PROPS ', 'MOUNTED')) or 'Error:' in l]
     print(f'--- {step}'); print('\n'.join(keep))
     if code or not any(l.startswith(marks[step]) for l in keep):
         print(f'{step} did not finish'); sys.exit(1)

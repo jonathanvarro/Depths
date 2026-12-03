@@ -11,7 +11,7 @@
  "out": "art/enemies/executioner-v1",
  "godot": {"res_dir": "res://art/enemies/executioner-v1", "tag_clearance": 0.9, "actor": "roster"},
  "height": 2.15,
- "budget": 9000,
+ "budget": 9000, "max_tris": 9200, "_max_tris": "The axe is rebuilt after the body is cut to the budget; the live model (2026-12-02) is 9,163 in all.",
  "ceiling": 2.4,
  "plant_feet": false,
  "floor_guard": true,

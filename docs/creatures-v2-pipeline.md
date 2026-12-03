@@ -222,7 +222,7 @@ mount bones and part kinds filled in. Paintings go in `art/source/creature-remak
 
 | Goblin | Spec | Height | Budget | Props (bone) | Role clips | Live reference to switch |
 |---|---|---|---|---|---|---|
-| goblin | `goblin` | 1.26 m | 3,800 | knife (hand.R), buckler (hand.L) | — | `data/enemies/goblin.tres` `model` (now `fortress-goblins-3d-v1/fortress-goblin.tscn`) |
+| goblin | `goblin` | 1.26 m | 3,800 | knife (hand.R), buckler (hand.L) | — | **live** (2026-12-03): `data/enemies/goblin.tres` `model` (was `fortress-goblins-3d-v1/fortress-goblin.tscn`) |
 | guard | `goblin-guard` | 1.43 m | 4,300 | helm (head), round shield (hand.L), weapon (hand.R) | brace | `goblin_guard.tres` `model` (`fortress-guard.tscn`) |
 | archer | `goblin-archer` | 1.33 m | 4,000 | bow with string (hand.L, turned side-on) | draw | `goblin_archer.tres` `model` (`fortress-archer.tscn`) |
 | drummer | `goblin-drummer` | 1.26 m | 4,300 | war drum (spine, in front), beater (each hand) | drum | `goblin_drummer.tres` `model` (`combat-roster-3d-v1/goblin-drummer.tscn`) |
@@ -278,3 +278,31 @@ All four rats are live from their owner-approved side and top paintings
   animation_smooth, clip_reset (56 models), and animation_audit (a report).
 - The older rat models stay in their folders (art library rule); only the references moved. The
   bat still uses `creatures-refined-v2`/`creatures-predatory-v3`.
+
+## Goblin: converted (wave 2, 2026-12-03)
+
+The base goblin is live from its owner-approved paintings (`art/source/creature-remake-v1/goblin`:
+body front and back, knife, buckler) in `art/enemies/remake-v1/goblin`, bound in
+`data/enemies/goblin.tres`. The other eight goblins wait for their own paintings.
+
+- TripoSG from `body-front.png` centred on a transparent square 1.12× its height. Seeds 42, 7 and
+  123: 42 and 7 both overlap about 92% front / 90% back; 7 was a little better. 123 left a loose
+  piece below the feet (not standing, 80%).
+- Nothing to cut: the painting holds nothing, so the props come only from their own paintings.
+- 3,655 of 3,800 triangles: body 2,983, knife and buckler 672. Overlap 91% front, 89% back.
+  `check.gd` 41 checks; captures in `build/local-creatures-v2/goblin/native`.
+- Knife: the grip (485 px) is taken as a 0.10 m fist width (4,800 px/m): 0.31 m in all. The grip
+  and pommel are a rod, the blade and guard a plate cut from everything above the grip. Painted
+  blade-up, it ran through the wrist wrap when mounted as painted, so `turn` [90, 90, 0] points the
+  blade forward out of the fist, flat to the side, edge down.
+- Buckler: 1,120 px across taken as 0.28 m (4,000 px/m), domed plate, gripped at the boss.
+- The side of the head stretches a little: only front and back are painted (as the Executioner).
+
+Pipeline changes:
+- `prop_reserve` (spec, triangles): `shape.py` takes it out of the body's share, as it does for
+  rebuilt tails. `build.py` prints `PROPS TRIS n body m`; set the reserve from that.
+- `build.py` now fails a build over `budget` (or `max_tris` where set). The Executioner sets
+  `max_tris` 9,200: his axe is added after the body is cut to 9,000 (9,163 in all); he still
+  rebuilds byte-identically.
+- Checks after the switch: animation_smooth, clip_reset (57 models), enemy_models, framing,
+  fortress, named_elites, map_fights, rows, encounter_save, monsters: all pass.

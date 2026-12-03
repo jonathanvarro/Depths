@@ -469,6 +469,13 @@ bpy.ops.export_scene.gltf(filepath=str(target), export_format='GLB', use_selecti
                           export_force_sampling=True, export_skins=True)
 bpy.ops.wm.save_as_mainfile(filepath=str(work / f'{NAME}-baked.blend'))
 tris = sum(len(p.vertices) - 2 for p in me.polygons)
+prop_tris = sum(len(p.vertices) - 2 for p in me.polygons if p.vertices[0] in prop_index)
+if prop_tris: print('PROPS TRIS', prop_tris, 'body', tris - prop_tris, flush=True)
+if 'budget' in spec and tris > spec.get('max_tris', spec['budget']):
+    # shape.py sets aside "prop_reserve" (and rebuilt tails) from the body's share: raise it to at
+    # least the props' count printed above.
+    print('FAIL %d triangles is over the budget of %d (props %d, prop_reserve %d)'
+          % (tris, spec.get('max_tris', spec['budget']), prop_tris, spec.get('prop_reserve', 0)), flush=True)
 catalog = {
     'source': spec.get('source', 'Approved paintings -> TripoSG shape -> tools/creatures_v2 (#356).'),
     'pipeline': 'tools/creatures_v2 (spec %s)' % Path(spec['_path']).relative_to(ROOT).as_posix() if Path(spec['_path']).is_relative_to(ROOT) else spec['_path'],

@@ -13,6 +13,17 @@ Format:
 
 ---
 
+## 2026-12-03 – Claude (base goblin converted and live, #356)
+- Did: the base goblin built from the owner-approved front/back, knife and buckler paintings by the creatures_v2 route; live in `data/enemies/goblin.tres`. See `docs/creatures-v2-pipeline.md`, "Goblin: converted".
+  - 3,655 of 3,800 triangles; overlap 91% front / 89% back; `check.gd` 41; the game checks pass.
+  - Knife scaled from a 0.10 m grip (0.31 m long) and turned to point forward, edge down; buckler 0.28 m.
+  - `prop_reserve` keeps triangles for props in the shape step; builds over budget now fail (the Executioner sets `max_tris` 9,200 and still rebuilds identically).
+- Next: owner look and play. The Goblin Guard paintings (ChatGPT) wait for approval; then the guard spec (`new_spec.py goblin-guard`).
+- Watch out:
+  - Commits ChatGPT's rat and base goblin source notes/files (now approved).
+  - ChatGPT's Goblin Guard files and notes are unapproved and left out.
+  - ComfyUI may still be running in the background.
+
 ## 2026-12-03 – Claude (rats converted and live, #356)
 - Did: all four rats built from the owner-approved paintings by the creatures_v2 route. See `docs/creatures-v2-pipeline.md`, "Rats: converted".
   - Live: `data/enemies/rat.tres`, `great_rat.tres`, `starved_rat.tres` (gains a 3D model: the tutorial's first fight), `scripts/mine_life.gd` MOUSE, `scripts/elites.gd` whisker.
@@ -24,6 +35,10 @@ Format:
   - ComfyUI may still be running in the background from this session.
   - ChatGPT's goblin source files and its AGENTS/NOTES lines are uncommitted and left out of this commit.
 
+## 2026-12-03 – ChatGPT (base goblin source set, #356)
+- Did: original empty-handed front/back goblin, separate knife and buckler. Front/props from written notes, rear uses new original front. Exact PNGs/prompts/output and reference hashes retained in art/source/creature-remake-v1/goblin; review art/concepts/goblin-remake-v1/inspector.html. 16 source copy/alpha/core-framing checks pass.
+- Next: owner approval, then Claude biped conversion, rigid prop fitting and actual front/back/native/play checks. No models/live rules changed; rat processing remains Claude's. docs/goblin-remake-source.md.
+
 ## 2026-12-03 – Claude (past city chapter 2 built, #305/#122)
 - Did: built chapter 2 to `docs/past-city-chapter-two.md` and the owner's answers (section "Built" there).
   - `scripts/past_city.gd`: lasting gift (`give_gift`, grows with renewals), story missions one attempt each (`MISSIONS`, `mission_in`, `objective_met`, `abandon`, `beaten`, `settle`), chapters (`advance_chapter`), H03 escort and triage, the chapter-dependent city map.
@@ -32,6 +47,20 @@ Format:
 - Checks: `tools/past_city_check.gd` 61 passes (both chapters, every outcome); full suite (see the commit).
 - Next: owner playtest; then H05–H06 (rear wing, ledger, informed Sanctuary choice). H05's willing donor still needs writing (not the mother).
 - Watch out: the medicine errand is now one attempt too. Restoring a save on the Square still doesn't open the map by itself (walk into the archway). ChatGPT's rat files and NOTES/AGENTS lines were uncommitted; left out.
+
+## 2026-12-03 – owner / ChatGPT (rat source wave complete)
+- Owner approved Starved Rat and Old Whisker side/top pairs. All four rat source sets are now approved; PNG hashes unchanged, source approvals recorded. Claude conversion/cross-view/model/native/play review remains. Per #356, establish successful rat wave before goblins; first goblin source set will be front/back plus separate knife/buckler.
+
+## 2026-12-03 – ChatGPT (Starved Rat and Old Whisker source pairs, #356)
+- Did: four original side/top paintings; Starved Rat wasted brown, Old Whisker aged ash-grey female leader. Each top referenced its own side. Exact prompts/PNG/reference hashes in art/source/creature-remake-v1/starved-rat and old-whisker. Shared review art/concepts/rat-remake-final-pairs-v1/inspector.html. 20 source/hash/alpha/core-framing checks pass; Common/Great Rat hashes unchanged.
+- Next: owner approval of both pairs, then Claude conversion/alignment/model/play checks. No model/runtime changes. docs/remaining-rat-remake-sources.md.
+
+## 2026-12-03 – owner / ChatGPT (Great Rat source pair approved)
+- Owner approved Great Rat side and top; manifest/review/handoff updated, PNG hashes unchanged. Claude conversion/model/play review remains. Next source set is Starved Rat side/top, then Old Whisker.
+
+## 2026-12-03 – ChatGPT (Great Rat side/top sources, #356)
+- Did: heavier Great Rat side variation using approved common rat family; matching overhead uses new side as reference. Original PNGs/prompts/reference hashes in art/source/creature-remake-v1/great-rat; review art/concepts/great-rat-remake-v1/inspector.html. Exact copies, RGBA/corner alpha/core framing and unchanged common-rat hashes verified.
+- Next: owner approval of both, then Claude conversion and actual cross-view checks. No model/runtime changes. docs/great-rat-remake-source.md.
 
 ## 2026-12-03 – Claude (past city answers and endings outline, #305/#122)
 - Did: recorded the owner's answers in `docs/past-city-chapter-two.md`:
@@ -43,6 +72,9 @@ Format:
 - Next: build chapter 2 when the owner asks. Nothing built yet.
 - Watch out: ChatGPT's rat files and their NOTES/AGENTS lines were still uncommitted; left out of this commit.
 
+## 2026-12-03 – owner / ChatGPT (common rat source pair approved)
+- Owner accepted matching top view; both common rat paintings approved, PNG hashes unchanged. Source manifest/gallery/handoff updated. Claude conversion and actual model/play approval remain; next source artwork is Great Rat side view.
+
 ## 2026-12-03 – Claude (past city chapter 2 designed, #305/#122)
 - Did: the owner asked to "Design chapter 2". `docs/past-city-chapter-two.md` (proposal, nothing built) covers H03–H06:
   - A lasting Sanctuary gift: +2 max health to one hero, once per story mission (placeholder).
@@ -51,6 +83,10 @@ Format:
   - It reconciles ChatGPT's compact rules and opening chapter with the built slice; six decisions for the owner at the end.
 - Next: owner's decisions, then build chapter 2 as one scoped task.
 - Watch out: ChatGPT's rat files and their NOTES/AGENTS lines were in the working copy, uncommitted; left out of this commit.
+
+## 2026-12-03 – ChatGPT (matching common rat top source, #356)
+- Did: body-top.png based on the approved side, direct overhead with head up/tail down. Exact original PNG, built-in prompt and side reference hash retained. Original copy/hash, RGBA/corner alpha and full core silhouette checked; approved side hash unchanged. Both paintings in art/concepts/rat-remake-v1/inspector.html.
+- Next: owner top approval, then Claude conversion and actual cross-view alignment checks. No model/runtime changes or native model tests; sources remain directly in shared working copy.
 
 ## 2026-12-03 – Claude (goblin route prepared, #356)
 - Did: everything wave 2 (goblins) needs before the paintings exist. See `docs/creatures-v2-pipeline.md`, "Props painted on their own canvas" and "Goblins: hookup".
@@ -67,6 +103,9 @@ Format:
   - A plate fills holes in its outline (a noose loop would come out solid).
   - ChatGPT's rat files, NOTES entry and AGENTS.md line are still uncommitted, waiting for owner approval; left out of this commit.
 
+## 2026-12-03 – owner / ChatGPT (rat side approval)
+- Owner approved the common rat side painting. Source bytes/hash unchanged; approval recorded in source manifest, review and handoff. Matching top view remains next; no model conversion performed.
+
 ## 2026-12-03 – Claude (Executioner's painted back, #339/#356)
 - Did: the owner approved ChatGPT's painted back (`art/source/executioner-back-v1`), and it now replaces the blurred, darkened front copy on his back.
   - Fit measured against his axe-free back outline (84%).
@@ -79,6 +118,10 @@ Format:
   - `tools/creatures_v2/check.gd` now captures from behind and from the side, with a lamp that moves with the camera. Before this, tall creatures came out black.
 - Next: goblin route prep (wave 2).
 - Watch out: ChatGPT's rat painting files, its NOTES entry and its AGENTS.md line are in the working copy, uncommitted, waiting for owner approval. I left them out of this commit.
+
+## 2026-12-03 – ChatGPT (common rat primary source, #356)
+- Did: original written-description-only left-facing body-side.png in art/source/creature-remake-v1/rat, exact built-in prompt/output hash retained. Review art/concepts/rat-remake-v1/inspector.html. Exact copy, RGBA, near-transparent corners and complete core framing checked; low nonzero alpha quantisation noted. docs/rat-remake-source.md.
+- Next: owner approval, then matched top painting. No model generation before approval; existing model/pipeline work untouched. Files supplied directly in shared working copy, uncommitted for coordinated handoff.
 
 ## 2026-12-03 – Claude (live creatures checked for clip carry-over)
 - Did: the owner OK'd fixing the shared live actor for bones that don't reset between clips. Tested first: the live models were never affected, so the shared actor (`combat-roster-3d-v1/actor.gd`) is unchanged.

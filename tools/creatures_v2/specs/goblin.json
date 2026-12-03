@@ -1,0 +1,143 @@
+{
+ "id": "goblin",
+ "name": "goblin",
+ "title": "Goblin",
+ "family": "biped",
+ "role": "goblin",
+ "note": "Made from templates/goblin.json by new_spec.py and filled in from the owner-approved paintings (2026-12-03).",
+ "source": "Owner-approved paintings art/source/creature-remake-v1/goblin/ -> TripoSG (local ComfyUI, seed 7 of 42/7/123, shape only, from body-front.png) -> tools/creatures_v2 (colours from the front and back paintings, props rebuilt from their own paintings, biped rig and clips). No AI texturer.",
+ "raw": "build/local-creatures-v2/goblin/raw/seed7/goblin-front-input_raw.glb",
+ "work": "build/local-creatures-v2/goblin",
+ "out": "art/enemies/remake-v1/goblin",
+ "godot": {
+  "res_dir": "res://art/enemies/remake-v1/goblin",
+  "tag_clearance": 0.4,
+  "tag_gap": 0.12
+ },
+ "height": 1.26,
+ "budget": 3800,
+ "prop_reserve": 720,
+ "_prop_reserve": "The knife and buckler took 672 triangles on the first build; this keeps them inside the budget.",
+ "raw_facing": "-Y",
+ "plant_feet": true,
+ "floor_guard": true,
+ "min_overlap": 0.85,
+ "shape": {
+  "ops": [],
+  "_ops": "Nothing to cut: the body painting holds nothing."
+ },
+ "atlas": {
+  "size": [
+   2048,
+   1024
+  ],
+  "regions": [
+   {
+    "name": "front",
+    "painting": "art/source/creature-remake-v1/goblin/body-front.png",
+    "camera": "front",
+    "rect": [
+     0,
+     0,
+     640,
+     1024
+    ]
+   },
+   {
+    "name": "back",
+    "painting": "art/source/creature-remake-v1/goblin/body-back.png",
+    "camera": "back",
+    "rect": [
+     640,
+     0,
+     640,
+     1024
+    ]
+   }
+  ]
+ },
+ "props": [
+  {
+   "name": "knife",
+   "painting": "art/source/creature-remake-v1/goblin/knife.png",
+   "px_per_m": 4800,
+   "mount": {
+    "bone": "hand.R",
+    "grip_px": [
+     481,
+     1150
+    ],
+    "turn": [
+     90,
+     90,
+     0
+    ],
+    "_turn": "Painted blade-up and flat-on: turned so the blade points forward out of the fist, flat to the side, edge down (blade-up ran through the wrist)."
+   },
+   "parts": [
+    {
+     "kind": "rod",
+     "from": [
+      481,
+      1503
+     ],
+     "to": [
+      481,
+      905
+     ],
+     "radius": "alpha",
+     "rings": 6,
+     "strip": 24,
+     "_": "the grip and pommel, butt to guard"
+    },
+    {
+     "kind": "plate",
+     "poly": [
+      [
+       0,
+       0
+      ],
+      [
+       1024,
+       0
+      ],
+      [
+       1024,
+       905
+      ],
+      [
+       0,
+       905
+      ]
+     ],
+     "thickness": 0.008,
+     "_": "the blade and guard: everything painted above the grip"
+    }
+   ],
+   "_px_per_m": "The grip (y 905-1390, 485 px) taken as a 0.10 m fist width: the knife is about 0.31 m, the blade 0.17 m."
+  },
+  {
+   "name": "buckler",
+   "painting": "art/source/creature-remake-v1/goblin/buckler.png",
+   "px_per_m": 4000,
+   "mount": {
+    "bone": "hand.L",
+    "grip_px": [
+     616,
+     622
+    ]
+   },
+   "parts": [
+    {
+     "kind": "plate",
+     "poly": "alpha",
+     "thickness": 0.012,
+     "bulge": 0.03
+    }
+   ],
+   "_px_per_m": "1,120 px across taken as 0.28 m: a buckler a goblin's forearm can hold.",
+   "_grip": "the boss, where the fist sits behind it"
+  }
+ ],
+ "_raw": "TripoSG input is body-front.png centred on a transparent square 1.12 times its height (raw/goblin-front-input.png). Seed 7 overlapped best (42 was as good; 123 left a loose piece under the feet)."
+}
