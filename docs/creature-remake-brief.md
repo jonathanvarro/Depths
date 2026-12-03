@@ -131,8 +131,9 @@ straight on and flat-side to the viewer.
 
 ## How each painting becomes a model (Claude)
 
-This is the Executioner's route, generalised. Every step is a script under
-`tools/creatures_v2/<family>/`.
+This is the Executioner's route, generalised. It is now built and proven:
+`tools/creatures_v2` (one JSON spec per creature, family rigs and clips in `families/`). Read
+`docs/creatures-v2-pipeline.md`.
 
 1. **Shape:** TripoSG from the body painting, three seeds; keep the closest. Scale it to the
    height above, feet on the floor, facing +Z. Rebuild spider legs and rat tails by hand.

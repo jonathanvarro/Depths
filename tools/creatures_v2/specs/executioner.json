@@ -1,0 +1,84 @@
+{
+ "id": "executioner",
+ "name": "executioner",
+ "title": "Executioner",
+ "family": "biped",
+ "role": "executioner",
+ "note": "Reproduction test of the shared pipeline: the live art/enemies/executioner-v1 was made by tools/executioner_3d; this spec must rebuild the same model into build/. All numbers are copied from those scripts.",
+ "source": "Owner-approved painting art/source/jail-execution-sharp-v3/06-executioner-undead-study.png -> TripoSG (local ComfyUI, seed 7, shape only) -> tools/creatures_v2 (axe cut away, colours from the painting, axe rebuilt from the painting, rig, clips). No AI texturer.",
+ "raw": "build/local-executioner-v1/raw/06-executioner-undead-study_s7_raw.glb",
+ "work": "build/local-creatures-v2/executioner",
+ "out": "build/local-creatures-v2/executioner/out",
+ "height": 2.15,
+ "budget": 9000,
+ "ceiling": 2.4,
+ "plant_feet": false,
+ "floor_guard": false,
+ "min_overlap": 0.83,
+ "overlap_note": "The finished model overlaps the painting 83.7% (the 85% in the brief was the raw shape before the axe was rebuilt).",
+ "shape": {"ops": [
+  {"op": "press", "line": {"z0": 0.81, "slope": -0.10}, "x": [-0.52, 0.27], "half": 0.045, "probe": 0.055},
+  {"op": "remove", "poly": [[0.36, 0.90], [0.44, 0.90], [0.79, 1.15], [0.81, 0.29], [0.68, 0.29], [0.11, 0.52], [0.30, 0.64], [0.36, 0.70]],
+   "any": [{"x_min": 0.36}, {"y_max": -0.225}]},
+  {"op": "remove", "line": {"z0": 0.81, "slope": -0.10}, "half": 0.07, "x_max": -0.63},
+  {"op": "merge", "dist": 1e-5},
+  {"op": "fill", "sides": 400},
+  {"op": "remove", "poly": [[0.36, 0.90], [0.44, 0.90], [0.79, 1.15], [0.81, 0.29], [0.68, 0.29], [0.11, 0.52], [0.30, 0.64], [0.36, 0.70]],
+   "x_min": 0.39},
+  {"op": "remove", "line": {"z0": 0.81, "slope": -0.10}, "half": 0.07, "x_max": -0.66},
+  {"op": "fill", "sides": 80},
+  {"op": "keep_largest"}
+ ]},
+ "atlas": {
+  "size": [2048, 1024],
+  "regions": [
+   {"name": "front", "painting": "art/source/jail-execution-sharp-v3/06-executioner-undead-study.png", "camera": "front",
+    "fit": [-6, 59, 1020, 1427], "rect": [0, 0, 732, 1024],
+    "paint_out": [
+     {"poly": [[1015, 750], [1015, 1275], [990, 1270], [615, 1160], [700, 1075], [800, 1005], [805, 915], [855, 895]], "dilate": 25},
+     {"band": {"x0": 0, "x1": 840, "y0": 831, "slope": 0.137, "half": 42, "skip": [[110, 250], [680, 812]]}}
+    ]},
+   {"name": "back", "from": "front", "camera": "back", "project": "front", "blur": 7, "dark": 0.72, "rect": [732, 0, 732, 1024]}
+  ]
+ },
+ "props": [
+  {"name": "axe",
+   "painting": "art/source/jail-execution-sharp-v3/06-executioner-undead-study.png",
+   "px_per_m": 620, "anchor_px": [745, 933.065], "anchor": [0.31, -0.215, 0.78],
+   "parts": [
+    {"kind": "plate", "poly": [[1015, 750], [1015, 1275], [990, 1270], [615, 1160], [700, 1075], [800, 1005], [805, 915], [855, 895]],
+     "crop": [600, 740, 420, 550], "at": [1464, 0], "thickness": 0.026},
+    {"kind": "tube", "line": {"x0": 12, "x1": 840, "y0": 831, "slope": 0.137}, "strip": 64, "at": [1900, 0],
+     "skip": [[110, 250], [680, 812]], "borrow": [300, 440], "sides": 8,
+     "rings": [[12, 0.03], [16, 0.044], [110, 0.044], [116, 0.031], [840, 0.031]], "caps": ["start"]}
+   ],
+   "hold": {"kind": "two_hands", "lead": "R", "anchor": "L", "lead_px": 224.2, "normal": [0, 1, 0]}}
+ ],
+ "shift": [0.13, 0, 0],
+ "rig": {
+  "mirror_x": 0.03,
+  "joints": {
+   "root": [[0, 0, 0], [0, 0, 0.3], null],
+   "hips": [[0.03, 0.03, 0.98], [0.03, 0.03, 1.18], "root"],
+   "spine": [[0.03, 0.03, 1.18], [0.03, 0.04, 1.40], "hips"],
+   "chest": [[0.03, 0.04, 1.40], [0, 0, 1.62], "spine"],
+   "neck": [[0, 0, 1.62], [-0.02, -0.03, 1.72], "chest"],
+   "head": [[-0.02, -0.03, 1.72], [-0.05, -0.08, 2.10], "neck"],
+   "upper_arm.R": [[-0.31, 0.03, 1.45], [-0.43, 0.02, 1.18], "chest"],
+   "forearm.R": [[-0.43, 0.02, 1.18], [-0.41, -0.12, 0.94], "upper_arm.R"],
+   "hand.R": [[-0.41, -0.12, 0.94], "@grip.R", "forearm.R"],
+   "upper_arm.L": [[0.39, 0.03, 1.45], [0.53, 0.02, 1.18], "chest"],
+   "forearm.L": [[0.53, 0.02, 1.18], [0.47, -0.12, 0.92], "upper_arm.L"],
+   "hand.L": [[0.47, -0.12, 0.92], "@grip.L", "forearm.L"],
+   "thigh.R": [[-0.17, 0.03, 0.92], [-0.25, -0.02, 0.48], "hips"],
+   "shin.R": [[-0.25, -0.02, 0.48], [-0.34, 0, 0.13], "thigh.R"],
+   "foot.R": [[-0.34, 0, 0.13], [-0.37, -0.2, 0.04], "shin.R"],
+   "thigh.L": [[0.23, 0.03, 0.92], [0.30, -0.02, 0.48], "hips"],
+   "shin.L": [[0.30, -0.02, 0.48], [0.35, 0, 0.13], "thigh.L"],
+   "foot.L": [[0.35, 0, 0.13], [0.37, -0.2, 0.04], "shin.L"]
+  },
+  "reach": {"hips": 0.45, "spine": 0.45, "chest": 0.45, "neck": 0.25, "head": 0.35, "upper_arm.R": 0.16, "upper_arm.L": 0.16,
+            "forearm.R": 0.17, "forearm.L": 0.17, "hand.R": 0.11, "hand.L": 0.11, "thigh.R": 0.25, "thigh.L": 0.25,
+            "shin.R": 0.2, "shin.L": 0.2, "foot.R": 0.17, "foot.L": 0.17}
+ }
+}

@@ -1,0 +1,324 @@
+"""Creature pipeline step 4 (#356): colours, carried things, family rig, clips and export.
+
+    blender -b --factory-startup -P tools/creatures_v2/build.py -- SPEC
+
+Needs WORK/shape.blend (shape.py) and WORK/atlas.json + OUT/<name>.png (atlas.py).
+- Colours: each body face takes the atlas region whose view it faces most, projected straight
+  through that view (no painting is stretched round a corner it doesn't show).
+- Carried things (spec["props"]) are rebuilt from their own paintings as rigid parts in the same
+  mesh and draw: "plate" parts are cut to the painted outline with a thickness, "tube" parts are
+  hafts/handles with their painted surface unrolled onto them. Painting pixels become metres
+  through "px_per_m", "anchor_px" (painting) and "anchor" (metres, before the shift).
+  "hold": {"kind": "hand", "hand": "hand.R"} rides on one hand; {"kind": "two_hands", "lead": "R",
+  "anchor": "L", "lead_px": X, "normal": [x, y, z]} is held in both fists through IK (the anchor
+  fist sits at "anchor", the lead fist on the tube's line at painting X "lead_px").
+- Rig: the family skeleton (families/<family>.py), fitted to the raw box, unless the spec gives
+  measured "rig": {"joints", "reach"}. "@grip.R" in a joint means the lead grip point.
+- Weights: distance to each bone, scaled by how far that bone reaches, blended near joints;
+  carried parts follow only their own bone.
+- Clips: roles/<role>.py if it exists, else the family's clips for that role. Every frame is
+  keyed; two-hand IK and planted feet (family PLANT, unless spec "plant_feet" is false) are
+  baked to plain bone keys and removed. A floor guard lifts any frame where the body would dip
+  under the floor (spec "floor_guard", default on).
+Writes OUT/<name>.glb (+Z front, feet at y=0), catalog.json, and with spec["godot"] the .tres
+material and .tscn scene; WORK/<name>-master.blend (IK live) and <name>-baked.blend.
+"""
+import bpy, bmesh, json, math, sys, hashlib, importlib
+from pathlib import Path
+from types import SimpleNamespace
+from mathutils import Vector
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+from common import load_spec, rel, work_dir, out_dir, camera, box_bounds, blender_args, TOOLS, ROOT
+from posing import Poser, FPS
+
+spec = load_spec(blender_args()[0])
+work = work_dir(spec); OUT = out_dir(spec); NAME = spec['name']
+mapping = json.loads((work / 'atlas.json').read_text())
+box = json.loads((work / 'shape.json').read_text())['box']
+family = importlib.import_module('families.' + spec['family'])
+role_mod = importlib.import_module('roles.' + spec['role']) if (TOOLS / 'roles' / (spec.get('role', '') + '.py')).exists() else None
+(x0, y0, z0), (x1, y1, z1) = box
+W, D, H = x1 - x0, y1 - y0, z1 - z0
+SHIFT = Vector(spec.get('shift', (0, 0, 0)))
+AW, AH = mapping['size']
+
+bpy.ops.wm.read_factory_settings(use_empty=True)
+bpy.ops.wm.open_mainfile(filepath=str(work / 'shape.blend'))
+if 'Raw' in bpy.data.objects:
+    bpy.data.objects.remove(bpy.data.objects['Raw'])
+body = bpy.data.objects['Body']; me = body.data
+
+
+def atlas_uv(ax, ay):
+    return (ax / AW, 1 - ay / AH)
+
+
+# ---- Body colours: one view per face. ----
+regions = []
+for r in mapping['regions']:
+    facing = Vector(camera(r['camera'])[0]); f, up, right = (Vector(a) for a in camera(r['project']))
+    regions.append((facing, up, right, box_bounds(box, r['project']), r['rect']))
+bm = bmesh.new(); bm.from_mesh(me)
+uv = bm.loops.layers.uv.verify()
+for fc in bm.faces:
+    best = max(range(len(regions)), key=lambda i: (fc.normal.dot(regions[i][0]), -i))
+    _, up, right, (u0, u1, v0, v1), (rx, ry, rw, rh) = regions[best]
+    for loop in fc.loops:
+        u = loop.vert.co.dot(right); v = loop.vert.co.dot(up)
+        loop[uv].uv = atlas_uv(rx + (u - u0) / (u1 - u0) * rw, ry + (v1 - v) / (v1 - v0) * rh)
+
+
+# ---- Carried things, in the shape's frame (before the shift). ----
+props = []          # (spec, set of BMVerts, info)
+held = None
+for p, pm in zip(spec.get('props', []), mapping['props']):
+    K = p['px_per_m']; ax, ay = p['anchor_px']; A = Vector(p['anchor'])
+    plane = p.get('plane', 'front')
+    ex, en = {'front': (Vector((1, 0, 0)), Vector((0, 1, 0))), 'side': (Vector((0, -1, 0)), Vector((1, 0, 0)))}[plane]
+
+    def world(X, Y, depth=0.0, A=A, ax=ax, ay=ay, K=K, ex=ex, en=en):
+        return A + ex * ((X - ax) / K) + en * depth + Vector((0, 0, -(Y - ay) / K))
+    verts = set(); line = None; info = {}
+    for part, got in zip(p['parts'], pm['parts']):
+        if part['kind'] == 'plate':
+            outline = got['outline']; T = part.get('thickness', 0.02) / 2
+            fv = [bm.verts.new(world(X, Y, -T)) for X, Y in outline]
+            bv = [bm.verts.new(world(X, Y, T)) for X, Y in outline]
+            px_of = {v: (X, Y) for (X, Y), v in zip(outline, fv)} | {v: (X, Y) for (X, Y), v in zip(outline, bv)}
+            f_front = bm.faces.new(fv); f_back = bm.faces.new(list(reversed(bv)))
+            sides = [bm.faces.new([fv[i], fv[i - 1], bv[i - 1], bv[i]]) for i in range(len(outline))]
+            tri = bmesh.ops.triangulate(bm, faces=[f_front, f_back], quad_method='BEAUTY', ngon_method='BEAUTY')
+            faces = tri['faces'] + sides
+            (pax, pay), k, (c0x, c0y) = got['at'], got['k'], got['crop0']
+            for fc in faces:
+                for loop in fc.loops:
+                    X, Y = px_of[loop.vert]
+                    loop[uv].uv = atlas_uv(pax + (X - c0x) * k, pay + (Y - c0y) * k)
+            bmesh.ops.recalc_face_normals(bm, faces=faces)
+            verts.update(fv + bv)
+        elif part['kind'] == 'tube':
+            L = part['line']; line = L; S = part.get('strip', 64); n = part.get('sides', 8)
+            ly = lambda X: L['y0'] + L['slope'] * X
+            h0 = (world(L['x1'], ly(L['x1'])) - world(L['x0'], ly(L['x0']))).normalized()
+            up0 = Vector((0, 0, 1)); up0 = (up0 - h0 * up0.dot(h0)).normalized(); side0 = h0.cross(up0)
+            (pax, pay), k = got['at'], got['k']
+            rings = []; tube_faces = []
+            for X, rad in part['rings']:
+                c = world(X, ly(X)); ring = []
+                for i in range(n + 1):
+                    a = 2 * math.pi * i / n
+                    ring.append((bm.verts.new(c + rad * (math.cos(a) * up0 + math.sin(a) * side0)), X, a))
+                rings.append(ring)
+            for ra, rb in zip(rings, rings[1:]):
+                for i in range(n):
+                    fc = bm.faces.new([ra[i][0], ra[i + 1][0], rb[i + 1][0], rb[i][0]])
+                    for loop in fc.loops:
+                        (v, X, a) = next(t for t in ra + rb if t[0] == loop.vert)
+                        col = S / 2 - (S / 2 - 2) * math.cos(a)
+                        loop[uv].uv = atlas_uv(pax + col, pay + (X - L['x0']) * k)
+                    tube_faces.append(fc)
+            for end in part.get('caps', ['start']):
+                ring = rings[0] if end == 'start' else rings[-1]
+                ring_vs = [t[0] for t in ring[:n]]
+                cap = bm.faces.new(list(reversed(ring_vs)) if end == 'start' else ring_vs)
+                for loop in cap.loops: loop[uv].uv = atlas_uv(pax + S / 2, pay + (2 if end == 'start' else (L['x1'] - L['x0']) * k - 2))
+                tube_faces.append(cap)
+            bmesh.ops.recalc_face_normals(bm, faces=tube_faces)
+            verts.update(t[0] for r_ in rings for t in r_)
+            info['h0'] = h0
+    hold = p.get('hold', {'kind': 'hand', 'hand': family.HAND if hasattr(family, 'HAND') else 'root'})
+    if hold['kind'] == 'two_hands':
+        X = hold['lead_px']; ly = lambda X: line['y0'] + line['slope'] * X
+        held = {'name': p['name'], 'lead': hold['lead'], 'anchor': hold['anchor'],
+                'L0': A + SHIFT, 'R0': world(X, ly(X)) + SHIFT, 'H0': info['h0'], 'N0': Vector(hold.get('normal', (0, 1, 0)))}
+    props.append((p, verts, hold, A + SHIFT))
+for v in bm.verts: v.co += SHIFT
+bm.normal_update()
+prop_index = {}
+bm.verts.index_update()
+for p, verts, hold, _ in props:
+    for v in verts: prop_index[v.index] = p['name']
+bm.to_mesh(me); bm.free()
+for poly in me.polygons: poly.use_smooth = True
+mat = bpy.data.materials.new(spec.get('title', NAME.title())); mat.use_nodes = True
+tex = mat.node_tree.nodes.new('ShaderNodeTexImage'); tex.image = bpy.data.images.load(str(OUT / mapping['image']))
+mat.node_tree.links.new(tex.outputs['Color'], mat.node_tree.nodes['Principled BSDF'].inputs['Base Color'])
+me.materials.clear(); me.materials.append(mat)
+
+# ---- Skeleton (metres after the shift). ----
+rig_spec = spec.get('rig', {})
+if 'joints' in rig_spec:
+    J = {n: (v[0], v[1], v[2]) for n, v in rig_spec['joints'].items()}
+else:
+    def fit(pt):
+        return (pt[0] * W + SHIFT.x, pt[1] * D + SHIFT.y, pt[2] * H + z0 + SHIFT.z)
+    J = {n: (fit(h), fit(t), par) for n, (h, t, par) in family.BONES.items()}
+REACH = rig_spec.get('reach') or {n: r * H for n, r in family.REACH.items()}
+grips = {}
+if held:
+    grips = {'@grip.' + held['anchor']: held['L0'], '@grip.' + held['lead']: held['R0']}
+
+
+def point(p_):
+    return grips[p_] if isinstance(p_, str) else Vector(p_)
+
+
+arm_data = bpy.data.armatures.new(spec.get('title', NAME.title())); rig = bpy.data.objects.new(spec.get('title', NAME.title()), arm_data)
+bpy.context.scene.collection.objects.link(rig)
+bpy.context.view_layer.objects.active = rig; rig.select_set(True)
+bpy.ops.object.mode_set(mode='EDIT')
+eb = arm_data.edit_bones
+for name, (h, t, parent) in J.items():
+    b = eb.new(name); b.head = point(h); b.tail = point(t); b.roll = 0
+    if parent: b.parent = eb[parent]; b.use_connect = False
+    b.use_deform = name != 'root'
+for p, verts, hold, anchor in props:
+    if held and p['name'] == held['name']:
+        L0, R0, H0 = held['L0'], held['R0'], held['H0']
+        pb_ = eb.new(p['name']); pb_.head = L0; pb_.tail = L0 + H0 * .3; pb_.roll = 0; pb_.use_deform = True
+        for side, at in ((held['anchor'], L0), (held['lead'], R0)):
+            hand = eb['hand.' + side]
+            g = eb.new('grip.' + side); g.head = at; g.tail = at + (hand.tail - hand.head); g.roll = hand.roll
+            g.parent = pb_; g.use_deform = False
+    else:
+        hand = eb[hold.get('hand', 'root')]
+        pb_ = eb.new(p['name']); pb_.head = anchor; pb_.tail = anchor + (hand.tail - hand.head).normalized() * .1
+        pb_.roll = 0; pb_.parent = hand; pb_.use_deform = True
+# Planted feet: a free bone at each foot's tip (not under the root, so the body can move while the
+# feet stay put); the leg reaches for it through IK, baked away on export.
+PLANTS = []
+if spec.get('plant_feet', True) and hasattr(family, 'PLANT'):
+    for plant, (leg, chain) in family.PLANT.items():
+        if leg not in eb: continue
+        lb = eb[leg]                        # same direction and roll as the foot: it is held level
+        b = eb.new(plant); b.head = lb.tail.copy(); b.tail = lb.tail + (lb.tail - lb.head); b.roll = lb.roll
+        b.use_deform = False
+        PLANTS.append((plant, leg, chain))
+bpy.ops.object.mode_set(mode='OBJECT')
+
+# ---- Weights. ----
+groups = {n: body.vertex_groups.new(name=n) for n in list(REACH) + [p['name'] for p, *_ in props]}
+
+
+def seg_dist(p_, a, b):
+    ab = b - a; t = max(0.0, min(1.0, (p_ - a).dot(ab) / ab.length_squared))
+    return (a + ab * t - p_).length
+
+
+segs = {n: (point(J[n][0]), point(J[n][1])) for n in REACH}
+for v in me.vertices:
+    if v.index in prop_index:
+        groups[prop_index[v.index]].add([v.index], 1.0, 'REPLACE'); continue
+    nd = {n: seg_dist(v.co, a, b) / REACH[n] for n, (a, b) in segs.items()}
+    best = min(nd.values()); BLEND = .3
+    ws = {n: (best + BLEND - d) / BLEND for n, d in nd.items() if d < best + BLEND}
+    total = sum(ws.values())
+    for n, w in ws.items():
+        groups[n].add([v.index], w / total, 'REPLACE')
+body.parent = rig
+mod = body.modifiers.new('Armature', 'ARMATURE'); mod.object = rig
+
+# ---- IK for a two-hand hold. ----
+bpy.context.view_layer.objects.active = rig
+bpy.ops.object.mode_set(mode='POSE')
+for pb in rig.pose.bones: pb.rotation_mode = 'QUATERNION'
+if held:
+    for side in (held['lead'], held['anchor']):
+        ik = rig.pose.bones['hand.' + side].constraints.new('IK')
+        ik.name = 'IK'; ik.target = rig; ik.subtarget = 'grip.' + side; ik.chain_count = 3; ik.use_rotation = True
+for plant, leg, chain in PLANTS:
+    ik = rig.pose.bones[leg].constraints.new('IK')
+    ik.name = 'IK'; ik.target = rig; ik.subtarget = plant; ik.chain_count = chain; ik.use_rotation = True
+bpy.ops.object.mode_set(mode='OBJECT')
+poser = Poser(rig, held, rig_spec.get('mirror_x', 0.0), [(pl, leg) for pl, leg, _ in PLANTS])
+ctx = SimpleNamespace(poser=poser, height=H, width=W, length=D, J=J, held=held,
+                      R0=held['R0'] if held else None, H0=held['H0'] if held else None, N0=held['N0'] if held else None)
+CLIPS = role_mod.clips(ctx) if role_mod else family.clips(ctx, spec.get('role', ''))
+HELD = [c for c in (getattr(role_mod, 'HELD', None) if role_mod else family.HELD) or [] if c in CLIPS]
+
+rig.animation_data_create()
+actions = {}
+# Floor guard: on any frame where the body (not a dropped prop) would dip under the floor, the whole
+# creature is lifted just enough. Off for a reproduction that must match an earlier build exactly.
+GUARD = spec.get('floor_guard', True)
+body_idx = [v.index for v in me.vertices if v.index not in prop_index]
+
+
+def lowest_body_z():
+    bpy.context.view_layer.update()
+    ev = body.evaluated_get(bpy.context.evaluated_depsgraph_get()); m = ev.to_mesh()
+    M = body.matrix_world; z = min((M @ m.vertices[i].co).z for i in body_idx); ev.to_mesh_clear()
+    return z
+
+
+lifted = {}
+for name, keys in CLIPS.items():
+    act = bpy.data.actions.new(name); act.use_fake_user = True
+    rig.animation_data.action = act
+    for f, p in poser.frames(keys):
+        poser.apply(p)
+        if GUARD:
+            low = lowest_body_z()
+            if low < -0.001:
+                rl = p.get('root_loc', (0, 0, 0)); p = dict(p, root_loc=(rl[0], rl[1], rl[2] - low))
+                for plant, _, _ in PLANTS:          # planted feet rise with it
+                    pl = p.get(plant + '_loc', (0, 0, 0)); p[plant + '_loc'] = (pl[0], pl[1], pl[2] - low)
+                poser.apply(p)
+                lifted[name] = max(lifted.get(name, 0), round(-low, 3))
+        poser.key(f)
+    actions[name] = (act, keys[-1][0])
+if lifted: print('FLOOR GUARD lifted (m):', lifted, flush=True)
+bpy.ops.wm.save_as_mainfile(filepath=str(work / f'{NAME}-master.blend'))
+bpy.ops.object.mode_set(mode='POSE')
+bpy.ops.pose.select_all(action='SELECT')
+for name, (act, end) in actions.items():
+    rig.animation_data.action = act
+    bpy.ops.nla.bake(frame_start=0, frame_end=end, only_selected=False, visual_keying=True, clear_constraints=False,
+                     use_current_action=True, bake_types={'POSE'})
+bpy.ops.object.mode_set(mode='OBJECT')
+for pb in rig.pose.bones:
+    for c in list(pb.constraints):
+        pb.constraints.remove(c)
+for act, _ in actions.values():
+    for fc in [fc for fc in act.fcurves if 'constraints' in fc.data_path] if hasattr(act, 'fcurves') else []:
+        act.fcurves.remove(fc)
+rig.animation_data.action = actions['idle'][0]
+bpy.context.scene.render.fps = FPS
+for o in bpy.context.scene.objects: o.select_set(o in (rig, body))
+bpy.context.view_layer.objects.active = rig
+target = OUT / f'{NAME}.glb'
+bpy.ops.export_scene.gltf(filepath=str(target), export_format='GLB', use_selection=True, export_yup=True,
+                          export_image_format='NONE', export_animations=True, export_animation_mode='ACTIONS',
+                          export_force_sampling=True, export_skins=True)
+bpy.ops.wm.save_as_mainfile(filepath=str(work / f'{NAME}-baked.blend'))
+tris = sum(len(p.vertices) - 2 for p in me.polygons)
+catalog = {
+    'source': spec.get('source', 'Approved paintings -> TripoSG shape -> tools/creatures_v2 (#356).'),
+    'pipeline': 'tools/creatures_v2 (spec %s)' % Path(spec['_path']).relative_to(ROOT).as_posix() if Path(spec['_path']).is_relative_to(ROOT) else spec['_path'],
+    'runtime': 'One skinned mesh, one opaque material (%s.tres, %dx%d painted atlas); +Z front, feet at y=0.' % (NAME, AW, AH),
+    'model': (spec['godot']['res_dir'] + f'/{NAME}.glb') if 'godot' in spec else str(target),
+    'family': spec['family'], 'role': spec.get('role'),
+    'triangles': tris, 'bones': len(arm_data.bones), 'height_m': spec['height'], 'fps': FPS,
+    'held': HELD,
+    'clips': {n: round(e / FPS, 3) for n, (a, e) in actions.items()},
+    'sha256': hashlib.sha256(target.read_bytes()).hexdigest()}
+(OUT / 'catalog.json').write_text(json.dumps(catalog, indent=2) + '\n')
+if 'godot' in spec:
+    g = spec['godot']; res = g['res_dir']; title = spec.get('title', NAME.title()).replace(' ', '')
+    (OUT / f'{NAME}.tres').write_text(
+        '[gd_resource type="StandardMaterial3D" load_steps=2 format=3]\n\n'
+        f'[ext_resource type="Texture2D" path="{res}/{mapping["image"]}" id="1"]\n\n'
+        f'[resource]\nresource_name = "{title}"\nalbedo_texture = ExtResource("1")\nroughness = 0.85\ntexture_filter = 3\n')
+    held_line = ('held_poses = PackedStringArray(%s)\n' % ', '.join('"%s"' % c for c in HELD)) if HELD else ''
+    (OUT / f'{NAME}.tscn').write_text(
+        '[gd_scene load_steps=4 format=3]\n\n'
+        '[ext_resource type="Script" path="res://art/enemies/combat-roster-3d-v1/actor.gd" id="1"]\n'
+        f'[ext_resource type="Material" path="{res}/{NAME}.tres" id="2"]\n'
+        f'[ext_resource type="PackedScene" path="{res}/{NAME}.glb" id="3"]\n\n'
+        f'[node name="{title}" type="Node3D"]\nscript = ExtResource("1")\npalette_material = ExtResource("2")\n'
+        f'{held_line}metadata/visual_height = {spec["height"]}\nmetadata/board_tag_clearance = {g.get("tag_clearance", 0.4)}\n\n'
+        '[node name="Model" parent="." instance=ExtResource("3")]\n')
+    imp = OUT / (mapping['image'] + '.import')
+    if not imp.exists():
+        imp.write_text('[remap]\n\nimporter="texture"\ntype="CompressedTexture2D"\n\n[params]\n\nmipmaps/generate=true\n')
+print('BUILT', NAME, tris, 'tris', len(arm_data.bones), 'bones', len(actions), 'clips', 'held', HELD, flush=True)

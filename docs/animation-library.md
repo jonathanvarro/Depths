@@ -25,7 +25,23 @@ motion. All run at 24 fps:
 - fall 26 (holds).
 
 Blows land at frame 7. The hands hold the axe through IK, baked into the exported keys. Status
-and details: `docs/executioner-3d.md`.
+and details: `docs/executioner-3d.md`. The same clips now also live in
+`tools/creatures_v2/roles/executioner.py`, which rebuilds him identically.
+
+### Creature families for the remake (2026-12-02, #356)
+
+Authored once per family in `tools/creatures_v2/families/` and fitted to each member, at 24 fps,
+with the live clip names. Feet are planted through IK (baked on export). They have been tried
+only on testbed stand-ins so far; no live model uses them yet. Status: untested on real
+creatures.
+
+| Family | Clips (frames) | Held |
+|---|---|---|
+| Biped (goblins) | idle 48, walk 24, attack 18, hurt 12, fall 26; by role: brace 24, draw 24, drum 24, snare 18, heavy 18, wind-up 24, recover 24, horn 24, rally 24, plant 18 | wind-up, recover |
+| Quadruped (rats) | idle 48, walk 24, run 16, attack 18, hurt 12, fall 24 | — |
+| Eight legs (spiders) | idle 48, walk 24, attack 18, hurt 12, fall 24; by role: web 18, venom 18, call 24 | — |
+
+Blows land at frame 7, matching `actor.gd` STATIC_TIME. Details: `docs/creatures-v2-pipeline.md`.
 
 ### Fungal Hollows / Grove (2026-11-29, #320)
 

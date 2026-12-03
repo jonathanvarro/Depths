@@ -90,6 +90,12 @@ Templates > Download and Install; already installed on the owner's PC).
   holding nothing, painted from the side that shows most, second view for the hidden side, props
   painted separately) and the roster: `docs/creature-remake-brief.md`. ChatGPT paints, owner
   approves, Claude converts.
+  Conversion route built (Claude, 2026-12-02): `tools/creatures_v2`. Each creature is a JSON spec
+  (`specs/`), run with `run.py`. The steps are shape, views, atlas, build, measure and compare.
+  The compare step writes a review page beside each painting. Biped, quadruped and eight-leg
+  family rigs and clips (live clip names, planted-foot IK baked away, floor guard) are in
+  `families/`. It rebuilds the Executioner identically, and every family passes on stand-in
+  testbeds. See `docs/creatures-v2-pipeline.md`.
 
 - The Executioner in 3D (Claude, 2026-12-02): his own skinned model from the approved #339
   painting, `art/enemies/executioner-v1` (TripoSG shape, axe rebuilt, colours from the painting,

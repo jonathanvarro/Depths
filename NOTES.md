@@ -13,6 +13,17 @@ Format:
 
 ---
 
+## 2026-12-02 – Claude (creature pipeline v2, #356)
+- Did: built `tools/creatures_v2`, the shared route from approved paintings to a game model. See `docs/creatures-v2-pipeline.md`.
+  - One JSON spec per creature, run with `run.py`.
+  - Steps: shape cleanup ops; painting-to-shape fit; colour atlas with painted-out props and derived hidden sides; props rebuilt from their own paintings (plate/tube, one hand or two-hand IK); family rig, weights and clips; measure (floor, ceiling, loops, grips, point-for-point against another glb); compare (silhouette overlap and a review page per painting); `sheet.py` contact sheets.
+  - Biped/quadruped/octopod families with the live clip names, planted feet through IK and a floor guard.
+  - Proof: `specs/executioner.json` rebuilds the live Executioner identically (pixel-identical atlas, 0.0 m vertex difference over 51 frames). All three families pass on stand-in testbeds (fit within 3 px, motion checks clean).
+- Next: ChatGPT paints wave 1 (rats); after the owner approves, Claude writes `specs/<rat>.json` and runs it. Still to add then: rebuilding thin parts (tails, spider legs) to the painted outline, and a Godot check per family.
+- Watch out:
+  - the measure step found an existing defect: in the live Executioner's `fall`, the dropped axe dips up to 0.73 m under the floor (frames 6–15). Not fixed, pending the owner;
+  - outputs of real creatures go to `art/enemies/...` only when the spec's `out` says so. Testbeds and the Executioner reproduction stay in `build/local-creatures-v2`.
+
 ## 2026-12-02 – Claude (goblin lineup sheet deleted)
 - Did: at the owner's request, deleted `art/concepts/fortress-goblins-v1/fortress-lineup.png`, the 2026-11-11 sheet generated from the signed references. The README and generation record note the deletion (hash kept). Rebuilt the art library catalogue, which also picks up the sets added since its last build.
 - Watch out: the current Goblin King painting (`art/source/fortress-king-v1`) used that sheet as one of its inputs. The King is redone from a new original painting in wave 2 of #356.
