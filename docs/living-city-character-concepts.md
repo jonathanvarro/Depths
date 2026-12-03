@@ -8,7 +8,9 @@ jewellery, retaining the blue silk and moving embellishment toward the supplied
 dress reference: belt, leafwork up arm/neck and garment embroidery. V3 keeps her
 face and palette, with an oval-fastened gold belt, asymmetric leaf collar, climbing
 arm ornament and selective botanical embroidery. No laurel/head wreath or mask.
-Final revision awaits review; v1/v2 and the dark-elf worker remain unchanged.
+Owner approved the Attendant design with the necklace removed (2026-12-02).
+The retained v3 PNG still includes that necklace; a derived revision is pending.
+V1/v2 and the dark-elf worker remain unchanged.
 Original PNG, exact built-in edit prompt and both reference hashes are retained
 under art/source/living-city-characters-v3. Supplied garment reference is archived
 locally under build/art-references/living-city-attire, not redistributed. Copy,
@@ -74,3 +76,11 @@ Validation: 12 source-copy/hash/alpha/framing checks, 9 gallery checks and
 a private desktop, never foreground, with empty stderr. Light-background review
 confirms the backdrop is transparent. Physical iPhone, final art approval and
 any model/portrait integration remain separate.
+
+## Artisan correction, 2026-12-02
+
+Owner reiterated blue-toned dark-elf skin and conventionally attractive elven
+features. The current v2 ash/grey-brown skin misses this direction; revise it
+before seeking approval. Reversing blue and ivory between these two concepts
+was an intentional role distinction, not an approved species/status rule.
+Switching the shoulder accent side was compositional, with no cultural meaning.
