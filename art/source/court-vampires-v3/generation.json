@@ -1,7 +1,7 @@
 {
   "tool": "built-in image_gen",
   "issue": 352,
-  "status": "Two facial revision proposals; v2 body/clothing approval retained; v3 face approval pending. Warden held, human-like face contrast is direction only.",
+  "status": "Owner approved selected concepts on 2026-12-02; turnarounds/models remain separate review; past attire unresolved",
   "assets": [
     {
       "id": "court-thrall",
@@ -17,7 +17,7 @@
       "source": "art/source/court-vampires-v3/court-thrall.png",
       "prior_source": "art/source/court-vampires-v2/court-thrall.png",
       "prior_generated_path": "E:/GitHub/Depths/build/court-vampire-concepts-checkout/art/source/court-vampires-v2/court-thrall.png",
-      "approval": "Approved v2 body/clothing retained as design intent; new face revision awaits owner review",
+      "approval": "Owner approved this concept on 2026-12-02 as part of selected trio: Thrall/Noble v3, Warden v4. No turnaround/model/gameplay approval implied.",
       "reference_sha256": [
         {
           "path": "E:/GitHub/Depths/build/court-vampire-concepts-checkout/art/source/court-vampires-v2/court-thrall.png",
@@ -61,7 +61,7 @@
       "source": "art/source/court-vampires-v3/blood-starved-noble.png",
       "prior_source": "art/source/court-vampires-v2/blood-starved-noble.png",
       "prior_generated_path": "E:/GitHub/Depths/build/court-vampire-concepts-checkout/art/source/court-vampires-v2/blood-starved-noble.png",
-      "approval": "Approved v2 body/clothing retained as design intent; new face revision awaits owner review",
+      "approval": "Owner approved this concept on 2026-12-02 as part of selected trio: Thrall/Noble v3, Warden v4. No turnaround/model/gameplay approval implied.",
       "reference_sha256": [
         {
           "path": "E:/GitHub/Depths/build/court-vampire-concepts-checkout/art/source/court-vampires-v2/blood-starved-noble.png",

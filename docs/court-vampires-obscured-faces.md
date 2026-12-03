@@ -1,5 +1,12 @@
 # Thrall / Noble: obscured faces (#352 A1)
 
+**Latest owner review, 2026-12-02:** selected trio approved: Thrall/Noble v3
+and Warden v4. Earlier pending/hold notes below describe prior review states.
+Turnarounds/models remain separate. Past-era attire is undecided; the black
+high-collared sample is saved locally at
+`E:/GitHub/Depths/build/art-references/court-attire/black-high-collared-reference.png`
+with unchanged bytes and provenance. Reference only, not public production art.
+
 [Review v3](../art/concepts/court-vampires-v3/inspector.html) ·
 [Approved v2 concepts](../art/concepts/court-vampires-v2/inspector.html) ·
 [Exact prompts and hashes](../art/source/court-vampires-v3/generation.json).

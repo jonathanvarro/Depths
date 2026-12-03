@@ -13,6 +13,9 @@ Format:
 
 ---
 
+## 2026-12-02 – Owner (selected Court trio approval, #352 A1)
+- Approved Thrall/Noble v3 and Warden v4 as workable concepts. No turnaround/model approval implied. Past attire undecided; black high-collared sample saved unchanged locally in `build/art-references/court-attire` with hash/provenance, not public production art.
+
 ## 2026-12-02 – ChatGPT (withered Warden concept, #352 A1)
 - Did: new human-like Warden proposal: sunken hungry face, sparse grey hair, wasted coherent anatomy, worn/repaired Court dress, corroded armour and a hand at the surviving clasp. Earlier Wardens retained unchanged. Exact built-in prompt/reference/output hashes and gallery supplied.
 - Review: owner commissioned this new direction, not approved the resulting painting. Former duties/dormancy/dialogue remain proposals. Thrall/Noble unchanged, no live models/rules/saves.

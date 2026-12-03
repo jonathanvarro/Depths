@@ -59,6 +59,12 @@ Templates > Download and Install; already installed on the owner's PC).
 
 ## Project structure
 
+- #352 selected trio approved by owner: Thrall/Noble v3 and Warden v4.
+  Turnarounds/models remain separate review; older holds are historical.
+  Past-era attire undecided. Owner black high-collared sample retained unchanged
+  locally in `build/art-references/court-attire` with provenance, not redistributed.
+
+
 - #352 Warden new direction commissioned: withered, sunken hunger and lost
   compassion with a recognisable human face; worn Court officer dress and clasp
   gesture. New proposal `art/source/court-warden-v4`, review

@@ -1,7 +1,7 @@
 {
   "tool": "built-in image_gen",
   "issue": 352,
-  "status": "Withered human-like Warden concept proposal; owner approval pending; earlier Warden concepts retained",
+  "status": "Owner approved selected concepts on 2026-12-02; turnarounds/models remain separate review; past attire unresolved",
   "assets": [
     {
       "id": "pale-warden",
@@ -17,7 +17,7 @@
       "source": "art/source/court-warden-v4/pale-warden.png",
       "prior_source": "art/source/court-vampires-v2/pale-warden.png",
       "prior_generated_path": "E:/GitHub/Depths/build/court-vampire-concepts-checkout/art/source/court-vampires-v2/pale-warden.png",
-      "approval": "New Warden concept proposal; owner review pending",
+      "approval": "Owner approved this concept on 2026-12-02 as part of selected trio: Thrall/Noble v3, Warden v4. No turnaround/model/gameplay approval implied.",
       "reference_sha256": [
         {
           "path": "E:/GitHub/Depths/build/court-vampire-concepts-checkout/art/source/court-vampires-v2/pale-warden.png",
@@ -47,5 +47,10 @@
         1526
       ]
     }
-  ]
+  ],
+  "retained_attire_reference": {
+    "local_path": "E:\\GitHub\\Depths\\build\\art-references\\court-attire\\black-high-collared-reference.png",
+    "sha256": "e0aae53b6d1f999bdb66b511f11559eff8bc9e1d26f72166f82ff23c6f474a17",
+    "status": "Owner requested retention; undecided past-era attire; local-only reference"
+  }
 }

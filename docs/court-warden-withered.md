@@ -1,5 +1,12 @@
 # Pale Warden: withered pride concept (#352 A1)
 
+**Latest owner review, 2026-12-02:** selected trio approved: Thrall/Noble v3
+and Warden v4. Earlier pending/hold notes below describe prior review states.
+Turnarounds/models remain separate. Past-era attire is undecided; the black
+high-collared sample is saved locally at
+`E:/GitHub/Depths/build/art-references/court-attire/black-high-collared-reference.png`
+with unchanged bytes and provenance. Reference only, not public production art.
+
 [Review](../art/concepts/court-warden-v4/inspector.html) ·
 [Built-in imagegen prompt and provenance](../art/source/court-warden-v4/generation.json).
 

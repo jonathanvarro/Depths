@@ -14,10 +14,10 @@
     "thumbnail_role": "Concept proposal, not a model",
     "manifest": "art/source/court-vampires-v3/generation.json",
     "review": "art/concepts/court-vampires-v3/inspector.html",
-    "approval": "Approved v2 body/clothing retained as design intent; new face revision awaits owner review",
+    "approval": "Owner approved selected concept on 2026-12-02 (Thrall/Noble v3; Warden v4); turnarounds/models require separate review. Past attire undecided.",
     "action": "review",
     "priority": 20,
-    "notes": "#352 A1 v3 obscured face proposal. V2 body/clothing concepts approved, new faces await review. Earlier PNGs retained. Warden more human-like facial contrast is direction only; full Warden design held. docs/court-vampires-obscured-faces.md."
+    "notes": "Selected approved concept in #352 A1 trio. Earlier versions retained unchanged. Black high-collared attire sample retained locally under build/art-references/court-attire; reference only, past attire undecided."
   },
   {
     "id": "court.vampires.court-thrall",
@@ -34,10 +34,10 @@
     "thumbnail_role": "Concept proposal, not a model",
     "manifest": "art/source/court-vampires-v3/generation.json",
     "review": "art/concepts/court-vampires-v3/inspector.html",
-    "approval": "Approved v2 body/clothing retained as design intent; new face revision awaits owner review",
+    "approval": "Owner approved selected concept on 2026-12-02 (Thrall/Noble v3; Warden v4); turnarounds/models require separate review. Past attire undecided.",
     "action": "review",
     "priority": 20,
-    "notes": "#352 A1 v3 obscured face proposal. V2 body/clothing concepts approved, new faces await review. Earlier PNGs retained. Warden more human-like facial contrast is direction only; full Warden design held. docs/court-vampires-obscured-faces.md."
+    "notes": "Selected approved concept in #352 A1 trio. Earlier versions retained unchanged. Black high-collared attire sample retained locally under build/art-references/court-attire; reference only, past attire undecided."
   },
   {
     "id": "court.vampires.pale-warden",
@@ -54,10 +54,10 @@
     "thumbnail_role": "Concept proposal, not a model",
     "manifest": "art/source/court-warden-v4/generation.json",
     "review": "art/concepts/court-warden-v4/inspector.html",
-    "approval": "New Warden concept proposal; owner review pending",
+    "approval": "Owner approved selected concept on 2026-12-02 (Thrall/Noble v3; Warden v4); turnarounds/models require separate review. Past attire undecided.",
     "action": "review",
     "priority": 20,
-    "notes": "#352 A1 new withered human-like Warden direction commissioned. New painting approval pending; earlier Warden variants retained unchanged. No model approval. docs/court-warden-withered.md."
+    "notes": "Selected approved concept in #352 A1 trio. Earlier versions retained unchanged. Black high-collared attire sample retained locally under build/art-references/court-attire; reference only, past attire undecided."
   },
   {
     "id": "jail.execution.sharp-v2.05-false-king",
