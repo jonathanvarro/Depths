@@ -59,6 +59,10 @@ Templates > Download and Install; already installed on the owner's PC).
 
 ## Project structure
 
+- **Past city chapter 2 (proposal, 2026-12-03):** `docs/past-city-chapter-two.md`
+  designs H03–H06 (First losses, the donor reveal, the lasting Sanctuary gift).
+  Not built; waits for the owner's decisions listed at its end.
+
 - **Approved story, 2026-12-02:** `docs/approved-relic-story.md` is the current
   narrative handoff (#305/#122); it supersedes conflicting earlier portal/relic
   proposals. Connected relic, donor amplification/corruption, three flawed factions,

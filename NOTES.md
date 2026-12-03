@@ -13,6 +13,15 @@ Format:
 
 ---
 
+## 2026-12-03 – Claude (past city chapter 2 designed, #305/#122)
+- Did: the owner asked to "Design chapter 2". `docs/past-city-chapter-two.md` (proposal, nothing built) covers H03–H06:
+  - A lasting Sanctuary gift: +2 max health to one hero, once per story mission (placeholder).
+  - Chapter 2 "First losses": H03 outer ward (escort defenders back, then a triage choice) and H04 the public clinic (connect it, fund ordinary medicine, or look closer).
+  - Chapter 3's start: the mother gone from the fountain, then H05 the rear wing (donor rolls, a willing and a coerced donor, a ledger of the party's own treatments, a blood-starved noble) and H06 the first informed Sanctuary choice.
+  - It reconciles ChatGPT's compact rules and opening chapter with the built slice; six decisions for the owner at the end.
+- Next: owner's decisions, then build chapter 2 as one scoped task.
+- Watch out: ChatGPT's rat files and their NOTES/AGENTS lines were in the working copy, uncommitted; left out of this commit.
+
 ## 2026-12-03 – Claude (goblin route prepared, #356)
 - Did: everything wave 2 (goblins) needs before the paintings exist. See `docs/creatures-v2-pipeline.md`, "Props painted on their own canvas" and "Goblins: hookup".
   - Props painted on their own canvas: a `mount` places each on its bone by its grip pixel.

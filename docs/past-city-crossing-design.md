@@ -196,6 +196,8 @@ owner has played this slice.
 - Stand-ins: the City and Jail looks, existing City creatures, no painted map yet.
   Not built: chapters 2–5, the donor reveal, renewal choices and factions.
 - `tools/past_city_check.gd`.
+- Next, proposed 2026-12-03: [chapter 2 and the donor reveal](past-city-chapter-two.md)
+  (H03–H06), awaiting the owner's decisions.
 
 ## Decisions for the owner
 
