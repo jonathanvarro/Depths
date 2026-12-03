@@ -11,7 +11,7 @@ out of git (see `docs/blender-expedition-kit-tasks.md`).
 ### The Executioner (2026-12-02)
 
 `art/enemies/executioner-v1/executioner.glb`: his own 21-bone rig (19 body bones plus the axe and
-root). The clips are authored in `tools/executioner_3d/rig.py`, with no recorded or downloaded
+root). The clips were authored in `tools/executioner_3d/rig.py`, with no recorded or downloaded
 motion. All run at 24 fps:
 
 - idle 48 (loop);
@@ -26,7 +26,8 @@ motion. All run at 24 fps:
 
 Blows land at frame 7. The hands hold the axe through IK, baked into the exported keys. Status
 and details: `docs/executioner-3d.md`. The same clips now also live in
-`tools/creatures_v2/roles/executioner.py`, which rebuilds him identically.
+`tools/creatures_v2/roles/executioner.py`, now his source: the fall was fixed there on 2026-12-02 (the axe
+and feet stay above the floor).
 
 ### Creature families for the remake (2026-12-02, #356)
 

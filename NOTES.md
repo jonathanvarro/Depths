@@ -13,6 +13,15 @@ Format:
 
 ---
 
+## 2026-12-02 – Claude (the Executioner's fall fixed)
+- Did: the owner asked to fix the fall the pipeline check found.
+  - The Executioner is now built by `tools/creatures_v2` (`specs/executioner.json` writes to `art/enemies/executioner-v1`). `tools/executioner_3d/rig.py` is marked superseded.
+  - In `roles/executioner.py`, his knees bend as his hips drop, and the axe tips over in an arc and lands flat. Before, it dipped 0.73 m through the floor and his body 14 cm.
+  - The floor guard is on for him. It also lifted feet that sank 1–6 cm in walk, attack, the back and brace wind-ups and heavy blows, and pinned.
+  - All 17 clips stay above the floor; the lowest point is −4 mm.
+- Checks: pipeline measure/compare pass (83.7% overlap). `tools/executioner_3d/check.gd`: 52 checks, 0 failures. Hidden-desktop captures are in `build/local-executioner-v1/native-fallfix`.
+- Watch out: the atlas, .tres and .tscn are unchanged; only the glb and catalog changed.
+
 ## 2026-12-02 – Claude (creature pipeline v2, #356)
 - Did: built `tools/creatures_v2`, the shared route from approved paintings to a game model. See `docs/creatures-v2-pipeline.md`.
   - One JSON spec per creature, run with `run.py`.

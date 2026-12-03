@@ -1,5 +1,9 @@
 """The Executioner in 3D, step 3: axe, colours, rig and fight clips (owner, 2026-12-02).
 
+SUPERSEDED: the live model is now built by tools/creatures_v2 (specs/executioner.json,
+roles/executioner.py), which carries the fixed fall. Running this script restores the old fall,
+in which the axe sinks through the floor.
+
     python -I tools/executioner_3d/textures.py
     blender -b --factory-startup -P tools/executioner_3d/shape.py -- RAW.glb build/local-executioner-v1/shape.blend
     blender -b --factory-startup -P tools/executioner_3d/rig.py -- build/local-executioner-v1

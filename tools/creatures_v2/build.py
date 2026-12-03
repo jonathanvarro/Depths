@@ -302,15 +302,16 @@ catalog = {
     'held': HELD,
     'clips': {n: round(e / FPS, 3) for n, (a, e) in actions.items()},
     'sha256': hashlib.sha256(target.read_bytes()).hexdigest()}
-(OUT / 'catalog.json').write_text(json.dumps(catalog, indent=2) + '\n')
+LF = '\n'           # plain line ends, as Godot and git keep them
+(OUT / 'catalog.json').write_text(json.dumps(catalog, indent=2) + '\n', newline=LF)
 if 'godot' in spec:
     g = spec['godot']; res = g['res_dir']; title = spec.get('title', NAME.title()).replace(' ', '')
-    (OUT / f'{NAME}.tres').write_text(
+    (OUT / f'{NAME}.tres').write_text(newline=LF, data=
         '[gd_resource type="StandardMaterial3D" load_steps=2 format=3]\n\n'
         f'[ext_resource type="Texture2D" path="{res}/{mapping["image"]}" id="1"]\n\n'
         f'[resource]\nresource_name = "{title}"\nalbedo_texture = ExtResource("1")\nroughness = 0.85\ntexture_filter = 3\n')
     held_line = ('held_poses = PackedStringArray(%s)\n' % ', '.join('"%s"' % c for c in HELD)) if HELD else ''
-    (OUT / f'{NAME}.tscn').write_text(
+    (OUT / f'{NAME}.tscn').write_text(newline=LF, data=
         '[gd_scene load_steps=4 format=3]\n\n'
         '[ext_resource type="Script" path="res://art/enemies/combat-roster-3d-v1/actor.gd" id="1"]\n'
         f'[ext_resource type="Material" path="{res}/{NAME}.tres" id="2"]\n'
@@ -320,5 +321,5 @@ if 'godot' in spec:
         '[node name="Model" parent="." instance=ExtResource("3")]\n')
     imp = OUT / (mapping['image'] + '.import')
     if not imp.exists():
-        imp.write_text('[remap]\n\nimporter="texture"\ntype="CompressedTexture2D"\n\n[params]\n\nmipmaps/generate=true\n')
+        imp.write_text('[remap]\n\nimporter="texture"\ntype="CompressedTexture2D"\n\n[params]\n\nmipmaps/generate=true\n', newline=LF)
 print('BUILT', NAME, tris, 'tris', len(arm_data.bones), 'bones', len(actions), 'clips', 'held', HELD, flush=True)

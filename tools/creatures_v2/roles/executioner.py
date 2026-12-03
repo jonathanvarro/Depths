@@ -66,14 +66,20 @@ def clips(ctx):
         if sign < 0: p['shin.L'] = (15, 0, 0)
         WALK.append((f, p))
 
-    FALL = [(0, {}),
-            (3, {'ik': 1.0, 'hips_loc': (0, 0, -.06), 'chest': (5, 0, 0)}),
-            (6, {'ik': 0.0, 'hips_loc': (0, 0, -.14), 'thigh.R': (-20, 0, 0), 'thigh.L': (-20, 0, 0), 'shin.R': (35, 0, 0), 'shin.L': (35, 0, 0),
+    FALL6 = (6, {'ik': 0.0, 'hips_loc': (0, 0, -.12), 'thigh.R': (-35, 0, 0), 'thigh.L': (-35, 0, 0), 'shin.R': (60, 0, 0), 'shin.L': (60, 0, 0),
                  'chest': (10, 0, 0), 'upper_arm.R': (0, -30, 0), 'upper_arm.L': (0, 30, 0),
-                 'axe': (R0 + Vector((.1, -.15, -.15)), N(1, -.3, -.4), N0, SPAN)}),
-            (12, {'ik': 0.0, 'root': (-45, 0, 0), 'hips_loc': (0, 0, -.10), 'thigh.R': (-15, 0, 0), 'thigh.L': (-15, 0, 0), 'shin.R': (25, 0, 0),
-                  'shin.L': (25, 0, 0), 'chest': (-10, 0, 0), 'head': (-15, 0, 0), 'upper_arm.R': (0, -60, 0), 'upper_arm.L': (0, 60, 0),
-                  'axe': (Vector((-.05, -.65, .35)), N(1, -.3, -.6), N0, SPAN)}),
+                 'axe': (R0 + Vector((.1, -.15, -.06)), N(1, -.3, -.05), N0, SPAN)})
+    FALL12 = (12, {'ik': 0.0, 'root': (-45, 0, 0), 'hips_loc': (0, 0, -.10), 'thigh.R': (-25, 0, 0), 'thigh.L': (-25, 0, 0), 'shin.R': (40, 0, 0),
+                   'shin.L': (40, 0, 0), 'chest': (-10, 0, 0), 'head': (-15, 0, 0), 'upper_arm.R': (0, -60, 0), 'upper_arm.L': (0, 60, 0),
+                   'axe': (Vector((-.05, -.65, .14)), N(1, -.35, 0), N(0, .15, 1), SPAN)})
+    FALL = [(0, {}),
+            # The knees bend as the hips drop, so his feet stay on the floor (2026-12-02 fix).
+            (3, {'ik': 1.0, 'hips_loc': (0, 0, -.05), 'chest': (5, 0, 0), 'thigh.R': (-15, 0, 0), 'thigh.L': (-15, 0, 0),
+                 'shin.R': (28, 0, 0), 'shin.L': (28, 0, 0)}),
+            FALL6,
+            # The axe tips over in an arc and lands flat beside him, never through the floor (2026-12-02 fix).
+            (9, plus(P.blend(FALL6[1], FALL12[1], .5), axe=(Vector((0, -.55, .45)), N(1, -.3, -.05), N(0, 1, 1), SPAN))),
+            FALL12,
             (17, {'ik': 0.0, 'root': (-88, 0, 0), 'root_loc': (0, 0, .2), 'chest': (-5, 0, 0), 'head': (-25, 0, 10),
                   'upper_arm.R': (0, -75, 0), 'upper_arm.L': (0, 70, 0), 'thigh.R': (-10, 0, 0), 'shin.R': (10, 0, 0),
                   'axe': (Vector((-.05, -.70, .04)), N(1, -.4, 0), Vector((0, 0, 1)), SPAN)}),

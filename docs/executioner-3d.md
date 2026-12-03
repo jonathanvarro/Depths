@@ -39,13 +39,31 @@ looks and moves has changed.
 4. **Review**: `review.py` renders contact sheets. `check.gd` is the Godot check (52 checks)
    and saves native captures to `build/local-executioner-v1/native`.
 
-Rebuild:
+Rebuild: since 2026-12-02 his source is the shared creature pipeline
+(`tools/creatures_v2/specs/executioner.json`, clips in `tools/creatures_v2/roles/executioner.py`,
+see `docs/creatures-v2-pipeline.md`), which first rebuilt him identically:
+
+```
+python -I tools/creatures_v2/run.py executioner
+```
+
+The original scripts are kept for reference, but they still contain the old fall:
 
 ```
 python -I tools/executioner_3d/textures.py
 blender -b --factory-startup -P tools/executioner_3d/shape.py -- build/local-executioner-v1/raw/06-executioner-undead-study_s7_raw.glb build/local-executioner-v1/shape.blend
 blender -b --factory-startup -P tools/executioner_3d/rig.py -- build/local-executioner-v1
 ```
+
+**Fall fixed (owner, 2026-12-02).** The pipeline's checks found that in the fall the dropped axe
+dipped up to 0.73 m under the floor (frames 6–15) and his body up to 14 cm.
+- His knees now bend as his hips drop.
+- The axe tips over in an arc and lands flat beside him.
+- The floor guard lifts him on any frame where his body would still dip under the floor.
+
+The guard also lifted feet that had sunk 1–6 cm in walk, attack, the back and brace wind-ups and
+heavy blows, and pinned. Idle, hurt and recover are unchanged. Every clip now stays above the
+floor; the lowest point is −4 mm.
 
 (The raw TripoSG trials are local in `build/local-executioner-v1/raw`. `textures.py` also
 writes `axe.json` there, which `rig.py` reads.)
@@ -63,7 +81,7 @@ writes `axe.json` there, which `rig.py` reads.)
 | hurt | 12 | |
 | recover | 24, held | axe head on the floor, leaning on it, catching his breath |
 | pinned | 24, held | arched back on the spikes, struggling |
-| fall | 26 | knees go, falls on his back, axe drops beside him; holds |
+| fall | 26 | knees go, falls on his back, axe tips over and lands flat beside him; holds |
 
 Every pose keeps the axe under the 2.4 m ceiling of the Execution Halls, and only the fall and
 the recover touch the floor. The fists stay within a few centimetres of the handle.

@@ -78,9 +78,11 @@ clips go in `roles/<role>.py`; the Executioner's are in `roles/executioner.py`.
   - the model has the same 9,163 triangles, 21 bones and 17 clips with the same lengths;
   - every vertex matches the live glb (0.0 m apart over 51 sampled frames);
   - the finished model overlaps the painting 83.7% (the 85% quoted earlier was the raw shape).
-  - The measure step found a defect already in the live model: in `fall`, the dropped axe dips up
-    to 0.73 m under the floor (frames 6–15), and his feet 8 cm at frame 4. It is left as is, so
-    the rebuild stays identical, until the owner decides.
+  - The measure step found a defect already in the live model: in `fall`, the dropped axe dipped
+    up to 0.73 m under the floor and his body up to 14 cm. At the owner's request the spec then
+    became his live source (`out` is `art/enemies/executioner-v1`). The fall was fixed in
+    `roles/executioner.py` and the floor guard turned on. All 17 clips now stay above the floor,
+    and the game's 52 Executioner checks pass.
 - **Testbeds** (stand-in bodies made from each family's template, with stand-in paintings rendered
   from them off-centre, so the automatic fit has work to do):
 
