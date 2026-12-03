@@ -3,6 +3,8 @@
 [Offline review gallery](../art/concepts/court-city-v1/inspector.html) ·
 [Exact built-in imagegen prompts, output paths and immutable hashes](../art/source/court-city-v1/generation.json).
 
+Living-city architectural follow-up: [three elven-foundation alternatives](living-city-elf-views.md); original view retained, selection pending.
+
 Owner requested Undercroft first, then three finds, district surfaces and the
 sealed archway/living-city view. **31 original paintings** delivered in that order:
 

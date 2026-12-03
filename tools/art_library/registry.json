@@ -2113,6 +2113,60 @@
       "action": "keep_2d",
       "priority": 30,
       "notes": "#352 A2–A5. No live binding. Claude cleans/converts; shared state master, measured dimensions, canonical mark and seam repair required. docs/court-city-source-art.md."
+    },
+    {
+      "id": "city.living.elf-v2.01-rootwoven-court",
+      "name": "A · Rootwoven court",
+      "category": "props",
+      "format": "Environment concept painting",
+      "status": "concept",
+      "action": "keep_2d",
+      "regions": [
+        "Buried City",
+        "Past City"
+      ],
+      "source": "art/source/living-city-elf-v2/01-rootwoven-court.png",
+      "thumbnail": "art/source/living-city-elf-v2/01-rootwoven-court.png",
+      "manifest": "art/source/living-city-elf-v2/generation.json",
+      "review": "art/concepts/living-city-elf-v2/inspector.html",
+      "approval": "Owner selection pending",
+      "notes": "Old elven stonework fitted around living trees; human occupation visible as infill. Earlier Roman view retained. Past attire, precise geography and Keeper relationship remain open. docs/living-city-elf-views.md."
+    },
+    {
+      "id": "city.living.elf-v2.02-water-terraces",
+      "name": "B · Water terraces",
+      "category": "props",
+      "format": "Environment concept painting",
+      "status": "concept",
+      "action": "keep_2d",
+      "regions": [
+        "Buried City",
+        "Past City"
+      ],
+      "source": "art/source/living-city-elf-v2/02-water-terraces.png",
+      "thumbnail": "art/source/living-city-elf-v2/02-water-terraces.png",
+      "manifest": "art/source/living-city-elf-v2/generation.json",
+      "review": "art/concepts/living-city-elf-v2/inspector.html",
+      "approval": "Owner selection pending",
+      "notes": "An older city shaped by water and contour; human straight routes cut across it. Earlier Roman view retained. Past attire, precise geography and Keeper relationship remain open. docs/living-city-elf-views.md."
+    },
+    {
+      "id": "city.living.elf-v2.03-appropriated-sanctuary",
+      "name": "C · The occupied civic heart",
+      "category": "props",
+      "format": "Environment concept painting",
+      "status": "concept",
+      "action": "keep_2d",
+      "regions": [
+        "Buried City",
+        "Past City"
+      ],
+      "source": "art/source/living-city-elf-v2/03-appropriated-sanctuary.png",
+      "thumbnail": "art/source/living-city-elf-v2/03-appropriated-sanctuary.png",
+      "manifest": "art/source/living-city-elf-v2/generation.json",
+      "review": "art/concepts/living-city-elf-v2/inspector.html",
+      "approval": "Owner selection pending",
+      "notes": "Strongest visible colonisation: human authority inserted into a surviving elven sanctuary square. Earlier Roman view retained. Past attire, precise geography and Keeper relationship remain open. docs/living-city-elf-views.md."
     }
   ],
   "deliveries": [

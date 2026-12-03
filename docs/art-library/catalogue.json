@@ -16857,6 +16857,24 @@
       "retention": "Keep source, state variants and build inputs; alias does not authorize deletion."
     },
     {
+      "id": "city.living.elf-v2.01-rootwoven-court",
+      "name": "A · Rootwoven court",
+      "category": "props",
+      "format": "Environment concept painting",
+      "status": "concept",
+      "action": "keep_2d",
+      "regions": [
+        "Buried City",
+        "Past City"
+      ],
+      "source": "art/source/living-city-elf-v2/01-rootwoven-court.png",
+      "thumbnail": "art/source/living-city-elf-v2/01-rootwoven-court.png",
+      "manifest": "art/source/living-city-elf-v2/generation.json",
+      "review": "art/concepts/living-city-elf-v2/inspector.html",
+      "approval": "Owner selection pending",
+      "notes": "Old elven stonework fitted around living trees; human occupation visible as infill. Earlier Roman view retained. Past attire, precise geography and Keeper relationship remain open. docs/living-city-elf-views.md."
+    },
+    {
       "id": "effects/ambient-v1",
       "name": "Ambient",
       "category": "effects",
@@ -17074,6 +17092,24 @@
       "retention": "Keep until curated reconciliation."
     },
     {
+      "id": "city.living.elf-v2.02-water-terraces",
+      "name": "B · Water terraces",
+      "category": "props",
+      "format": "Environment concept painting",
+      "status": "concept",
+      "action": "keep_2d",
+      "regions": [
+        "Buried City",
+        "Past City"
+      ],
+      "source": "art/source/living-city-elf-v2/02-water-terraces.png",
+      "thumbnail": "art/source/living-city-elf-v2/02-water-terraces.png",
+      "manifest": "art/source/living-city-elf-v2/generation.json",
+      "review": "art/concepts/living-city-elf-v2/inspector.html",
+      "approval": "Owner selection pending",
+      "notes": "An older city shaped by water and contour; human straight routes cut across it. Earlier Roman view retained. Past attire, precise geography and Keeper relationship remain open. docs/living-city-elf-views.md."
+    },
+    {
       "id": "concepts/backlog96-v1",
       "name": "Backlog96",
       "category": "concepts",
@@ -17288,6 +17324,24 @@
       ],
       "approval": "See selected concepts and provenance in the linked kit.",
       "retention": "Keep until curated reconciliation."
+    },
+    {
+      "id": "city.living.elf-v2.03-appropriated-sanctuary",
+      "name": "C · The occupied civic heart",
+      "category": "props",
+      "format": "Environment concept painting",
+      "status": "concept",
+      "action": "keep_2d",
+      "regions": [
+        "Buried City",
+        "Past City"
+      ],
+      "source": "art/source/living-city-elf-v2/03-appropriated-sanctuary.png",
+      "thumbnail": "art/source/living-city-elf-v2/03-appropriated-sanctuary.png",
+      "manifest": "art/source/living-city-elf-v2/generation.json",
+      "review": "art/concepts/living-city-elf-v2/inspector.html",
+      "approval": "Owner selection pending",
+      "notes": "Strongest visible colonisation: human authority inserted into a surviving elven sanctuary square. Earlier Roman view retained. Past attire, precise geography and Keeper relationship remain open. docs/living-city-elf-views.md."
     },
     {
       "id": "source/calming-herbs-v1",
@@ -20571,6 +20625,58 @@
       "manifest": "art/source/landmarks-v1/generation.json",
       "files": 20,
       "bytes": 14243072,
+      "action": "none",
+      "priority": 100,
+      "notes": "Retained production inputs.",
+      "evidence": [],
+      "approval": "See selected concepts and provenance in the linked kit.",
+      "retention": "Keep until curated reconciliation."
+    },
+    {
+      "id": "concepts/living-city-elf-v2",
+      "name": "Living city elf",
+      "category": "concepts",
+      "regions": [
+        "Shared / review"
+      ],
+      "status": "review",
+      "format": "Library",
+      "scene": null,
+      "models": [],
+      "aliases": [],
+      "thumbnail": null,
+      "thumbnail_role": "Library sample",
+      "source": null,
+      "review": "art/concepts/living-city-elf-v2/inspector.html",
+      "manifest": null,
+      "files": 2,
+      "bytes": 11124,
+      "action": "none",
+      "priority": 100,
+      "notes": "Browse the existing kit; a reference scan does not establish approval or obsolescence.",
+      "evidence": [],
+      "approval": "See selected concepts and provenance in the linked kit.",
+      "retention": "Keep until curated reconciliation."
+    },
+    {
+      "id": "source/living-city-elf-v2",
+      "name": "Living city elf",
+      "category": "source",
+      "regions": [
+        "Shared / review"
+      ],
+      "status": "source",
+      "format": "Library",
+      "scene": null,
+      "models": [],
+      "aliases": [],
+      "thumbnail": "art/source/living-city-elf-v2/01-rootwoven-court.png",
+      "thumbnail_role": "Library sample",
+      "source": "art/source/living-city-elf-v2",
+      "review": null,
+      "manifest": "art/source/living-city-elf-v2/generation.json",
+      "files": 5,
+      "bytes": 11182694,
       "action": "none",
       "priority": 100,
       "notes": "Retained production inputs.",
@@ -24096,18 +24202,18 @@
     }
   ],
   "summary": {
-    "tracked_art_files": 8849,
-    "tracked_art_bytes": 1648322339,
+    "tracked_art_files": 8856,
+    "tracked_art_bytes": 1659516157,
     "world_scene_files": 539,
     "scene_objects_after_aliases": 470,
     "status_counts": {
       "archive": 1,
-      "concept": 16,
+      "concept": 19,
       "current_2d": 35,
       "current_3d": 260,
       "current_art": 71,
-      "review": 290,
-      "source": 129
+      "review": 291,
+      "source": 130
     },
     "conversion_queue": 60,
     "tracked_3d_exports": 371

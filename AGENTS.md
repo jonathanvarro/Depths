@@ -59,6 +59,15 @@ Templates > Download and Install; already installed on the owner's PC).
 
 ## Project structure
 
+- Living-city follow-up to #352/#355: three unchanged scenic alternatives in
+  art/source/living-city-elf-v2; comparison art/concepts/living-city-elf-v2/inspector.html.
+  Owner clarified long-standing dark-elf inhabitants subsequently colonised by
+  humans; reduce Roman emphasis, retain sunshine/stone/water/flowers/nature.
+  Specific forms await selection. Past attire and dark-elf/Keeper relationship
+  remain open. Earlier view retained; no live replacement. Read
+  docs/living-city-elf-views.md.
+
+
 - #352 A2–A5 source delivery: `art/concepts/court-city-v1/inspector.html` reviews
   31 paintings: 12 surface masters/material candidates, seven trap-state views,
   six dressing props, three finds, closed/open archway and separate living-city

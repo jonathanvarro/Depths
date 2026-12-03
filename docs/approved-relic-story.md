@@ -103,11 +103,16 @@ god awake. Their grievance against restricted access is legitimate.
 
 ## City identity — accepted working direction, 2026-12-02
 
-The owner accepted a slightly Roman-influenced fantasy city and associated character
-culture: **a city of warm stone, bronze and public renewal, built around something
-older it never fully understood.** Blend the City of Renewal with older Keeper
-foundations; reserve greater imperial richness for the Court. This is a working
-visual/cultural direction, not approval of individual paintings, models or NPCs.
+The owner clarified that the underlying city belonged to long-standing **dark-elf
+inhabitants who were subsequently colonised by humans**. Move the structures away
+from the initial Roman-column emphasis while retaining warm stone, bronze, public
+renewal, fountains, sunshine, flowers and integration with nature. Explore older
+elven craftsmanship with later human occupation/adaptation visible in the fabric.
+Specific branching forms, arches and human infill are visual proposals, not a
+selected architectural kit. Keep older Keeper foundations as an unresolved layer;
+this does not identify the dark elves with the Keepers or the deepest builders.
+Reserve greater imperial richness for the Court. This cultural direction does not
+approve individual paintings, models or NPCs; past-era attire remains undecided.
 
 - Civic architecture makes the relic's benefits ordinary: treatment baths, fountains,
   courtyards, shaded walks and neighbourhood healing houses. Pale limestone, faded

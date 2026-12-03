@@ -13,6 +13,11 @@ Format:
 
 ---
 
+## 2026-12-02 – ChatGPT (living-city architectural alternatives, #352/#355)
+- Did: three original scenic alternatives with dark-elf foundations and later human alterations; retained earlier Roman view unchanged. Sources/prompts/hashes: `art/source/living-city-elf-v2`; review `art/concepts/living-city-elf-v2/inspector.html`. Recorded the owner's cultural clarification in approved story notes.
+- Checks: 16 source/hash, 7 gallery and 9 native source checks/6 phone-size captures pass. Native private desktop stayed off foreground, stderr empty. No live changes.
+- Next: owner selects or combines directions. Past attire, precise geography and dark-elf/Keeper relationship remain open. `docs/living-city-elf-views.md`.
+
 ## 2026-12-02 – ChatGPT (Undercroft → finds → districts → archway/view, #352)
 - Did: all 31 source paintings in owner-requested order, exact built-in prompts/unchanged PNG hashes and offline gallery. Twelve 512px surface import/material candidates; seven trap-state sources, six dressing props, three finds, closed/open arch and separate inviting living-city view. All eight supplied restoration references saved locally unchanged with provenance.
 - Checks: 160 source/hash verification, 72 headless material, 96 native material/24 captures, 93 native source/62 phone-size captures and 17 gallery checks pass. Private desktops stayed off foreground, native stderr clean; owner and physical iPhone review remain.
