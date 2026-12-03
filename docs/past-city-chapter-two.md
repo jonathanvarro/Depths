@@ -191,6 +191,31 @@ So that chapter 2 has someone to lose:
 Rough size: about the same as the first slice again, plus a check in the style of
 `tools/past_city_check.gd` that plays every outcome of each mission.
 
+## Owner's answers, 2026-12-03
+
+1. **Lasting gifts: small, and more tempting the more the relic is used, also after
+   the reveal.** So the gift grows with use: each amplified renewal the party has
+   accepted makes the next gift a little bigger (for example +1, +1, +2, +2, +3
+   health; placeholder numbers), while the cost written on the button grows too.
+   Still one gift per story mission.
+2. **One treatment per story mission.** If there are side missions, healing can be
+   unlimited, but the lasting gift stays tied to story missions. (Open: the patrol is
+   a side mission, see 5.)
+3. Open: the owner asked what "walking away" means (see below).
+4. **The mother stays separate from the donor rolls.** H05's willing donor is someone
+   else (to be written); the mother's later fate remains its own scene.
+5. Open: the owner asked what the patrol is (see below).
+6. **The third faction's leader:** the owner suggests "Father [name]" or "The
+   Shepherd". Note: an enemy is already called the Marrow Shepherd (a City creature).
+
+**Answered for the owner:**
+- *Walking away* means climbing the stairs back up to the Square in the middle of a
+  story mission, before finishing it and without being beaten. Either the mission
+  stays open to try again, or it counts as failed (as if beaten, without the rescue).
+- *The patrol* is the existing outer-ward side mission: a short floor that can be
+  repeated for XP, gold, equipment and gear mastery. It never moves the story, and
+  it never gives a lasting gift.
+
 ## Decisions for the owner
 
 1. **The lasting gift:** +2 maximum health, one hero, once per story mission, from
