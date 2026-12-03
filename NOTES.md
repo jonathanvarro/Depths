@@ -13,6 +13,10 @@ Format:
 
 ---
 
+## 2026-12-02 – ChatGPT (corrected pair and shoulder convention)
+- Did: v4 completes approved Attendant necklace removal and revises artisan with blue skin, refined mature elven features and a little more ivory while keeping blue dominant. Worker fitting key replaces modern adjustable wrench. Owner convention recorded: women anatomical left shoulder, men right. Exact PNG/edit prompts/reference hashes retained; copy/alpha/core framing verified.
+- Next: artisan appearance review. Earlier art retained, no runtime/model/rig change. Current gallery art/concepts/living-city-characters-v4/inspector.html.
+
 ## 2026-12-02 – owner / ChatGPT (Attendant approval and artisan correction)
 - Owner approved the Attendant design with necklace removed; original v3 PNG retained unchanged and still needs that derived edit. Artisan should have blue-toned skin and conventionally attractive elven features; v2 grey-brown appearance misses the direction. Palette reversal was intentional for role distinction; shoulder-side change carries no established cultural meaning.
 

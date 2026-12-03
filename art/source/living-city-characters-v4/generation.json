@@ -1,0 +1,56 @@
+{
+  "tool": "built-in image_gen",
+  "shoulder_convention": "Owner specified women: wearer's left shoulder; men: wearer's right shoulder (2026-12-02). Anatomical sides, not screen sides.",
+  "assets": [
+    {
+      "id": "01-human-attendant",
+      "name": "Human Attendant · necklace removed",
+      "prompt": "Use case: precise-object-edit. Edit the attached approved human Sanctuary Attendant painting. Change ONLY ONE thing: REMOVE the gold leaf necklace/collar from her neck and clavicle, leaving natural bare skin. Preserve her exact face, hair, expression, human ears, pose, all other botanical embroidery, belt, arm ornament, sandals, ivory silk and blue silk drape. Keep the blue drape on HER ANATOMICAL LEFT SHOULDER (viewer right), exactly as in the reference. No face jewellery, hair jewellery or replacement necklace. Preserve whole uncropped full figure in one three-quarter view and true transparent alpha background. No scenery, shadow, text or new elements. Preserve original style and fine silk colour.",
+      "reference": "art/source/living-city-characters-v3/01-human-sanctuary-attendant.png",
+      "source": "art/source/living-city-characters-v4/01-human-attendant.png",
+      "generated_path": "C:/Users/jonat/.codex/generated_images/01a14858-bf41-7241-a1a3-335ffc204971/exec-f5662aaf-c336-47b4-bf4d-af707005c12b.png",
+      "approval": "Derived completion of owner-approved Attendant design: necklace removed; not model approval",
+      "sha256": "e16ba62c23f2a1f84fb221dac9468bf962d74a06212ad41e61a03d208dea9092",
+      "reference_sha256": "dc0179dc02fd3f59981c166a611275e7f8837d1e1605e2b03bc2c5de2cd3ad2a",
+      "size": [
+        1024,
+        1536
+      ],
+      "alpha_range": [
+        0,
+        254
+      ],
+      "alpha_bbox_128": [
+        218,
+        18,
+        807,
+        1530
+      ]
+    },
+    {
+      "id": "02-dark-elf-artisan",
+      "name": "Dark-elf artisan · blue skin and ivory accents",
+      "prompt": "Use case: precise-object-edit. Revise the attached living dark-elf civic artisan. Restore the intended attractive mature ELVEN appearance: visibly BLUE skin across face, ears, neck, arms and legs, medium desaturated sapphire/slate-blue with cool blue undertones, not brown, ordinary grey, purple, chalk white or glowing. Conventionally handsome refined features: graceful defined cheekbones and jaw, straight nose, clear eyes, elegant pointed ears, healthy and well maintained; retain mature adult character and friendly competent expression, dark swept-back hair with silver strands and neatly groomed short beard. Preserve original ivory/blue silk elegance and role, not a young heroic prince. Keep BLUE dominant in his asymmetric silk torso/hip drape and introduce JUST A LITTLE MORE WHITE: slightly broaden the existing ivory shoulder fall and show a small ivory folded inner neckline within the blue chest draping. Keep existing ivory lower wrap, light fine footwear, gold branching fittings, wrist cuff and small circular hair ornament/blue eye markings. IMPORTANT male civic convention: the ivory accent drape is fastened on HIS ANATOMICAL RIGHT SHOULDER (viewer left), as currently depicted. Do not mirror or switch it. No laurels, Roman borders, armour, jeans, boots, coarse workcoat, extra robes or elaborate crown. Replace the modern adjustable wrench in his lowered hand with a simple solid bronze two-prong waterworks adjustment key, no screw or moving jaw; keep hand coherent and the tool modest. Exactly one whole uncropped character in one three-quarter view on TRUE alpha transparency. Keep head, ornament, hands, tool and feet within clear margins. No background, floor, shadow, vignette, text, extra views or scale figures. Preserve painterly fine-material style. No other changes.",
+      "reference": "art/source/living-city-characters-v2/02-dark-elf-civic-artisan.png",
+      "source": "art/source/living-city-characters-v4/02-dark-elf-artisan.png",
+      "generated_path": "C:/Users/jonat/.codex/generated_images/01a14858-bf41-7241-a1a3-335ffc204971/exec-9b92d388-eeea-403e-8263-a9d8ec681155.png",
+      "approval": "Requested artisan appearance/palette revision; owner final review pending",
+      "sha256": "3590fb32db56daab933c21b18f0f95278ab7c399c80412ff3b85412d078d442d",
+      "reference_sha256": "b88e556657fe96f013dbdc1850f4dee94f52fd211c3de58ec331f7222fa03a7f",
+      "size": [
+        1024,
+        1536
+      ],
+      "alpha_range": [
+        0,
+        254
+      ],
+      "alpha_bbox_128": [
+        188,
+        9,
+        741,
+        1525
+      ]
+    }
+  ]
+}

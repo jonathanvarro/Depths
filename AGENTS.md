@@ -59,6 +59,13 @@ Templates > Download and Install; already installed on the owner's PC).
 
 ## Project structure
 
+- Living-city character v4 completes approved Attendant necklace removal and
+  revises artisan to blue skin/refined elven features with slightly more ivory.
+  Owner convention: women drape on anatomical LEFT shoulder, men RIGHT; never
+  confuse with screen sides or mirror art. Current sources/review:
+  art/source/living-city-characters-v4 and matching art/concepts folder. Artisan
+  review pending, older art kept. docs/living-city-character-concepts.md.
+
 - Human Attendant v3: owner requested uncovered face/head, retained blue silk
   and botanical belt/arm/neck embellishments closer to supplied dress sample.
   New source proposal art/source/living-city-characters-v3; review matching

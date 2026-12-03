@@ -2270,6 +2270,40 @@
       "review": "art/concepts/living-city-characters-v3/inspector.html",
       "approval": "Owner approved Attendant design, 2026-12-02, with necklace removed. Existing PNG retained unchanged; necklace removal still needs a derived revision.",
       "notes": "Owner prefers uncovered face/head, retained blue silk and botanical belt/arm/neck embellishments. V2 retained; worker unchanged. Source-only."
+    },
+    {
+      "id": "city.character.corrected-v4.01-human-attendant",
+      "name": "Human Attendant · necklace removed",
+      "category": "characters",
+      "format": "Character concept painting",
+      "status": "concept",
+      "action": "keep_2d",
+      "regions": [
+        "Past City"
+      ],
+      "source": "art/source/living-city-characters-v4/01-human-attendant.png",
+      "thumbnail": "art/source/living-city-characters-v4/01-human-attendant.png",
+      "manifest": "art/source/living-city-characters-v4/generation.json",
+      "review": "art/concepts/living-city-characters-v4/inspector.html",
+      "approval": "Derived completion of owner-approved Attendant design: necklace removed; not model approval",
+      "notes": "Anatomical drape convention: women left, men right. Earlier paintings retained. Source-only."
+    },
+    {
+      "id": "city.character.corrected-v4.02-dark-elf-artisan",
+      "name": "Dark-elf artisan · blue skin and ivory accents",
+      "category": "characters",
+      "format": "Character concept painting",
+      "status": "concept",
+      "action": "keep_2d",
+      "regions": [
+        "Past City"
+      ],
+      "source": "art/source/living-city-characters-v4/02-dark-elf-artisan.png",
+      "thumbnail": "art/source/living-city-characters-v4/02-dark-elf-artisan.png",
+      "manifest": "art/source/living-city-characters-v4/generation.json",
+      "review": "art/concepts/living-city-characters-v4/inspector.html",
+      "approval": "Requested artisan appearance/palette revision; owner final review pending",
+      "notes": "Anatomical drape convention: women left, men right. Earlier paintings retained. Source-only."
     }
   ],
   "deliveries": [

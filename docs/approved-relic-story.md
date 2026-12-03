@@ -135,6 +135,11 @@ approve individual paintings, models or NPCs; past-era attire remains undecided.
 - Character clothing suggests antiquity within fantasy: layered tunics, asymmetric
   mantles, shawls, belts, practical boots and bronze clasps. Soldier armour and Court
   dress can differentiate function and privilege; these are not literal Roman uniforms.
+- Owner costume convention (2026-12-02): women's shoulder drapes sit on the
+  wearer's left shoulder; men's on the wearer's right. Use anatomical sides,
+  independent of the camera. The selected clothing direction explores silk,
+  elegant botanical embellishment and whites/blues, without laurel wreaths or
+  definitively Roman ornament. Individual new artisan artwork still needs review.
 - Let repeated landmarks connect living and buried versions. The historical city was
   buried at the fixed fall; do not silently make its ordinary civic life underground
   before that event. Precise original geography and lighting still need scene design.

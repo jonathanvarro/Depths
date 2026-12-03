@@ -1,5 +1,22 @@
 # Living-city character concepts: ivory and blue
 
+## Corrected pair and shoulder convention, 2026-12-02
+
+[Current pair, v4](../art/concepts/living-city-characters-v4/inspector.html).
+Owner specifies women drape on their anatomical LEFT shoulder, men on their
+anatomical RIGHT. In these front-facing views this means viewer right for the
+Attendant and viewer left for the artisan. Preserve anatomical sides through
+future poses; do not mirror a source image to fit a layout.
+
+The approved Attendant's necklace removal is now completed as a retained v4
+sibling. Artisan keeps the reversed blue/ivory palette with a little more ivory
+at shoulder/neck, visibly blue skin and refined mature elven features. His
+modern adjustable wrench is replaced by a simple solid fitting key. Final artisan
+appearance awaits owner review. Source PNGs, exact edits/reference hashes and
+copy/alpha/core framing verification are in art/source/living-city-characters-v4.
+Earlier paintings remain unchanged; historical pending-edit notes below refer
+to those earlier sources. No live/model/rig changes.
+
 ## Attendant leafwork revision, 2026-12-02
 
 [Review v3](../art/concepts/living-city-characters-v3/inspector.html). Owner liked
