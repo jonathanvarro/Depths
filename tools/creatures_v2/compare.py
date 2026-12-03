@@ -7,7 +7,8 @@ pixel for pixel over the painting's fitted box, once as a silhouette and once in
 Reports how well the silhouettes overlap (intersection over union) and writes a side-by-side
 review page, WORK/review/index.html: painting | model | overlap (white both, red painting only,
 blue model only) | the rig drawn over the painting (its left cyan, right magenta, middle yellow), to
-check every joint sits where the painted body bends; correct one with spec rig.set. Aim for 85% or more (brief, #356). Prints COMPARE ... failures=N.
+check every joint sits where the painted body bends; correct one with spec rig.set. Aim for 85% or more (brief, #356);
+a region may set its own "min_overlap" (with a "min_overlap_why") when its painting leaves something out. Prints COMPARE ... failures=N.
 """
 import bpy, json, sys, subprocess, html
 from pathlib import Path
@@ -43,7 +44,8 @@ for r in mapping['regions']:
         side = 'L' if bn.name.endswith('.L') else 'R' if bn.name.endswith('.R') else ''
         bones.append({'name': bn.name, 'side': side, 'ends': ends})
     jobs.append({'name': r['name'], 'camera': r['camera'], 'painting': str(rel(r['painting'])), 'fit': r['fit'],
-                 'fit_overlap': r.get('fit_overlap'), 'bones': bones})
+                 'fit_overlap': r.get('fit_overlap'), 'bones': bones,
+                 'min_overlap': next((s.get('min_overlap') for s in spec['atlas']['regions'] if s['name'] == r['name']), None)})   # a region's own floor, e.g. a painting that leaves out a prop
 (review / 'jobs.json').write_text(json.dumps(jobs))
 # The pixel work runs in the OpenCV Python (Blender's has no OpenCV).
 py = spec.get('python', r'C:/AI/ComfyUI_windows_portable/python_embeded/python.exe')

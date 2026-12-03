@@ -151,9 +151,11 @@ func run() -> void:
 		for f in 3: await process_frame          # let the moved skeleton settle before the first still
 		var h := float(cat["height_m"]); var b: AABB = node.framing_bounds() if node.has_method("framing_bounds") else AABB(Vector3(-.4, 0, -.4), Vector3(.8, h, .8))
 		var idle_box: AABB = node.framing_bounds() if node.has_method("framing_bounds") else AABB(Vector3(-.4, 0, -.4), Vector3(.8, h, .8))
-		var reach := idle_box.end.z + maxf(h * 3.0, 0.8)    # in front of its nose, from its height (a tail can be longer)
-		light.position = Vector3(reach * .4, h * 3 + .6, reach * 1.1)
+		# In front of its nose, from its height (a tail can be longer); tall ones are not pushed as far back.
+		var reach := idle_box.end.z + maxf(minf(h * 3.0, h * 1.2 + 2.0), 0.8)
 		var cam := Camera3D.new(); stage.add_child(cam); cam.current = true; cam.fov = 50
+		light.reparent(cam); light.position = Vector3(reach * .35, h * .8 + .4, 0)   # a lamp carried by whoever looks
+		light.omni_range = maxf(6.0, reach * 2.5)
 		cam.position = Vector3(0, h * 1.6 + .3, reach); cam.look_at(Vector3(0, h * .4, 0))
 		node.set_motion(false)
 		for pose in ["idle", "attack", "hurt", "fall", "walk", "run"]:
@@ -164,6 +166,10 @@ func run() -> void:
 		player.stop(); node.sample("idle", 0.0)
 		cam.position = Vector3(reach * .8, h * 1.4 + .2, reach * .8); cam.look_at(Vector3(0, h * .4, 0))
 		await _shoot("angle-idle")
+		cam.position = Vector3(-reach * .5, h * 1.4 + .2, -reach * .9); cam.look_at(Vector3(0, h * .4, 0))
+		await _shoot("back-idle")                  # its painted back, as a party walking up behind it sees it
+		cam.position = Vector3(reach * .8, h * 1.4 + .2, -reach * .3); cam.look_at(Vector3(0, h * .4, 0))
+		await _shoot("side-idle")                  # where front and back paintings meet
 		if node.has_method("set_opacity"):
 			node.set_opacity(0.45); await _shoot("faded"); node.set_opacity(1.0)
 	print("CREATURE_CHECK ", checks, " failures=", failures.size())

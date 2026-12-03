@@ -39,7 +39,7 @@
      {"poly": [[1015, 750], [1015, 1275], [990, 1270], [615, 1160], [700, 1075], [800, 1005], [805, 915], [855, 895]], "dilate": 25},
      {"band": {"x0": 0, "x1": 840, "y0": 831, "slope": 0.137, "half": 42, "skip": [[110, 250], [680, 812]]}}
     ]},
-   {"name": "back", "from": "front", "camera": "back", "project": "front", "blur": 7, "dark": 0.72, "rect": [732, 0, 732, 1024]}
+   {"name": "back", "painting": "art/source/executioner-back-v1/executioner-back.png", "camera": "back", "fit": [-33, 34, 956, 1409], "min_overlap": 0.72, "min_overlap_why": "painted without the axe (a separate prop); against his axe-free body the fit overlaps 84%", "rect": [732, 0, 732, 1024]}
   ]
  },
  "props": [

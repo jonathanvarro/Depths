@@ -102,5 +102,22 @@ Other brutes have none of these clips, so they look exactly as before.
 - Owner look and play, and a check on a real iPhone.
 - The arena prop layout (block, gallows and so on in `art/props/execution-halls-v1`) is still
   waiting on the owner.
-- His back is a blurred, darker copy of his front. A painted back view would make him sharper
-  from behind.
+- (Done 2026-12-03.) His back used to be a blurred, darker copy of his front; it is now
+  ChatGPT's owner-approved painted back, `art/source/executioner-back-v1/executioner-back.png`.
+  See "Painted back" below.
+
+## Painted back (2026-12-03)
+
+The owner approved ChatGPT's straight rear painting (`docs/executioner-back-source.md`) and it now
+fills the back half of his atlas (`specs/executioner.json`, region `back`). Only his colours and
+texture coordinates changed: the rebuild measured 0.0 m against the previous model, so shape, axe,
+rig, the fixed fall and every clip are as they were.
+
+- **Fit** `[-33, 34, 956, 1409]` was measured against his axe-free back silhouette
+  (`views/back-body.png`, 84% overlap), not reused from the front. The painting is a little slimmer
+  than the model, so the widest parts of the arms take the painting's nearest edge colours.
+- **Comparison** with his axe in view is 74%: the painting leaves the axe out on purpose (it is a
+  separate prop). The back region sets its own `min_overlap` 0.72 with the reason in the spec.
+- **Checked:** `tools/executioner_3d/check.gd` 52, `tools/creatures_v2/check.gd` 62, and hidden-desktop
+  captures from front, back and side (`build/local-creatures-v2/executioner/native`). Mantle, crossed
+  apron straps, belt, trousers and boot heels read from behind; the side join shows no hard seam.

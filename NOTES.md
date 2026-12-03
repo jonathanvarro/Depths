@@ -13,6 +13,19 @@ Format:
 
 ---
 
+## 2026-12-03 – Claude (Executioner's painted back, #339/#356)
+- Did: the owner approved ChatGPT's painted back (`art/source/executioner-back-v1`), and it now replaces the blurred, darkened front copy on his back.
+  - Fit measured against his axe-free back outline (84%).
+  - Only colours and texture coordinates changed. The rebuild is 0.0 m from the previous model, so the shape, axe, rig, fixed fall and clips are unchanged.
+  - Checks: Executioner 52, creature 62.
+  - Captures from front, back and side (`build/local-creatures-v2/executioner/native`).
+  - See `docs/executioner-3d.md`, "Painted back".
+- Also:
+  - `compare` accepts a per-region `min_overlap` with a reason; his back is 74% with the axe in view, because the painting leaves the axe out on purpose.
+  - `tools/creatures_v2/check.gd` now captures from behind and from the side, with a lamp that moves with the camera. Before this, tall creatures came out black.
+- Next: goblin route prep (wave 2).
+- Watch out: ChatGPT's rat painting files, its NOTES entry and its AGENTS.md line are in the working copy, uncommitted, waiting for owner approval. I left them out of this commit.
+
 ## 2026-12-03 – Claude (live creatures checked for clip carry-over)
 - Did: the owner OK'd fixing the shared live actor for bones that don't reset between clips. Tested first: the live models were never affected, so the shared actor (`combat-roster-3d-v1/actor.gd`) is unchanged.
   - Godot's importer keeps every bone track: 27 of 27 in the live rat's idle.

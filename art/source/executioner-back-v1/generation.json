@@ -1,0 +1,30 @@
+{
+  "tool": "built-in image_gen",
+  "id": "executioner-back",
+  "source": "art/source/executioner-back-v1/executioner-back.png",
+  "generated_path": "C:/Users/jonat/.codex/generated_images/01a14858-bf41-7241-a1a3-335ffc204971/exec-20f4f98c-6dc0-426a-85dc-93c279032f97.png",
+  "front_reference": "art/source/jail-execution-sharp-v3/06-executioner-undead-study.png",
+  "rear_guide": "build/local-creatures-v2/executioner/views/back-body.png",
+  "prompt": "Use case: precise-object-edit / matched reverse-view production painting.\nCreate ONE matching STRAIGHT BACK VIEW painting of the Depths EXECUTIONER, for projection onto the EXISTING 3D body. This is NOT a new character design, NOT a three-quarter character concept.\nINPUT 1: approved FRONT appearance painting. Match this exact massive corpse-grey/green undead executioner, tall pointed riveted iron hood with swept side flanges, two long shoulder spikes, coarse short shoulder mantle, stained oxblood-brown leather apron gear, bare diseased powerful arms, stacked brown leather gauntlets, baggy dirty oatmeal trousers, strapped brown boots. Same material colours, worn finish, muscular working mass and proportions. Do not use the unrelated horned bare-chested Executioner reference.\nINPUT 2: actual existing model's REAR BODY SILHOUETTE. This controls the back camera, broad proportions, stance and approximate outline. It is a white silhouette ONLY, not a colour/material reference. Paint fully detailed materials inside a closely corresponding body outline, adding clear framing margin around it; do not change body shape or pose. Avoid exaggerated extra bulk. Straight orthographic rear, camera level, no perspective foreshortening or three-quarter rotation; feet at same level, same arm/elbow stance, character facing entirely AWAY.\nImportant real rear construction, not a darkened/mirrored front:\n- Tall pointed hood BACK is closed rusted forged iron with overlapping riveted plates, a vertical rear seam and recognisable swept lateral flanges. NO front face grille, eyes, mouth, face, chest or duplicate front ventilation slots on rear.\n- Short rough umber/dirty cloth shoulder mantle wraps around back, worn tactile weave and a simple ragged lower edge. Two deliberate iron shoulder spikes remain the same size and angles as front. No new cloak, cape, backpack or rear weapon holder.\n- Below the short mantle, exposed upper/mid back has cold grey-green cadaverous muscular skin, bruising, dark veins and small dry lesions matching the arms. Broad old leather APRON STRAPS cross or join naturally over the upper back and run toward waist: plausible rear of the existing front apron, no front bib/buckles painted onto back. One unobtrusive rear strap junction, no ornate insignia.\n- Rear waist belt is simple worn leather with rear loops/seams, not the giant front-facing belt buckle duplicated. At hips/rear legs show coherent back of dirty oatmeal trousers and short worn leather apron side/rear overlap where it fits the silhouette, keeping full garment silhouette/proportions. No new rear floor-length apron, skirt, armour or cape.\n- Gauntlet BACK surfaces show layered worn leather, rivets and straps. Hands stay forward in the original two-hand axe-holding posture; do not relocate the hands behind his back.\n- Rear boots show heels, boot seams and rear strap wraps, not front toe faces or duplicated front laces. No foot soles facing viewer.\nOMIT THE AXE ENTIRELY: it is rebuilt as a separate prop, held in FRONT of him and should not be painted onto body/back. No visible blade, shaft or floating weapon fragments, no added object. Keep both arms/hands placement as appropriate from behind.\nTexture clarity: sharp readable rivets, leather grain, seams, cloth fibres and mottled skin, material detail at full resolution, never blur/darken the front to fake a back. Even neutral illumination appropriate for albedo sampling; avoid dramatic shadows, rim light, baked glow or black occlusion bands. Same fine painterly material realism as approved front, restrained stained brown/iron/grey-green palette, no polished new metal, healthy pink skin or redesign.\nONE whole uncropped rear-view figure, including hood tip, shoulder spikes and heels with generous transparent margin on every edge, high portrait resolution. TRUE ALPHA TRANSPARENT background; no scenery, floor, cast shadow, halo, vignette, text, labels, measurement marks, colour swatches, second view or scale figure. This straight rear view is intentional for an existing back-camera texture projection, not the usual three-quarter reconstruction source.",
+  "purpose": "Straight rear body painting for existing creatures_v2 back atlas region; not a new TripoSG body or weapon reconstruction",
+  "approval": "Requested source delivery; new reverse construction and model projection still require review",
+  "limitations": "Newly inferred rear construction. Neutral rear painting guided by existing silhouette; not certified pixel registration or model alignment. Axe omitted intentionally. Existing model, rig, front painting and in-progress pipeline unchanged.",
+  "sha256": "7d85171f07814d23e198386430362b3248af5947465eb36c1fa1c06c75d9113b",
+  "front_reference_sha256": "46af46b440db85807c43659475041a31befa70fc8f392ce0db7b5038b97f5ee0",
+  "rear_guide_sha256": "e8937b516408ac288f4414ad9d5d68d39a0df34f084ceac0979c6cfbf48978e1",
+  "retained_rear_guide": "art/source/executioner-back-v1/references/back-body-guide.png",
+  "size": [
+    1024,
+    1536
+  ],
+  "alpha_range": [
+    0,
+    254
+  ],
+  "alpha_bbox_128": [
+    176,
+    9,
+    852,
+    1520
+  ]
+}

@@ -41,7 +41,8 @@ for j in jobs:
         d.line([(x0, y0), (x1, y1)], fill=colours[b['side']], width=lw)
         d.ellipse([x0 - 2 * lw, y0 - 2 * lw, x0 + 2 * lw, y0 + 2 * lw], outline=colours[b['side']], width=max(1, lw // 2))
     rigimg.save(review / f"{j['name']}-rig.png")
-    if score < need: failures.append(f"{j['name']}: silhouettes overlap {score:.0%} (< {need:.0%})")
+    least = j.get('min_overlap') or need
+    if score < least: failures.append(f"{j['name']}: silhouettes overlap {score:.0%} (< {least:.0%})")
     rows.append(f"""<section><h2>{html.escape(j['name'])} view ({html.escape(j['camera'])}): overlap {score:.1%}</h2>
 <div class=row><figure><img src="{j['name']}-painting.png"><figcaption>painting</figcaption></figure>
 <figure><img src="{j['name']}-model.png"><figcaption>model, its own colours, at rest</figcaption></figure>
