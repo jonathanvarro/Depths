@@ -10,10 +10,10 @@ blue model only) | the rig drawn over the painting (its left cyan, right magenta
 check every joint sits where the painted body bends; correct one with spec rig.set. Aim for 85% or more (brief, #356);
 a region may set its own "min_overlap" (with a "min_overlap_why") when its painting leaves something out. Prints COMPARE ... failures=N.
 """
-import bpy, json, sys, subprocess, html
+import bpy, bmesh, json, sys, subprocess, html
 from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-from common import load_spec, work_dir, out_dir, rel, box_bounds, blender_args, project
+from common import load_spec, work_dir, out_dir, rel, box_bounds, blender_args, project, props_of
 from blendlib import render_ortho, only_visible
 
 spec = load_spec(blender_args()[0]); work = work_dir(spec); OUT = out_dir(spec)
@@ -25,6 +25,13 @@ bpy.ops.wm.open_mainfile(filepath=str(work / f"{spec['name']}-baked.blend"))
 rig = next(o for o in bpy.context.scene.objects if o.type == 'ARMATURE')
 mesh = next(o for o in bpy.context.scene.objects if o.type == 'MESH')
 rig.data.pose_position = 'REST'
+# Props painted on their own canvas are not in the body paintings: judge the body without them.
+mounted = [p['name'] for p in props_of(spec) if 'mount' in p]
+if mounted:
+    gi = {mesh.vertex_groups[n].index for n in mounted if n in mesh.vertex_groups}
+    bm = bmesh.new(); bm.from_mesh(mesh.data); dl = bm.verts.layers.deform.active
+    bmesh.ops.delete(bm, geom=[v for v in bm.verts if any(v[dl].get(g, 0) > .5 for g in gi)], context='VERTS')
+    bm.to_mesh(mesh.data); bm.free()
 only_visible([mesh])
 jobs = []
 for r in mapping['regions']:

@@ -38,7 +38,7 @@ creatures.
 
 | Family | Clips (frames) | Held |
 |---|---|---|
-| Biped (goblins) | idle 48, walk 24, attack 18, hurt 12, fall 26; by role: brace 24, draw 24, drum 24, snare 18, heavy 18, wind-up 24, recover 24, horn 24, rally 24, plant 18 | wind-up, recover |
+| Biped (goblins) | idle 48, walk 24, attack 18, hurt 12, fall 26; by role: brace 24, draw 24, drum 24, snare 18, heavy 18, wind-up 24, recover 24, horn 24, rally (held), plant 18 | wind-up, recover, rally (the captain's rest pose between actions, as the live captain) |
 | Quadruped (rats) | idle 48, walk 24, run 16, attack 18, hurt 12, fall 24 | — |
 | Eight legs (spiders) | idle 48, walk 24, attack 18, hurt 12, fall 24; by role: web 18, venom 18, call 24 | — |
 

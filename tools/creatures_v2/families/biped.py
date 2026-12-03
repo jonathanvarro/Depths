@@ -42,7 +42,7 @@ ROLES = {                # extra clips per goblin role (brief, #356)
     'brute': ['heavy', 'wind-up', 'recover'], 'captain': ['heavy', 'wind-up', 'recover', 'horn', 'rally'],
     'king': ['plant'],
 }
-HELD = ['wind-up', 'recover']
+HELD = ['wind-up', 'recover', 'rally']   # rest poses held between actions (combat_screen _rest_pose)
 PLANT = {'plant.L': ('foot.L', 3), 'plant.R': ('foot.R', 3)}    # feet stay put and flat; knees bend to suit
 BASE = ['idle', 'walk', 'attack', 'hurt', 'fall']
 
@@ -118,9 +118,9 @@ def clips(ctx, role):
     if 'horn' in extra:         # horn to the mouth, head back (frame 6)
         HORN = {'upper_arm.L': (-95, 0, 35), 'forearm.L': (-115, 0, 0), 'head': (-20, 0, 0), 'chest': (-8, 0, 0)}
         out['horn'] = [(0, STAND), (6, HORN), (18, plus(HORN, head=(-24, 0, 0))), (24, STAND)]
-    if 'rally' in extra:        # weapon raised high
+    if 'rally' in extra:        # weapon raised high, held while the captain rallies (a rest pose, like wind-up)
         RALLY = {'upper_arm.R': (-170, 0, 0), 'forearm.R': (-10, 0, 0), 'chest': (-10, 0, 0), 'head': (-15, 0, 0)}
-        out['rally'] = [(0, STAND), (8, RALLY), (18, plus(RALLY, chest=(-12, 0, 5))), (24, STAND)]
+        out['rally'] = breathing(RALLY, 3.0)
     if 'plant' in extra:        # staff raised and planted (frame 7)
         LIFT = {'upper_arm.R': (-65, 0, 0), 'forearm.R': (-30, 0, 0), 'chest': (-5, 0, 0)}
         PLANT = plus(CROUCH, **{'upper_arm.R': (-25, 0, 0), 'forearm.R': (-10, 0, 0), 'chest': (15, 0, 0), 'head': (-10, 0, 0)})

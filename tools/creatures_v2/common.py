@@ -18,6 +18,11 @@ if str(TOOLS) not in sys.path:
     sys.path.insert(0, str(TOOLS))
 
 
+def props_of(spec):
+    """Carried things ready to build: a prop still waiting for its approved painting says "todo": true."""
+    return [p for p in spec.get('props', []) if not p.get('todo')]
+
+
 def load_spec(path):
     path = Path(path)
     if not path.is_absolute():

@@ -174,3 +174,73 @@ rule changes. Things the live rats do that the switch must keep:
   point at the old folders (update or retire them), plus `tools/animation_audit.gd`,
   `tools/animation_smooth_check.gd`, `tools/named_elites_check.gd`, the tutorial/first-days
   checks and the mine-life checks.
+
+## Props painted on their own canvas (wave 2, goblins)
+
+The Executioner's axe was painted in place on his body painting. Goblin props are painted one per
+canvas (brief rule 4), so a prop now says where it goes instead (`build.py`, `atlas.py`):
+
+- **mount** `{"bone", "grip_px", "along", "turn", "offset"}`: the prop is laid out as painted (seen
+  from the front, `px_per_m` from a known length), turned about its grip pixel, and set on that
+  point of the fitted bone (`along` 0 = head, 1 = tail; default 0.6), which then carries it.
+- **Part kinds**, on top of plate and tube:
+  - `plate` with `bulge` (metres): a domed face, for bucklers and shields;
+  - `rod` `{"from", "to", "radius": metres | "alpha"}`: a round part along any painted line, its
+    thickness measured across the painted outline, for grips, hafts, beaters and the staff. A
+    fixed radius gives the bow string as real geometry;
+  - `lathe`: turned round the painting's vertical axis from its outline, for the helm and the drum.
+    The front is as painted and the back is mirrored.
+- A part may name its own `painting`. A prop with `"todo": true` is skipped (waiting for its
+  approved painting).
+- `compare` leaves mounted props out: they are in their own paintings, not the body's.
+- Limits: a plate fills any hole in its outline (a noose loop comes out solid); a rod is straight
+  (a strongly curved horn wants a plate); a lathe is round (a crest or nasal needs a plate as well).
+
+**Proof** (`run.py --testbed biped --kits`, `testbed_props.py`): stand-in props with known true
+sizes, each rendered as its own "painting", in seven kits, one per goblin role. Rebuilt sizes:
+
+| Kit (role clips) | Props: rebuilt against true size |
+|---|---|
+| goblin | knife within 1 mm; buckler within 1 mm |
+| guard (brace) | helm within 3 mm; round shield within 1 mm; knife |
+| archer (draw) | bow limbs and string within 2 mm |
+| drummer (drum) | drum within 1 mm; two beaters exact |
+| trapper (snare) | snare within 1 mm |
+| captain (heavy, wind-up, recover, horn, rally) | horn within 5 mm (its widest ring reads a little thin); knife |
+| king (plant) | horned-skull staff within 1 mm |
+
+All seven kits pass measure (no prop or body under the floor in any clip), compare at 98% and
+`check.gd` (42–60 checks each). `check.gd` now also captures each role clip (`clip-<name>.png`).
+Captures: `build/local-creatures-v2/testbed-biped-<kit>/native`.
+
+## Goblins: hookup (wave 2)
+
+`new_spec.py <id>` writes each spec from `templates/goblin.json`. The atlas is 2048 × 1024: front
+and back 640 × 1024 each, with props packed in the rest. The props start as `todo` with their
+mount bones and part kinds filled in. Paintings go in `art/source/creature-remake-v1/<id>/`:
+`body-front.png`, `body-back.png`, and one PNG per prop.
+
+| Goblin | Spec | Height | Budget | Props (bone) | Role clips | Live reference to switch |
+|---|---|---|---|---|---|---|
+| goblin | `goblin` | 1.26 m | 3,800 | knife (hand.R), buckler (hand.L) | — | `data/enemies/goblin.tres` `model` (now `fortress-goblins-3d-v1/fortress-goblin.tscn`) |
+| guard | `goblin-guard` | 1.43 m | 4,300 | helm (head), round shield (hand.L), weapon (hand.R) | brace | `goblin_guard.tres` `model` (`fortress-guard.tscn`) |
+| archer | `goblin-archer` | 1.33 m | 4,000 | bow with string (hand.L, turned side-on) | draw | `goblin_archer.tres` `model` (`fortress-archer.tscn`) |
+| drummer | `goblin-drummer` | 1.26 m | 4,300 | war drum (spine, in front), beater (each hand) | drum | `goblin_drummer.tres` `model` (`combat-roster-3d-v1/goblin-drummer.tscn`) |
+| trapper | `goblin-trapper` | 1.26 m | 4,000 | snare (hand.R), weapon (hand.L) | snare | `goblin_trapper.tres` `model` (`combat-roster-3d-v1/goblin-trapper.tscn`) |
+| brute | `goblin-brute` | 1.41 m | 4,300 | weapon (hand.R) | heavy, wind-up, recover | `goblin_brute.tres` `model` (`goblin-elites-3d-v1/goblin-brute.tscn`) |
+| gate captain | `gate-captain` | 1.40 m | 4,500 | horn (hand.L), weapon (hand.R) | heavy, wind-up, recover, horn, rally | `gate_captain.tres` `model` (`goblin-elites-3d-v1/gate-captain.tscn`) |
+| Goblin King | `goblin-king` | 1.97 m | 6,000 | horned-skull staff (hand.R) | plant | `goblin_king.tres` `model` and `scene` (both `fortress-goblins-3d-v1/goblin-king.tscn`) |
+| Skarn | `skarn` | 1.45 m | 5,000 | weapon (hand.R) | brute's | `scripts/elites.gd` `LEADER_MODELS["skarn"]` (`named-leaders-v1/skarn.tscn`) |
+
+Heights are the live models', and so are name-tag clearances (0.68 for the brute and Skarn).
+Clip names are the live ones, so no fight rules change. Things to keep at the switch:
+- `combat_screen._rest_pose` holds `wind-up`, `recover` and `rally` between actions. The family
+  now holds `rally` (a breathing hold with the weapon raised) as the live captain does.
+- The trapper's rest pose `set-snare` exists in no live model (it falls back to idle). Add it to
+  the family if the owner wants it.
+- "weapon" props wait for the approved paintings, to show which weapon each role carries: a haft
+  is a rod with the head as a plate, like the staff. The brute's two-handed blows can use the
+  Executioner's `two_hands` hold if its weapon is two-handed.
+- `goblin_queen.tres` stays as it is, for old saves.
+- Checks to run after switching: `tools/fortress_check.gd`, `tools/named_elites_check.gd`,
+  `tools/animation_audit.gd`, `tools/animation_smooth_check.gd`, `tools/clip_reset_check.gd`.

@@ -7,7 +7,8 @@ Builds a plain stand-in body from the family's own template skeleton (spheres al
 voxel-remeshed into one closed mesh, coloured by body part with stripes so a wrong projection
 shows), saves it as the "raw" shape, and renders stand-in "paintings" from the family's painting
 views (off-centre, with margins, so the automatic painting fit has to find them). Bipeds also get a
-separately painted club for the one-hand prop path. Writes everything, including the testbed's
+separately painted club for the one-hand prop path, and the goblin kits (testbed_props.py: one
+spec per role, each with its own stand-in props). Writes everything, including the testbed's
 spec (spec.json, with the true fits for comparison), to build/local-creatures-v2/testbed-FAMILY.
 Nothing here goes into art/ or the game.
 """
@@ -201,6 +202,9 @@ if FAMILY == 'biped':
                       'parts': [{'kind': 'plate', 'poly': 'alpha', 'thickness': 0.05}],
                       'hold': {'kind': 'hand', 'hand': 'hand.R'}}]
     bpy.data.objects.remove(club)
+    # The goblin kits: every prop kind, each on its own stand-in painting (testbed_props.py).
+    from testbed_props import build_kits
+    spec['kits'] = build_kits(spec, work)
 
 (work / 'spec.json').write_text(json.dumps(spec, indent=1))
 print('TESTBED', FAMILY, 'box', [[round(a, 3) for a in c] for c in box], 'faces', len(me.polygons), 'true fits', truth, flush=True)

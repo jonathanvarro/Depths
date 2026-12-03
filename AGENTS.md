@@ -101,6 +101,12 @@ Templates > Download and Install; already installed on the owner's PC).
   creature; built scenes use `art/enemies/creatures-v2/actor.gd` (framing, fades, contact,
   deterministic clips). `new_spec.py rat|great-rat|starved-rat|old-whisker` makes a rat's spec
   from `templates/rat.json`; hookup table in the pipeline doc. Waiting for approved rat paintings.
+  Goblin route ready (Claude, 2026-12-03): props painted on their own canvas `mount` on a bone
+  (grip pixel, turn); new part kinds `rod` (hafts, beaters, bow string as geometry), `lathe` (helm,
+  drum) and domed `plate` (shields); `"todo": true` props wait for paintings. Seven stand-in kits
+  (`run.py --testbed biped --kits`) rebuild every prop within 1-5 mm through every role clip.
+  `new_spec.py` makes all nine goblins' specs; hookup table in the pipeline doc. The Executioner's
+  back is now ChatGPT's approved painted back (2026-12-03).
 
 - The Executioner in 3D (Claude, 2026-12-02): his own skinned model from the approved #339
   painting, `art/enemies/executioner-v1` (TripoSG shape, axe rebuilt, colours from the painting,

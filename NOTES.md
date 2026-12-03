@@ -13,6 +13,21 @@ Format:
 
 ---
 
+## 2026-12-03 – Claude (goblin route prepared, #356)
+- Did: everything wave 2 (goblins) needs before the paintings exist. See `docs/creatures-v2-pipeline.md`, "Props painted on their own canvas" and "Goblins: hookup".
+  - Props painted on their own canvas: a `mount` places each on its bone by its grip pixel.
+  - New prop shapes: `rod` (grips, hafts, beaters, staff, the bow string as real geometry), `lathe` (helm, drum) and domed `plate` (buckler, round shield).
+  - `compare` leaves mounted props out of the body comparison.
+  - The biped family holds `rally`, the captain's rest pose, as the live captain does.
+  - Seven stand-in kits, one per goblin role (`run.py --testbed biped --kits`): every prop rebuilt within 1–5 mm of its true size, nothing under the floor in any clip, Godot check passes, role-clip captures in `build/local-creatures-v2/testbed-biped-<kit>/native`.
+  - `new_spec.py goblin|goblin-guard|goblin-archer|goblin-drummer|goblin-trapper|goblin-brute|gate-captain|goblin-king|skarn` writes each spec from `templates/goblin.json`. Props start `"todo": true` with their bone and part kinds set, and are skipped until their paintings are approved.
+  - The Executioner rebuilds byte-identically after these changes.
+- Next: approved goblin paintings from ChatGPT (front, back, one per prop), then fill each spec's TODOs.
+- Watch out:
+  - "weapon" props don't say which weapon until the paintings do.
+  - A plate fills holes in its outline (a noose loop would come out solid).
+  - ChatGPT's rat files, NOTES entry and AGENTS.md line are still uncommitted, waiting for owner approval; left out of this commit.
+
 ## 2026-12-03 – Claude (Executioner's painted back, #339/#356)
 - Did: the owner approved ChatGPT's painted back (`art/source/executioner-back-v1`), and it now replaces the blurred, darkened front copy on his back.
   - Fit measured against his axe-free back outline (84%).

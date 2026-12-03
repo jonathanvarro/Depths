@@ -26,6 +26,13 @@ spec["props"][*]["parts"]: carried objects cut from their own paintings (see bui
      plate {"poly": [[x, y]...] | "alpha", "crop": [x, y, w, h] (optional), "at": [x, y] (optional)}
      tube  {"line": {"x0", "x1", "y0", "slope"}, "strip": px, "skip": [[a, b]...], "borrow": [a, b],
             "at": [x, y] (optional)}
+     rod   {"from": [x, y], "to": [x, y], "strip": px, "radius": metres | "alpha", "rings": n}
+           a round part along any painted line (a haft, a beater, a bow string); with "alpha" its
+           thickness at each ring is measured across the painted outline
+     lathe {"axis_px": x (optional), "rows": n}  turned round the painting's vertical axis (a helm,
+           a drum): the outline gives the radius of each row, the painting colours the front and,
+           mirrored, the back
+   Any part may name its own "painting" (default: the prop's).
 Items without a rect/at are shelf-packed at the largest common scale that fits.
 Writes OUT/<name>.png and WORK/atlas.json (every region and part's rect and scale, the fits and
 plate outlines) for build.py and compare.py.
@@ -36,7 +43,7 @@ import numpy as np
 import cv2
 from PIL import Image
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-from common import load_spec, rel, work_dir, out_dir
+from common import load_spec, rel, work_dir, out_dir, props_of
 
 spec = load_spec(sys.argv[1])
 work = work_dir(spec); out = out_dir(spec)
@@ -149,13 +156,44 @@ for r in A['regions']:
     src = r['name'] if 'painting' in r else r['from']
     h_, w_ = crops[src].shape[:2]
     items.append(('region', r['name'], w_, h_, r.get('rect')))
-for p in spec.get('props', []):
-    rgb, alpha = painting(p['painting'])
+def across(alpha, a, b, n):
+    """Half-widths (px) of the painted outline at n points from a to b, measured both ways along
+    the perpendicular, each ring centred between the two edges it finds."""
+    H_, W_ = alpha.shape
+    a, b = np.array(a, float), np.array(b, float); d = b - a; L = np.linalg.norm(d) or 1.0
+    nrm = np.array([-d[1], d[0]]) / L; out = []
+    for i in range(n):
+        c = a + d * (i / max(n - 1, 1)); e = []
+        for s in (1, -1):
+            k = 0
+            while k < 400:
+                q = c + s * nrm * (k + 1); xi, yi = int(round(q[0])), int(round(q[1]))
+                if not (0 <= xi < W_ and 0 <= yi < H_) or alpha[yi, xi] < 128: break
+                k += 1
+            e.append(k)
+        out.append((e[0] + e[1] + 1) / 2)
+    return out
+
+
+def lathe_profile(alpha, part):
+    ys, xs = np.nonzero(alpha >= 128)
+    ax_ = part.get('axis_px', (xs.min() + xs.max()) / 2)
+    top, bot = int(ys.min()), int(ys.max()); n = part.get('rows', 12); prof = []
+    for i in range(n):
+        Y = top + (bot - top) * i / (n - 1)
+        row = np.nonzero(alpha[int(round(Y))] >= 128)[0]
+        hw = (max(abs(row.max() - ax_), abs(ax_ - row.min())) + .5) if len(row) else 0.0
+        prof.append([round(float(Y), 2), round(float(hw), 2)])
+    return float(ax_), prof
+
+
+for p in props_of(spec):
     parts = []
     for i, part in enumerate(p['parts']):
-        if part['kind'] == 'plate':
+        rgb, alpha = painting(part.get('painting', p['painting']))
+        if part['kind'] in ('plate', 'lathe'):
             mask = np.zeros(alpha.shape, np.uint8)
-            if part['poly'] == 'alpha':
+            if part.get('poly', 'alpha') == 'alpha':       # a lathe always takes the whole outline
                 mask[alpha >= 128] = 255
             else:
                 cv2.fillPoly(mask, [np.array(part['poly'], np.int32)], 255)
@@ -167,8 +205,18 @@ for p in spec.get('props', []):
             cs, _ = cv2.findContours(mask, cv2.RETR_EXTERNAL, cv2.CHAIN_APPROX_NONE)
             c = max(cs, key=cv2.contourArea)
             outline = cv2.approxPolyDP(c, part.get('simplify', 2.5), True)[:, 0, :].tolist()
-            parts.append({'kind': 'plate', 'crop': crop, 'outline': outline, 'mask': mask})
+            got = {'kind': part['kind'], 'crop': crop, 'outline': outline, 'mask': mask}
+            if part['kind'] == 'lathe':
+                got['axis_px'], got['profile'] = lathe_profile(alpha, part)
+            parts.append(got)
             items.append(('plate', (p['name'], i), crop[2], crop[3], [*part['at'], crop[2], crop[3]] if 'at' in part else None))
+        elif part['kind'] == 'rod':
+            length = int(np.ceil(np.linalg.norm(np.subtract(part['to'], part['from']))))
+            got = {'kind': 'rod', 'length': length}
+            if part.get('radius') == 'alpha':
+                got['radii_px'] = across(alpha, part['from'], part['to'], part.get('rings', 10))
+            parts.append(got)
+            items.append(('tube', (p['name'], i), part.get('strip', 32), length, [*part['at'], part.get('strip', 32), length] if 'at' in part else None))
         elif part['kind'] == 'tube':
             L = part['line']; length = int(L['x1'] - L['x0'])
             parts.append({'kind': 'tube'})
@@ -221,17 +269,32 @@ for r in A['regions']:
     mapping['regions'].append({'name': r['name'], 'camera': r['camera'], 'project': r.get('project', r['camera']),
                                'rect': [x, y, w, h], 'fit': reg.get('fit') or regions[src].get('fit'),
                                'fit_overlap': reg.get('fit_overlap'), 'painting': r.get('painting')})
-for p, parts in zip(spec.get('props', []), props_out):
-    rgb, alpha = painting(p['painting'])
+for p, parts in zip(props_of(spec), props_out):
     pm = []
     for i, (part, got) in enumerate(zip(p['parts'], parts)):
-        x, y, w, h = layout[(got['kind'], (p['name'], i))]
-        if got['kind'] == 'plate':
+        rgb, alpha = painting(part.get('painting', p['painting']))
+        x, y, w, h = layout[('tube' if got['kind'] == 'rod' else 'plate' if got['kind'] == 'lathe' else got['kind'], (p['name'], i))]
+        if got['kind'] in ('plate', 'lathe'):
             cx, cy, cw, ch = got['crop']
             crop = rgb[cy:cy + ch, cx:cx + cw].copy(); cmask = got['mask'][cy:cy + ch, cx:cx + cw]
             crop = cv2.inpaint(crop, 255 - cmask, 5, cv2.INPAINT_TELEA)
             atlas[y:y + h, x:x + w] = crop if (w, h) == (cw, ch) else cv2.resize(crop, (w, h), interpolation=cv2.INTER_AREA)
-            pm.append({'kind': 'plate', 'at': [x, y], 'k': w / cw, 'crop0': [cx, cy], 'outline': got['outline']})
+            pm.append({'kind': got['kind'], 'at': [x, y], 'k': w / cw, 'crop0': [cx, cy], 'outline': got['outline']})
+            if got['kind'] == 'lathe': pm[-1].update(axis_px=got['axis_px'], profile=got['profile'])
+        elif got['kind'] == 'rod':
+            S = part.get('strip', 32); a = np.array(part['from'], float); b = np.array(part['to'], float)
+            d = b - a; L = np.linalg.norm(d); d /= L; nrm = np.array([-d[1], d[0]])
+            strip = np.zeros((got['length'], S, 3), np.uint8)
+            rp = got.get('radii_px') or [part['radius'] * p['px_per_m']] * 2
+            for j in range(got['length']):
+                f = j / max(got['length'] - 1, 1) * (len(rp) - 1); i0 = min(int(f), len(rp) - 2)
+                hw = max(1.0, (rp[i0] + (rp[i0 + 1] - rp[i0]) * (f - i0)) * .85)   # just inside the painted edge
+                for c in range(S):
+                    q = a + d * j + nrm * ((c + .5) / S * 2 - 1) * hw
+                    strip[j, c] = rgb[min(rgb.shape[0] - 1, max(0, int(q[1]))), min(rgb.shape[1] - 1, max(0, int(q[0])))]
+            if h != strip.shape[0]: strip = cv2.resize(strip, (S, h), interpolation=cv2.INTER_AREA)
+            atlas[y:y + h, x:x + S] = strip
+            pm.append({'kind': 'rod', 'at': [x, y], 'k': h / got['length'], 'radii_px': got.get('radii_px')})
         else:
             L = part['line']; S = part.get('strip', 64)
             xs = np.arange(L['x0'], L['x1'], dtype=np.float32)

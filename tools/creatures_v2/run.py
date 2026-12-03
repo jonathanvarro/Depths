@@ -1,13 +1,13 @@
 """Run the creature pipeline (#356) for one spec, step by step, stopping at the first failure.
 
     python -I tools/creatures_v2/run.py SPEC [--from STEP] [--against LIVE.glb]
-    python -I tools/creatures_v2/run.py --testbed biped|quadruped|octopod
+    python -I tools/creatures_v2/run.py --testbed biped|quadruped|octopod [--kits]
 
 SPEC is a name in tools/creatures_v2/specs or a path. Steps: shape, views, atlas, rebuild, build, measure,
 compare. Run this with the OpenCV Python (C:/AI/ComfyUI_windows_portable/python_embeded); it
 calls Blender for the Blender steps. Prints a summary and exits non-zero on a failed check.
 """
-import json, subprocess, sys
+import json, shutil, subprocess, sys
 from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from common import ROOT, load_spec, work_dir
@@ -40,13 +40,14 @@ spec = load_spec(spec_arg); work_dir(spec)
 start = STEPS.index(args[args.index('--from') + 1]) if '--from' in args else 0
 against = ['--against', args[args.index('--against') + 1]] if '--against' in args else []
 marks = {'shape': 'SHAPE', 'views': 'VIEWS', 'atlas': 'ATLAS', 'rebuild': 'REBUILT', 'build': 'BUILT', 'measure': 'MEASURE', 'compare': 'COMPARE'}
-failed = False
+failed = False; logs = {}
 for step in STEPS[start:]:
     if step == 'atlas':
         code, log = python('atlas.py', spec_arg)
     else:
         code, log = blender(step + '.py', spec_arg, *(against if step == 'measure' else []))
-    keep = [l for l in log.splitlines() if l.startswith((marks[step], 'REBUILD ', 'FAIL', 'FLOOR GUARD', '   against', 'Traceback', '  File')) or 'Error:' in l]
+    logs[step] = log
+    keep = [l for l in log.splitlines() if l.startswith((marks[step], 'REBUILD ', 'FAIL', 'FLOOR GUARD', '   against', 'Traceback', '  File', 'PROP ', 'MOUNTED')) or 'Error:' in l]
     print(f'--- {step}'); print('\n'.join(keep))
     if code or not any(l.startswith(marks[step]) for l in keep):
         print(f'{step} did not finish'); sys.exit(1)
@@ -79,5 +80,30 @@ if 'testbed_tail' in spec and start <= STEPS.index('rebuild'):
           f'(range x{ratio[0]:.2f}-x{ratio[-1]:.2f}), length {got["length_m"]:.3f} m')
     if max(off) > 0.012 or not 0.7 < ratio[len(ratio) // 2] < 1.4:
         print('FAIL the rebuilt tail does not follow the painted one'); failed = True
+if 'testbed_props' in spec and 'build' in logs:
+    # Each stand-in prop, rebuilt from its own painting, against the size it really is.
+    got = {}
+    for l in logs['build'].splitlines():
+        if l.startswith('PROP '):
+            w = l.split(); got[w[1]] = (float(w[3]), float(w[4]), float(w[6]), float(w[7]))
+    for name, true in spec['testbed_props'].items():
+        if name not in got: print(f'FAIL prop {name} was not built'); failed = True; continue
+        x0_, x1_, z0_, z1_ = got[name]; tw, th = true['x'][1] - true['x'][0], true['z'][1] - true['z'][0]
+        off = max(abs(x0_ - true['x'][0]), abs(x1_ - true['x'][1]), abs(z0_ - true['z'][0]), abs(z1_ - true['z'][1]))
+        print(f'prop {name}: {x1_ - x0_:.3f} x {z1_ - z0_:.3f} m (true {tw:.3f} x {th:.3f}), edges off by up to {off * 1000:.1f} mm')
+        if off > max(0.006, 0.04 * max(tw, th)): print(f'FAIL prop {name} is not the size it was painted'); failed = True
 print('RUN', spec['name'], 'FAILED' if failed else 'ok')
-sys.exit(1 if failed else 0)
+if failed: sys.exit(1)
+if '--kits' in args and 'kits' in spec:
+    # Each goblin kit shares the testbed's shape and views and runs from its own atlas.
+    base = work_dir(spec); bad = []
+    for kit in spec['kits']:
+        kspec = base / f'spec-{kit}.json'; kwork = work_dir(load_spec(str(kspec)))
+        for f in ('shape.blend', 'shape.json', 'views.json'): shutil.copy2(base / f, kwork / f)
+        shutil.copytree(base / 'views', kwork / 'views', dirs_exist_ok=True)
+        r = subprocess.run([sys.executable, '-I', __file__, str(kspec), '--from', 'atlas'], capture_output=True, text=True, cwd=ROOT)
+        print(f'=== kit {kit}')
+        print('\n'.join(l for l in r.stdout.splitlines() if l.startswith(('prop ', 'FAIL', 'RUN', 'BUILT', 'MEASURE', 'COMPARE', 'MOUNTED', 'Traceback', '  File', 'fit ')) or 'Error' in l))
+        if r.returncode: bad.append(kit)
+    print('KITS', len(spec['kits']), 'failed', bad)
+    sys.exit(1 if bad else 0)

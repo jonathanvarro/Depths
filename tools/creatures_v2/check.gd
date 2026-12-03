@@ -163,6 +163,10 @@ func run() -> void:
 			player.stop()                        # no cross-fade from the last pose in a still capture
 			node.sample(pose, player.get_animation(pose).length if pose == "fall" else node.STATIC_TIME.get(pose, 0.0))
 			await _shoot("pose-" + pose)
+		for clip in cat["clips"]:                  # role clips (drum, draw, snare, brace...) at their middle
+			if clip in ["idle", "attack", "hurt", "fall", "walk", "run"]: continue
+			player.stop(); node.sample(clip, node.STATIC_TIME.get(clip, player.get_animation(clip).length * .5))
+			await _shoot("clip-" + clip)
 		player.stop(); node.sample("idle", 0.0)
 		cam.position = Vector3(reach * .8, h * 1.4 + .2, reach * .8); cam.look_at(Vector3(0, h * .4, 0))
 		await _shoot("angle-idle")

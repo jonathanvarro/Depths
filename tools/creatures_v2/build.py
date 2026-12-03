@@ -12,6 +12,13 @@ Needs WORK/body.blend (shape.py, then rebuild.py) and WORK/atlas.json + OUT/<nam
   "hold": {"kind": "hand", "hand": "hand.R"} rides on one hand; {"kind": "two_hands", "lead": "R",
   "anchor": "L", "lead_px": X, "normal": [x, y, z]} is held in both fists through IK (the anchor
   fist sits at "anchor", the lead fist on the tube's line at painting X "lead_px").
+  A prop painted on its own canvas (a goblin's knife, shield, helm, bow, drum, staff) gives
+  "mount": {"bone", "grip_px": [x, y], "along": 0.6, "turn": [rx, ry, rz] degrees, "offset": [x, y, z]}
+  instead of anchor/anchor_px: laid out as painted (seen from the front), turned about its grip
+  pixel, then set on that point of the fitted bone and carried by it.
+  More part kinds: plate "bulge" (metres; a domed front, for shields), "rod" (a round part along
+  a painted line, its thickness from the painting's outline or fixed: hafts, beaters, a bow string)
+  and "lathe" (turned round the painting's vertical axis from its outline: helms, drums).
 - Rig: the family skeleton (families/<family>.py), fitted to the raw box, unless the spec gives
   measured "rig": {"joints", "reach"}. "@grip.R" in a joint means the lead grip point.
 - Weights: distance to each bone, scaled by how far that bone reaches, blended near joints;
@@ -28,7 +35,7 @@ from pathlib import Path
 from types import SimpleNamespace
 from mathutils import Vector, Matrix, Euler
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-from common import load_spec, rel, work_dir, out_dir, camera, box_bounds, blender_args, TOOLS, ROOT
+from common import load_spec, rel, work_dir, out_dir, camera, box_bounds, blender_args, TOOLS, ROOT, props_of
 from posing import Poser, FPS
 
 spec = load_spec(blender_args()[0])
@@ -82,8 +89,10 @@ for fc in bm.faces:
 # ---- Carried things, in the shape's frame (before the shift). ----
 props = []          # (spec, set of BMVerts, info)
 held = None
-for p, pm in zip(spec.get('props', []), mapping['props']):
-    K = p['px_per_m']; ax, ay = p['anchor_px']; A = Vector(p['anchor'])
+for p, pm in zip(props_of(spec), mapping['props']):
+    K = p['px_per_m']; mount = p.get('mount')
+    if mount: (ax, ay), A = mount['grip_px'], Vector()      # placed on its bone once the rig is fitted
+    else: (ax, ay), A = p['anchor_px'], Vector(p['anchor'])
     plane = p.get('plane', 'front')
     ex, en = {'front': (Vector((1, 0, 0)), Vector((0, 1, 0))), 'side': (Vector((0, -1, 0)), Vector((1, 0, 0)))}[plane]
 
@@ -91,7 +100,87 @@ for p, pm in zip(spec.get('props', []), mapping['props']):
         return A + ex * ((X - ax) / K) + en * depth + Vector((0, 0, -(Y - ay) / K))
     verts = set(); line = None; info = {}
     for part, got in zip(p['parts'], pm['parts']):
-        if part['kind'] == 'plate':
+        if part['kind'] == 'plate' and part.get('bulge'):
+            # A domed front: the outline drawn in towards its middle in rings, pushed forward.
+            outline = got['outline']; T = part.get('thickness', 0.02) / 2; B = part['bulge']; R = part.get('bulge_rings', 4)
+            cx_ = sum(o[0] for o in outline) / len(outline); cy_ = sum(o[1] for o in outline) / len(outline)
+            px_of = {}; rings_ = []
+            for m in range(R):
+                s = 1 - m / R; ring = []
+                for X, Y in outline:
+                    X2, Y2 = cx_ + (X - cx_) * s, cy_ + (Y - cy_) * s
+                    v = bm.verts.new(world(X2, Y2, -T - B * (1 - s * s))); px_of[v] = (X2, Y2); ring.append(v)
+                rings_.append(ring)
+            mid = bm.verts.new(world(cx_, cy_, -T - B)); px_of[mid] = (cx_, cy_)
+            bv = [bm.verts.new(world(X, Y, T)) for X, Y in outline]
+            for v, (X, Y) in zip(bv, outline): px_of[v] = (X, Y)
+            n_ = len(outline); faces = []
+            for ra, rb in zip(rings_, rings_[1:]):
+                faces += [bm.faces.new([ra[i], ra[i - 1], rb[i - 1], rb[i]]) for i in range(n_)]
+            faces += [bm.faces.new([rings_[-1][i], rings_[-1][i - 1], mid]) for i in range(n_)]
+            faces += [bm.faces.new([rings_[0][i - 1], rings_[0][i], bv[i], bv[i - 1]]) for i in range(n_)]
+            back = bm.faces.new(list(reversed(bv)))
+            faces += bmesh.ops.triangulate(bm, faces=[back], quad_method='BEAUTY', ngon_method='BEAUTY')['faces']
+            (pax, pay), k, (c0x, c0y) = got['at'], got['k'], got['crop0']
+            for fc in faces:
+                for loop in fc.loops:
+                    X, Y = px_of[loop.vert]
+                    loop[uv].uv = atlas_uv(pax + (X - c0x) * k, pay + (Y - c0y) * k)
+            bmesh.ops.recalc_face_normals(bm, faces=faces)
+            verts.update(px_of)
+        elif part['kind'] == 'rod':
+            (fx_, fy_), (tx_, ty_) = part['from'], part['to']; n = part.get('sides', 8); S = part.get('strip', 32)
+            rp = got.get('radii_px'); nr = len(rp) if rp else 2
+            a3, b3 = world(fx_, fy_), world(tx_, ty_); h0 = (b3 - a3).normalized()
+            up0 = ex.cross(h0) if abs(h0.dot(ex)) < .9 else en.cross(h0); up0.normalize(); side0 = h0.cross(up0)
+            (pax, pay), k = got['at'], got['k']; Lpx = math.dist(part['from'], part['to'])
+            rings = []; rod_faces = []
+            for r_i in range(nr):
+                f_ = r_i / (nr - 1); c = a3.lerp(b3, f_)
+                rad = max(part.get('min_radius', .002), rp[r_i] / K if rp else part['radius'])
+                rings.append([(bm.verts.new(c + rad * (math.cos(2 * math.pi * i / n) * up0 + math.sin(2 * math.pi * i / n) * side0)), f_, i) for i in range(n + 1)])
+            for ra, rb in zip(rings, rings[1:]):
+                for i in range(n):
+                    fc = bm.faces.new([ra[i][0], ra[i + 1][0], rb[i + 1][0], rb[i][0]])
+                    for loop in fc.loops:
+                        (v, f_, j) = next(t_ for t_ in ra + rb if t_[0] == loop.vert)
+                        col = S / 2 - (S / 2 - 1) * math.cos(2 * math.pi * j / n)
+                        loop[uv].uv = atlas_uv(pax + col, pay + f_ * Lpx * k)
+                    rod_faces.append(fc)
+            for ring, f_ in ((rings[0], 0.0), (rings[-1], 1.0)):
+                vs = [t_[0] for t_ in ring[:n]]
+                cap = bm.faces.new(list(reversed(vs)) if f_ == 0 else vs)
+                for loop in cap.loops: loop[uv].uv = atlas_uv(pax + S / 2, pay + max(1, min(Lpx * k - 1, f_ * Lpx * k)))
+                rod_faces.append(cap)
+            bmesh.ops.recalc_face_normals(bm, faces=rod_faces)
+            verts.update(t_[0] for r_ in rings for t_ in r_)
+        elif part['kind'] == 'lathe':
+            # Turned round the painting's vertical axis: front half as painted, back half mirrored.
+            n = part.get('sides', 12); axp = got['axis_px']; (pax, pay), k, (c0x, c0y) = got['at'], got['k'], got['crop0']
+            rings = []; lf = []
+            for Y, hw in got['profile']:
+                c = world(axp, Y); r = max(hw / K, .001)
+                rings.append([(bm.verts.new(c + r * (math.sin(2 * math.pi * i / n) * ex - math.cos(2 * math.pi * i / n) * en)),
+                               axp + hw * math.sin(2 * math.pi * i / n), Y) for i in range(n + 1)])
+            for ra, rb in zip(rings, rings[1:]):
+                for i in range(n):
+                    fc = bm.faces.new([ra[i][0], rb[i][0], rb[i + 1][0], ra[i + 1][0]])
+                    for loop in fc.loops:
+                        (v, X, Y) = next(t_ for t_ in ra + rb if t_[0] == loop.vert)
+                        loop[uv].uv = atlas_uv(pax + (X - c0x) * k, pay + (Y - c0y) * k)
+                    lf.append(fc)
+            for ring in (rings[0], rings[-1]):
+                Y = ring[0][2]; ctr = bm.verts.new(world(axp, Y))
+                for i in range(n):
+                    fc = bm.faces.new([ring[i][0], ring[i + 1][0], ctr])
+                    for loop in fc.loops:
+                        X = axp if loop.vert == ctr else next(t_[1] for t_ in ring if t_[0] == loop.vert)
+                        loop[uv].uv = atlas_uv(pax + (X - c0x) * k, pay + (Y - c0y) * k)
+                    lf.append(fc)
+                verts.add(ctr)
+            bmesh.ops.recalc_face_normals(bm, faces=lf)
+            verts.update(t_[0] for r_ in rings for t_ in r_)
+        elif part['kind'] == 'plate':
             outline = got['outline']; T = part.get('thickness', 0.02) / 2
             fv = [bm.verts.new(world(X, Y, -T)) for X, Y in outline]
             bv = [bm.verts.new(world(X, Y, T)) for X, Y in outline]
@@ -137,7 +226,7 @@ for p, pm in zip(spec.get('props', []), mapping['props']):
             bmesh.ops.recalc_face_normals(bm, faces=tube_faces)
             verts.update(t[0] for r_ in rings for t in r_)
             info['h0'] = h0
-    hold = p.get('hold', {'kind': 'hand', 'hand': family.HAND if hasattr(family, 'HAND') else 'root'})
+    hold = p.get('hold', {'kind': 'hand', 'hand': mount['bone'] if mount else family.HAND if hasattr(family, 'HAND') else 'root'})
     if hold['kind'] == 'two_hands':
         X = hold['lead_px']; ly = lambda X: line['y0'] + line['slope'] * X
         held = {'name': p['name'], 'lead': hold['lead'], 'anchor': hold['anchor'],
@@ -187,6 +276,21 @@ for part in rebuilt:
 # Hand corrections after looking at the rig overlay (compare's review page): {bone: [head, tail]}.
 for n, (h, t) in rig_spec.get('set', {}).items():
     J[n] = (tuple(h), tuple(t), J[n][2])
+# Props painted on their own canvas go on their bones now that the bones are placed.
+for k_, (p, verts_, hold, anchor) in enumerate(props):
+    m = p.get('mount')
+    if not m: continue
+    hb, tb = Vector(J[m['bone']][0]), Vector(J[m['bone']][1])
+    P = hb.lerp(tb, m.get('along', .6)) + Vector(m.get('offset', (0, 0, 0)))
+    Rm = Euler([math.radians(a) for a in m.get('turn', (0, 0, 0))], 'XYZ').to_matrix()
+    idx = [i for i, nm in prop_index.items() if nm == p['name']]
+    loc = [me.vertices[i].co - SHIFT for i in idx]          # as painted, the grip at the origin
+    print('PROP', p['name'], 'x %.4f %.4f' % (min(c.x for c in loc), max(c.x for c in loc)),
+          'z %.4f %.4f' % (min(c.z for c in loc), max(c.z for c in loc)), flush=True)
+    for i, c in zip(idx, loc):
+        me.vertices[i].co = P + Rm @ c
+    props[k_] = (p, verts_, hold, P)
+    print('MOUNTED', p['name'], 'on', m['bone'], 'at', [round(c, 3) for c in P], flush=True)
 REACH = rig_spec.get('reach') or {n: r * H for n, r in family.REACH.items()}
 for part in rebuilt:                      # a thin part's bones reach just past its own radius
     for n in part['bones']:

@@ -1,0 +1,29 @@
+{
+ "id": "{ID}",
+ "name": "{ID}",
+ "title": "{TITLE}",
+ "family": "biped",
+ "role": "{ROLE}",
+ "note": "Made from tools/creatures_v2/templates/goblin.json by new_spec.py. Fill in every TODO before the first run; a prop with \"todo\": true is left out until its painting is approved and its numbers are filled in.",
+ "source": "Owner-approved paintings art/source/creature-remake-v1/{ID}/ -> TripoSG (local ComfyUI, seed TODO, shape only, from body-front.png) -> tools/creatures_v2 (colours from the front and back paintings, props rebuilt from their own paintings, biped rig and clips). No AI texturer.",
+ "raw": "build/local-creatures-v2/{ID}/raw/TODO-triposg-shape.glb",
+ "work": "build/local-creatures-v2/{ID}",
+ "out": "art/enemies/remake-v1/{ID}",
+ "godot": {"res_dir": "res://art/enemies/remake-v1/{ID}", "tag_clearance": {TAG}, "tag_gap": 0.12},
+ "height": {HEIGHT},
+ "budget": {BUDGET},
+ "raw_facing": "-Y",
+ "plant_feet": true,
+ "floor_guard": true,
+ "min_overlap": 0.85,
+ "shape": {"ops": [], "_ops": "TODO after the first shape run: cut away anything held that TripoSG fused to the body (see the Executioner's spec), so the props come only from their own paintings."},
+ "atlas": {
+  "size": [2048, 1024],
+  "regions": [
+   {"name": "front", "painting": "art/source/creature-remake-v1/{ID}/body-front.png", "camera": "front", "rect": [0, 0, 640, 1024]},
+   {"name": "back", "painting": "art/source/creature-remake-v1/{ID}/body-back.png", "camera": "back", "rect": [640, 0, 640, 1024]}
+  ],
+  "_fit": "Without a fit, atlas.py finds it from the raw silhouette. If the body painting shows less than the raw shape (a prop fused on), measure it against views/<view>-body.png and write \"fit\" in, as for the Executioner's back."
+ },
+ "props": {PROPS}
+}
