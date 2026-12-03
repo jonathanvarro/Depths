@@ -63,7 +63,7 @@ Templates > Download and Install; already installed on the owner's PC).
   art/source/living-city-overview-v1, exact prompt/hashes in generation.json;
   review art/concepts/living-city-overview-v1/inspector.html. Extends selected C
   into a seven-site bird's-eye neighbourhood; optional markers are review-only.
-  New composition awaits owner review; reconcile ruined geography and actual
+  Owner accepted painting on 2026-12-02; reconcile ruined geography and actual
   safe-area/hitbox framing before live binding. No runtime changes. Read
   docs/living-city-overview-art.md.
 

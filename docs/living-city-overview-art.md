@@ -6,7 +6,8 @@ Owner requested this overview after choosing concept C as the architectural
 direction. This is the living city before burial, in chapter-one fragile
 normality. It extends C's ribbed elven sanctuary, warm stone, fountain, gardens
 and later squared human entrance, plaster and timber additions into a connected
-neighbourhood. It is a new composition awaiting review, not an approved map.
+neighbourhood. The owner accepted this overview painting on 2026-12-02. Live map alignment
+and interaction implementation remain separate.
 
 The proposed seven sites follow the crossing design: fountain square at centre;
 sanctuary above; lodging lower left; Court palace upper right; Keepers' Watch
@@ -29,8 +30,8 @@ camp/Overlook interaction conventions. No mission or service rules change here.
 
 This scenic overview is an exception to the single-object reconstruction-source
 format. Do not reconstruct the entire scene as one object. Existing C, A/B and
-the earlier Roman view remain unchanged. No source approval for this overview,
-runtime binding, model, save, theme or gameplay change is implied.
+the earlier Roman view remain unchanged. Approval covers this overview painting; it does not implement runtime binding,
+models, saves, themes or gameplay.
 
 Built-in imagegen produced the original; no bitmap editing, resizing or alpha
 processing was performed. The source folder and review are Godot-ignored.
@@ -40,3 +41,7 @@ clean default, marker toggle, prompt disclosure and responsive widths. Native
 Mobile review passed 3 checks with 2 phone-size captures on a private desktop,
 never foreground, with empty stderr. These are image/review checks, not live
 UI or physical iPhone approval.
+
+The owner associated the idea with the City of Ureh from *Diablo: The Kingdom
+of Shadow*. Retain this as an atmosphere touchstone: desirable civic life viewed
+with the knowledge of its buried future. No imported geography or lore is implied.

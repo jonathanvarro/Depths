@@ -2183,7 +2183,7 @@
       "thumbnail": "art/source/living-city-overview-v1/living-city-overview.png",
       "manifest": "art/source/living-city-overview-v1/generation.json",
       "review": "art/concepts/living-city-overview-v1/inspector.html",
-      "approval": "New overview proposal awaiting owner review; concept C is selected architectural direction, not approval of this layout",
+      "approval": "Owner accepted overview painting, 2026-12-02; live map alignment and interaction implementation remain separate",
       "notes": "Seven proposed sites; no runtime assignment or measured geography. docs/living-city-overview-art.md."
     }
   ],

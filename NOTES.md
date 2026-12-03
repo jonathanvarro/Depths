@@ -13,6 +13,9 @@ Format:
 
 ---
 
+## 2026-12-02 – owner / ChatGPT (overview approval)
+- Owner accepted the living-city overview painting and associated its atmosphere with Ureh from Diablo: The Kingdom of Shadow. Recorded as an atmosphere reference, not imported lore or geography. Painting approval is recorded in manifest, gallery and catalogue; live alignment remains separate.
+
 ## 2026-12-02 – ChatGPT (living-city overview painting)
 - Did: one original bird's-eye neighbourhood painting using selected C, with seven proposed destinations and a clean image/optional review overlay. Exact source/prompt/hashes retained in art/source/living-city-overview-v1; handoff docs/living-city-overview-art.md.
 - Checks: original PNG/hash verified, 7 gallery checks and 3 native Mobile image checks/2 phone-size captures pass; private desktop stayed off foreground with clean stderr. Physical iPhone/live interaction review remains.
