@@ -1,7 +1,7 @@
 # The past city, chapter 2 and the donor reveal
 
 Claude, 2026-12-03, at the owner's request ("Design chapter 2"). **A proposal for the
-owner's review; nothing here is built.** It continues the built first slice
+owner's review; nothing here is built.** The owner's answers (end of this doc) settle its open questions. It continues the built first slice
 ([crossing design](past-city-crossing-design.md), section "Built") and covers the beat
 map's H03–H06 ([beat map](playable-story-beat-map.md)): chapter 2, *First losses*, and
 the first half of chapter 3, *Dependence exposed*, where the player learns what the
@@ -193,42 +193,37 @@ Rough size: about the same as the first slice again, plus a check in the style o
 
 ## Owner's answers, 2026-12-03
 
-1. **Lasting gifts: small, and more tempting the more the relic is used, also after
-   the reveal.** So the gift grows with use: each amplified renewal the party has
-   accepted makes the next gift a little bigger (for example +1, +1, +2, +2, +3
-   health; placeholder numbers), while the cost written on the button grows too.
-   Still one gift per story mission.
-2. **One treatment per story mission.** If there are side missions, healing can be
-   unlimited, but the lasting gift stays tied to story missions. (Open: the patrol is
-   a side mission, see 5.)
-3. Open: the owner asked what "walking away" means (see below).
+These replace the open questions this doc first ended with. Where they differ from
+sections 1–6 above, the answers win; the sections get rewritten when chapter 2 is built.
+
+1. **Lasting gifts are small, and grow more tempting the more the relic is used,
+   also after the reveal.** Each amplified renewal the party has accepted makes the
+   next gift a little bigger (for example +1, +1, +2, +2, +3 health; placeholder
+   numbers), and the cost written on the button grows with it. Still one gift per
+   story mission.
+2. **Healing is tied to story missions unless there are side missions.** The patrol
+   is a side mission, so Sanctuary healing stays available between missions, and the
+   lasting gift stays tied to story missions.
+3. **Story missions are one attempt (no walking back).** Each story mission ends one
+   of three ways, and every way is final:
+
+   | Outcome | People in the mission | The party's finds | The Sanctuary |
+   |---|---|---|---|
+   | **Done** | Saved, then the choice afterwards (triage, clinic, ...) | Kept | Normal |
+   | **Abandoned:** the party climbs back up | Lost (defenders die, the clinic stays capped) | Kept | No treatment |
+   | **Beaten:** carried out (rule B) | Lost | Lost | Healed by renewal, which draws on a donor |
+
+   Walking away is a real choice: you keep your loot and avoid a renewal, but you
+   leave people behind. After the reveal, abandoning can be the more decent choice at
+   someone else's expense. To keep it fair, the briefing says plainly that there is
+   one attempt, and the stairs up ask before leaving ("Leave the defenders to their
+   fate?"). The built medicine errand changes to this rule too (today it stays open).
 4. **The mother stays separate from the donor rolls.** H05's willing donor is someone
-   else (to be written); the mother's later fate remains its own scene.
-5. Open: the owner asked what the patrol is (see below).
-6. **The third faction's leader:** the owner suggests "Father [name]" or "The
-   Shepherd". Note: an enemy is already called the Marrow Shepherd (a City creature).
+   else (to be written). The mother's later fate is its own scene.
+5. **The patrol stays as built:** a repeatable side mission for XP, gold, equipment
+   and gear mastery. It never moves the story and never gives a lasting gift.
+6. **The third faction's leader:** "Father [name]" or "The Shepherd" (the owner's
+   suggestions). Claude recommends Father [name], because a City enemy is already
+   called the Marrow Shepherd. Name still to choose.
 
-**Answered for the owner:**
-- *Walking away* means climbing the stairs back up to the Square in the middle of a
-  story mission, before finishing it and without being beaten. Either the mission
-  stays open to try again, or it counts as failed (as if beaten, without the rescue).
-- *The patrol* is the existing outer-ward side mission: a short floor that can be
-  repeated for XP, gold, equipment and gear mastery. It never moves the story, and
-  it never gives a lasting gift.
-
-## Decisions for the owner
-
-1. **The lasting gift:** +2 maximum health, one hero, once per story mission, from
-   chapter 1 on (recommended)? Or no permanent gains until after the reveal?
-2. **Unlimited healing before the reveal:** keep "Be treated" unlimited and free until
-   H05 (recommended: it's meant to feel too good, and the ledger counts every one)?
-   ChatGPT's proposal allows one treatment per mission from the start.
-3. **Walking away from a story mission:** if the party climbs back to the Square
-   without finishing, the mission stays open to try again (recommended, and how the
-   errand works now)? ChatGPT's proposal counts walking away as failing it.
-4. **The mother as the willing donor** (recommended: it makes the cost personal
-   without a death scene), or keep her separate from the donor rolls?
-5. **The patrol:** keep the repeatable patrol as built (recommended; it never gives a
-   gift or moves the story), or remove it until later as ChatGPT proposes?
-6. **The third faction's name.** Working label: "the public-healing movement". A
-   name is welcome but not needed to build.
+Mission outcomes feed the endings: see the [endings outline](story-endings-outline.md).

@@ -13,6 +13,16 @@ Format:
 
 ---
 
+## 2026-12-03 – Claude (past city answers and endings outline, #305/#122)
+- Did: recorded the owner's answers in `docs/past-city-chapter-two.md`:
+  - Lasting gifts grow with use, also after the reveal.
+  - Healing stays available between missions because the patrol is a side mission; the gift is per story mission.
+  - **Story missions are one attempt:** done, abandoned (climb back up: people lost, finds kept, no treatment) or beaten (carried out). The built errand will change to this too.
+  - The mother stays separate from the donor rolls. The patrol stays. Faction leader: "Father [name]" (Claude's pick over "The Shepherd", which clashes with the Marrow Shepherd), name to choose.
+- New `docs/story-endings-outline.md`: endings in three layers (mission outcomes, relic use, a few decisive acts), four candidate endings and the owner's new one, a last descent to the sleeping god the elves first found.
+- Next: build chapter 2 when the owner asks. Nothing built yet.
+- Watch out: ChatGPT's rat files and their NOTES/AGENTS lines were still uncommitted; left out of this commit.
+
 ## 2026-12-03 – Claude (past city chapter 2 designed, #305/#122)
 - Did: the owner asked to "Design chapter 2". `docs/past-city-chapter-two.md` (proposal, nothing built) covers H03–H06:
   - A lasting Sanctuary gift: +2 max health to one hero, once per story mission (placeholder).

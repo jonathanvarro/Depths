@@ -59,6 +59,11 @@ Templates > Download and Install; already installed on the owner's PC).
 
 ## Project structure
 
+- **Story endings outline (2026-12-03):** `docs/story-endings-outline.md`. Endings come
+  from mission outcomes, relic use and a few decisive acts; candidates include the
+  owner's last descent to the sleeping god. Story missions in the past are one
+  attempt each (done / abandoned / beaten). Not built.
+
 - **Past city chapter 2 (proposal, 2026-12-03):** `docs/past-city-chapter-two.md`
   designs H03–H06 (First losses, the donor reveal, the lasting Sanctuary gift).
   Not built; waits for the owner's decisions listed at its end.
