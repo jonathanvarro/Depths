@@ -13,6 +13,9 @@ Format:
 
 ---
 
+## 2026-12-02 – ChatGPT (artisan working-clothes revision)
+- V6 implements white hip panel, removes shoulder drape to free both arms, and adds compact anatomical right-side blue collar. Blue skin, face and tools retained. Exact PNG/edit prompt/reference hash in art/source/living-city-characters-v6; matching review gallery. Copy/alpha/core framing verified. Owner review pending; older sources retained, no live/model changes.
+
 ## 2026-12-02 – ChatGPT (artisan white-base revision)
 - Owner favours the Court white-base/blue overlayer and hip-panel structure. V5 adapts it to artisan with simpler fittings, blue skin and working accessories preserved. Source/prompt/two reference hashes in art/source/living-city-characters-v5; matching gallery. Exact copy/alpha/core framing verified; owner review pending. Earlier sources retained, no runtime/model changes.
 

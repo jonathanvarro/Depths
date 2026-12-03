@@ -1,0 +1,26 @@
+{
+  "tool": "built-in image_gen",
+  "id": "dark-elf-artisan-working-clothes",
+  "name": "Dark-elf artisan · free-arm working clothes",
+  "source": "art/source/living-city-characters-v6/02-dark-elf-artisan.png",
+  "generated_path": "C:/Users/jonat/.codex/generated_images/01a14858-bf41-7241-a1a3-335ffc204971/exec-8a000cce-8c71-4a03-a6bf-e5475766c728.png",
+  "reference": "art/source/living-city-characters-v5/02-dark-elf-artisan.png",
+  "prompt": "Use case: precise-object-edit. Edit the attached original Depths blue-skinned dark-elf artisan. Follow these EXACT THREE clothing changes, preserving everything else:\n1. Change the hanging BLUE HIP PANEL to IVORY WHITE silk, including its main body; preserve its shape and restrained gold branching detail.\n2. REMOVE THE ENTIRE BLUE SHOULDER DRAPE/MANTLE AND ITS SHOULDER CLASP. No shawl, cape, shoulder fall or loose cloth over either arm. Reveal the simple ivory-white sleeveless inner garment underneath. Both shoulders and both arms must be completely free for practical work, with blue skin visible from shoulder to wrist. Give the white garment a clean close-fitting sleeveless armhole rather than clothing slung over the shoulder.\n3. Add ONE SMALL BLUE COLLAR ACCENT on HIS ANATOMICAL RIGHT SIDE of the neck (VIEWER LEFT). This is a close-fitting asymmetric blue silk collar facing, following the white wrap neckline from right side of neck toward centre upper chest, not a scarf or drape. It ends above the shoulder/arm, does not hang, and leaves the left side of collar ivory white. Blue accent must be clearly visible but compact. No new other blue cloth; the outfit is now primarily white silk with only this right-side blue collar accent and existing blue shoes.\nKeep EXACT recognisable mature handsome face, blue skin, pointed ears, hair and beard, eye pigment, small circular hair ornament, expression, pose, both hands, simple fitting key in lowered hand, hip tool pouch, gold wrist cuff, light footwear and body proportions. Keep current white base garment, modest waist fastening, calf-length working silhouette, fine silk quality and elegant local design. No new goldwork, modern clothes, armour, sleeves or gloves. No laurel or Roman symbols. Healthy skilled civilian, not a warrior or court official.\nOne whole uncropped figure in one three-quarter view, feet and hair ornament entirely inside clear margins. True alpha transparent background, no floor, shadows, vignette, scenery, labels, text or added views/figures. Preserve the painterly style. Clothing changes only; no redesign of face/anatomy/accessories.",
+  "approval": "Owner-requested working-clothes revision; final source review pending. White hip panel, no shoulder drape, anatomical right-side blue collar.",
+  "sha256": "ef31243e6d6848130f3705ec4a03234b48d7d61d2a70206416cd3f3fc6ab0a59",
+  "reference_sha256": "cd0d1b599eced618e904eb2e6b46bcd2a46bc8775a62f52b7f810a577b2fac05",
+  "size": [
+    1024,
+    1536
+  ],
+  "alpha_range": [
+    0,
+    254
+  ],
+  "alpha_bbox_128": [
+    193,
+    10,
+    742,
+    1524
+  ]
+}

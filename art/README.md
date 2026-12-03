@@ -29,6 +29,8 @@ sources, superseded comparisons and material needing review have separate views.
 
 - [Artisan revision: white base, blue mantle and hip panel](concepts/living-city-characters-v5/inspector.html)
 
+- [Artisan working clothes: free arms and right-side blue collar](concepts/living-city-characters-v6/inspector.html)
+
 Existing game paths remain authoritative. An old version number does not mean
 the asset is unused: sprite fallbacks, state variants, masters and build inputs
 can still be needed. Use the catalogue rather than moving folders by appearance.

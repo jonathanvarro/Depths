@@ -1,5 +1,9 @@
 # Living-city character concepts: ivory and blue
 
+## Artisan working-clothes revision, v6
+
+[Current artisan proposal](../art/concepts/living-city-characters-v6/inspector.html) implements owner feedback: white hip panel, no shoulder drape and both arms free to work. A compact blue collar facing sits on his anatomical right (viewer left). Other draped male characters retain their right-shoulder convention; this artisan uses a collar accent instead of a mantle. Blue skin, face and tools retained. Original PNG, exact built-in edit prompt and reference hash: art/source/living-city-characters-v6. Copy/alpha/core framing verified; prior versions retained. Final artwork awaits review; no runtime/model/rig changes.
+
 ## Artisan white-base revision
 
 [Artisan v5](../art/concepts/living-city-characters-v5/inspector.html) explores the owner-favoured Court clothing structure: simple white inner silk, blue anatomical right-shoulder mantle and one blue hip panel. Blue skin, refined mature features and working accessories remain, with simpler gold fittings than the Court. Owner praised the Court design and suggested this adaptation; final v5 artwork awaits review. Original PNG, exact built-in edit prompt and both reference hashes retained in art/source/living-city-characters-v5. Copy/alpha/core framing verified. Earlier sources unchanged; no runtime/model/story identity changes.

@@ -59,6 +59,11 @@ Templates > Download and Install; already installed on the owner's PC).
 
 ## Project structure
 
+- Current artisan proposal v6 follows owner workwear feedback: white hip panel,
+  no shoulder drape, arms free, blue collar on anatomical right (viewer left).
+  art/source/living-city-characters-v6 and matching concept gallery. Blue skin
+  and tools retained; older sources kept, no live/model changes. Review pending.
+
 - Artisan v5 explores owner-favoured Court clothing structure: white inner silk,
   blue anatomical right-shoulder mantle/hip panel, simpler gold and work tools.
   Blue skin retained. art/source/living-city-characters-v5 with matching review

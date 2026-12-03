@@ -2372,6 +2372,23 @@
       "review": "art/concepts/living-city-characters-v5/inspector.html",
       "approval": "Owner favours Court's white-base clothing structure and suggested applying it to artisan; derived artisan v5 awaits review. Court source remains a working appearance proposal, not a named identity.",
       "notes": "Court-inspired simple white base, blue overlayer and hip panel. Earlier sources retained. No live/model changes."
+    },
+    {
+      "id": "city.character.work-v6.artisan",
+      "name": "Dark-elf artisan · free-arm working clothes",
+      "category": "characters",
+      "format": "Character concept painting",
+      "status": "concept",
+      "action": "keep_2d",
+      "regions": [
+        "Past City"
+      ],
+      "source": "art/source/living-city-characters-v6/02-dark-elf-artisan.png",
+      "thumbnail": "art/source/living-city-characters-v6/02-dark-elf-artisan.png",
+      "manifest": "art/source/living-city-characters-v6/generation.json",
+      "review": "art/concepts/living-city-characters-v6/inspector.html",
+      "approval": "Owner-requested working-clothes revision; final source review pending. White hip panel, no shoulder drape, anatomical right-side blue collar.",
+      "notes": "Current artisan proposal: white hip panel, no shoulder drape, blue collar on anatomical right. Earlier sources retained; no live/model changes."
     }
   ],
   "deliveries": [
