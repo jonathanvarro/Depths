@@ -25,6 +25,8 @@ sources, superseded comparisons and material needing review have separate views.
 - [Corrected pair: necklace removed, blue-skinned artisan and shoulder convention](concepts/living-city-characters-v4/inspector.html)
 - [Living-city mother and child: approved white/light-blue palette](concepts/living-city-family-v2/inspector.html)
 
+- [Living-era Court representative: first concept](concepts/living-court-representative-v1/inspector.html)
+
 Existing game paths remain authoritative. An old version number does not mean
 the asset is unused: sprite fallbacks, state variants, masters and build inputs
 can still be needed. Use the catalogue rather than moving folders by appearance.

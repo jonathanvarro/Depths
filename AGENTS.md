@@ -59,6 +59,12 @@ Templates > Download and Install; already installed on the owner's PC).
 
 ## Project structure
 
+- Living-era Court representative first concept: art/source/living-court-representative-v1
+  and matching concept gallery. Exploratory human male envoy, right-shoulder
+  mantle, richer silk/botanical gold; owner will supply samples next. Not Warden,
+  named ruler or final uniform. No runtime/model/story changes. Exact PNG/prompt/
+  reference hash retained. docs/living-city-character-concepts.md.
+
 - Mother/child current source is art/source/living-city-family-v2: implements
   owner-approved white dress/light-blue anatomical left-shoulder drape. Matching
   concept gallery; v1 retained. No runtime/model approval. Exact edit prompt,

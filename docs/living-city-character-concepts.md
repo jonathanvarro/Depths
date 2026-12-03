@@ -1,5 +1,9 @@
 # Living-city character concepts: ivory and blue
 
+## Living-era Court representative: first concept
+
+[Review the first Court representative](../art/concepts/living-court-representative-v1/inspector.html). Owner asked for a first concept before supplying samples. Human male envoy is an exploratory appearance, not the Warden or a named ruler: healthy mature features, richer sapphire/ivory silk, botanical shoulder fitting/waist jewellery, solid collar and small circular hair ornament. Mantle sits on anatomical right shoulder. Final design/species/identity await owner review; no final uniform or new lore established. Original alpha PNG, exact built-in prompt/reference hash retained under art/source/living-court-representative-v1. Copy/alpha/core framing verified; no rig/model/native gameplay checks claimed. Earlier sources unchanged.
+
 ## Approved family palette correction
 
 [Current mother/child v2](../art/concepts/living-city-family-v2/inspector.html) implements the owner-approved design with white dress and light-blue anatomical left-shoulder drape. Faces, child, pose and botanical embroidery retained. Exact built-in edit prompt, unchanged PNG and reference hash retained in art/source/living-city-family-v2. Copy/alpha/core framing checked; original v1 remains unchanged. No model/runtime/story-rule changes.

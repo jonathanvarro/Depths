@@ -13,6 +13,10 @@ Format:
 
 ---
 
+## 2026-12-02 – ChatGPT (living-era Court representative first concept)
+- Did: exploratory human male envoy in richer sapphire/ivory silk and botanical gold, anatomical right-shoulder mantle. Original PNG/prompt/reference hash and matching gallery in living-court-representative-v1. Copy/alpha/core framing verified. No named role, Warden identity, uniform, runtime or model change.
+- Next: owner samples and review before refinement.
+
 ## 2026-12-02 – ChatGPT (approved family palette correction)
 - Owner accepted mother/child with white dress and light-blue drape. V2 implements this colour correction, retaining faces, child and pose; anatomical left shoulder. Exact original PNG/edit prompt/reference hash retained, copy/alpha/core framing verified, v1 preserved. Current gallery art/concepts/living-city-family-v2/inspector.html. No runtime/model/story-rule changes.
 

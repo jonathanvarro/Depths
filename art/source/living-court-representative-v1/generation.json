@@ -1,0 +1,26 @@
+{
+  "tool": "built-in image_gen",
+  "id": "living-court-representative",
+  "name": "Living-era Court representative · first concept",
+  "source": "art/source/living-court-representative-v1/court-representative.png",
+  "generated_path": "C:/Users/jonat/.codex/generated_images/01a14858-bf41-7241-a1a3-335ffc204971/exec-c8ffec4a-5610-46fa-bd42-059b00e8ca7d.png",
+  "reference": "art/source/living-city-characters-v4/02-dark-elf-artisan.png",
+  "prompt": "Use case: stylized-concept. First exploratory LIVING-ERA COURT REPRESENTATIVE concept for Depths. One original unnamed adult human male Court envoy, healthy, handsome, mature apparent age around 45, warm medium olive skin, normal rounded human ears, dark neatly swept-back hair lightly silver at temples, clean-shaven strong refined face, thoughtful controlled expression. Quiet assured authority and cultivated privilege, no villain sneer. This is the city alive centuries before burial, not its present undead Court.\nAttached image is a CULTURAL GARMENT AND PAINTERLY MATERIAL reference only: shared ivory and blue lustrous silk, botanical/branching gold fittings, asymmetric draping and elegant light footwear. Do NOT copy the artisan's face, blue skin, elf ears, tool, pouch or work identity. Show greater accumulated wealth through exquisite fabric, fine pleating, restrained rich layering and deliberate ornament.\nOutfit: long elegant opaque pearl-IVORY silk inner garment with soft vertical pleats, layered with a richly coloured deep clear SAPPHIRE BLUE mantle that is secured on HIS ANATOMICAL RIGHT SHOULDER (viewer left), falls asymmetrically over one side and behind that arm, leaving the other arm and both hands visible. The right-shoulder anchor is an intricate sculptural gold botanical fitting. Delicate gold branching/long-leaf embroidery follows selected blue mantle edges and one ivory panel, with generous undecorated silk to show material quality. No repeated laurel motif. A moderately broad fine gold waist fitting with a single deep-blue cabochon, not a leather utility belt. A smooth narrow solid gold collar around the base of the neck, two restrained rings, one broad airy branching gold wrist cuff. A small open circular gold hair fitting near one temple with a few slim short radial points, refined jewellery not a regal crown or giant halo. No face mask; eyes/mouth fully expressive. Fine closed low silk/leather shoes with elegant gold closures, no heavy boots. No armour, weapon, sceptre, staff, tool or equipment pouch. Slim-to-average healthy adult build, upright relaxed standing posture, hands at ease; physically graceful and capable, not frail or muscular warrior.\nFeeling: elegance, fine delicate craftsmanship, wealth and knowledge accumulated through longevity. Clothing belongs to a society that can afford sustained beauty and care. Familiar yet alien local cultural identity, not a literal historical costume. Drapes are appropriate, but no Greek-key borders, laurels, Roman eagles, classical uniforms, medieval fur robe, modern business suit, steampunk or military insignia. No new named faction symbols or actual writing. No horror, decay, visible wounds, glowing eyes or supernatural effects.\nComposition: exactly ONE whole uncropped adult in ONE clear THREE-QUARTER view, head ornament and both shoes fully inside a generous clear margin, no additional view/portrait inset/scale figure. Calm neutral pose, readable silhouette, believable hands. Fine painterly grounded fantasy concept illustration, natural face and tactile silk lustre, soft even studio illumination. TRUE TRANSPARENT ALPHA background, no scenery, architecture, ground plane, cast shadow, halo, vignette, text, border, labels, swatches or detached items. This is a first appearance/costume proposal awaiting the owner's later samples; do not treat it as a named ruler, the Warden, final uniform or approved model.",
+  "approval": "First exploratory concept awaiting owner samples/review. Human male envoy is an appearance proposal, not a named ruler, Warden, final Court uniform or model approval.",
+  "sha256": "080946e44adbc45c055468d4f103f895f0cb52b39d37a61ed9add4151964f299",
+  "reference_sha256": "3590fb32db56daab933c21b18f0f95278ab7c399c80412ff3b85412d078d442d",
+  "size": [
+    1024,
+    1536
+  ],
+  "alpha_range": [
+    0,
+    254
+  ],
+  "alpha_bbox_128": [
+    152,
+    9,
+    725,
+    1526
+  ]
+}

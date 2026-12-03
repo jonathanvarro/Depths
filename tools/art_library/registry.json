@@ -2338,6 +2338,23 @@
       "review": "art/concepts/living-city-family-v2/inspector.html",
       "approval": "Owner accepted design with white dress and light-blue drape; v2 implements that palette correction. No model/runtime approval.",
       "notes": "White dress/light-blue anatomical left shoulder; prior v1 retained. No live assignment or model approval."
+    },
+    {
+      "id": "city.character.living-court-representative-v1",
+      "name": "Living-era Court representative · first concept",
+      "category": "characters",
+      "format": "Character concept painting",
+      "status": "concept",
+      "action": "keep_2d",
+      "regions": [
+        "Past City"
+      ],
+      "source": "art/source/living-court-representative-v1/court-representative.png",
+      "thumbnail": "art/source/living-court-representative-v1/court-representative.png",
+      "manifest": "art/source/living-court-representative-v1/generation.json",
+      "review": "art/concepts/living-court-representative-v1/inspector.html",
+      "approval": "First exploratory concept awaiting owner samples/review. Human male envoy is an appearance proposal, not a named ruler, Warden, final Court uniform or model approval.",
+      "notes": "First proposal before owner supplies samples. No runtime/story/portrait/model changes."
     }
   ],
   "deliveries": [
