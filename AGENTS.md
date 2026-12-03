@@ -59,6 +59,17 @@ Templates > Download and Install; already installed on the owner's PC).
 
 ## Project structure
 
+- #352 A2–A5 source delivery: `art/concepts/court-city-v1/inspector.html` reviews
+  31 paintings: 12 surface masters/material candidates, seven trap-state views,
+  six dressing props, three finds, closed/open archway and separate living-city
+  view. Exact built-in prompts/hashes in `art/source/court-city-v1`; surfaces in
+  `art/textures/court-city-v1` import at 512px with opaque mipmapped materials.
+  No live bindings/models. Claude repairs derived seams, reuses shared state
+  masters, measures panel 0.35m wall projection/apertures and standardises the
+  finds/arch marks. Owner review remains. Read `docs/court-city-source-art.md`.
+  Eight owner restoration references retained unchanged locally in
+  `build/art-references/imperfect-restoration` with index/hash ledger; not public art.
+
 - **Approved story, 2026-12-02:** `docs/approved-relic-story.md` is the current
   narrative handoff (#305/#122); it supersedes conflicting earlier portal/relic
   proposals. Connected relic, donor amplification/corruption, three flawed factions,

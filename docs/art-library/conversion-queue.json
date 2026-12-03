@@ -1,5 +1,347 @@
 [
   {
+    "id": "court.city.sources.bleeding-floor-jammed",
+    "name": "bleeding-floor-jammed",
+    "category": "props",
+    "regions": [
+      "traps"
+    ],
+    "status": "source",
+    "format": "Original painted source / prop",
+    "source": "art/source/court-city-v1/traps/bleeding-floor-jammed.png",
+    "thumbnail": "art/source/court-city-v1/traps/bleeding-floor-jammed.png",
+    "thumbnail_role": "Source proposal, not a model",
+    "manifest": "art/source/court-city-v1/generation.json",
+    "review": "art/concepts/court-city-v1/inspector.html",
+    "approval": "Source state proposal; same model must supply all states; owner review pending",
+    "action": "review",
+    "priority": 30,
+    "notes": "#352 A2–A5. No live binding. Claude cleans/converts; shared state master, measured dimensions, canonical mark and seam repair required. docs/court-city-source-art.md."
+  },
+  {
+    "id": "court.city.sources.bleeding-floor-ready",
+    "name": "bleeding-floor-ready",
+    "category": "props",
+    "regions": [
+      "traps"
+    ],
+    "status": "source",
+    "format": "Original painted source / prop",
+    "source": "art/source/court-city-v1/traps/bleeding-floor-ready.png",
+    "thumbnail": "art/source/court-city-v1/traps/bleeding-floor-ready.png",
+    "thumbnail_role": "Source proposal, not a model",
+    "manifest": "art/source/court-city-v1/generation.json",
+    "review": "art/concepts/court-city-v1/inspector.html",
+    "approval": "Source proposal; owner review pending",
+    "action": "review",
+    "priority": 30,
+    "notes": "#352 A2–A5. No live binding. Claude cleans/converts; shared state master, measured dimensions, canonical mark and seam repair required. docs/court-city-source-art.md."
+  },
+  {
+    "id": "court.city.sources.bleeding-floor-sprung",
+    "name": "bleeding-floor-sprung",
+    "category": "props",
+    "regions": [
+      "traps"
+    ],
+    "status": "source",
+    "format": "Original painted source / prop",
+    "source": "art/source/court-city-v1/traps/bleeding-floor-sprung.png",
+    "thumbnail": "art/source/court-city-v1/traps/bleeding-floor-sprung.png",
+    "thumbnail_role": "Source proposal, not a model",
+    "manifest": "art/source/court-city-v1/generation.json",
+    "review": "art/concepts/court-city-v1/inspector.html",
+    "approval": "Source state proposal; same model must supply all states; owner review pending",
+    "action": "review",
+    "priority": 30,
+    "notes": "#352 A2–A5. No live binding. Claude cleans/converts; shared state master, measured dimensions, canonical mark and seam repair required. docs/court-city-source-art.md."
+  },
+  {
+    "id": "court.city.sources.boundary-controls",
+    "name": "boundary-controls",
+    "category": "props",
+    "regions": [
+      "finds"
+    ],
+    "status": "source",
+    "format": "Original painted source / prop",
+    "source": "art/source/court-city-v1/finds/boundary-controls.png",
+    "thumbnail": "art/source/court-city-v1/finds/boundary-controls.png",
+    "thumbnail_role": "Source proposal, not a model",
+    "manifest": "art/source/court-city-v1/generation.json",
+    "review": "art/concepts/court-city-v1/inspector.html",
+    "approval": "Source proposal; owner review pending",
+    "action": "review",
+    "priority": 30,
+    "notes": "#352 A2–A5. No live binding. Claude cleans/converts; shared state master, measured dimensions, canonical mark and seam repair required. docs/court-city-source-art.md."
+  },
+  {
+    "id": "court.city.sources.bronze-basin",
+    "name": "bronze-basin",
+    "category": "props",
+    "regions": [
+      "dressing"
+    ],
+    "status": "source",
+    "format": "Original painted source / prop",
+    "source": "art/source/court-city-v1/dressing/bronze-basin.png",
+    "thumbnail": "art/source/court-city-v1/dressing/bronze-basin.png",
+    "thumbnail_role": "Source proposal, not a model",
+    "manifest": "art/source/court-city-v1/generation.json",
+    "review": "art/concepts/court-city-v1/inspector.html",
+    "approval": "Source proposal; owner review pending",
+    "action": "review",
+    "priority": 30,
+    "notes": "#352 A2–A5. No live binding. Claude cleans/converts; shared state master, measured dimensions, canonical mark and seam repair required. docs/court-city-source-art.md."
+  },
+  {
+    "id": "court.city.sources.collapsed-banquet-table",
+    "name": "collapsed-banquet-table",
+    "category": "props",
+    "regions": [
+      "dressing"
+    ],
+    "status": "source",
+    "format": "Original painted source / prop",
+    "source": "art/source/court-city-v1/dressing/collapsed-banquet-table.png",
+    "thumbnail": "art/source/court-city-v1/dressing/collapsed-banquet-table.png",
+    "thumbnail_role": "Source proposal, not a model",
+    "manifest": "art/source/court-city-v1/generation.json",
+    "review": "art/concepts/court-city-v1/inspector.html",
+    "approval": "Source proposal; owner review pending",
+    "action": "review",
+    "priority": 30,
+    "notes": "#352 A2–A5. No live binding. Claude cleans/converts; shared state master, measured dimensions, canonical mark and seam repair required. docs/court-city-source-art.md."
+  },
+  {
+    "id": "court.city.sources.court-storage-urn",
+    "name": "court-storage-urn",
+    "category": "props",
+    "regions": [
+      "dressing"
+    ],
+    "status": "source",
+    "format": "Original painted source / prop",
+    "source": "art/source/court-city-v1/dressing/court-storage-urn.png",
+    "thumbnail": "art/source/court-city-v1/dressing/court-storage-urn.png",
+    "thumbnail_role": "Source proposal, not a model",
+    "manifest": "art/source/court-city-v1/generation.json",
+    "review": "art/concepts/court-city-v1/inspector.html",
+    "approval": "Source proposal; owner review pending",
+    "action": "review",
+    "priority": 30,
+    "notes": "#352 A2–A5. No live binding. Claude cleans/converts; shared state master, measured dimensions, canonical mark and seam repair required. docs/court-city-source-art.md."
+  },
+  {
+    "id": "court.city.sources.donor-cot",
+    "name": "donor-cot",
+    "category": "props",
+    "regions": [
+      "dressing"
+    ],
+    "status": "source",
+    "format": "Original painted source / prop",
+    "source": "art/source/court-city-v1/dressing/donor-cot.png",
+    "thumbnail": "art/source/court-city-v1/dressing/donor-cot.png",
+    "thumbnail_role": "Source proposal, not a model",
+    "manifest": "art/source/court-city-v1/generation.json",
+    "review": "art/concepts/court-city-v1/inspector.html",
+    "approval": "Source proposal; owner review pending",
+    "action": "review",
+    "priority": 30,
+    "notes": "#352 A2–A5. No live binding. Claude cleans/converts; shared state master, measured dimensions, canonical mark and seam repair required. docs/court-city-source-art.md."
+  },
+  {
+    "id": "court.city.sources.feeding-chair",
+    "name": "feeding-chair",
+    "category": "props",
+    "regions": [
+      "dressing"
+    ],
+    "status": "source",
+    "format": "Original painted source / prop",
+    "source": "art/source/court-city-v1/dressing/feeding-chair.png",
+    "thumbnail": "art/source/court-city-v1/dressing/feeding-chair.png",
+    "thumbnail_role": "Source proposal, not a model",
+    "manifest": "art/source/court-city-v1/generation.json",
+    "review": "art/concepts/court-city-v1/inspector.html",
+    "approval": "Source proposal; owner review pending",
+    "action": "review",
+    "priority": 30,
+    "notes": "#352 A2–A5. No live binding. Claude cleans/converts; shared state master, measured dimensions, canonical mark and seam repair required. docs/court-city-source-art.md."
+  },
+  {
+    "id": "court.city.sources.preservation-ledgers",
+    "name": "preservation-ledgers",
+    "category": "props",
+    "regions": [
+      "finds"
+    ],
+    "status": "source",
+    "format": "Original painted source / prop",
+    "source": "art/source/court-city-v1/finds/preservation-ledgers.png",
+    "thumbnail": "art/source/court-city-v1/finds/preservation-ledgers.png",
+    "thumbnail_role": "Source proposal, not a model",
+    "manifest": "art/source/court-city-v1/generation.json",
+    "review": "art/concepts/court-city-v1/inspector.html",
+    "approval": "Source proposal; owner review pending",
+    "action": "review",
+    "priority": 30,
+    "notes": "#352 A2–A5. No live binding. Claude cleans/converts; shared state master, measured dimensions, canonical mark and seam repair required. docs/court-city-source-art.md."
+  },
+  {
+    "id": "court.city.sources.preservation-niche",
+    "name": "preservation-niche",
+    "category": "props",
+    "regions": [
+      "dressing"
+    ],
+    "status": "source",
+    "format": "Original painted source / prop",
+    "source": "art/source/court-city-v1/dressing/preservation-niche.png",
+    "thumbnail": "art/source/court-city-v1/dressing/preservation-niche.png",
+    "thumbnail_role": "Source proposal, not a model",
+    "manifest": "art/source/court-city-v1/generation.json",
+    "review": "art/concepts/court-city-v1/inspector.html",
+    "approval": "Source proposal; owner review pending",
+    "action": "review",
+    "priority": 30,
+    "notes": "#352 A2–A5. No live binding. Claude cleans/converts; shared state master, measured dimensions, canonical mark and seam repair required. docs/court-city-source-art.md."
+  },
+  {
+    "id": "court.city.sources.razor-wire-ready",
+    "name": "razor-wire-ready",
+    "category": "props",
+    "regions": [
+      "traps"
+    ],
+    "status": "source",
+    "format": "Original painted source / prop",
+    "source": "art/source/court-city-v1/traps/razor-wire-ready.png",
+    "thumbnail": "art/source/court-city-v1/traps/razor-wire-ready.png",
+    "thumbnail_role": "Source proposal, not a model",
+    "manifest": "art/source/court-city-v1/generation.json",
+    "review": "art/concepts/court-city-v1/inspector.html",
+    "approval": "Source proposal; owner review pending",
+    "action": "review",
+    "priority": 30,
+    "notes": "#352 A2–A5. No live binding. Claude cleans/converts; shared state master, measured dimensions, canonical mark and seam repair required. docs/court-city-source-art.md."
+  },
+  {
+    "id": "court.city.sources.razor-wire-slack",
+    "name": "razor-wire-slack",
+    "category": "props",
+    "regions": [
+      "traps"
+    ],
+    "status": "source",
+    "format": "Original painted source / prop",
+    "source": "art/source/court-city-v1/traps/razor-wire-slack.png",
+    "thumbnail": "art/source/court-city-v1/traps/razor-wire-slack.png",
+    "thumbnail_role": "Source proposal, not a model",
+    "manifest": "art/source/court-city-v1/generation.json",
+    "review": "art/concepts/court-city-v1/inspector.html",
+    "approval": "Source state proposal; same model must supply all states; owner review pending",
+    "action": "review",
+    "priority": 30,
+    "notes": "#352 A2–A5. No live binding. Claude cleans/converts; shared state master, measured dimensions, canonical mark and seam repair required. docs/court-city-source-art.md."
+  },
+  {
+    "id": "court.city.sources.routing-records",
+    "name": "routing-records",
+    "category": "props",
+    "regions": [
+      "finds"
+    ],
+    "status": "source",
+    "format": "Original painted source / prop",
+    "source": "art/source/court-city-v1/finds/routing-records.png",
+    "thumbnail": "art/source/court-city-v1/finds/routing-records.png",
+    "thumbnail_role": "Source proposal, not a model",
+    "manifest": "art/source/court-city-v1/generation.json",
+    "review": "art/concepts/court-city-v1/inspector.html",
+    "approval": "Source proposal; owner review pending",
+    "action": "review",
+    "priority": 30,
+    "notes": "#352 A2–A5. No live binding. Claude cleans/converts; shared state master, measured dimensions, canonical mark and seam repair required. docs/court-city-source-art.md."
+  },
+  {
+    "id": "court.city.sources.sealed-archway-closed",
+    "name": "sealed-archway-closed",
+    "category": "props",
+    "regions": [
+      "archway"
+    ],
+    "status": "source",
+    "format": "Original painted source / prop",
+    "source": "art/source/court-city-v1/archway/sealed-archway-closed.png",
+    "thumbnail": "art/source/court-city-v1/archway/sealed-archway-closed.png",
+    "thumbnail_role": "Source proposal, not a model",
+    "manifest": "art/source/court-city-v1/generation.json",
+    "review": "art/concepts/court-city-v1/inspector.html",
+    "approval": "Source proposal; owner review pending",
+    "action": "review",
+    "priority": 30,
+    "notes": "#352 A2–A5. No live binding. Claude cleans/converts; shared state master, measured dimensions, canonical mark and seam repair required. docs/court-city-source-art.md."
+  },
+  {
+    "id": "court.city.sources.sealed-archway-open",
+    "name": "sealed-archway-open",
+    "category": "props",
+    "regions": [
+      "archway"
+    ],
+    "status": "source",
+    "format": "Original painted source / prop",
+    "source": "art/source/court-city-v1/archway/sealed-archway-open.png",
+    "thumbnail": "art/source/court-city-v1/archway/sealed-archway-open.png",
+    "thumbnail_role": "Source proposal, not a model",
+    "manifest": "art/source/court-city-v1/generation.json",
+    "review": "art/concepts/court-city-v1/inspector.html",
+    "approval": "Source state proposal; one shared model required; owner review pending",
+    "action": "review",
+    "priority": 30,
+    "notes": "#352 A2–A5. No live binding. Claude cleans/converts; shared state master, measured dimensions, canonical mark and seam repair required. docs/court-city-source-art.md."
+  },
+  {
+    "id": "court.city.sources.spike-panel-bronze",
+    "name": "spike-panel-bronze",
+    "category": "props",
+    "regions": [
+      "traps"
+    ],
+    "status": "source",
+    "format": "Original painted source / prop",
+    "source": "art/source/court-city-v1/traps/spike-panel-bronze.png",
+    "thumbnail": "art/source/court-city-v1/traps/spike-panel-bronze.png",
+    "thumbnail_role": "Source proposal, not a model",
+    "manifest": "art/source/court-city-v1/generation.json",
+    "review": "art/concepts/court-city-v1/inspector.html",
+    "approval": "Source state proposal; same model must supply all states; owner review pending",
+    "action": "review",
+    "priority": 30,
+    "notes": "#352 A2–A5. No live binding. Claude cleans/converts; shared state master, measured dimensions, canonical mark and seam repair required. docs/court-city-source-art.md."
+  },
+  {
+    "id": "court.city.sources.spike-panel-iron",
+    "name": "spike-panel-iron",
+    "category": "props",
+    "regions": [
+      "traps"
+    ],
+    "status": "source",
+    "format": "Original painted source / prop",
+    "source": "art/source/court-city-v1/traps/spike-panel-iron.png",
+    "thumbnail": "art/source/court-city-v1/traps/spike-panel-iron.png",
+    "thumbnail_role": "Source proposal, not a model",
+    "manifest": "art/source/court-city-v1/generation.json",
+    "review": "art/concepts/court-city-v1/inspector.html",
+    "approval": "Source proposal; owner review pending",
+    "action": "review",
+    "priority": 30,
+    "notes": "#352 A2–A5. No live binding. Claude cleans/converts; shared state master, measured dimensions, canonical mark and seam repair required. docs/court-city-source-art.md."
+  },
+  {
     "id": "jail.execution.sharp-v2.05-false-king",
     "name": "False King · source",
     "category": "enemies",

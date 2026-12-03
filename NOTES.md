@@ -13,6 +13,11 @@ Format:
 
 ---
 
+## 2026-12-02 – ChatGPT (Undercroft → finds → districts → archway/view, #352)
+- Did: all 31 source paintings in owner-requested order, exact built-in prompts/unchanged PNG hashes and offline gallery. Twelve 512px surface import/material candidates; seven trap-state sources, six dressing props, three finds, closed/open arch and separate inviting living-city view. All eight supplied restoration references saved locally unchanged with provenance.
+- Checks: 160 source/hash verification, 72 headless material, 96 native material/24 captures, 93 native source/62 phone-size captures and 17 gallery checks pass. Private desktops stayed off foreground, native stderr clean; owner and physical iPhone review remain.
+- Next: Claude joint state construction, measured mounts/aperture, canonical emblem, sharper sprung blades, derived seam repair and live integration. Sources do not certify production geometry or tiling. Past attire/geography remain proposals. No gameplay/models/live bindings changed. `docs/court-city-source-art.md`.
+
 ## 2026-12-02 – Claude (Executioner follow-up: shove by walking, cleaving, no wall rule)
 - Did: owner's notes on the fight. No Shove button: walking into a foe on the map (any movement key) is the shove and the party's action (before, it only bumped). His wind-ups no longer avoid walls: positioning is the player's job. His sweep hits any of his own goblins standing on a marked tile.
 - Checks: `tools/execution_fight_check.gd` 50 pass with native captures; push_and_items, map_fights, safeguards, area_network, fortress, named_elites pass.

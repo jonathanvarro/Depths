@@ -15,6 +15,7 @@ sources, superseded comparisons and material needing review have separate views.
 - [Goblin stash repaint and Buried City structural sources (#343)](concepts/stash-city-v1/inspector.html)
 - [Ruined/buried City siblings and retained cleaner comparisons](concepts/city-ruined-v2/inspector.html)
 - [City roof and waterworks valve/culvert source paintings](concepts/regional-architecture-v1/inspector.html)
+- [Court’s Undercroft, quest finds, district surfaces and portal sources](concepts/court-city-v1/inspector.html)
 
 Existing game paths remain authoritative. An old version number does not mean
 the asset is unused: sprite fallbacks, state variants, masters and build inputs
