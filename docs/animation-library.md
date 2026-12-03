@@ -43,6 +43,8 @@ creatures.
 | Eight legs (spiders) | idle 48, walk 24, attack 18, hurt 12, fall 24; by role: web 18, venom 18, call 24 | — |
 
 Blows land at frame 7, matching `actor.gd` STATIC_TIME. Details: `docs/creatures-v2-pipeline.md`.
+Quadruped tail (2026-12-03): a rebuilt floor-lying tail bends up off the floor bone by bone where a
+pose would push it in (build log "bent tails up"); the fall no longer swings the tail up.
 
 ### Fungal Hollows / Grove (2026-11-29, #320)
 

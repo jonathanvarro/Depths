@@ -6,12 +6,13 @@ For every painted atlas region, renders the finished model at rest from that pai
 pixel for pixel over the painting's fitted box, once as a silhouette and once in its own colours.
 Reports how well the silhouettes overlap (intersection over union) and writes a side-by-side
 review page, WORK/review/index.html: painting | model | overlap (white both, red painting only,
-blue model only). Aim for 85% or more (brief, #356). Prints COMPARE ... failures=N.
+blue model only) | the rig drawn over the painting (its left cyan, right magenta, middle yellow), to
+check every joint sits where the painted body bends; correct one with spec rig.set. Aim for 85% or more (brief, #356). Prints COMPARE ... failures=N.
 """
 import bpy, json, sys, subprocess, html
 from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-from common import load_spec, work_dir, out_dir, rel, box_bounds, blender_args
+from common import load_spec, work_dir, out_dir, rel, box_bounds, blender_args, project
 from blendlib import render_ortho, only_visible
 
 spec = load_spec(blender_args()[0]); work = work_dir(spec); OUT = out_dir(spec)
@@ -31,8 +32,18 @@ for r in mapping['regions']:
     b = box_bounds(box, r['camera'])
     for mode in ('silhouette', 'texture'):
         render_ortho(r["camera"], b, fh / (b[3] - b[2]), review / f"{r['name']}-{mode}.png", mode=mode, offset=shift)
+    # The rig over the painting: every deforming bone at rest, as fractions of the fitted box.
+    su, sv = project(tuple(shift), r['camera']); bones = []
+    for bn in rig.data.bones:
+        if not bn.use_deform: continue
+        ends = []
+        for pt in (rig.matrix_world @ bn.head_local, rig.matrix_world @ bn.tail_local):
+            u, v = project(tuple(pt), r['camera'])
+            ends.append([(u - su - b[0]) / (b[1] - b[0]), (b[3] + sv - v) / (b[3] - b[2])])
+        side = 'L' if bn.name.endswith('.L') else 'R' if bn.name.endswith('.R') else ''
+        bones.append({'name': bn.name, 'side': side, 'ends': ends})
     jobs.append({'name': r['name'], 'camera': r['camera'], 'painting': str(rel(r['painting'])), 'fit': r['fit'],
-                 'fit_overlap': r.get('fit_overlap')})
+                 'fit_overlap': r.get('fit_overlap'), 'bones': bones})
 (review / 'jobs.json').write_text(json.dumps(jobs))
 # The pixel work runs in the OpenCV Python (Blender's has no OpenCV).
 py = spec.get('python', r'C:/AI/ComfyUI_windows_portable/python_embeded/python.exe')

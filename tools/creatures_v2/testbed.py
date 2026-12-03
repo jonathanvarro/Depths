@@ -36,27 +36,78 @@ def fit(pt):
     return Vector((pt[0] * W, pt[1] * D, pt[2] * H))
 
 
-# ---- Body: spheres along each bone, remeshed into one closed surface. ----
-bm = bmesh.new()
-for name, (h, t, parent) in fam.BONES.items():
-    if name not in fam.THICK: continue
-    a, b = fit(h), fit(t); r = fam.THICK[name] * H
-    n = max(2, math.ceil((b - a).length / (r * 0.5)) + 1)
-    for i in range(n):
-        p = a.lerp(b, i / (n - 1))
-        m = bmesh.ops.create_uvsphere(bm, u_segments=12, v_segments=8, radius=r * (1 - 0.15 * i / (n - 1)))
-        bmesh.ops.translate(bm, verts=m['verts'], vec=p)
-me = bpy.data.meshes.new('Raw'); bm.to_mesh(me); bm.free()
-obj = bpy.data.objects.new('Raw', me); bpy.context.scene.collection.objects.link(obj)
-bpy.context.view_layer.objects.active = obj; obj.select_set(True)
-rem = obj.modifiers.new('Remesh', 'REMESH'); rem.mode = 'VOXEL'; rem.voxel_size = H / 110
-bpy.ops.object.modifier_apply(modifier=rem.name)
-sm = obj.modifiers.new('Smooth', 'SMOOTH'); sm.iterations = 4
-bpy.ops.object.modifier_apply(modifier=sm.name)
+# A rat's tail (quadruped): long and thin, on the floor behind it, curling sideways. The stand-in
+# paintings get it true; the "raw" mesh gets it the way TripoSG makes tails (lumpy, too thick), so
+# the rebuild step has something to put right. Control points as box fractions, radius as H.
+TAIL = [(0, .30, .50), (0, .38, .32), (0, .45, .12), (.02, .54, 0), (.07, .66, 0), (.06, .80, 0), (-.01, .92, 0), (-.06, 1.02, 0)]
+TAIL_R = (.028, .006)
+tail_line, tail_r = [], []
+if FAMILY == 'quadruped':
+    from mathutils.geometry import interpolate_bezier
+    ctrl = [Vector((x * W, y * D, z * H)) for x, y, z in TAIL]
+    dense = []
+    for i in range(len(ctrl) - 1):            # smooth: Catmull-Rom through the points
+        p0, p1, p2, p3 = ctrl[max(i - 1, 0)], ctrl[i], ctrl[i + 1], ctrl[min(i + 2, len(ctrl) - 1)]
+        for k in range(8):
+            t = k / 8
+            dense.append(0.5 * ((2 * p1) + (-p0 + p2) * t + (2 * p0 - 5 * p1 + 4 * p2 - p3) * t * t + (-p0 + 3 * p1 - 3 * p2 + p3) * t ** 3))
+    dense.append(ctrl[-1])
+    n = len(dense)
+    for i, q in enumerate(dense):
+        r = (TAIL_R[0] + (TAIL_R[1] - TAIL_R[0]) * i / (n - 1)) * H
+        tail_line.append(Vector((q.x, q.y, max(q.z, r)))); tail_r.append(r)
+
+
+def body_spheres(with_lumpy_tail):
+    bm = bmesh.new()
+    for name, (h, t, parent) in fam.BONES.items():
+        if name not in fam.THICK or (tail_line and name.startswith('tail')): continue
+        a, b = fit(h), fit(t); r = fam.THICK[name] * H
+        n = max(2, math.ceil((b - a).length / (r * 0.5)) + 1)
+        for i in range(n):
+            p = a.lerp(b, i / (n - 1))
+            m = bmesh.ops.create_uvsphere(bm, u_segments=12, v_segments=8, radius=r * (1 - 0.15 * i / (n - 1)))
+            bmesh.ops.translate(bm, verts=m['verts'], vec=p)
+    if with_lumpy_tail:
+        for i, (q, r) in enumerate(zip(tail_line, tail_r)):
+            if i % 2 or 20 < i < 26: continue                 # beads, with a break
+            rr = max(2.2 * r, .02 * H) * (1.25 if i % 6 == 0 else 1)
+            m = bmesh.ops.create_uvsphere(bm, u_segments=10, v_segments=6, radius=rr)
+            bmesh.ops.translate(bm, verts=m['verts'], vec=Vector((q.x, q.y, max(q.z, rr))))
+    me = bpy.data.meshes.new('Raw'); bm.to_mesh(me); bm.free()
+    obj = bpy.data.objects.new('Raw', me); bpy.context.scene.collection.objects.link(obj)
+    for o in bpy.context.scene.objects: o.select_set(o is obj)
+    bpy.context.view_layer.objects.active = obj
+    rem = obj.modifiers.new('Remesh', 'REMESH'); rem.mode = 'VOXEL'; rem.voxel_size = H / 110
+    bpy.ops.object.modifier_apply(modifier=rem.name)
+    sm = obj.modifiers.new('Smooth', 'SMOOTH'); sm.iterations = 4
+    bpy.ops.object.modifier_apply(modifier=sm.name)
+    return obj
+
+
+if tail_line:
+    painted = body_spheres(False); painted.name = 'Painted'
+    bm = bmesh.new()                          # the true tail: a smooth tapered tube
+    rings = []
+    for i, (q, r) in enumerate(zip(tail_line, tail_r)):
+        t = (tail_line[min(i + 1, len(tail_line) - 1)] - tail_line[max(i - 1, 0)]).normalized()
+        a = t.cross(Vector((0, 0, 1))).normalized() if abs(t.z) < .95 else Vector((1, 0, 0)); b = t.cross(a)
+        rings.append([bm.verts.new(q + (a * math.cos(k * math.pi / 5) + b * math.sin(k * math.pi / 5)) * r) for k in range(10)])
+    for r0, r1 in zip(rings, rings[1:]):
+        for k in range(10): bm.faces.new((r0[k], r0[(k + 1) % 10], r1[(k + 1) % 10], r1[k]))
+    pm = painted.data; bm2 = bmesh.new(); bm2.from_mesh(pm)
+    tmp = bpy.data.meshes.new('t'); bm.to_mesh(tmp); bm.free(); bm2.from_mesh(tmp); bm2.to_mesh(pm); bm2.free()
+    bpy.data.meshes.remove(tmp)
+obj = body_spheres(bool(tail_line)); me = obj.data
 xs = [v.co.x for v in me.vertices]; ys = [v.co.y for v in me.vertices]; zs = [v.co.z for v in me.vertices]
 s = H / (max(zs) - min(zs)); cx, cy, z0 = (min(xs) + max(xs)) / 2, (min(ys) + max(ys)) / 2, min(zs)
 for v in me.vertices:
     v.co = Vector(((v.co.x - cx) * s, (v.co.y - cy) * s, (v.co.z - z0) * s))
+painted = bpy.data.objects.get('Painted')
+if painted:                                    # the same normalisation, so the paintings line up
+    for v in painted.data.vertices:
+        v.co = Vector(((v.co.x - cx) * s, (v.co.y - cy) * s, (v.co.z - z0) * s))
+    tail_line = [Vector(((q.x - cx) * s, (q.y - cy) * s, (q.z - z0) * s)) for q in tail_line]; tail_r = [r * s for r in tail_r]
 xs = [v.co.x for v in me.vertices]; ys = [v.co.y for v in me.vertices]
 box = [[min(xs), min(ys), 0.0], [max(xs), max(ys), H]]
 
@@ -64,7 +115,8 @@ box = [[min(xs), min(ys), 0.0], [max(xs), max(ys), H]]
 segs = [(n, fit(h) - Vector((cx, cy, z0)), fit(t) - Vector((cx, cy, z0))) for n, (h, t, _) in fam.BONES.items() if n in fam.THICK]
 for i, (n, a, b) in enumerate(segs):
     segs[i] = (n, (a * s), (b * s))
-col = me.color_attributes.new('Col', 'FLOAT_COLOR', 'POINT')
+if tail_line:
+    segs += [('tail', a, b) for a, b in zip(tail_line, tail_line[1:])]
 
 
 def seg_dist(p, a, b):
@@ -72,16 +124,25 @@ def seg_dist(p, a, b):
     return (a + ab * t - p).length
 
 
-for v in me.vertices:
-    n = min(segs, key=lambda sg: seg_dist(v.co, sg[1], sg[2]))[0]
-    hue = (hash(n.split('.')[0]) % 997) / 997.0
-    stripe = 0.78 + 0.22 * math.sin(v.co.z / H * 40)
-    side = 0.75 if v.co.x < 0 else 1.0
-    r, g, b = colorsys.hsv_to_rgb(hue, 0.55, 0.85 * stripe * side)
-    col.data[v.index].color = (r, g, b, 1)
-me.color_attributes.active_color = col
+for m_ in [me] + ([painted.data] if painted else []):
+    col = m_.color_attributes.new('Col', 'FLOAT_COLOR', 'POINT')
+    for v in m_.vertices:
+        n = min(segs, key=lambda sg: seg_dist(v.co, sg[1], sg[2]))[0]
+        hue = (hash(n.split('.')[0]) % 997) / 997.0
+        stripe = 0.78 + 0.22 * math.sin(v.co.z / H * 40)
+        side = 0.75 if v.co.x < 0 else 1.0
+        r, g, b = colorsys.hsv_to_rgb(hue, 0.55, 0.85 * stripe * side)
+        col.data[v.index].color = (r, g, b, 1)
+    m_.color_attributes.active_color = col
 
+for o in bpy.context.scene.objects: o.select_set(o is obj)
 bpy.ops.export_scene.gltf(filepath=str(work / 'raw.glb'), export_format='GLB', use_selection=True, export_yup=True)
+
+def project_px(q, cam, covered, px):
+    from common import project
+    u, v = project(tuple(q), cam); ppm = px[0] / (covered[1] - covered[0])
+    return (u - covered[0]) * ppm, (covered[3] - v) * ppm
+
 
 # ---- Stand-in paintings: off-centre, margins, the family's views. ----
 regions = []
@@ -94,8 +155,15 @@ for cam, fname in fam.PAINTINGS.items():
     cw, ch = size[0] / scale, size[1] / scale
     cu = (u0 + u1) / 2 - 0.04 * cw; cv = (v0 + v1) / 2 + 0.03 * ch   # nudged off-centre
     bounds = [cu - cw / 2, cu + cw / 2, cv - ch / 2, cv + ch / 2]
-    only_visible([obj])
+    only_visible([painted or obj])
     covered, px = render_ortho(cam, bounds, None, work / fname, mode='vertex', size=size)
+    if cam == 'left' and tail_line:          # the tail as someone would trace it: a few rough points
+        rough = [tail_line[i] for i in (0, 6, 14, 22, 30, 40, 50, len(tail_line) - 1)]
+        jit = [(1.5, -2), (-2, 1), (2, 2), (-1, -2), (2, 1), (-2, 2), (1, -1), (0, 0)]
+        spec['rebuild'] = [{'name': 'tail', 'view': 'left', 'bones': ['tail1', 'tail2', 'tail3'],
+                            'path': [[round(project_px(q, cam, covered, px)[0] + j[0], 1),
+                                      round(project_px(q, cam, covered, px)[1] + j[1], 1)] for q, j in zip(rough, jit)]}]
+        spec['testbed_tail'] = {'line': [[round(c, 4) for c in q] for q in tail_line], 'radii': [round(r, 4) for r in tail_r]}
     ppm = px[0] / (covered[1] - covered[0])
     truth[cam] = [round((u0 - covered[0]) * ppm, 2), round((covered[3] - v1) * ppm, 2), round(du * ppm, 2), round(dv * ppm, 2)]
     regions.append({'name': cam, 'painting': str((work / fname).relative_to(ROOT).as_posix()), 'camera': cam})

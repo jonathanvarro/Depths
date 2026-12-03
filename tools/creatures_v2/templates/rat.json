@@ -1,0 +1,35 @@
+{
+ "id": "{ID}",
+ "name": "{ID}",
+ "title": "{TITLE}",
+ "family": "quadruped",
+ "role": "rat",
+ "note": "Made from tools/creatures_v2/templates/rat.json by new_spec.py. Fill in every TODO before the first run.",
+ "source": "Owner-approved paintings art/source/creature-remake-v1/{ID}/ -> TripoSG (local ComfyUI, seed TODO, shape only) -> tools/creatures_v2 (tail rebuilt from the side painting, colours from the paintings, quadruped rig and clips). No AI texturer.",
+ "raw": "build/local-creatures-v2/{ID}/raw/TODO-triposg-shape.glb",
+ "work": "build/local-creatures-v2/{ID}",
+ "out": "art/enemies/remake-v1/{ID}",
+ "godot": {"res_dir": "res://art/enemies/remake-v1/{ID}", "tag_clearance": {TAG}, "tag_gap": 0.12},
+ "height": {HEIGHT},
+ "budget": {BUDGET},
+ "raw_facing": "-Y",
+ "plant_feet": true,
+ "floor_guard": true,
+ "min_overlap": 0.85,
+ "shape": {"ops": []},
+ "rebuild": [
+  {"name": "tail", "view": "left", "bones": ["tail1", "tail2", "tail3"],
+   "path": [],
+   "_path": "TODO: 6-10 points [x, y] in body-side.png pixels along the middle of the painted tail, from where it leaves the rump to the tip. Until then the step skips the tail."}
+ ],
+ "atlas": {
+  "size": [{ATLAS_W}, {ATLAS_H}],
+  "regions": [
+   {"name": "left", "painting": "art/source/creature-remake-v1/{ID}/body-side.png", "camera": "left"},
+   {"name": "top", "painting": "art/source/creature-remake-v1/{ID}/body-top.png", "camera": "top"},
+   {"name": "right", "from": "left", "camera": "right", "mirror": true},
+   {"name": "bottom", "from": "top", "camera": "bottom", "project": "top", "blur": 4, "dark": 0.6}
+  ],
+  "_other_side": "If the second painting is the other flank (head on the painting's right) instead of the top: make 'right' {\"name\": \"right\", \"painting\": \".../body-other-side.png\", \"camera\": \"right\"}, and derive 'top' and 'bottom' from 'left' with blur and dark."
+ }
+}

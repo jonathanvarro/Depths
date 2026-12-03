@@ -136,7 +136,8 @@ This is the Executioner's route, generalised. It is now built and proven:
 `docs/creatures-v2-pipeline.md`.
 
 1. **Shape:** TripoSG from the body painting, three seeds; keep the closest. Scale it to the
-   height above, feet on the floor, facing +Z. Rebuild spider legs and rat tails by hand.
+   height above, feet on the floor, facing +Z. Rat tails are rebuilt from the side painting's
+   outline (`rebuild.py`); spider legs still by hand.
 2. **Colours:** the paintings are projected onto the faces each one sees, into one atlas per
    creature: 1024² for the rank and file, 2048 × 1024 for leaders and bosses. Mipmapped and
    opaque. Hidden spots are filled from the nearest painted colour.

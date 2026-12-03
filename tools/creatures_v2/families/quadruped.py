@@ -2,8 +2,9 @@
 
 Template joints are fractions of the raw shape's box (x of width, y of length front to back,
 z of height); the head is toward -Y. Paint the body in side profile facing left (camera "left")
-and from above ("top"). Tails are rebuilt by hand to the painted proportions; until then the
-tail bones follow whatever TripoSG made.
+and from above ("top"). A rat's long thin tail is rebuilt from the painting (rebuild.py, spec
+"rebuild" with bones tail1-3); the rest of the skeleton is then fitted to the body without it,
+whose front-to-back span is TRUNK in the template's own fractions (nose tip to rump).
 """
 from posing import plus, breathing, cycle, wave
 
@@ -35,6 +36,7 @@ for n in list(BONES):
     if '_upper' in n: REACH[n], THICK[n] = .12, .08
     if '_lower' in n: REACH[n], THICK[n] = .09, .055
     if '_foot' in n: REACH[n], THICK[n] = .07, .045
+TRUNK = (-.5, .37)
 PAINTINGS = {'left': 'body-side.png', 'top': 'body-top.png'}
 ROLES = {'rat': []}
 HELD = []
@@ -81,7 +83,7 @@ def clips(ctx, role):
     CROUCH = {'root_loc': (0, .05 * D, -.12 * H), 'chest': (6, 0, 0), 'head': (-10, 0, 0)}
     BITE = plus(_paws({'front.L': (.07 * D, 0), 'front.R': (.05 * D, 0)}),
                 root_loc=(0, -.10 * D, -.04 * H), neck=(-10, 0, 0), head=(25, 0, 0))
-    FALLEN = {'feet': 0.0, 'root': (0, 88, 0), 'root_loc': (-.55 * H, 0, ctx.width * .42), 'head': (12, 0, 0), 'tail1': (0, 0, 22),
+    FALLEN = {'feet': 0.0, 'root': (0, 88, 0), 'root_loc': (-.55 * H, 0, ctx.width * .42), 'head': (12, 0, 0),
               **_legs({'front.L': -40, 'front.R': -50, 'hind.L': 40, 'hind.R': 50}, {k: 1 for k in LEGS})}
     out = {
         'idle': [(0, STAND), (12, {'chest': (-2, 0, 0), 'head': (4, 0, 8), 'tail1': (0, 0, 6)}), (24, {'chest': (0, 0, 0), 'head': (0, 0, -4)}),

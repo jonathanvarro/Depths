@@ -13,6 +13,26 @@ Format:
 
 ---
 
+## 2026-12-03 – Claude (rat route prepared, #356)
+- Did: everything wave 1 (rats) needs before the paintings exist. See `docs/creatures-v2-pipeline.md`.
+  - `tools/creatures_v2/rebuild.py` (new step between atlas and build): a thin part TripoSG mangles, such as a rat's tail, is rebuilt as a tapered tube. The path is a few points in painting pixels; the thickness is read from the painting's outline; the depth comes from the raw mesh. Its bones (tail1–3) are fitted along it.
+  - The quadruped's `TRUNK` fits the rest of the skeleton to the body without the tail. `rig.set` corrects single joints.
+  - The floor guard bends a floor-lying tail up instead of lifting the whole rat.
+  - compare's review page now draws the rig over each painting.
+  - `tools/creatures_v2/check.gd`: Godot check for any built creature, with optional hidden-desktop captures.
+  - `art/enemies/creatures-v2/actor.gd`: runtime for built scenes (per-pose framing, fades and contact shade for the ambient mouse, tag gap).
+  - `templates/rat.json` + `new_spec.py` make the four rats' specs; there's a hookup table in the doc.
+- Checks:
+  - Rat testbed (lumpy raw tail, true thin painted tail): tail within 9.7 mm and ×0.93 of the true thickness, 97% overlap, 47 Godot checks.
+  - A template-made rat ran every step, and its written scene passed as the game loads it (46 checks).
+  - Biped/spider testbeds still pass.
+  - The Executioner still rebuilds byte-for-byte (0.0 m); 62 Godot checks on him.
+- Next: owner-approved rat paintings (ChatGPT paints `body-side.png` + `body-top.png` per rat), then TripoSG, `new_spec.py`, fill the TODOs (raw, tail path), run, review, hook up.
+- Watch out:
+  - The check found that clips don't reset bones they never move (idle after a fall stayed on its side). Godot removes such unchanging tracks on import, and the player isn't "deterministic". The new actor fixes this for new models.
+  - The shared live actor (`combat-roster-3d-v1/actor.gd`, every live 3D creature) has the same setting. It wasn't changed here: it only shows where a clip ends away from rest, and live clips mostly return to rest.
+  - Untracked `art/source/executioner-back-v1` and `art/concepts/executioner-back-v1` appeared during this task; they aren't mine and weren't committed.
+
 ## 2026-12-02 – Claude (the Executioner's fall fixed)
 - Did: the owner asked to fix the fall the pipeline check found.
   - The Executioner is now built by `tools/creatures_v2` (`specs/executioner.json` writes to `art/enemies/executioner-v1`). `tools/executioner_3d/rig.py` is marked superseded.

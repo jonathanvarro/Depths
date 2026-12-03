@@ -9,7 +9,7 @@
  "raw": "build/local-executioner-v1/raw/06-executioner-undead-study_s7_raw.glb",
  "work": "build/local-creatures-v2/executioner",
  "out": "art/enemies/executioner-v1",
- "godot": {"res_dir": "res://art/enemies/executioner-v1", "tag_clearance": 0.9},
+ "godot": {"res_dir": "res://art/enemies/executioner-v1", "tag_clearance": 0.9, "actor": "roster"},
  "height": 2.15,
  "budget": 9000,
  "ceiling": 2.4,

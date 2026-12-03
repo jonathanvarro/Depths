@@ -2,7 +2,7 @@
 
     blender -b --factory-startup -P tools/creatures_v2/build.py -- SPEC
 
-Needs WORK/shape.blend (shape.py) and WORK/atlas.json + OUT/<name>.png (atlas.py).
+Needs WORK/body.blend (shape.py, then rebuild.py) and WORK/atlas.json + OUT/<name>.png (atlas.py).
 - Colours: each body face takes the atlas region whose view it faces most, projected straight
   through that view (no painting is stretched round a corner it doesn't show).
 - Carried things (spec["props"]) are rebuilt from their own paintings as rigid parts in the same
@@ -26,7 +26,7 @@ material and .tscn scene; WORK/<name>-master.blend (IK live) and <name>-baked.bl
 import bpy, bmesh, json, math, sys, hashlib, importlib
 from pathlib import Path
 from types import SimpleNamespace
-from mathutils import Vector
+from mathutils import Vector, Matrix, Euler
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from common import load_spec, rel, work_dir, out_dir, camera, box_bounds, blender_args, TOOLS, ROOT
 from posing import Poser, FPS
@@ -43,10 +43,21 @@ SHIFT = Vector(spec.get('shift', (0, 0, 0)))
 AW, AH = mapping['size']
 
 bpy.ops.wm.read_factory_settings(use_empty=True)
-bpy.ops.wm.open_mainfile(filepath=str(work / 'shape.blend'))
+bpy.ops.wm.open_mainfile(filepath=str(work / 'body.blend'))
 if 'Raw' in bpy.data.objects:
     bpy.data.objects.remove(bpy.data.objects['Raw'])
 body = bpy.data.objects['Body']; me = body.data
+rebuilt = json.loads((work / 'rebuild.json').read_text())['parts'] if (work / 'rebuild.json').exists() else []
+TUBE = sum(p.get('tube_verts', 0) for p in rebuilt)     # rebuild.py appends its tubes last
+TRUNK_Y = [v.co.y for v in me.vertices[:len(me.vertices) - TUBE]] if TUBE else None
+FLOOR_PARTS = []                 # (bones, [vertex indices from each bone's first ring to the tip])
+_at = len(me.vertices) - TUBE
+for part in rebuilt:
+    n = part['tube_verts']
+    if part.get('floor', True) and part['bones']:
+        nb = len(part['bones'])
+        FLOOR_PARTS.append((part['bones'], [list(range(_at + (part['rings'] * i // nb) * part['sides'], _at + n)) for i in range(nb)]))
+    _at += n
 
 
 def atlas_uv(ax, ay):
@@ -150,10 +161,36 @@ rig_spec = spec.get('rig', {})
 if 'joints' in rig_spec:
     J = {n: (v[0], v[1], v[2]) for n, v in rig_spec['joints'].items()}
 else:
+    # A long rebuilt tail stretches the box; then the family's TRUNK (the template's own front-to-back
+    # span without it) is fitted to the body's measured length instead of the whole box.
+    trunk = getattr(family, 'TRUNK', None) if TRUNK_Y else None
+    if trunk:
+        ty0, ty1 = min(TRUNK_Y), max(TRUNK_Y)
+
     def fit(pt):
-        return (pt[0] * W + SHIFT.x, pt[1] * D + SHIFT.y, pt[2] * H + z0 + SHIFT.z)
+        y = ty0 + (pt[1] - trunk[0]) / (trunk[1] - trunk[0]) * (ty1 - ty0) if trunk else pt[1] * D
+        return (pt[0] * W + SHIFT.x, y + SHIFT.y, pt[2] * H + z0 + SHIFT.z)
     J = {n: (fit(h), fit(t), par) for n, (h, t, par) in family.BONES.items()}
+# Rebuilt thin parts (rebuild.py) carry their bones: spread evenly along the painted centreline.
+for part in rebuilt:
+    names = [n for n in part['bones'] if n in J]
+    if not names: continue
+    line = [Vector(p) + SHIFT for p in part['line']]
+    lens = [0.0] + [(b - a).length for a, b in zip(line, line[1:])]
+    acc = [sum(lens[:i + 1]) for i in range(len(lens))]
+
+    def along(t):
+        d = acc[-1] * t; i = max(k for k in range(len(acc)) if acc[k] <= d + 1e-9); i = min(i, len(line) - 2)
+        return tuple(line[i].lerp(line[i + 1], (d - acc[i]) / max(acc[i + 1] - acc[i], 1e-9)))
+    for i, n in enumerate(names):
+        J[n] = (along(i / len(names)), along((i + 1) / len(names)), J[n][2])
+# Hand corrections after looking at the rig overlay (compare's review page): {bone: [head, tail]}.
+for n, (h, t) in rig_spec.get('set', {}).items():
+    J[n] = (tuple(h), tuple(t), J[n][2])
 REACH = rig_spec.get('reach') or {n: r * H for n, r in family.REACH.items()}
+for part in rebuilt:                      # a thin part's bones reach just past its own radius
+    for n in part['bones']:
+        if n in REACH: REACH[n] = min(REACH[n], max(part['radii']) * 3)
 grips = {}
 if held:
     grips = {'@grip.' + held['anchor']: held['L0'], '@grip.' + held['lead']: held['R0']}
@@ -241,17 +278,38 @@ actions = {}
 # Floor guard: on any frame where the body (not a dropped prop) would dip under the floor, the whole
 # creature is lifted just enough. Off for a reproduction that must match an earlier build exactly.
 GUARD = spec.get('floor_guard', True)
-body_idx = [v.index for v in me.vertices if v.index not in prop_index]
+floor_tube = {i for _, idx in FLOOR_PARTS for i in idx[0]}
+body_idx = [v.index for v in me.vertices if v.index not in prop_index and v.index not in floor_tube]
 
 
-def lowest_body_z():
+def lowest_body_z(idx=None):
     bpy.context.view_layer.update()
     ev = body.evaluated_get(bpy.context.evaluated_depsgraph_get()); m = ev.to_mesh()
-    M = body.matrix_world; z = min((M @ m.vertices[i].co).z for i in body_idx); ev.to_mesh_clear()
+    M = body.matrix_world; z = min((M @ m.vertices[i].co).z for i in (idx or body_idx)); ev.to_mesh_clear()
     return z
 
 
-lifted = {}
+def off_the_floor(p):
+    """A tail lying on the floor bends up, bone by bone from the root, where a pose would push it in."""
+    for bones, idx in FLOOR_PARTS:
+        for bone, verts in zip(bones, idx):
+            bent = 0
+            while bent < 60 and lowest_body_z(verts) < -0.002:
+                # Turn the bone up about the level axis across it, worked out as posed (it may be
+                # lying on its side), then written back as this bone's own pose angles.
+                pb = rig.pose.bones[bone]; dvec = (pb.tail - pb.head).normalized()
+                axis = dvec.cross(Vector((0, 0, 1)))
+                if axis.length < 1e-4: break
+                Pp = (pb.parent.matrix.to_3x3() @ pb.parent.bone.matrix_local.to_3x3().inverted()) if pb.parent else Matrix.Identity(3)
+                turn = Pp.inverted() @ Matrix.Rotation(math.radians(4), 3, axis.normalized()) @ Pp
+                D = turn @ Euler([math.radians(a) for a in p.get(bone, (0, 0, 0))], 'XYZ').to_matrix()
+                p = dict(p, **{bone: tuple(math.degrees(a) for a in D.to_euler('XYZ'))}); bent += 4
+                poser.apply(p)
+            if bent: bends[name] = max(bends.get(name, 0), bent)
+    return p
+
+
+lifted = {}; bends = {}
 for name, keys in CLIPS.items():
     act = bpy.data.actions.new(name); act.use_fake_user = True
     rig.animation_data.action = act
@@ -265,9 +323,11 @@ for name, keys in CLIPS.items():
                     pl = p.get(plant + '_loc', (0, 0, 0)); p[plant + '_loc'] = (pl[0], pl[1], pl[2] - low)
                 poser.apply(p)
                 lifted[name] = max(lifted.get(name, 0), round(-low, 3))
+        if FLOOR_PARTS: p = off_the_floor(p)
         poser.key(f)
     actions[name] = (act, keys[-1][0])
 if lifted: print('FLOOR GUARD lifted (m):', lifted, flush=True)
+if bends: print('FLOOR GUARD bent tails up (degrees, per bone at most):', bends, flush=True)
 bpy.ops.wm.save_as_mainfile(filepath=str(work / f'{NAME}-master.blend'))
 bpy.ops.object.mode_set(mode='POSE')
 bpy.ops.pose.select_all(action='SELECT')
@@ -282,6 +342,19 @@ for pb in rig.pose.bones:
 for act, _ in actions.values():
     for fc in [fc for fc in act.fcurves if 'constraints' in fc.data_path] if hasattr(act, 'fcurves') else []:
         act.fcurves.remove(fc)
+# Per-pose envelopes in Godot axes (x, z up -> y, -y -> z), sampled every other frame, for framing.
+pose_bounds = {}
+for name, (act, end) in actions.items():
+    rig.animation_data.action = act; lo = [1e9] * 3; hi = [-1e9] * 3
+    for f in sorted(set(list(range(0, end + 1, 2)) + [end])):
+        bpy.context.scene.frame_set(f)
+        ev = body.evaluated_get(bpy.context.evaluated_depsgraph_get()); m = ev.to_mesh(); M = body.matrix_world
+        for v in m.vertices:
+            w = M @ v.co; gv = (w.x, w.z, -w.y)
+            for i in range(3): lo[i] = min(lo[i], gv[i]); hi[i] = max(hi[i], gv[i])
+        ev.to_mesh_clear()
+    pose_bounds[name] = [round(x, 4) for x in lo] + [round(hi[i] - lo[i], 4) for i in range(3)]
+bpy.context.scene.frame_set(0)
 rig.animation_data.action = actions['idle'][0]
 bpy.context.scene.render.fps = FPS
 for o in bpy.context.scene.objects: o.select_set(o in (rig, body))
@@ -302,6 +375,8 @@ catalog = {
     'held': HELD,
     'clips': {n: round(e / FPS, 3) for n, (a, e) in actions.items()},
     'sha256': hashlib.sha256(target.read_bytes()).hexdigest()}
+CREATURE = spec.get('godot', {}).get('actor', 'creature') == 'creature'   # 'roster': the plain shared actor
+if CREATURE: catalog['pose_bounds'] = pose_bounds
 LF = '\n'           # plain line ends, as Godot and git keep them
 (OUT / 'catalog.json').write_text(json.dumps(catalog, indent=2) + '\n', newline=LF)
 if 'godot' in spec:
@@ -310,14 +385,18 @@ if 'godot' in spec:
         '[gd_resource type="StandardMaterial3D" load_steps=2 format=3]\n\n'
         f'[ext_resource type="Texture2D" path="{res}/{mapping["image"]}" id="1"]\n\n'
         f'[resource]\nresource_name = "{title}"\nalbedo_texture = ExtResource("1")\nroughness = 0.85\ntexture_filter = 3\n')
+    actor_path = 'res://art/enemies/creatures-v2/actor.gd' if CREATURE else 'res://art/enemies/combat-roster-3d-v1/actor.gd'
+    bounds_line = ('pose_bounds = {%s}\n' % ', '.join('"%s": AABB(%s)' % (n, ', '.join('%.4f' % x for x in b))
+                                                   for n, b in sorted(pose_bounds.items()))) if CREATURE else ''
+    gap_line = ('tag_gap = %s\n' % g.get('tag_gap', 0.12)) if CREATURE else ''
     held_line = ('held_poses = PackedStringArray(%s)\n' % ', '.join('"%s"' % c for c in HELD)) if HELD else ''
     (OUT / f'{NAME}.tscn').write_text(newline=LF, data=
         '[gd_scene load_steps=4 format=3]\n\n'
-        '[ext_resource type="Script" path="res://art/enemies/combat-roster-3d-v1/actor.gd" id="1"]\n'
+        f'[ext_resource type="Script" path="{actor_path}" id="1"]\n'
         f'[ext_resource type="Material" path="{res}/{NAME}.tres" id="2"]\n'
         f'[ext_resource type="PackedScene" path="{res}/{NAME}.glb" id="3"]\n\n'
         f'[node name="{title}" type="Node3D"]\nscript = ExtResource("1")\npalette_material = ExtResource("2")\n'
-        f'{held_line}metadata/visual_height = {spec["height"]}\nmetadata/board_tag_clearance = {g.get("tag_clearance", 0.4)}\n\n'
+        f'{held_line}{bounds_line}{gap_line}metadata/visual_height = {spec["height"]}\nmetadata/board_tag_clearance = {g.get("tag_clearance", 0.4)}\n\n'
         '[node name="Model" parent="." instance=ExtResource("3")]\n')
     imp = OUT / (mapping['image'] + '.import')
     if not imp.exists():

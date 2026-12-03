@@ -5,7 +5,7 @@
 import json, sys, html
 from pathlib import Path
 import numpy as np
-from PIL import Image
+from PIL import Image, ImageDraw
 
 review = Path(sys.argv[1]); name = sys.argv[2]; need = float(sys.argv[3])
 jobs = json.loads((review / 'jobs.json').read_text())
@@ -34,14 +34,22 @@ for j in jobs:
     a = tex[:, :, 3:4] / 255.0
     Image.fromarray((tex[:, :, :3] * a + bg * (1 - a)).astype(np.uint8)).save(review / f"{j['name']}-model.png")
     Image.fromarray(over).save(review / f"{j['name']}-overlap.png")
+    rigimg = Image.fromarray((crop[:, :, :3] * (crop[:, :, 3:4] / 255.0) * .55 + bg * (1 - crop[:, :, 3:4] / 255.0)).astype(np.uint8))
+    d = ImageDraw.Draw(rigimg); lw = max(2, int(max(w, h) / 300)); colours = {'L': (60, 220, 230), 'R': (230, 70, 200), '': (240, 210, 60)}
+    for b in sorted(j.get('bones', []), key=lambda b: b['side'] == 'L'):     # the far side first
+        (x0, y0), (x1, y1) = [(e[0] * w, e[1] * h) for e in b['ends']]
+        d.line([(x0, y0), (x1, y1)], fill=colours[b['side']], width=lw)
+        d.ellipse([x0 - 2 * lw, y0 - 2 * lw, x0 + 2 * lw, y0 + 2 * lw], outline=colours[b['side']], width=max(1, lw // 2))
+    rigimg.save(review / f"{j['name']}-rig.png")
     if score < need: failures.append(f"{j['name']}: silhouettes overlap {score:.0%} (< {need:.0%})")
     rows.append(f"""<section><h2>{html.escape(j['name'])} view ({html.escape(j['camera'])}): overlap {score:.1%}</h2>
 <div class=row><figure><img src="{j['name']}-painting.png"><figcaption>painting</figcaption></figure>
 <figure><img src="{j['name']}-model.png"><figcaption>model, its own colours, at rest</figcaption></figure>
-<figure><img src="{j['name']}-overlap.png"><figcaption>white both &middot; red painting only &middot; blue model only</figcaption></figure></div></section>""")
+<figure><img src="{j['name']}-overlap.png"><figcaption>white both &middot; red painting only &middot; blue model only</figcaption></figure>
+<figure><img src="{j['name']}-rig.png"><figcaption>rig at rest: its left cyan &middot; right magenta &middot; middle yellow; rings at joints</figcaption></figure></div></section>""")
 (review / 'index.html').write_text(f"""<!doctype html><meta charset=utf-8><title>{html.escape(name)}: model vs painting</title>
 <style>body{{background:#181818;color:#ddd;font:15px system-ui;margin:24px}}.row{{display:flex;gap:12px;flex-wrap:wrap}}
-figure{{margin:0}}img{{max-height:70vh;max-width:32vw;background:#111}}figcaption{{font-size:13px;color:#aaa}}</style>
+figure{{margin:0}}img{{max-height:70vh;max-width:24vw;background:#111}}figcaption{{font-size:13px;color:#aaa}}</style>
 <h1>{html.escape(name)}: model against its paintings</h1>
 <p>Rendered straight through each painting's view, pixel for pixel over the fitted box. Aim: 85% overlap or more (#356).</p>
 {''.join(rows)}""", encoding='utf-8')

@@ -96,6 +96,11 @@ Templates > Download and Install; already installed on the owner's PC).
   family rigs and clips (live clip names, planted-foot IK baked away, floor guard) are in
   `families/`. It rebuilds the Executioner identically, and every family passes on stand-in
   testbeds. See `docs/creatures-v2-pipeline.md`.
+  Rat route ready (Claude, 2026-12-03): `rebuild.py` rebuilds thin parts (tails) from the painted
+  outline; compare draws the rig over each painting; `check.gd` is the Godot check for any built
+  creature; built scenes use `art/enemies/creatures-v2/actor.gd` (framing, fades, contact,
+  deterministic clips). `new_spec.py rat|great-rat|starved-rat|old-whisker` makes a rat's spec
+  from `templates/rat.json`; hookup table in the pipeline doc. Waiting for approved rat paintings.
 
 - The Executioner in 3D (Claude, 2026-12-02): his own skinned model from the approved #339
   painting, `art/enemies/executioner-v1` (TripoSG shape, axe rebuilt, colours from the painting,
