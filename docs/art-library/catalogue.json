@@ -18563,6 +18563,23 @@
       "retention": "Keep until curated reconciliation."
     },
     {
+      "id": "city.character.silk-v2.02-dark-elf-civic-artisan",
+      "name": "Dark-elf civic artisan · silk revision",
+      "category": "characters",
+      "format": "Character concept painting",
+      "status": "concept",
+      "action": "keep_2d",
+      "regions": [
+        "Past City"
+      ],
+      "source": "art/source/living-city-characters-v2/02-dark-elf-civic-artisan.png",
+      "thumbnail": "art/source/living-city-characters-v2/02-dark-elf-civic-artisan.png",
+      "manifest": "art/source/living-city-characters-v2/generation.json",
+      "review": "art/concepts/living-city-characters-v2/inspector.html",
+      "approval": "Appearance and costume proposal; not model or live binding approval",
+      "notes": "Elegance, silk and longevity; no laurels. Earlier v1 retained. Eye-mask versus eye-pigment proposals; no live changes."
+    },
+    {
       "id": "illustrations/descent-v1",
       "name": "Descent",
       "category": "illustrations",
@@ -20128,6 +20145,23 @@
       "retention": "Keep until curated reconciliation."
     },
     {
+      "id": "city.character.silk-v2.01-human-sanctuary-attendant",
+      "name": "Human Sanctuary Attendant · silk revision",
+      "category": "characters",
+      "format": "Character concept painting",
+      "status": "concept",
+      "action": "keep_2d",
+      "regions": [
+        "Past City"
+      ],
+      "source": "art/source/living-city-characters-v2/01-human-sanctuary-attendant.png",
+      "thumbnail": "art/source/living-city-characters-v2/01-human-sanctuary-attendant.png",
+      "manifest": "art/source/living-city-characters-v2/generation.json",
+      "review": "art/concepts/living-city-characters-v2/inspector.html",
+      "approval": "Appearance and costume proposal; not model or live binding approval",
+      "notes": "Elegance, silk and longevity; no laurels. Earlier v1 retained. Eye-mask versus eye-pigment proposals; no live changes."
+    },
+    {
       "id": "concepts/interface",
       "name": "Interface",
       "category": "concepts",
@@ -20676,6 +20710,32 @@
       "retention": "Keep until curated reconciliation."
     },
     {
+      "id": "concepts/living-city-characters-v2",
+      "name": "Living city characters",
+      "category": "concepts",
+      "regions": [
+        "Shared / review"
+      ],
+      "status": "review",
+      "format": "Library",
+      "scene": null,
+      "models": [],
+      "aliases": [],
+      "thumbnail": null,
+      "thumbnail_role": "Library sample",
+      "source": null,
+      "review": "art/concepts/living-city-characters-v2/inspector.html",
+      "manifest": null,
+      "files": 2,
+      "bytes": 8948,
+      "action": "none",
+      "priority": 100,
+      "notes": "Browse the existing kit; a reference scan does not establish approval or obsolescence.",
+      "evidence": [],
+      "approval": "See selected concepts and provenance in the linked kit.",
+      "retention": "Keep until curated reconciliation."
+    },
+    {
       "id": "source/living-city-characters-v1",
       "name": "Living city characters",
       "category": "source",
@@ -20694,6 +20754,32 @@
       "manifest": "art/source/living-city-characters-v1/generation.json",
       "files": 6,
       "bytes": 7734082,
+      "action": "none",
+      "priority": 100,
+      "notes": "Retained production inputs.",
+      "evidence": [],
+      "approval": "See selected concepts and provenance in the linked kit.",
+      "retention": "Keep until curated reconciliation."
+    },
+    {
+      "id": "source/living-city-characters-v2",
+      "name": "Living city characters",
+      "category": "source",
+      "regions": [
+        "Shared / review"
+      ],
+      "status": "source",
+      "format": "Library",
+      "scene": null,
+      "models": [],
+      "aliases": [],
+      "thumbnail": "art/source/living-city-characters-v2/01-human-sanctuary-attendant.png",
+      "thumbnail_role": "Library sample",
+      "source": "art/source/living-city-characters-v2",
+      "review": null,
+      "manifest": "art/source/living-city-characters-v2/generation.json",
+      "files": 4,
+      "bytes": 3756770,
       "action": "none",
       "priority": 100,
       "notes": "Retained production inputs.",
@@ -24358,18 +24444,18 @@
     }
   ],
   "summary": {
-    "tracked_art_files": 8869,
-    "tracked_art_bytes": 1671457830,
+    "tracked_art_files": 8875,
+    "tracked_art_bytes": 1675223548,
     "world_scene_files": 539,
     "scene_objects_after_aliases": 470,
     "status_counts": {
       "archive": 1,
-      "concept": 22,
+      "concept": 24,
       "current_2d": 35,
       "current_3d": 260,
       "current_art": 71,
-      "review": 293,
-      "source": 132
+      "review": 294,
+      "source": 133
     },
     "conversion_queue": 60,
     "tracked_3d_exports": 371

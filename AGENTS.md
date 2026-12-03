@@ -59,6 +59,14 @@ Templates > Download and Install; already installed on the owner's PC).
 
 ## Project structure
 
+- Living-city character v2 explores owner-requested silk/elegance/fragility and
+  longevity wealth, with drapes but no laurels/definitively Roman motifs. Two
+  source-only proposals in art/source/living-city-characters-v2; review
+  art/concepts/living-city-characters-v2/inspector.html. Human Attendant uses eye
+  filigree/radial ornament, dark-elf worker eye pigment/smaller circle. V1 kept;
+  no live changes. Simplify the generated modern-looking adjustment tool before
+  production. docs/living-city-character-concepts.md. Owner review pending.
+
 - Living-city character follow-up: two original full-figure ivory/blue concepts
   in art/source/living-city-characters-v1; review
   art/concepts/living-city-characters-v1/inspector.html. Owner specified human

@@ -1,5 +1,23 @@
 # Living-city character concepts: ivory and blue
 
+## Silk and adornment revision, 2026-12-02
+
+[Review the two v2 concepts](../art/concepts/living-city-characters-v2/inspector.html).
+Owner redirected the costume toward elegance, fragility, silk and accumulated
+wealth from longevity; draped garments are welcome, laurels and definitively
+Roman ornament are excluded. The shoulder panel remains useful. V2 explores a
+human Attendant with ivory silk/blue shoulder fall, openwork eye mask and larger
+radial hair ornament, plus a dark-elf artisan with blue drape/ivory wrap, blue eye
+pigment and smaller circular ornament. Full original alpha PNGs and exact built-in
+prompts/hashes are in art/source/living-city-characters-v2. Earlier v1 remains
+unchanged. These drafts await owner review and do not replace live portraits.
+
+The worker's generated adjustment tool looks modern and should be redesigned
+as a simpler local fitting key before production. Thin mask/jewellery and cloth
+layers need deliberate construction for any later model. Core silhouettes are
+complete; canvas margins are tighter than requested. No model/rig/phone gameplay
+checks are claimed for these source-only drafts.
+
 [Review the two full-figure paintings](../art/concepts/living-city-characters-v1/inspector.html) · [Exact prompts, reference lineage and hashes](../art/source/living-city-characters-v1/generation.json).
 
 Owner commissioned the living-city characters and proposed whites/bright blues
