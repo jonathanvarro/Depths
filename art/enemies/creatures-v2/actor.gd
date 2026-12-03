@@ -12,8 +12,9 @@ var _fade: StandardMaterial3D
 
 func _ready() -> void:
 	super._ready()
-	# A clip that never moves a bone has no track for it once imported; deterministic mixing puts that
-	# bone back at rest instead of leaving it where the last clip left it (idle after a fall).
+	# A .glb loaded at runtime loses the tracks of bones a clip never moves (imported ones keep them,
+	# tools/clip_reset_check.gd); deterministic mixing puts such a bone
+	# back at rest instead of leaving it where the last clip left it (idle after a fall).
 	player.deterministic = true
 	_solid = palette_material
 	contact = MeshInstance3D.new(); contact.name = "ContactShade"

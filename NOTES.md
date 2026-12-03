@@ -13,6 +13,15 @@ Format:
 
 ---
 
+## 2026-12-03 – Claude (live creatures checked for clip carry-over)
+- Did: the owner OK'd fixing the shared live actor for bones that don't reset between clips. Tested first: the live models were never affected, so the shared actor (`combat-roster-3d-v1/actor.gd`) is unchanged.
+  - Godot's importer keeps every bone track: 27 of 27 in the live rat's idle.
+  - Only a `.glb` loaded straight at runtime loses unchanging tracks (11 of 27 in the testbed rat's idle). That is how `tools/creatures_v2/check.gd` loads testbeds.
+  - Changing the shared actor would have fixed nothing and could have changed every live creature's cross-fades.
+- Added `tools/clip_reset_check.gd`: every 3D scene in `art/enemies`, every clip, then idle, compared bone by bone with a fresh idle. 52 models / 343 clip changes, 0 failures. `-- --report` lists affected clips without failing.
+- Next: unchanged (rat paintings).
+- Watch out: nothing new.
+
 ## 2026-12-03 – Claude (rat route prepared, #356)
 - Did: everything wave 1 (rats) needs before the paintings exist. See `docs/creatures-v2-pipeline.md`.
   - `tools/creatures_v2/rebuild.py` (new step between atlas and build): a thin part TripoSG mangles, such as a rat's tail, is rebuilt as a tapered tube. The path is a few points in painting pixels; the thickness is read from the painting's outline; the depth comes from the raw mesh. Its bones (tail1–3) are fitted along it.
@@ -29,8 +38,7 @@ Format:
   - The Executioner still rebuilds byte-for-byte (0.0 m); 62 Godot checks on him.
 - Next: owner-approved rat paintings (ChatGPT paints `body-side.png` + `body-top.png` per rat), then TripoSG, `new_spec.py`, fill the TODOs (raw, tail path), run, review, hook up.
 - Watch out:
-  - The check found that clips don't reset bones they never move (idle after a fall stayed on its side). Godot removes such unchanging tracks on import, and the player isn't "deterministic". The new actor fixes this for new models.
-  - The shared live actor (`combat-roster-3d-v1/actor.gd`, every live 3D creature) has the same setting. It wasn't changed here: it only shows where a clip ends away from rest, and live clips mostly return to rest.
+  - The check found that clips don't reset bones they never move (idle after a fall stayed on its side). This only happens when a `.glb` is loaded straight at runtime, as the check does for testbeds: Godot's loader drops tracks that never change. The new actor mixes deterministically, so it is safe either way. (Corrected 2026-12-03: live imported models keep every track and were never affected; see the entry above.)
   - Untracked `art/source/executioner-back-v1` and `art/concepts/executioner-back-v1` appeared during this task; they aren't mine and weren't committed.
 
 ## 2026-12-02 – Claude (the Executioner's fall fixed)

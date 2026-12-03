@@ -95,7 +95,10 @@ and adds what the live rats have: `framing_bounds()` from per-pose envelopes the
 `tag_clearance()` (spec `godot.tag_gap`), `set_opacity()` with a cached fading copy of the opaque
 material (the ambient mouse fades in and out) and a soft `contact` shade. It mixes clips
 deterministically: a bone a clip never moves goes back to rest rather than staying where the last
-clip left it (found by the check: idle after a fall stayed on its side).
+clip left it. That only matters when a `.glb` is loaded straight at runtime (the check does this for
+testbeds): Godot's loader then drops tracks that never change, and a testbed rat's idle after its
+fall stayed on its side. Imported models keep every track, so live models were never affected;
+`tools/clip_reset_check.gd` proves it for all of them (52 models, 343 clip changes, 2026-12-03).
 
 Clips are lists of (frame, pose). Every frame between keys is eased and keyed. Creature-specific
 clips go in `roles/<role>.py`; the Executioner's are in `roles/executioner.py`.
