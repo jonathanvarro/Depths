@@ -13,6 +13,11 @@ Format:
 
 ---
 
+## 2026-12-02 – ChatGPT (living-city overview painting)
+- Did: one original bird's-eye neighbourhood painting using selected C, with seven proposed destinations and a clean image/optional review overlay. Exact source/prompt/hashes retained in art/source/living-city-overview-v1; handoff docs/living-city-overview-art.md.
+- Checks: original PNG/hash verified, 7 gallery checks and 3 native Mobile image checks/2 phone-size captures pass; private desktop stayed off foreground with clean stderr. Physical iPhone/live interaction review remains.
+- Next: owner composition review, then reconcile ruined geography, phone framing and actual interaction anchors with Claude. No live binding or rules changed; older paintings retained.
+
 ## 2026-12-02 – owner / ChatGPT (living-city selection)
 - Owner selected C, The occupied civic heart, as the living-city architectural direction. Approval recorded in manifest, gallery, catalogue and story notes; A, B and earlier view retained unchanged. Past attire, measured layout and Keeper relationship remain open. No live replacement.
 

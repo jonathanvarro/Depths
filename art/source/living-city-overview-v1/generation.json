@@ -1,0 +1,77 @@
+{
+  "tool": "built-in image_gen",
+  "issue": 352,
+  "id": "living-city-overview-v1",
+  "title": "Living city · chapter-one overview proposal",
+  "source": "art/source/living-city-overview-v1/living-city-overview.png",
+  "generated_path": "C:/Users/jonat/.codex/generated_images/01a14858-bf41-7241-a1a3-335ffc204971/exec-a330de5b-b694-4b35-b36c-6166f48a2c94.png",
+  "reference": "art/source/living-city-elf-v2/03-appropriated-sanctuary.png",
+  "prompt": "Use case: stylized-concept.\nAsset type: Depths living-city overview painting, a proposed navigable bird's-eye hub background, not an eye-level portal view.\nInput image: the supplied selected concept C is an ARCHITECTURAL AND PAINTERLY STYLE REFERENCE. Preserve its ribbed elven warm-stone sanctuary, curving water basins, mature trees, flowering gardens, later squared human bronze entrance with red lintel, timber balcony and practical plaster/masonry infill. Recompose into a whole city district seen from above; do not repeat the reference camera.\nPrimary request: one beautifully painted, readable oblique bird's-eye overview of the living city BEFORE its burial, in fragile normality. Long-established dark-elf city subsequently colonised by humans: elegant tapered arched openings and substantial branching structural ribs form the older fabric; later straight walls, squared doors, red plaster and timber annexes visibly alter it. Do not caricature either culture. The old architecture remains dominant and the added construction readable.\nComposition: broad landscape 16:9, elevated about 45 degrees looking down over a compact connected civic neighbourhood. Show rooftops and the ground paths, not a distant horizon panorama. The sanctuary of selected C is the strongest landmark in the upper centre, its recognisable squared entrance facing a central open fountain square. Running water connects flower-lined basins and narrow rills. Seven distinct proposed destinations, with visible entrances and generous space around them for future external tappable markers: fountain square in centre; sanctuary above centre; modest two-storey lodging house with shaded courtyard lower left; restrained Court palace on raised terrace upper right (richer but same layered culture); older small dark fitted-stone Watch gatehouse at upper left; Public Infirmary with a planted treatment courtyard and shallow bath on the right below the palace; outer ward gateway at lower right connected by a broad street. These are provisional composition choices, no text labels baked in. One coherent walkable place, clear connected streets and steps, no impossible overlapping buildings, no arbitrary floating islands or disconnected miniature dioramas. Show one modest maintenance arch beside the square as architectural detail, not an eighth large district.\nLighting/mood: welcoming clear warm sunshine, soft leaf shadows, running fountains, flowers, ordinary civic life; this should feel like a place worth saving. No siege, refugees, barricades, damaged buildings, enemies, donor apparatus, overt sinister symbolism or magical glow. The city was not yet buried; no enclosing cave or cavern roof. Small incidental residents only, no foreground portrait or scale figures; past attire remains provisional.\nStyle: original high quality painterly fantasy environment, tactile warm limestone/grey stone, selective dark fitted masonry, weathered red plaster, restrained bronze, green canopies and flower colour. Strong clear masses readable at phone landscape size, controlled fine detail, atmospheric depth kept subtle. Buildings should feel inhabited and practical, no giant fantasy skyscrapers.\nAvoid: Roman/Greek columns and capitals, pediments, toga parade, Gothic cathedral or spiky evil dark-elf cliches, spider insignia, purple gloom, mushroom city, modern elements, text, lettering, labels, compass, UI, pins, border, inset images, collage or additional views.\nOutput: one finished opaque overview painting at high landscape resolution. Preserve all principal buildings and routes within safe picture margins.",
+  "approval": "New overview proposal awaiting owner review; concept C is selected architectural direction, not approval of this layout",
+  "scope": "Source-only overview painting; no runtime binding, geography approval, models or rules",
+  "sites": [
+    {
+      "id": "square",
+      "name": "Fountain square",
+      "point": [
+        0.42,
+        0.58
+      ]
+    },
+    {
+      "id": "sanctuary",
+      "name": "Sanctuary",
+      "point": [
+        0.49,
+        0.32
+      ]
+    },
+    {
+      "id": "lodging",
+      "name": "Lodging house",
+      "point": [
+        0.14,
+        0.72
+      ]
+    },
+    {
+      "id": "court",
+      "name": "Court palace",
+      "point": [
+        0.86,
+        0.12
+      ]
+    },
+    {
+      "id": "watch",
+      "name": "Keepers’ Watch",
+      "point": [
+        0.11,
+        0.28
+      ]
+    },
+    {
+      "id": "infirmary",
+      "name": "Public Infirmary",
+      "point": [
+        0.83,
+        0.46
+      ]
+    },
+    {
+      "id": "ward",
+      "name": "Outer ward gate",
+      "point": [
+        0.86,
+        0.8
+      ]
+    }
+  ],
+  "sha256": "93d6248db3487937fa2e97a60fb214393fd7c9cda746363fc3de59e306cfe617",
+  "size": [
+    1672,
+    941
+  ],
+  "mode": "RGB",
+  "reference_sha256": "52c072ebf6d406bca308bd44ee8bdc5fa0fbe8cb008e2050a3dc75d08d909fc9"
+}

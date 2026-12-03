@@ -59,6 +59,14 @@ Templates > Download and Install; already installed on the owner's PC).
 
 ## Project structure
 
+- Living-city overview follow-up: original opaque 1672 × 941 painting in
+  art/source/living-city-overview-v1, exact prompt/hashes in generation.json;
+  review art/concepts/living-city-overview-v1/inspector.html. Extends selected C
+  into a seven-site bird's-eye neighbourhood; optional markers are review-only.
+  New composition awaits owner review; reconcile ruined geography and actual
+  safe-area/hitbox framing before live binding. No runtime changes. Read
+  docs/living-city-overview-art.md.
+
 - Living-city follow-up to #352/#355: three unchanged scenic alternatives in
   art/source/living-city-elf-v2; comparison art/concepts/living-city-elf-v2/inspector.html.
   Owner clarified long-standing dark-elf inhabitants subsequently colonised by
