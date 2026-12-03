@@ -285,15 +285,15 @@
       ],
       "status": "concept",
       "format": "Original transparent character painting",
-      "source": "art/source/court-vampires-v2/blood-starved-noble.png",
-      "thumbnail": "art/source/court-vampires-v2/blood-starved-noble.png",
+      "source": "art/source/court-vampires-v3/blood-starved-noble.png",
+      "thumbnail": "art/source/court-vampires-v3/blood-starved-noble.png",
       "thumbnail_role": "Concept proposal, not a model",
-      "manifest": "art/source/court-vampires-v2/generation.json",
-      "review": "art/concepts/court-vampires-v2/inspector.html",
-      "approval": "Owner approved v2 concept on 2026-12-02; no turnaround/model/gameplay approval implied",
+      "manifest": "art/source/court-vampires-v3/generation.json",
+      "review": "art/concepts/court-vampires-v3/inspector.html",
+      "approval": "Approved v2 body/clothing retained as design intent; new face revision awaits owner review",
       "action": "review",
       "priority": 20,
-      "notes": "#352 A1 v2 imperfect renewal proposal. Owner found v1 too perfect; v1 sources/gallery retained unchanged. See docs/court-vampires-imperfect-renewal.md."
+      "notes": "#352 A1 v3 obscured face proposal. V2 body/clothing concepts approved, new faces await review. Earlier PNGs retained. Warden more human-like facial contrast is direction only; full Warden design held. docs/court-vampires-obscured-faces.md."
     },
     {
       "id": "court.vampires.court-thrall",
@@ -305,15 +305,15 @@
       ],
       "status": "concept",
       "format": "Original transparent character painting",
-      "source": "art/source/court-vampires-v2/court-thrall.png",
-      "thumbnail": "art/source/court-vampires-v2/court-thrall.png",
+      "source": "art/source/court-vampires-v3/court-thrall.png",
+      "thumbnail": "art/source/court-vampires-v3/court-thrall.png",
       "thumbnail_role": "Concept proposal, not a model",
-      "manifest": "art/source/court-vampires-v2/generation.json",
-      "review": "art/concepts/court-vampires-v2/inspector.html",
-      "approval": "Owner approved v2 concept on 2026-12-02; no turnaround/model/gameplay approval implied",
+      "manifest": "art/source/court-vampires-v3/generation.json",
+      "review": "art/concepts/court-vampires-v3/inspector.html",
+      "approval": "Approved v2 body/clothing retained as design intent; new face revision awaits owner review",
       "action": "review",
       "priority": 20,
-      "notes": "#352 A1 v2 imperfect renewal proposal. Owner found v1 too perfect; v1 sources/gallery retained unchanged. See docs/court-vampires-imperfect-renewal.md."
+      "notes": "#352 A1 v3 obscured face proposal. V2 body/clothing concepts approved, new faces await review. Earlier PNGs retained. Warden more human-like facial contrast is direction only; full Warden design held. docs/court-vampires-obscured-faces.md."
     },
     {
       "id": "hollows.fairy-light",
@@ -17707,6 +17707,32 @@
       "retention": "Keep until curated reconciliation."
     },
     {
+      "id": "concepts/court-vampires-v3",
+      "name": "Court vampires",
+      "category": "concepts",
+      "regions": [
+        "Shared / review"
+      ],
+      "status": "review",
+      "format": "Library",
+      "scene": null,
+      "models": [],
+      "aliases": [],
+      "thumbnail": null,
+      "thumbnail_role": "Library sample",
+      "source": null,
+      "review": "art/concepts/court-vampires-v3/inspector.html",
+      "manifest": null,
+      "files": 2,
+      "bytes": 6749,
+      "action": "none",
+      "priority": 100,
+      "notes": "Browse the existing kit; a reference scan does not establish approval or obsolescence.",
+      "evidence": [],
+      "approval": "See selected concepts and provenance in the linked kit.",
+      "retention": "Keep until curated reconciliation."
+    },
+    {
       "id": "source/court-vampires-v1",
       "name": "Court vampires",
       "category": "source",
@@ -17751,6 +17777,32 @@
       "manifest": "art/source/court-vampires-v2/generation.json",
       "files": 6,
       "bytes": 5869995,
+      "action": "none",
+      "priority": 100,
+      "notes": "Retained production inputs.",
+      "evidence": [],
+      "approval": "See selected concepts and provenance in the linked kit.",
+      "retention": "Keep until curated reconciliation."
+    },
+    {
+      "id": "source/court-vampires-v3",
+      "name": "Court vampires",
+      "category": "source",
+      "regions": [
+        "Shared / review"
+      ],
+      "status": "source",
+      "format": "Library",
+      "scene": null,
+      "models": [],
+      "aliases": [],
+      "thumbnail": "art/source/court-vampires-v3/blood-starved-noble.png",
+      "thumbnail_role": "Library sample",
+      "source": "art/source/court-vampires-v3",
+      "review": null,
+      "manifest": "art/source/court-vampires-v3/generation.json",
+      "files": 5,
+      "bytes": 3790428,
       "action": "none",
       "priority": 100,
       "notes": "Retained production inputs.",
@@ -23593,8 +23645,8 @@
     }
   ],
   "summary": {
-    "tracked_art_files": 8804,
-    "tracked_art_bytes": 1583230535,
+    "tracked_art_files": 8811,
+    "tracked_art_bytes": 1587027712,
     "world_scene_files": 539,
     "scene_objects_after_aliases": 470,
     "status_counts": {
@@ -23603,8 +23655,8 @@
       "current_2d": 35,
       "current_3d": 260,
       "current_art": 71,
-      "review": 290,
-      "source": 99
+      "review": 291,
+      "source": 100
     },
     "conversion_queue": 45,
     "tracked_3d_exports": 371

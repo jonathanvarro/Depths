@@ -13,6 +13,11 @@ Format:
 
 ---
 
+## 2026-12-02 – ChatGPT (Thrall/Noble obscured faces, #352 A1)
+- Did: two new full-body three-quarter edits with hollow eye recesses and facial structure erased by wrong renewal, keeping v2 body/clothing direction. Earlier PNGs retained unchanged; exact prompts/reference/output hashes and comparison gallery supplied.
+- Review: v2 body/clothing approval remains; v3 face approval pending. Warden stays held, with a more human-like face as the owner's intended distinction. No Warden revision or live change.
+- Checks: source/hash verification, 10 gallery and 6 native Mobile checks / four phone-size dark-light captures pass, clean stderr/private desktop. See `docs/court-vampires-obscured-faces.md`.
+
 ## 2026-12-02 – Owner (Court concept review, #352 A1)
 - Approved the v2 Thrall and Noble concepts. Warden direction needs further thought; hold further Warden revisions. No turnaround/model/gameplay approval implied. Source PNGs unchanged.
 

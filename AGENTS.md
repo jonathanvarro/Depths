@@ -59,6 +59,13 @@ Templates > Download and Install; already installed on the owner's PC).
 
 ## Project structure
 
+- #352 latest Thrall/Noble face review: `art/concepts/court-vampires-v3/inspector.html`.
+  Two anatomical facial obscuring edits; v2 body/clothing concepts stay approved,
+  v3 faces await review. Warden remains held; owner wants his more human-like
+  face to distinguish him. No Warden revision generated. V1/v2 PNGs unchanged.
+  Prompts/hashes in `art/source/court-vampires-v3`; read
+  `docs/court-vampires-obscured-faces.md`. No model/live changes.
+
 - #352 A1 revised review is `art/concepts/court-vampires-v2/inspector.html`:
   centuries of decay and imperfect regeneration, rotted clothing, surviving rank
   markers. Owner found v1 too perfect; v1 PNGs remain byte-identical comparisons.

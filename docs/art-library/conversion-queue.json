@@ -9,15 +9,15 @@
     ],
     "status": "concept",
     "format": "Original transparent character painting",
-    "source": "art/source/court-vampires-v2/blood-starved-noble.png",
-    "thumbnail": "art/source/court-vampires-v2/blood-starved-noble.png",
+    "source": "art/source/court-vampires-v3/blood-starved-noble.png",
+    "thumbnail": "art/source/court-vampires-v3/blood-starved-noble.png",
     "thumbnail_role": "Concept proposal, not a model",
-    "manifest": "art/source/court-vampires-v2/generation.json",
-    "review": "art/concepts/court-vampires-v2/inspector.html",
-    "approval": "Owner approved v2 concept on 2026-12-02; no turnaround/model/gameplay approval implied",
+    "manifest": "art/source/court-vampires-v3/generation.json",
+    "review": "art/concepts/court-vampires-v3/inspector.html",
+    "approval": "Approved v2 body/clothing retained as design intent; new face revision awaits owner review",
     "action": "review",
     "priority": 20,
-    "notes": "#352 A1 v2 imperfect renewal proposal. Owner found v1 too perfect; v1 sources/gallery retained unchanged. See docs/court-vampires-imperfect-renewal.md."
+    "notes": "#352 A1 v3 obscured face proposal. V2 body/clothing concepts approved, new faces await review. Earlier PNGs retained. Warden more human-like facial contrast is direction only; full Warden design held. docs/court-vampires-obscured-faces.md."
   },
   {
     "id": "court.vampires.court-thrall",
@@ -29,15 +29,15 @@
     ],
     "status": "concept",
     "format": "Original transparent character painting",
-    "source": "art/source/court-vampires-v2/court-thrall.png",
-    "thumbnail": "art/source/court-vampires-v2/court-thrall.png",
+    "source": "art/source/court-vampires-v3/court-thrall.png",
+    "thumbnail": "art/source/court-vampires-v3/court-thrall.png",
     "thumbnail_role": "Concept proposal, not a model",
-    "manifest": "art/source/court-vampires-v2/generation.json",
-    "review": "art/concepts/court-vampires-v2/inspector.html",
-    "approval": "Owner approved v2 concept on 2026-12-02; no turnaround/model/gameplay approval implied",
+    "manifest": "art/source/court-vampires-v3/generation.json",
+    "review": "art/concepts/court-vampires-v3/inspector.html",
+    "approval": "Approved v2 body/clothing retained as design intent; new face revision awaits owner review",
     "action": "review",
     "priority": 20,
-    "notes": "#352 A1 v2 imperfect renewal proposal. Owner found v1 too perfect; v1 sources/gallery retained unchanged. See docs/court-vampires-imperfect-renewal.md."
+    "notes": "#352 A1 v3 obscured face proposal. V2 body/clothing concepts approved, new faces await review. Earlier PNGs retained. Warden more human-like facial contrast is direction only; full Warden design held. docs/court-vampires-obscured-faces.md."
   },
   {
     "id": "court.vampires.pale-warden",
