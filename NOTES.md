@@ -13,6 +13,12 @@ Format:
 
 ---
 
+## 2026-12-02 – Claude (City wall carvings in 3D)
+- Did: the Buried City/Infirmary/past city's flat wall carvings (relief fragment, lamp niche, inscription band) are now shallow 3D stone in `art/dressing/city-carvings-v1`, built as height fields from their own paintings (`tools/city_carvings_3d/textures.py`, then Blender `build.py`); `city_dressing.gd` uses them. Same placement and odds.
+- Checks: `tools/city_carvings_3d/check.gd` 36 pass with native captures (`build/local-city-carvings-v1/captures`); city, city_temple, past_city and city_props_3d checks pass.
+- Next: owner looks. Remaining flat scenery: Galleries channels/silted lamps, Reservoir water edges; then the Executioner's own model.
+- Watch out: the art library registry doesn't list this set or the goblin props yet. The temple's ward-niche painting has a master too but isn't placed anywhere.
+
 ## 2026-12-02 – Claude (goblin trophies, litter and marked stone in 3D)
 - Did: owner's playtest note 1. The Fortress/Jail/Execution Halls' last flat goblin pieces are 3D models in `art/dressing/goblin-camp-v1`: hanging trophies (stick, cords, KayKit bones and skull, smoke-darkened), floor litter (pot shards, rag, grit, bones) and the marked stone (red hand projected on its face). Authored in Blender (`tools/goblin_props_3d/build.py`), bound via Dressing.MODELS, Landmarks and Main's outskirts list. Wall daubs stay flat paint but now filter smoothly.
 - Checks: `tools/goblin_props_3d/check.gd` 40 pass with native captures (`build/local-goblin-props-v1/captures`); dressing, models_3d, fortress, jail_key, area_network, named_elites pass.

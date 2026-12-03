@@ -1,0 +1,10 @@
+[gd_scene load_steps=4 format=3]
+[ext_resource type="Script" path="res://art/dressing/city-carvings-v1/carving.gd" id="script"]
+[ext_resource type="PackedScene" path="res://art/dressing/city-carvings-v1/inscription-band.glb" id="model"]
+[ext_resource type="Material" path="res://art/dressing/city-carvings-v1/inscription-band.tres" id="material"]
+[node name="inscription-band" type="Node3D"]
+script = ExtResource("script")
+material = ExtResource("material")
+metadata/dressing_id = "inscription-band"
+metadata/wall_origin = true
+[node name="Model" parent="." instance=ExtResource("model")]

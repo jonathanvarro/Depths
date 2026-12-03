@@ -3,9 +3,9 @@ extends Node3D
 ## its depth (#139, `art/dressing/cave-v2`): worn carved reliefs, empty lamp
 ## niches and bands of unreadable incisions on the walls, with fallen masonry
 ## and old bones at the edges (the 3D cave pieces). Sparse and seeded; fights'
-## rooms and anything usable stay clear. The flat wall pieces are the
-## library's own 2D carvings until 3D ones are made
-## (docs/area-production-briefs.md, section 13). No piece means anything
+## rooms and anything usable stay clear. The wall carvings are shallow 3D stone
+## made from the library's paintings (art/dressing/city-carvings-v1,
+## docs/city-carvings-3d.md, 2026-12-02). No piece means anything
 ## yet: no language, faith or relic is decided.
 ## 3D ruins (#343/#345, art/props/buried-city-v1): boundary stones along the
 ## streets, doorsteps and fallen roof sections against house walls, and at
@@ -13,7 +13,7 @@ extends Node3D
 ## are the theme's own scenes (themes/buried-city.tres).
 
 const BaseDressing := preload("res://scripts/dressing.gd")
-const CARVINGS := "res://art/dressing/cave-v2/"
+const CARVINGS := "res://art/dressing/city-carvings-v1/"
 
 ## Wall carvings and their centre heights (the library's catalogue).
 const WALL := {"relief-fragment": 1.3, "empty-lamp-niche": 1.2, "inscription-band": 1.45}
@@ -52,7 +52,7 @@ static func dress(level: Node3D, map, depth: int, seed: int, cell_size: float, _
 			if rng.randi() % (STREET_WALL_ODDS if street else HOUSE_WALL_ODDS) == 0:
 				var side: Vector2i = sides[rng.randi() % sides.size()]
 				var id: String = WALL.keys()[rng.randi() % WALL.size()]
-				var at := centre + Vector3(side.x, 0, side.y) * (cell_size / 2.0 - 0.01)
+				var at := centre + Vector3(side.x, 0, side.y) * (cell_size / 2.0 - 0.003)  # back on the wall face
 				at.y = WALL[id]
 				at += BaseDressing._along_wall(side) * rng.randf_range(-0.35, 0.35)
 				root._place(load(CARVINGS + id + ".tscn"), id, at, BaseDressing._yaw_facing(-side), cell, "wall")

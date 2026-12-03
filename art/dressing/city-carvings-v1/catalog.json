@@ -1,0 +1,42 @@
+{
+  "source": "Owner-approved #139 paintings (art/source/cave-dressing-v2 relief-fragment and empty-lamp-niche masters, native inscription-band.svg) -> tools/city_carvings_3d/textures.py height maps -> tools/city_carvings_3d/build.py height-field stone. No AI 3D or texturer.",
+  "runtime": "Opaque, painting projected straight on (512 px, mipmapped), shared painted grain; static, no shadows.",
+  "assets": [
+    {
+      "id": "relief-fragment",
+      "mount": "wall face, centred, +Z out of the wall",
+      "width_m": 1.0,
+      "height_m": 0.525,
+      "proud_m": 0.056,
+      "triangles": 2599,
+      "budget": 2600,
+      "model": "res://art/dressing/city-carvings-v1/relief-fragment.glb",
+      "texture": "res://art/dressing/city-carvings-v1/relief-fragment.png",
+      "sha256": "d6c6c3dbd7701a59814529da0548cf0ffeca3edf70ea75aa91fedb0de7ed884d"
+    },
+    {
+      "id": "empty-lamp-niche",
+      "mount": "wall face, centred, +Z out of the wall",
+      "width_m": 0.4,
+      "height_m": 0.624,
+      "proud_m": 0.098,
+      "triangles": 2199,
+      "budget": 2200,
+      "model": "res://art/dressing/city-carvings-v1/empty-lamp-niche.glb",
+      "texture": "res://art/dressing/city-carvings-v1/empty-lamp-niche.png",
+      "sha256": "b59f58e1b44ad8d3b09ba8e8df5ab4b33aa0f7b4ff301253065065f3531531d3"
+    },
+    {
+      "id": "inscription-band",
+      "mount": "wall face, centred, +Z out of the wall",
+      "width_m": 0.95,
+      "height_m": 0.278,
+      "proud_m": 0.03,
+      "triangles": 2399,
+      "budget": 2400,
+      "model": "res://art/dressing/city-carvings-v1/inscription-band.glb",
+      "texture": "res://art/dressing/city-carvings-v1/inscription-band.png",
+      "sha256": "bfefb1c5b8ec2f2059adeaa66cc4d364edca13b58ea948556412f883e1dfe0bc"
+    }
+  ]
+}

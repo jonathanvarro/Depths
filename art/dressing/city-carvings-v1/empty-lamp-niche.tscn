@@ -1,0 +1,10 @@
+[gd_scene load_steps=4 format=3]
+[ext_resource type="Script" path="res://art/dressing/city-carvings-v1/carving.gd" id="script"]
+[ext_resource type="PackedScene" path="res://art/dressing/city-carvings-v1/empty-lamp-niche.glb" id="model"]
+[ext_resource type="Material" path="res://art/dressing/city-carvings-v1/empty-lamp-niche.tres" id="material"]
+[node name="empty-lamp-niche" type="Node3D"]
+script = ExtResource("script")
+material = ExtResource("material")
+metadata/dressing_id = "empty-lamp-niche"
+metadata/wall_origin = true
+[node name="Model" parent="." instance=ExtResource("model")]
