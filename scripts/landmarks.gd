@@ -11,7 +11,7 @@ extends RefCounted
 
 const Dressing := preload("res://scripts/dressing.gd")
 const DungeonMap := preload("res://scripts/dungeon_map.gd")
-const GOBLIN_MARK := preload("res://art/props/fortress-v1/goblin-mark.tscn")
+const GOBLIN_MARK := preload("res://art/dressing/goblin-camp-v1/goblin-mark.tscn")  # 3D (2026-12-02)
 
 ## id -> name, floors, the kind of spot it needs, and how likely it is to be
 ## picked (weight, default 3). More, rarer floor-1 places (owner,
@@ -430,9 +430,10 @@ static func _build_trophy_crossing(piece: Node3D, map, cells: Array, rng: Random
 	var cell: Vector2i = cells[0]
 	var at := _at(cell, cell_size)
 	for offset in [Vector3(-0.45, 0, -0.3), Vector3(0.4, 0, 0.35), Vector3(0.1, 0, -0.1)]:
-		Dressing._put(piece, "hanging-trophies", at + offset + Vector3(0, wall_height - 0.01, 0), 0.0)
+		Dressing._put(piece, "hanging-trophies", at + offset + Vector3(0, wall_height - 0.01, 0), offset.x * 7.0)  # each string at its own angle
 	var mark := GOBLIN_MARK.instantiate()
 	mark.position = at + Vector3(0.55, 0, 0.55)
+	mark.rotation.y = -0.75 * PI  # its daubed face toward the crossing
 	piece.add_child(mark)
 	Dressing._put(piece, "goblin-litter", at, 0.0)
 	# Torches and daubs on the walls of the passages around it.
@@ -468,6 +469,7 @@ static func _build_goblin_cages(piece: Node3D, map, cells: Array, rng: RandomNum
 	Dressing._put(piece, "goblin-litter", _at(cells[min(1, cells.size() - 1)], cell_size), 0.0)
 	var mark := GOBLIN_MARK.instantiate()
 	mark.position = at + Vector3(inward.x, 0, inward.y) * 0.55 + along * 0.5
+	mark.rotation.y = atan2(inward.x, inward.y)  # daubed face toward the way in
 	piece.add_child(mark)
 	var walls := Dressing._wall_sides(map, cells[min(1, cells.size() - 1)])
 	if not walls.is_empty():

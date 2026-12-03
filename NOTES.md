@@ -13,6 +13,12 @@ Format:
 
 ---
 
+## 2026-12-02 – Claude (goblin trophies, litter and marked stone in 3D)
+- Did: owner's playtest note 1. The Fortress/Jail/Execution Halls' last flat goblin pieces are 3D models in `art/dressing/goblin-camp-v1`: hanging trophies (stick, cords, KayKit bones and skull, smoke-darkened), floor litter (pot shards, rag, grit, bones) and the marked stone (red hand projected on its face). Authored in Blender (`tools/goblin_props_3d/build.py`), bound via Dressing.MODELS, Landmarks and Main's outskirts list. Wall daubs stay flat paint but now filter smoothly.
+- Checks: `tools/goblin_props_3d/check.gd` 40 pass with native captures (`build/local-goblin-props-v1/captures`); dressing, models_3d, fortress, jail_key, area_network, named_elites pass.
+- Next: owner looks; remaining playtest notes: torch flame, rubble texture, goblin animations, torture chambers. Other flat scenery still live: City wall reliefs/niches/inscriptions, Galleries channels/lamps, Reservoir water edges.
+- Watch out: the art library registry (`tools/art_library/registry.json`) doesn't list the new set yet.
+
 ## 2026-12-02 – Claude (Executioner follow-up: shove by walking, cleaving, no wall rule)
 - Did: owner's notes on the fight. No Shove button: walking into a foe on the map (any movement key) is the shove and the party's action (before, it only bumped). His wind-ups no longer avoid walls: positioning is the player's job. His sweep hits any of his own goblins standing on a marked tile.
 - Checks: `tools/execution_fight_check.gd` 50 pass with native captures; push_and_items, map_fights, safeguards, area_network, fortress, named_elites pass.

@@ -1,0 +1,72 @@
+{
+  "source": "Authored in Blender by tools/goblin_props_3d/build.py (owner playtest, 2026-12-02); KayKit CC0 bones/skull instanced in the scenes; Daub uses art/dressing/cave-v1/goblin-daubs.png.",
+  "runtime": "Opaque shared worked-props-v2 materials over vertex colour, alpha-scissor daub; static, no lights/colliders.",
+  "assets": [
+    {
+      "id": "hanging-trophies",
+      "region": "Goblin tunnels",
+      "model": "res://art/dressing/goblin-camp-v1/hanging-trophies.glb",
+      "scene": "res://art/dressing/goblin-camp-v1/hanging-trophies.tscn",
+      "triangles": 244,
+      "surfaces": [
+        "Wood",
+        "Cloth"
+      ],
+      "min": [
+        -0.402315229177475,
+        -0.38515332341194153,
+        -0.039074815809726715
+      ],
+      "max": [
+        0.39143162965774536,
+        0.003815848845988512,
+        0.03330492228269577
+      ],
+      "sha256": "e760cb879c170afcd02b3e2b97baed442138e34f7470cff51180cd61f9b51d13"
+    },
+    {
+      "id": "goblin-litter",
+      "region": "Goblin tunnels",
+      "model": "res://art/dressing/goblin-camp-v1/goblin-litter.glb",
+      "scene": "res://art/dressing/goblin-camp-v1/goblin-litter.tscn",
+      "triangles": 364,
+      "surfaces": [
+        "Stone",
+        "Cloth"
+      ],
+      "min": [
+        -0.28937193751335144,
+        0.0,
+        -0.364270955324173
+      ],
+      "max": [
+        0.3595837354660034,
+        0.033801235258579254,
+        0.3289417624473572
+      ],
+      "sha256": "5e14c05a4ac8aa8eadb1a06edad9ff4e34af98ae2213eb8536b6b23ea33a521e"
+    },
+    {
+      "id": "goblin-mark",
+      "region": "Goblin tunnels",
+      "model": "res://art/dressing/goblin-camp-v1/goblin-mark.glb",
+      "scene": "res://art/dressing/goblin-camp-v1/goblin-mark.tscn",
+      "triangles": 662,
+      "surfaces": [
+        "Stone",
+        "Daub"
+      ],
+      "min": [
+        -0.3986385464668274,
+        0.0,
+        -0.3565232753753662
+      ],
+      "max": [
+        0.3928321599960327,
+        0.6293150186538696,
+        0.26617735624313354
+      ],
+      "sha256": "2542552e673a7f25d72f129af940ebfb41fc76288910b5bd201611f935f57796"
+    }
+  ]
+}

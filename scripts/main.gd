@@ -4134,7 +4134,7 @@ func _add_outskirts_dressing() -> void:
 	var scenes:= [
 		preload("res://art/props/fortress-v1/palisade.tscn"),
 		preload("res://art/props/fortress-v1/watch-post.tscn"),
-		preload("res://art/props/fortress-v1/goblin-mark.tscn"),
+		preload("res://art/dressing/goblin-camp-v1/goblin-mark.tscn"),
 		preload("res://art/props/fortress-v1/trophies.tscn")]
 	var placed := 0
 	for y in _map.height:
@@ -4146,6 +4146,7 @@ func _add_outskirts_dressing() -> void:
 				continue
 			var art: Node3D=scenes[placed%scenes.size()].instantiate()
 			art.position=_world_at(cell)+Vector3(.65,0,.65)
+			art.rotation.y=-0.75*PI  # 3D pieces' fronts toward the room
 			_level.add_child(art)
 			placed+=1
 

@@ -74,7 +74,8 @@ Fixed the same day:
 
 Still to do (owner's notes, in their order):
 
-1. Ceiling dressings (hanging bones, chains) can be converted to 3D.
+1. Ceiling dressings (hanging bones, chains) can be converted to 3D. Done the same day: trophies, litter
+   and the marked stone are 3D (`docs/goblin-camp-props-3d.md`).
 2. The wall-torch flame animation could burn better.
 3. Rubble stands out, mostly its texture painting.
 4. Goblin animations are a little simplistic; improve them.

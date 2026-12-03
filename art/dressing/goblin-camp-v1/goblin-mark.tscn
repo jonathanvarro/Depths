@@ -1,0 +1,8 @@
+[gd_scene load_steps=3 format=3]
+[ext_resource type="Script" path="res://art/dressing/goblin-camp-v1/presentation.gd" id="script"]
+[ext_resource type="PackedScene" path="res://art/dressing/goblin-camp-v1/goblin-mark.glb" id="model"]
+[node name="goblin-mark" type="Node3D"]
+script = ExtResource("script")
+metadata/dressing_id = "goblin-mark"
+metadata/floor_origin = true
+[node name="Model" parent="." instance=ExtResource("model")]

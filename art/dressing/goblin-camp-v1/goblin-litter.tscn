@@ -1,0 +1,15 @@
+[gd_scene load_steps=4 format=3]
+[ext_resource type="Script" path="res://art/dressing/goblin-camp-v1/presentation.gd" id="script"]
+[ext_resource type="PackedScene" path="res://art/dressing/goblin-camp-v1/goblin-litter.glb" id="model"]
+[ext_resource type="PackedScene" path="res://art/dressing/bone-decor-v1/bone_A.glb" id="bone_a"]
+[ext_resource type="PackedScene" path="res://art/dressing/bone-decor-v1/bone_B.glb" id="bone_b"]
+[node name="goblin-litter" type="Node3D"]
+script = ExtResource("script")
+metadata/dressing_id = "goblin-litter"
+metadata/floor_origin = true
+[node name="Model" parent="." instance=ExtResource("model")]
+[node name="Bones" type="Node3D" parent="."]
+[node name="Bone1" parent="Bones" instance=ExtResource("bone_a")]
+transform = Transform3D(0.8192, 0, 0.5736, 0, 1, 0, -0.5736, 0, 0.8192, -0.06, 0, 0.13)
+[node name="Bone2" parent="Bones" instance=ExtResource("bone_b")]
+transform = Transform3D(0.342, 0, -0.9397, 0, 1, 0, 0.9397, 0, 0.342, 0.21, 0, -0.02)

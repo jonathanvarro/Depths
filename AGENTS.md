@@ -84,6 +84,11 @@ Templates > Download and Install; already installed on the owner's PC).
   report `docs/texture-sharpness-audit.md`. ChatGPT's surface brief is
   `docs/painted-surfaces-brief.md`. Don't add new 64/128 px sharp surfaces.
 
+- Goblin props in 3D (Claude, 2026-12-02): `art/dressing/goblin-camp-v1` hanging trophies,
+  litter and marked stone replace the last flat goblin pieces (Dressing.MODELS, Landmarks
+  GOBLIN_MARK). Built by `tools/goblin_props_3d/build.py`; check `tools/goblin_props_3d/check.gd`;
+  see `docs/goblin-camp-props-3d.md`.
+
 - Buried City ruins in 3D (Claude, 2026-12-02): `art/props/buried-city-v1` has
   nine TripoSG props from #343's ruined City and #345's roof/valve/culvert
   paintings. City shut/opened doors (`city-doorway.tscn`: the frame fills the

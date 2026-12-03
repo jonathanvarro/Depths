@@ -23,6 +23,7 @@ const GROWTH := "res://art/dressing/cave-growth-3d-v1/"
 const MINE := "res://art/dressing/mine-refined-v2/"
 const EXPEDITION := "res://art/props/expedition-3d-v1/"
 const BONES := "res://art/dressing/bone-decor-v1/"
+const GOBLIN := "res://art/dressing/goblin-camp-v1/"
 const MINE_DRY := "res://art/dressing/damp-dressing-v1/"
 const MODELS := {
 	"burnt-sconce": "res://art/dressing/wall-torch-3d-v1/burnt-sconce.tscn",
@@ -48,6 +49,8 @@ const MODELS := {
 	"puddle-small": MINE_DRY + "mine-puddle-small.tscn", "puddle-wide": MINE_DRY + "mine-puddle-wide.tscn",
 	"floor-gravel": MINE_DRY + "mine-wet-gravel.tscn", "tracks-drag": MINE_DRY + "mine-tracks-drag.tscn",
 	"floor-crack": MINE_DRY + "mine-floor-crack.tscn", "old-scorch": MINE_DRY + "mine-old-scorch.tscn",
+	# The goblins' trophies and litter in 3D (owner playtest, 2026-12-02).
+	"hanging-trophies": GOBLIN + "hanging-trophies.tscn", "goblin-litter": GOBLIN + "goblin-litter.tscn",
 }
 ## The fungal caverns' pieces by their 2D path (fungal_dressing.gd).
 const MODELS_BY_PATH := {
@@ -143,7 +146,9 @@ static func dress(level: Node3D, map, depth: int, seed: int, cell_size: float, w
 			if not ceiling.is_empty() and rng.randi() % (CEILING_ODDS * _thin(ceiling)) == 0:
 				var id: String = ceiling[rng.randi() % ceiling.size()]
 				var at := centre + Vector3(rng.randf_range(-0.5, 0.5), wall_height - 0.01, rng.randf_range(-0.5, 0.5))
-				var piece := _put(root, id, at, 0.0)
+				# A 3D trophy string hangs at its own angle (from the cell, not the dice, so the
+				# seeded placement of everything else is unchanged).
+				var piece := _put(root, id, at, fposmod(float(hash(cell)), TAU) if id == "hanging-trophies" else 0.0)
 				if id.begins_with("stalactite") and depth <= 2 and rng.randi() % 3 == 0:
 					_effect(piece, "drip", Vector3(0, -0.95, 0), 0.006, true, 0.85)
 			if not edge.is_empty() and rng.randi() % EDGE_ODDS == 0:
