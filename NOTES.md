@@ -13,6 +13,9 @@ Format:
 
 ---
 
+## 2026-12-02 – ChatGPT (approved family palette correction)
+- Owner accepted mother/child with white dress and light-blue drape. V2 implements this colour correction, retaining faces, child and pose; anatomical left shoulder. Exact original PNG/edit prompt/reference hash retained, copy/alpha/core framing verified, v1 preserved. Current gallery art/concepts/living-city-family-v2/inspector.html. No runtime/model/story-rule changes.
+
 ## 2026-12-02 – ChatGPT (living-city mother and child)
 - Did: original connected mother/child concept for ordinary post-treatment interaction. Softer silk palette, restrained ornament, anatomical left-shoulder drape. Source PNG/prompt/hash in art/source/living-city-family-v1; matching offline gallery. Copy/alpha/core framing and reference hash verified; no model/native gameplay test claimed.
 - Next: owner appearance review; future portrait/model/contact work coordinated with Claude. No names, live bindings, treatment rules or story outcomes changed.

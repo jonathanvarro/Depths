@@ -1,5 +1,9 @@
 # Living-city character concepts: ivory and blue
 
+## Approved family palette correction
+
+[Current mother/child v2](../art/concepts/living-city-family-v2/inspector.html) implements the owner-approved design with white dress and light-blue anatomical left-shoulder drape. Faces, child, pose and botanical embroidery retained. Exact built-in edit prompt, unchanged PNG and reference hash retained in art/source/living-city-family-v2. Copy/alpha/core framing checked; original v1 remains unchanged. No model/runtime/story-rule changes.
+
 ## Mother and child proposal, 2026-12-02
 
 [Review the family concept](../art/concepts/living-city-family-v1/inspector.html).

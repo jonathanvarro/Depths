@@ -2321,6 +2321,23 @@
       "review": "art/concepts/living-city-family-v1/inspector.html",
       "approval": "New concept awaiting owner review; human mother/baby appearance proposed, no names or runtime assignment",
       "notes": "Post-treatment ordinary family interaction; mother holding child is one connected requested grouping, not a scale figure or extra study. No live portrait, model, medical rules or story outcome changes."
+    },
+    {
+      "id": "city.character.family-v2",
+      "name": "Living-city mother and child · approved palette",
+      "category": "characters",
+      "format": "Character concept painting",
+      "status": "concept",
+      "action": "keep_2d",
+      "regions": [
+        "Past City"
+      ],
+      "source": "art/source/living-city-family-v2/mother-and-child.png",
+      "thumbnail": "art/source/living-city-family-v2/mother-and-child.png",
+      "manifest": "art/source/living-city-family-v2/generation.json",
+      "review": "art/concepts/living-city-family-v2/inspector.html",
+      "approval": "Owner accepted design with white dress and light-blue drape; v2 implements that palette correction. No model/runtime approval.",
+      "notes": "White dress/light-blue anatomical left shoulder; prior v1 retained. No live assignment or model approval."
     }
   ],
   "deliveries": [

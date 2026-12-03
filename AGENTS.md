@@ -59,6 +59,11 @@ Templates > Download and Install; already installed on the owner's PC).
 
 ## Project structure
 
+- Mother/child current source is art/source/living-city-family-v2: implements
+  owner-approved white dress/light-blue anatomical left-shoulder drape. Matching
+  concept gallery; v1 retained. No runtime/model approval. Exact edit prompt,
+  PNG/reference hashes retained. docs/living-city-character-concepts.md.
+
 - Living-city family source proposal: mother holding responsive child after
   sanctuary treatment, soft blue silk/ivory left shoulder and modest botanical
   ornament. art/source/living-city-family-v1; matching concept gallery. Exact

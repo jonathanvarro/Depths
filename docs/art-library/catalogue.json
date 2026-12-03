@@ -21021,6 +21021,32 @@
       "retention": "Keep until curated reconciliation."
     },
     {
+      "id": "concepts/living-city-family-v2",
+      "name": "Living city family",
+      "category": "concepts",
+      "regions": [
+        "Shared / review"
+      ],
+      "status": "review",
+      "format": "Library",
+      "scene": null,
+      "models": [],
+      "aliases": [],
+      "thumbnail": null,
+      "thumbnail_role": "Library sample",
+      "source": null,
+      "review": "art/concepts/living-city-family-v2/inspector.html",
+      "manifest": null,
+      "files": 2,
+      "bytes": 2159,
+      "action": "none",
+      "priority": 100,
+      "notes": "Browse the existing kit; a reference scan does not establish approval or obsolescence.",
+      "evidence": [],
+      "approval": "See selected concepts and provenance in the linked kit.",
+      "retention": "Keep until curated reconciliation."
+    },
+    {
       "id": "source/living-city-family-v1",
       "name": "Living city family",
       "category": "source",
@@ -21039,6 +21065,32 @@
       "manifest": "art/source/living-city-family-v1/generation.json",
       "files": 3,
       "bytes": 1915466,
+      "action": "none",
+      "priority": 100,
+      "notes": "Retained production inputs.",
+      "evidence": [],
+      "approval": "See selected concepts and provenance in the linked kit.",
+      "retention": "Keep until curated reconciliation."
+    },
+    {
+      "id": "source/living-city-family-v2",
+      "name": "Living city family",
+      "category": "source",
+      "regions": [
+        "Shared / review"
+      ],
+      "status": "source",
+      "format": "Library",
+      "scene": null,
+      "models": [],
+      "aliases": [],
+      "thumbnail": "art/source/living-city-family-v2/mother-and-child.png",
+      "thumbnail_role": "Library sample",
+      "source": "art/source/living-city-family-v2",
+      "review": null,
+      "manifest": "art/source/living-city-family-v2/generation.json",
+      "files": 3,
+      "bytes": 1849272,
       "action": "none",
       "priority": 100,
       "notes": "Retained production inputs.",
@@ -21132,6 +21184,23 @@
       "review": "art/concepts/living-city-family-v1/inspector.html",
       "approval": "New concept awaiting owner review; human mother/baby appearance proposed, no names or runtime assignment",
       "notes": "Post-treatment ordinary family interaction; mother holding child is one connected requested grouping, not a scale figure or extra study. No live portrait, model, medical rules or story outcome changes."
+    },
+    {
+      "id": "city.character.family-v2",
+      "name": "Living-city mother and child · approved palette",
+      "category": "characters",
+      "format": "Character concept painting",
+      "status": "concept",
+      "action": "keep_2d",
+      "regions": [
+        "Past City"
+      ],
+      "source": "art/source/living-city-family-v2/mother-and-child.png",
+      "thumbnail": "art/source/living-city-family-v2/mother-and-child.png",
+      "manifest": "art/source/living-city-family-v2/generation.json",
+      "review": "art/concepts/living-city-family-v2/inspector.html",
+      "approval": "Owner accepted design with white dress and light-blue drape; v2 implements that palette correction. No model/runtime approval.",
+      "notes": "White dress/light-blue anatomical left shoulder; prior v1 retained. No live assignment or model approval."
     },
     {
       "id": "portraits/main-heroes-v1",
@@ -24668,18 +24737,18 @@
     }
   ],
   "summary": {
-    "tracked_art_files": 8891,
-    "tracked_art_bytes": 1682839119,
+    "tracked_art_files": 8896,
+    "tracked_art_bytes": 1684690550,
     "world_scene_files": 539,
     "scene_objects_after_aliases": 470,
     "status_counts": {
       "archive": 1,
-      "concept": 28,
+      "concept": 29,
       "current_2d": 35,
       "current_3d": 260,
       "current_art": 71,
-      "review": 297,
-      "source": 136
+      "review": 298,
+      "source": 137
     },
     "conversion_queue": 60,
     "tracked_3d_exports": 371
