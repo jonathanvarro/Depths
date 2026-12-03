@@ -67,6 +67,16 @@ Templates > Download and Install; already installed on the owner's PC).
   colour, compare side renders; no automatic model approval/runtime changes.
   `docs/creature-remake-brief.md` and `docs/goblin-side-sources.md` govern.
 
+- #356 Goblin Archer source proposals: empty-handed front/back with low moss
+  hood and separate stringless crooked bow in
+  `art/source/creature-remake-v1/goblin-archer`. Front references approved
+  original base, back references new front, bow uses written notes only.
+  Original three paintings owner-approved 2026-12-03; 12 source checks pass. Exact built-in
+  prompts/output/reference hashes kept. No model/runtime changes. Review
+  `art/concepts/goblin-archer-remake-v1/inspector.html`; conversion/masking/rig
+  notes in `docs/goblin-archer-remake-source.md`. Guard's four sources approved
+  2026-12-03; approval recorded in its manifest, gallery and handoff.
+
 - #356 base goblin source set: body-front/back plus separate knife/buckler in
   art/source/creature-remake-v1/goblin. Written-only original front/props, back
   references new front; no third-party inputs. All four owner-approved 2026-12-03.
@@ -165,6 +175,10 @@ Templates > Download and Install; already installed on the owner's PC).
   it as the mirrored right, and `"occlusion": true` stops the arm's colours landing on the ribs.
   Measured on the testbed: pipeline doc "Side paintings for bipeds". The live goblin now uses its
   side for depth too (`shape.profile`): side match 80% -> 92%; pipeline doc "Goblin rebuilt ...".
+  Goblin Archer live (Claude, 2026-12-03): `art/enemies/remake-v1/goblin-archer` from its four
+  approved paintings, bound in `goblin_archer.tres`. Specs can set `"weights": "surface"` (bones
+  reach along the mesh, blend only with neighbouring bones, and hands fused to the coat are parted
+  from it); hand props now rest on the floor instead of sinking. Pipeline doc "Goblin Archer: converted".
 
 - The Executioner in 3D (Claude, 2026-12-02): his own skinned model from the approved #339
   painting, `art/enemies/executioner-v1` (TripoSG shape, axe rebuilt, colours from the painting,

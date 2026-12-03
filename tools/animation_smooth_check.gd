@@ -8,7 +8,7 @@ const AnimTidy := preload("res://scripts/anim_tidy.gd")
 const FOLDERS := ["res://art/enemies/combat-roster-3d-v1", "res://art/enemies/early-creatures-3d-v1",
 	"res://art/enemies/creatures-refined-v2", "res://art/enemies/creatures-predatory-v3", "res://art/enemies/field-creatures-3d-v1", "res://art/enemies/fortress-goblins-3d-v1",
 	"res://art/enemies/goblin-elites-3d-v1", "res://art/enemies/rat-3d-v1",
-	"res://art/enemies/remake-v1/rat", "res://art/enemies/remake-v1/great-rat", "res://art/enemies/remake-v1/starved-rat", "res://art/enemies/remake-v1/old-whisker", "res://art/enemies/remake-v1/goblin"]
+	"res://art/enemies/remake-v1/rat", "res://art/enemies/remake-v1/great-rat", "res://art/enemies/remake-v1/starved-rat", "res://art/enemies/remake-v1/old-whisker", "res://art/enemies/remake-v1/goblin", "res://art/enemies/remake-v1/goblin-archer"]
 
 var fails := 0
 

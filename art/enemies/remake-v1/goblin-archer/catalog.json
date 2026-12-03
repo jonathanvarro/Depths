@@ -1,0 +1,72 @@
+{
+  "source": "Owner-approved paintings art/source/creature-remake-v1/goblin-archer/ -> TripoSG (local ComfyUI, seed 5 of 42/7/5/2024/123, shape only, from body-front.png) -> tools/creatures_v2 (depth from the side painting, colours from the front, back and side paintings, props rebuilt from their own paintings, biped rig and clips). No AI texturer.",
+  "pipeline": "tools/creatures_v2 (spec tools/creatures_v2/specs/goblin-archer.json)",
+  "runtime": "One skinned mesh, one opaque material (goblin-archer.tres, 2048x1024 painted atlas); +Z front, feet at y=0.",
+  "model": "res://art/enemies/remake-v1/goblin-archer/goblin-archer.glb",
+  "family": "biped",
+  "role": "archer",
+  "triangles": 3879,
+  "bones": 21,
+  "height_m": 1.33,
+  "fps": 24,
+  "held": [],
+  "clips": {
+    "idle": 2.0,
+    "walk": 1.0,
+    "attack": 0.75,
+    "hurt": 0.5,
+    "fall": 1.083,
+    "draw": 1.0
+  },
+  "sha256": "228fe54aae2b4ac8fe97747e0a53b92ee39b46d8e885c193f203341b268b1962",
+  "pose_bounds": {
+    "idle": [
+      -0.3372,
+      -0.0,
+      -0.3532,
+      0.675,
+      1.3336,
+      0.8348
+    ],
+    "walk": [
+      -0.3372,
+      -0.0,
+      -0.4683,
+      0.6755,
+      1.3315,
+      1.0236
+    ],
+    "attack": [
+      -0.388,
+      0.0,
+      -0.4108,
+      0.7291,
+      1.48,
+      1.0063
+    ],
+    "hurt": [
+      -0.3372,
+      0.0,
+      -0.3532,
+      0.675,
+      1.3336,
+      0.8283
+    ],
+    "fall": [
+      -0.3372,
+      -0.0016,
+      -1.3079,
+      0.6863,
+      1.3352,
+      1.7823
+    ],
+    "draw": [
+      -0.3372,
+      -0.0,
+      -0.3532,
+      0.675,
+      1.4293,
+      0.9305
+    ]
+  }
+}

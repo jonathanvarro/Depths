@@ -4,7 +4,7 @@
 [ext_resource type="PackedScene" path="res://art/enemies/campaign-v1/archer/scene.tscn" id="2"]
 [ext_resource type="Resource" path="res://data/injuries/deep_wound.tres" id="3"]
 [ext_resource type="Resource" path="res://data/injuries/limp.tres" id="4"]
-[ext_resource type="PackedScene" path="res://art/enemies/fortress-goblins-3d-v1/fortress-archer.tscn" id="model3d"]
+[ext_resource type="PackedScene" path="res://art/enemies/remake-v1/goblin-archer/goblin-archer.tscn" id="model3d"]
 
 [resource]
 script = ExtResource("1")

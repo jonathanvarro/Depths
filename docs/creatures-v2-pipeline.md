@@ -371,3 +371,35 @@ The owner approved the goblin's `body-side.png` (left flank). Rebuilt from the s
 Left: the side painting holds the hands a little further forward than the model's rig. Every new
 goblin spec gets the profile and three-view comparison from `templates/goblin.json`.
 
+
+## Goblin Archer: converted (2026-12-03)
+
+From the owner-approved front, back, left side and bow paintings
+(`art/source/creature-remake-v1/goblin-archer`), live in `data/enemies/goblin_archer.tres`
+(`art/enemies/remake-v1/goblin-archer`). Spec `specs/goblin-archer.json`.
+- **Seed:** five TripoSG seeds (front/back/side match): 42 92.1/89.3/86.7, 7 92.4/89.6/88.2,
+  **5 92.1/88.8/92.6**, 2024 92.0/88.8/91.4, 123 91.8/90.0/85.5. Seed 5, with the depth profile.
+- **Bow:** a `plate` (outline from the painting's alpha, 2.6 cm thick) on hand.L, with the
+  string a 3 mm `rod` from nock to nock. Scale from the string's length: 1,495 px = 0.85 m
+  (`px_per_m` 1,759). `turn` [105, -120, 0] was worked back from the hand's rotation at the full
+  draw (frame 16), so the bow stands upright there, tilted 15° out, string towards the archer.
+  284 triangles (`prop_reserve` 360 covers it and the parting caps).
+- **Weights along the surface** (`"weights": "surface"`, `build.py`): a bone first claims only the
+  points it can see from inside its own limb, then distance spreads along the mesh's edges.
+  Raising the arms no longer drags the vest and hood. Two additions with it:
+  - points blend only between neighbouring bones (a bone, its parent, children and siblings);
+  - **parting** (`part_limbs`, on with surface weights): the hands are painted resting on the
+    coat, so TripoSG fuses them to it. Where faces of bones three or more joints apart meet
+    (hand and thigh, forearm and hips), the mesh is split, each side's hole is capped (colour
+    from its rim), and scraps under 16 faces are dropped (their vertices stay, so indices don't
+    move). Archer: 74 edges parted, 5 holes capped. Stretched edges at the full draw went 268 → 71.
+- **Props rest on the floor** (`props_rest_on_floor`, default on): a hand-mounted prop that a
+  pose pushes through the floor is turned about its grip, 4° at a time, until it rests on it.
+  The archer's bow sank 16 cm in `fall`; it now turns up to 32° and rests on the floor.
+- Result: 3,879 of 4,000 triangles; front 92.1%, back 88.9%, side 92.6%. `check.gd` 44, no
+  failures; animation_smooth, clip_reset, enemy_models (the archer draws with its own clip),
+  framing, fortress, rows and map_fights pass.
+
+Left for review: in `attack` a coat flap near the right hand still follows the hand a little,
+and the armpits stretch at the full draw. The base goblin was built before surface weights; rebuild
+it with them to clear its attack shards.

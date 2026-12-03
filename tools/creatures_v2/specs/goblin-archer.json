@@ -1,0 +1,137 @@
+{
+ "id": "goblin-archer",
+ "name": "goblin-archer",
+ "title": "Goblin archer",
+ "family": "biped",
+ "role": "archer",
+ "note": "Made from templates/goblin.json by new_spec.py and filled in from the owner-approved paintings (2026-12-03).",
+ "source": "Owner-approved paintings art/source/creature-remake-v1/goblin-archer/ -> TripoSG (local ComfyUI, seed 5 of 42/7/5/2024/123, shape only, from body-front.png) -> tools/creatures_v2 (depth from the side painting, colours from the front, back and side paintings, props rebuilt from their own paintings, biped rig and clips). No AI texturer.",
+ "raw": "build/local-creatures-v2/goblin-archer/raw/seed5/goblin-archer-front-input_raw.glb",
+ "work": "build/local-creatures-v2/goblin-archer",
+ "out": "art/enemies/remake-v1/goblin-archer",
+ "godot": {
+  "res_dir": "res://art/enemies/remake-v1/goblin-archer",
+  "tag_clearance": 0.4,
+  "tag_gap": 0.12
+ },
+ "height": 1.33,
+ "budget": 4000,
+ "prop_reserve": 360,
+ "_prop_reserve": "The bow and its string took 284 triangles.",
+ "raw_facing": "-Y",
+ "plant_feet": true,
+ "floor_guard": true,
+ "weights": "surface",
+ "_weights": "Bones reach along the surface (build.py): raising the arms no longer drags the vest and hood.",
+ "min_overlap": 0.85,
+ "shape": {
+  "profile": {
+   "painting": "art/source/creature-remake-v1/goblin-archer/body-side.png"
+  },
+  "_profile": "Depth from the side painting: TripoSG only sees the front.",
+  "ops": [],
+  "_ops": "Nothing to cut: the body paintings hold nothing."
+ },
+ "atlas": {
+  "size": [
+   2048,
+   1024
+  ],
+  "regions": [
+   {
+    "name": "front",
+    "painting": "art/source/creature-remake-v1/goblin-archer/body-front.png",
+    "camera": "front",
+    "rect": [
+     0,
+     0,
+     640,
+     1024
+    ]
+   },
+   {
+    "name": "back",
+    "painting": "art/source/creature-remake-v1/goblin-archer/body-back.png",
+    "camera": "back",
+    "rect": [
+     640,
+     0,
+     640,
+     1024
+    ]
+   },
+   {
+    "name": "left",
+    "painting": "art/source/creature-remake-v1/goblin-archer/body-side.png",
+    "camera": "left",
+    "rect": [
+     1280,
+     0,
+     320,
+     1024
+    ]
+   },
+   {
+    "name": "right",
+    "from": "left",
+    "camera": "right",
+    "project": "left",
+    "rect": [
+     1280,
+     0,
+     320,
+     1024
+    ]
+   }
+  ],
+  "occlusion": true,
+  "_sides": "body-side.png is the goblin's left flank, face to the canvas's left. The right flank shares its pixels (projected from the left, so it is mirrored). occlusion: a face takes the view that can see it (the arm hides the ribs in a side painting).",
+  "_fit": "Without a fit, atlas.py finds it from the raw silhouette. If the body painting shows less than the raw shape (a prop fused on), measure it against views/<view>-body.png and write \"fit\" in, as for the Executioner's back."
+ },
+ "props": [
+  {
+   "name": "bow",
+   "painting": "art/source/creature-remake-v1/goblin-archer/bow.png",
+   "px_per_m": 1759,
+   "mount": {
+    "bone": "hand.L",
+    "grip_px": [
+     415,
+     770
+    ],
+    "turn": [
+     105,
+     -120,
+     0
+    ],
+    "_turn": "Worked back from the full draw (frame 16): the hand.L turn there sets the bow upright, tilted 15 degrees out, string towards the archer (painted with its back to the left)."
+   },
+   "parts": [
+    {
+     "kind": "plate",
+     "poly": "alpha",
+     "thickness": 0.026,
+     "_": "the stave: the painting has no string, so its whole outline is the limbs"
+    },
+    {
+     "kind": "rod",
+     "from": [
+      626,
+      25
+     ],
+     "to": [
+      622,
+      1514
+     ],
+     "radius": 0.003,
+     "rings": 2,
+     "strip": 4,
+     "_": "the string, nock to nock (authored: the bow is painted unstrung)"
+    }
+   ],
+   "_px_per_m": "The string, tip to tip (1,495 px), taken as 0.85 m: a short bow for a 1.33 m goblin.",
+   "_grip": "the middle of the leather wrap"
+  }
+ ],
+ "_raw": "TripoSG input is body-front.png centred on a transparent square 1.12 times its height. Seeds 42/7/5/2024/123: seed 5 matched best (front 92.1%, back 88.8%, side 92.6%); 42, 7 and 123 came out 0.64-0.72 m deep before the profile, and their sides stayed at 85-88%."
+}

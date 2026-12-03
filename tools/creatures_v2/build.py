@@ -400,15 +400,130 @@ def seg_dist(p_, a, b):
 
 
 segs = {n: (point(J[n][0]), point(J[n][1])) for n in REACH}
+SURFACE = spec.get('weights') == 'surface'
+if SURFACE:
+    # Distance along the surface instead of straight through the air: a bone first claims only the
+    # points it can see from inside its own limb (a straight line from the bone to the point crosses
+    # no other surface), then distance spreads along the mesh's edges. The vest beside a hanging arm
+    # is close to the arm bone through the air, but only reachable through the shoulder, so raising
+    # the arm no longer drags the vest (or a swinging hand the skirt). Off by default (earlier builds).
+    import heapq
+    from mathutils.bvhtree import BVHTree
+    body_v = [v.index for v in me.vertices if v.index not in prop_index]
+    keep = set(body_v)
+    sb = bmesh.new(); sb.from_mesh(me)
+    bmesh.ops.delete(sb, geom=[v for v in sb.verts if v.index not in keep], context='VERTS')
+    tree_w = BVHTree.FromBMesh(sb); sb.free()
+    nbrs = {i: [] for i in body_v}
+    for e in me.edges:
+        a_, b_ = e.vertices
+        if a_ in keep and b_ in keep:
+            l_ = (me.vertices[a_].co - me.vertices[b_].co).length
+            nbrs[a_].append((b_, l_)); nbrs[b_].append((a_, l_))
+
+    def nearest_on(p_, a, b):
+        ab = b - a; t = max(0.0, min(1.0, (p_ - a).dot(ab) / ab.length_squared))
+        return a + ab * t
+    geo = {}
+    for n, (a, b) in segs.items():
+        dist = {}; heap = []
+        for i in body_v:
+            co = me.vertices[i].co; q = nearest_on(co, a, b); d = (co - q).length
+            if d < 1e-6: dist[i] = 0.0; heap.append((0.0, i)); continue
+            hit = tree_w.ray_cast(q, (co - q).normalized(), d + 1e-4)
+            if hit[0] is None or hit[3] >= d - max(0.004 * H, 1e-4):   # the first surface met is this point's own
+                dist[i] = d; heap.append((d, i))
+        heapq.heapify(heap)
+        while heap:
+            d, i = heapq.heappop(heap)
+            if d > dist.get(i, 1e9): continue
+            for j, l_ in nbrs[i]:
+                if d + l_ < dist.get(j, 1e9): dist[j] = d + l_; heapq.heappush(heap, (d + l_, j))
+        geo[n] = dist
+    print('WEIGHTS along the surface', flush=True)
+    NEAR = {n: {n} for n in segs}                # each bone with its parent, children and siblings
+    for n in segs:
+        par = J[n][2]
+        if par in NEAR: NEAR[n].add(par); NEAR[par].add(n)
+    for n in segs:
+        par = J[n][2]
+        NEAR[n] |= {m for m in segs if J[m][2] == par and par}
 for v in me.vertices:
     if v.index in prop_index:
         groups[prop_index[v.index]].add([v.index], 1.0, 'REPLACE'); continue
     nd = {n: seg_dist(v.co, a, b) / REACH[n] for n, (a, b) in segs.items()}
+    if SURFACE and any(v.index in geo[n] for n in segs):
+        nd = {n: (geo[n][v.index] / REACH[n] if v.index in geo[n] else 1e9) for n in segs}
     best = min(nd.values()); BLEND = .3
     ws = {n: (best + BLEND - d) / BLEND for n, d in nd.items() if d < best + BLEND}
+    if SURFACE:
+        # Blend only along the skeleton: a hand painted resting on the coat must not share points
+        # with the thigh, or raising the arm pulls strips of coat up with it.
+        top = min(nd, key=nd.get)
+        ws = {n: w_ for n, w_ in ws.items() if n in NEAR[top]}
     total = sum(ws.values())
     for n, w in ws.items():
         groups[n].add([v.index], w / total, 'REPLACE')
+if SURFACE and spec.get('part_limbs', True):
+    # Hands painted resting on the coat come out of TripoSG fused to it. Where faces that belong to
+    # bones three or more joints apart meet (a hand and a thigh, a forearm and the hips), the mesh is
+    # parted and each side's small hole closed, so raising the arm leaves the coat where it was.
+    hops = {}
+    for n in segs:
+        d_ = {n: 0}; todo = [n]
+        while todo:
+            m = todo.pop(0)
+            for k in NEAR[m]:
+                if k not in d_: d_[k] = d_[m] + 1; todo.append(k)
+        hops[n] = d_
+    pb2 = bmesh.new(); pb2.from_mesh(me); dl = pb2.verts.layers.deform.verify(); uvl = pb2.loops.layers.uv.active
+    gname = {g.index: g.name for g in body.vertex_groups}
+    pb2.verts.ensure_lookup_table()
+    cls = {}
+    for f in pb2.faces:
+        if any(v.index in prop_index for v in f.verts): continue
+        s_ = {}
+        for v in f.verts:
+            for g, w_ in v[dl].items(): s_[g] = s_.get(g, 0) + w_
+        cls[f] = gname[max(s_, key=s_.get)]
+    far = lambda a, b: hops[a].get(b, 99) >= 3
+    cut = [e for e in pb2.edges if len(e.link_faces) == 2 and all(f in cls for f in e.link_faces)
+           and far(cls[e.link_faces[0]], cls[e.link_faces[1]])]
+    if cut:
+        seam = {v for e in bmesh.ops.split_edges(pb2, edges=cut)['edges'] for v in e.verts}
+        gid = {v: k for k, v in gname.items()}
+        for v in pb2.verts:                    # each copy keeps only the bones of its own side
+            fs = [cls[f] for f in v.link_faces if f in cls]
+            if not fs: continue
+            own = max(set(fs), key=fs.count)
+            wv = {gname[g]: w_ for g, w_ in v[dl].items() if gname[g] in segs}
+            if v not in seam and (not wv or not far(own, max(wv, key=wv.get))): continue
+            keep_ = {g: w_ for g, w_ in v[dl].items() if gname[g] in segs and hops[own].get(gname[g], 99) <= 1}
+            if not keep_: keep_ = {gid[own]: 1.0}
+            t_ = sum(keep_.values())
+            v[dl].clear()
+            for g, w_ in keep_.items(): v[dl][g] = w_ / t_
+        seen_ = set(); crumbs = []           # scraps a few faces big that parting cut loose
+        for f0 in pb2.faces:
+            if f0 in seen_ or f0 not in cls: continue
+            part_ = []; stack_ = [f0]; seen_.add(f0)
+            while stack_:
+                f = stack_.pop(); part_.append(f)
+                for e in f.edges:
+                    for g in e.link_faces:
+                        if g not in seen_: seen_.add(g); stack_.append(g)
+            if len(part_) < 16: crumbs += part_
+        if crumbs: bmesh.ops.delete(pb2, geom=crumbs, context='FACES_ONLY')   # (vertices kept: indices stay put)
+        rim = [e for e in pb2.edges if e.is_boundary and not any(v.index in prop_index for v in e.verts)]
+        caps = bmesh.ops.holes_fill(pb2, edges=rim, sides=48)['faces']
+        for f in caps:
+            f.smooth = True
+            for l_ in f.loops:
+                other = [m for m in l_.vert.link_loops if m.face is not f and m.face not in caps]
+                if other: l_[uvl].uv = other[0][uvl].uv; f.material_index = other[0].face.material_index
+        pb2.to_mesh(me); me.update()
+        print('PARTED %d fused edges between limbs and body, %d holes closed, %d scrap faces dropped' % (len(cut), len(caps), len(crumbs)), flush=True)
+    pb2.free()
 body.parent = rig
 mod = body.modifiers.new('Armature', 'ARMATURE'); mod.object = rig
 
@@ -466,7 +581,33 @@ def off_the_floor(p):
     return p
 
 
-lifted = {}; bends = {}
+PROP_FLOOR = [(p['name'], [i for i, nm in prop_index.items() if nm == p['name']]) for p, *_ in props
+              if p.get('mount') and not (held and p['name'] == held['name'])]
+
+
+def props_on_the_floor(p):
+    """A carried thing a pose pushes into the floor (a bow in a fallen hand) pivots up about its
+    grip until it rests on the floor, as tails bend up; the body is not lifted for it."""
+    for bone, verts in PROP_FLOOR:
+        turned = 0
+        while turned < 120:
+            bpy.context.view_layer.update()
+            ev = body.evaluated_get(bpy.context.evaluated_depsgraph_get()); m = ev.to_mesh(); M = body.matrix_world
+            low = min((M @ m.vertices[i].co for i in verts), key=lambda c: c.z); ev.to_mesh_clear()
+            if low.z >= -0.002: break
+            pb = rig.pose.bones[bone]; head = rig.matrix_world @ pb.head
+            axis = (low - head).cross(Vector((0, 0, 1)))
+            if axis.length < 1e-4: break
+            Pp = (pb.parent.matrix.to_3x3() @ pb.parent.bone.matrix_local.to_3x3().inverted()) if pb.parent else Matrix.Identity(3)
+            turn = Pp.inverted() @ Matrix.Rotation(math.radians(4), 3, axis.normalized()) @ Pp
+            D = turn @ Euler([math.radians(a) for a in p.get(bone, (0, 0, 0))], 'XYZ').to_matrix()
+            p = dict(p, **{bone: tuple(math.degrees(a) for a in D.to_euler('XYZ'))}); turned += 4
+            poser.apply(p)
+        if turned: rested[name] = max(rested.get(name, 0), turned)
+    return p
+
+
+lifted = {}; bends = {}; rested = {}
 for name, keys in CLIPS.items():
     act = bpy.data.actions.new(name); act.use_fake_user = True
     rig.animation_data.action = act
@@ -481,10 +622,12 @@ for name, keys in CLIPS.items():
                 poser.apply(p)
                 lifted[name] = max(lifted.get(name, 0), round(-low, 3))
         if FLOOR_PARTS: p = off_the_floor(p)
+        if PROP_FLOOR and spec.get('props_rest_on_floor', True): p = props_on_the_floor(p)
         poser.key(f)
     actions[name] = (act, keys[-1][0])
 if lifted: print('FLOOR GUARD lifted (m):', lifted, flush=True)
 if bends: print('FLOOR GUARD bent tails up (degrees, per bone at most):', bends, flush=True)
+if rested: print('FLOOR GUARD turned props up to rest on the floor (degrees at most):', rested, flush=True)
 bpy.ops.wm.save_as_mainfile(filepath=str(work / f'{NAME}-master.blend'))
 bpy.ops.object.mode_set(mode='POSE')
 bpy.ops.pose.select_all(action='SELECT')

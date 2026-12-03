@@ -1,0 +1,147 @@
+{
+  "tool": "built-in image_gen",
+  "issue": 356,
+  "id": "goblin-archer",
+  "approval": "All source paintings including side view owner-approved 2026-12-03; Claude conversion and model review remain.",
+  "assets": [
+    {
+      "id": "body-front",
+      "source": "art/source/creature-remake-v1/goblin-archer/body-front.png",
+      "generated_path": "C:\\Users\\jonat\\.codex\\generated_images\\01a14858-bf41-7241-a1a3-335ffc204971\\exec-abe49105-9d92-419c-aab2-083dea8ed121.png",
+      "prompt": "Original GOBLIN ARCHER source painting for Depths #356. Reference is our own approved base goblin: match same wiry adult body anatomy, dirty olive-grey skin, long broad pointed ears, hooked nose, angular face, deep-set amber eyes and sharp fine gritty painted realism. Adapt his clothing for a modest fortress archer. Exactly ONE creature whole and uncropped in straight FRONT view, at most 5 degree turn, eye-level orthographic-like. Calm neutral standing, feet flat apart, arms slightly out, both empty loosely open five-digit hands a hand-width clear of body. Holds NOTHING. No bow, arrow, quiver, weapon, tool, shield or holster on body source. Distinctive LOW MOSS-GREEN CLOTH HOOD fitted close over skull with modest brow and exposed ears and face; short integral shoulder cowl ending above chest, NO long cape, tall point or helmet. Brown sleeveless worn leather vest over dirty oatmeal chest wrap, plain belt, short solid-edged brown cloth waist panels over knee trousers, close forearm bindings and ankle wraps, bare rough feet. Arms free for archery, no plate armour, no ornate jewellery, trophies or elaborate dangling cords/fringe. Worn muted coarse leather and cloth, intelligent watchful expression rather than snarling. Neutral even diffuse lighting for projection, no dramatic shadow, glow or rim light. TRUE TRANSPARENT ALPHA BACKGROUND, no coloured haze/backdrop, no ground plane/contact shadow, text, labels, extra figures, extra views or insets. Leave at least 6 percent clear empty margin above hood, below feet and beside ears/fingers; do not fill the canvas. Fully intact head, ears, fingers and feet.",
+      "references": [
+        "art/source/creature-remake-v1/goblin/body-front.png"
+      ],
+      "approval": "Owner-approved source painting 2026-12-03; model review remains",
+      "sha256": "59dd1d6505723dbf9dcfb25c50b784a6623cd0106937917d517f317e49a99116",
+      "reference_hashes": {
+        "art/source/creature-remake-v1/goblin/body-front.png": "732cd50196ffa092671b5603e2839718b05ba26920acff16c8955e451d58fe3d"
+      },
+      "size": [
+        1024,
+        1536
+      ],
+      "alpha_range": [
+        0,
+        254
+      ],
+      "corner_alpha": [
+        0,
+        0,
+        1,
+        0
+      ],
+      "alpha_bbox_128": [
+        123,
+        22,
+        875,
+        1517
+      ]
+    },
+    {
+      "id": "body-back",
+      "source": "art/source/creature-remake-v1/goblin-archer/body-back.png",
+      "generated_path": "C:\\Users\\jonat\\.codex\\generated_images\\01a14858-bf41-7241-a1a3-335ffc204971\\exec-632a4e5a-bdf8-40f4-9309-8e9397bdee30.png",
+      "prompt": "Create the matching straight BACK source painting of this original goblin archer for Depths #356. Exactly the same creature, wiry proportions, stance, dirty olive-grey skin, low moss-green close cloth hood and short shoulder cowl, sleeveless worn brown vest, plain belt, short solid-edged waist panels, knee trousers, forearm/ankle wraps and bare feet. Reference is our newly created original front painting. Straight rear view, level orthographic-like camera, neutral feet apart flat, arms slightly out, both EMPTY loosely open hands a hand-width from hips. No face or front buckle on rear. Show genuine hood rear centre seam and stitched cowl, no long cape; actual leather vest rear seam, plain rear belt loops, actual heel/Achilles and rear hands. Exposed broad pointed ears emerge consistently through hood sides. No bow, arrow, quiver, weapon, tool or shield attached or held. Sharp fine gritty painterly material realism matching front, worn muted cloth/leather, even neutral diffuse lighting for projection. Whole uncropped with generous clear alpha margins above hood, below feet and beside fingers/ears. TRUE transparent alpha background, no haze/backdrop, ground plane/contact or cast shadow, text, labels, extra figure, extra view or inset. No dramatic rimlight, glow, floating strands or fine dangling cords. Matching body rear only.",
+      "references": [
+        "art/source/creature-remake-v1/goblin-archer/body-front.png"
+      ],
+      "approval": "Owner-approved source painting 2026-12-03; model review remains",
+      "sha256": "21e1f45f54f0c89535e1c738e9964136f2079c1f1fb01da6b1a3188facd66a6d",
+      "reference_hashes": {
+        "art/source/creature-remake-v1/goblin-archer/body-front.png": "59dd1d6505723dbf9dcfb25c50b784a6623cd0106937917d517f317e49a99116"
+      },
+      "size": [
+        1024,
+        1536
+      ],
+      "alpha_range": [
+        0,
+        254
+      ],
+      "corner_alpha": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "alpha_bbox_128": [
+        123,
+        21,
+        895,
+        1506
+      ]
+    },
+    {
+      "id": "bow",
+      "source": "art/source/creature-remake-v1/goblin-archer/bow.png",
+      "generated_path": "C:\\Users\\jonat\\.codex\\generated_images\\01a14858-bf41-7241-a1a3-335ffc204971\\exec-ecc5af66-c03a-46bc-9b54-95856f532865.png",
+      "prompt": "Fantasy game prop concept painting: one simple rustic wooden archery bow, shown alone in flat side view, upright, whole and uncropped on a transparent background. Weathered hazel wood with gently irregular curved limbs, sturdy tapered tips and a plain brown leather central grip. Fine painterly wood grain and worn leather, muted natural browns, soft even neutral light. Both tips completely visible with generous clear margin. Paint only the curved wooden stave and its grip; omit the string, which the 3D artist will construct separately. No arrows, people, hands, scenery, text, labels, ground plane or shadows. True transparent alpha. Single object only. This separate prop accompanies our original moss-hooded goblin archer source paintings.",
+      "references": [],
+      "approval": "Owner-approved source painting 2026-12-03; model review remains",
+      "sha256": "8da3f4f9aaefb04273424507b126f8683171174a5b57c1cb4b94d0327493683c",
+      "reference_hashes": {},
+      "size": [
+        1024,
+        1536
+      ],
+      "alpha_range": [
+        0,
+        254
+      ],
+      "corner_alpha": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "alpha_bbox_128": [
+        371,
+        22,
+        651,
+        1518
+      ]
+    },
+    {
+      "id": "body-side",
+      "source": "art/source/creature-remake-v1/goblin-archer/body-side.png",
+      "generated_path": "C:\\Users\\jonat\\.codex\\generated_images\\01a14858-bf41-7241-a1a3-335ffc204971\\exec-02021cb5-50a3-40c8-bdcd-5af08afe111c.png",
+      "prompt": "Paint an additional matching SIDE VIEW for our original goblin source set for Depths #356. This original front reference defines identity, proportions, materials and clothing. Exactly one whole uncropped adult goblin, clean LEFT-FACING SIDE PROFILE, eye-level orthographic-like camera, neutral planted stance, both empty hands slightly clear of hips. Preserve original wiry build, olive-grey skin, long pointed ears, hooked nose, deep-set amber eye, short legs and slight natural hunch. Show true side depth of face/muzzle/jaw, ear attachment, neck, chest, abdomen, pelvis, knees, heels and feet. Do not simply rotate a flat front silhouette; anatomically coherent profile. Arms relaxed slightly out from torso, hands empty, near arm not fused into ribs; no weapon, tool, shield, quiver or accessory added. Same worn leather vest, oatmeal chest wrap, plain belt, simple waist panels, knee trousers, forearm/ankle wraps and bare feet. Fine gritty painterly material realism, neutral even diffuse illumination for colour projection. Whole subject entirely within generous clear margins including nose/ear tips/fingers/feet. TRUE TRANSPARENT ALPHA background, no coloured haze/backdrop, ground plane, cast/contact shadow, text, labels, scale figures, extra views, dramatic light, glow or effects. ARCHER: preserve the low close MOSS-GREEN HOOD and short integral shoulder cowl shown in reference. Clearly describe hood depth over back of skull and neck in profile, exposed pointed ear through a sensible hood opening, cowl ends above upper chest/back, no long cape. No bow or arrow.",
+      "references": [
+        "art/source/creature-remake-v1/goblin-archer/body-front.png"
+      ],
+      "approval": "Owner-approved side source painting 2026-12-03; model review remains",
+      "sha256": "d5a054c1fd9b04dc1fb16385c7b71f7cb2c1fd1984881e70510e3a814417d390",
+      "reference_hashes": {
+        "art/source/creature-remake-v1/goblin-archer/body-front.png": "59dd1d6505723dbf9dcfb25c50b784a6623cd0106937917d517f317e49a99116"
+      },
+      "size": [
+        1024,
+        1536
+      ],
+      "alpha_range": [
+        0,
+        254
+      ],
+      "corner_alpha": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "alpha_bbox_128": [
+        248,
+        20,
+        699,
+        1513
+      ]
+    }
+  ],
+  "attempts": [
+    {
+      "id": "bow-initial",
+      "prompt": "Original source painting for Depths #356 Goblin Archer. Exactly ONE crooked wooden BOW, whole and uncropped, held by nobody, vertical with upper limb up and lower limb down, straight flat side view showing its full C-shaped outline, orthographic-like. A single coherent slightly asymmetrical bent stave of weathered dark hazel wood, modest recurve at tips, thick solid unbroken limbs tapering to robust nocks. Plain close dark brown leather-wrapped central grip. Rough small goblin craft, worn, functional rather than ornate, a few small close reinforcement bindings. No BOWSTRING at all: the string is added as geometry after reconstruction. No arrow, quiver, hands, creature, separate parts, text, labels, scale figure or inset. Full tips inside generous 8 percent clear margin. Sharp fine gritty painted realism matching worn goblin leather and wood, neutral even diffuse illumination for colour projection, no dramatic shadows, magic, flames, glow. TRUE transparent alpha background, no haze/backdrop, ground plane, cast or contact shadow. One solid readable simple bow silhouette only, no broken limb, thin loose cord, trophy or metal blade.",
+      "outcome": "Input moderation rejected; no output image. A simple standalone fantasy prop prompt succeeded."
+    }
+  ]
+}

@@ -13,6 +13,16 @@ Format:
 
 ---
 
+## 2026-12-03 – Claude (Goblin Archer converted, #356)
+- Did: converted the archer from its approved front/back/side/bow paintings and put him in the game (`data/enemies/goblin_archer.tres`). See `docs/creatures-v2-pipeline.md`, "Goblin Archer: converted".
+  - Seed 5 with the side-painting depth: front 92.1%, back 88.9%, side 92.6%; 3,879 of 4,000 triangles; `check.gd` 44 with no failures; the game checks pass.
+  - The bow is upright at full draw, with the string as geometry.
+  - `build.py` `"weights": "surface"`: bones reach along the mesh and blend only with neighbouring bones. Hands fused to the coat are parted from it, so the draw no longer tears the coat (stretched edges 268 -> 71).
+  - `props_rest_on_floor` (on by default): a hand prop turns to rest on the floor instead of sinking through it (the bow in `fall`).
+  - The Executioner rebuilds byte-identically; the biped testbed with kits and the quadruped testbed pass.
+- Next: owner look and play. Rebuild the base goblin with surface weights (its attack still shows shards). The guard (side painting now approved) and the drummer (approved) are ready to convert.
+- Watch out: a coat flap still follows the right hand a little in `attack`. ChatGPT's guard and drummer files and their notes are left out of this commit.
+
 ## 2026-12-03 – Claude (goblin rebuilt with its side painting, #356)
 - Did: the owner approved the side paintings. The live goblin is rebuilt with its side for depth and colour. See `docs/creatures-v2-pipeline.md`, "Goblin rebuilt with its side painting".
   - `shape.py` `shape.profile`: each height's front-to-back extent follows the side painting. Side match went from 80–83% to 90–92% on every seed; seed 5 picked (front 92.7%, back 91.0%, side 91.6%).
