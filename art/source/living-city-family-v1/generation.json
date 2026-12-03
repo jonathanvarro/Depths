@@ -1,0 +1,27 @@
+{
+  "tool": "built-in image_gen",
+  "id": "mother-and-child",
+  "name": "Living-city mother and child",
+  "source": "art/source/living-city-family-v1/mother-and-child.png",
+  "generated_path": "C:/Users/jonat/.codex/generated_images/01a14858-bf41-7241-a1a3-335ffc204971/exec-3e1cb8eb-a265-4db2-a037-46392c00116f.png",
+  "reference": "art/source/living-city-characters-v4/01-human-attendant.png",
+  "prompt": "Use case: stylized-concept. Asset: original Depths living-city MOTHER AND BABY appearance concept for the opening chapter, awaiting owner review.\nInput reference: the attached human Sanctuary Attendant is a CULTURAL CLOTHING/PAINTERLY MATERIAL reference ONLY. Do not copy her face, hair, professional outfit or jewellery density. Create a distinct ordinary resident and child in the same prosperous silk-wearing civilisation.\nSubject: one adult HUMAN MOTHER about 30, a distinct gently rounded face, warm medium-brown skin, brown eyes and dark hair in a simple loose low braid. Healthy, attentive, relieved and affectionate, with a quiet natural smile. She securely cradles her roughly six-month-old BABY across her front, BOTH forearms supporting the infant's body and head naturally. The child has a healthy responsive face, open curious eyes, a small relaxed hand reaching toward the mother's collar, and wears an opaque soft ivory wrap and simple pale-blue baby garment. Fully clothed, no illness, blood or medical spectacle. A small believable infant, not a tiny adult or toddler. Coherent hands, head support and anatomy; physically attached family grouping, no detached study or second pose.\nStory moment: an ordinary interaction after successful sanctuary treatment. Their future tragedy is not depicted; this is a living family worth caring about.\nClothing: elegant everyday silk with supple fine folds, a softer version of the living city's ivory/clear-blue palette. A pale clear cornflower-blue ankle-length wrapped silk dress with a light IVORY shoulder fall fastened on HER ANATOMICAL LEFT SHOULDER (viewer right) by ONE modest sculptural gold botanical clasp. The cloth falls behind her left arm without obscuring the baby's face or support hands. A few restrained botanical stitched details at one side of the waist and lower hem, a narrow soft silk waist tie instead of a heavy gold ceremonial belt. Fine simple flat sandals. Less ornament than the Attendant but recognisably excellent craftsmanship and well maintained fabric: accumulated prosperity and longevity, no coarse peasant rags, denim, work boots or patches. No head/face/neck jewellery, laurel wreath, Roman borders, crowns, halos, insignia, hand-held equipment or large dangling chains. Draped silk is welcome but make it local graceful asymmetric fashion, not a classical costume.\nComposition: one whole uncropped MOTHER HOLDING CHILD as a single connected character grouping, full mother's figure including sandals and hair, baby's whole wrapped body inside the grouping, one clear THREE-QUARTER view. Leave generous clear margins including at least five percent above hair and below feet. The requested mother-and-child grouping is intentional, not an extra scale-reference figure. Neutral stable standing pose, no chair, pedestal or scenery.\nStyle: high quality fine painterly grounded fantasy, warm humane faces, believable anatomy, softly lustrous silk, restrained exquisite detail, gentle even lighting. TRUE ALPHA TRANSPARENT background, no ground plane, cast shadow, halo, vignette, architecture, furniture, background scenery, text, labels, borders, swatches, inset views or scale figures. No magic, glow, modern objects or literal religious iconography. Single finished concept painting; not an implemented portrait, animation or model.",
+  "approval": "New concept awaiting owner review; human mother/baby appearance proposed, no names or runtime assignment",
+  "scope": "Post-treatment ordinary family interaction; mother holding child is one connected requested grouping, not a scale figure or extra study",
+  "sha256": "06d0413d7e5d995ed65188765ce05ec62efce73a389e2b4363fb33b1d767680d",
+  "reference_sha256": "e16ba62c23f2a1f84fb221dac9468bf962d74a06212ad41e61a03d208dea9092",
+  "size": [
+    1024,
+    1536
+  ],
+  "alpha_range": [
+    0,
+    254
+  ],
+  "alpha_bbox_128": [
+    230,
+    23,
+    799,
+    1524
+  ]
+}

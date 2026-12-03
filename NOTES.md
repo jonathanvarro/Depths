@@ -13,6 +13,10 @@ Format:
 
 ---
 
+## 2026-12-02 – ChatGPT (living-city mother and child)
+- Did: original connected mother/child concept for ordinary post-treatment interaction. Softer silk palette, restrained ornament, anatomical left-shoulder drape. Source PNG/prompt/hash in art/source/living-city-family-v1; matching offline gallery. Copy/alpha/core framing and reference hash verified; no model/native gameplay test claimed.
+- Next: owner appearance review; future portrait/model/contact work coordinated with Claude. No names, live bindings, treatment rules or story outcomes changed.
+
 ## 2026-12-02 – ChatGPT (corrected pair and shoulder convention)
 - Did: v4 completes approved Attendant necklace removal and revises artisan with blue skin, refined mature elven features and a little more ivory while keeping blue dominant. Worker fitting key replaces modern adjustable wrench. Owner convention recorded: women anatomical left shoulder, men right. Exact PNG/edit prompts/reference hashes retained; copy/alpha/core framing verified.
 - Next: artisan appearance review. Earlier art retained, no runtime/model/rig change. Current gallery art/concepts/living-city-characters-v4/inspector.html.

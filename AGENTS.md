@@ -59,6 +59,12 @@ Templates > Download and Install; already installed on the owner's PC).
 
 ## Project structure
 
+- Living-city family source proposal: mother holding responsive child after
+  sanctuary treatment, soft blue silk/ivory left shoulder and modest botanical
+  ornament. art/source/living-city-family-v1; matching concept gallery. Exact
+  PNG/prompt/reference hashes retained, no runtime/model/story-rule changes.
+  Human family appearance awaits review. docs/living-city-character-concepts.md.
+
 - Living-city character v4 completes approved Attendant necklace removal and
   revises artisan to blue skin/refined elven features with slightly more ivory.
   Owner convention: women drape on anatomical LEFT shoulder, men RIGHT; never

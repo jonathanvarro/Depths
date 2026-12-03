@@ -2304,6 +2304,23 @@
       "review": "art/concepts/living-city-characters-v4/inspector.html",
       "approval": "Requested artisan appearance/palette revision; owner final review pending",
       "notes": "Anatomical drape convention: women left, men right. Earlier paintings retained. Source-only."
+    },
+    {
+      "id": "city.character.family-v1",
+      "name": "Living-city mother and child",
+      "category": "characters",
+      "format": "Character concept painting",
+      "status": "concept",
+      "action": "keep_2d",
+      "regions": [
+        "Past City"
+      ],
+      "source": "art/source/living-city-family-v1/mother-and-child.png",
+      "thumbnail": "art/source/living-city-family-v1/mother-and-child.png",
+      "manifest": "art/source/living-city-family-v1/generation.json",
+      "review": "art/concepts/living-city-family-v1/inspector.html",
+      "approval": "New concept awaiting owner review; human mother/baby appearance proposed, no names or runtime assignment",
+      "notes": "Post-treatment ordinary family interaction; mother holding child is one connected requested grouping, not a scale figure or extra study. No live portrait, model, medical rules or story outcome changes."
     }
   ],
   "deliveries": [

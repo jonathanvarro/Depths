@@ -1,5 +1,22 @@
 # Living-city character concepts: ivory and blue
 
+## Mother and child proposal, 2026-12-02
+
+[Review the family concept](../art/concepts/living-city-family-v1/inspector.html).
+Owner commissioned the mother and child from chapter one. This human family
+appearance is a proposal: adult mother in softer blue silk, ivory anatomical
+left-shoulder fall, modest clasp/embroidery, securely holding an alert, responsive
+wrapped infant after treatment. A quiet ordinary relationship, no medical
+spectacle or later cost reveal. Names/species appearance and final artwork await
+review; story, treatment rules, outcomes and live portraits remain unchanged.
+
+The requested connected mother/child grouping is intentional, not an added scale
+figure. Original alpha PNG, exact built-in prompt and clothing-reference hash are
+retained in art/source/living-city-family-v1. Source copy, alpha/core framing and
+reference hashes verified. No model, rig or native gameplay test is claimed.
+For later reconstruction, plan mother/child separation and hand/contact topology;
+do not assume one generated mesh supplies two working rigs. Earlier art kept.
+
 ## Corrected pair and shoulder convention, 2026-12-02
 
 [Current pair, v4](../art/concepts/living-city-characters-v4/inspector.html).
