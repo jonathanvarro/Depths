@@ -5,7 +5,9 @@
 The owner clarified that long-standing dark-elf inhabitants preceded human
 colonisation. Keep sunshine, warm stone, fountains, flowers and integration with
 nature, while moving away from Roman columns. The cultural history is accepted;
-these specific architectural forms are proposals awaiting selection.
+**C · The occupied civic heart is the owner-selected architectural direction**
+(2026-12-02): ribbed elven stonework with the later squared human entrance,
+red lintel, balcony and buttress. A, B and the earlier view are retained alternatives.
 
 | Alternative | Architectural idea | Later human layer |
 | --- | --- | --- |
@@ -24,7 +26,7 @@ remains unresolved. Past attire also remains undecided; small residents are
 compositional suggestions, not approved character designs.
 
 These are three independently composed scenic alternatives, not a measured plan.
-Once selected, reconcile the living view with ruined-city geography and the
+For production, reconcile the selected living view with ruined-city geography and the
 archway's camera/aperture. These scenic paintings are an intentional exception
 to the single-object, three-quarter conversion-source format: do not send a whole
 plaza through the object reconstruction pipeline.
@@ -36,7 +38,7 @@ for comparison. Nothing here replaces a live scene, model, theme, map or save.
 Rebuild/check sources with `python tools/court_city_art/elf_views.py`; review
 the local gallery with `node tools/court_city_art/check_elf_gallery.cjs`.
 Native phone-size evidence is local under `build/local-living-city-elf-v2`.
-Owner selection and physical iPhone review remain.
+Physical iPhone review and production integration remain.
 
 Validation: 16 source/hash checks, 7 responsive gallery checks and 9 native
 Mobile source checks with 6 phone-size captures pass. Native review ran on a

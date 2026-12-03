@@ -108,8 +108,10 @@ inhabitants who were subsequently colonised by humans**. Move the structures awa
 from the initial Roman-column emphasis while retaining warm stone, bronze, public
 renewal, fountains, sunshine, flowers and integration with nature. Explore older
 elven craftsmanship with later human occupation/adaptation visible in the fabric.
-Specific branching forms, arches and human infill are visual proposals, not a
-selected architectural kit. Keep older Keeper foundations as an unresolved layer;
+The owner selected living-city concept C, **The occupied civic heart**: ribbed
+elven sanctuary stonework with a later squared human entrance, red lintel, balcony
+and buttress. This sets the architectural direction; a measured production kit
+and exact layout still need development. Keep older Keeper foundations as an unresolved layer;
 this does not identify the dark elves with the Keepers or the deepest builders.
 Reserve greater imperial richness for the Court. This cultural direction does not
 approve individual paintings, models or NPCs; past-era attire remains undecided.

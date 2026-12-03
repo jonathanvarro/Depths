@@ -1,7 +1,7 @@
 {
   "tool": "built-in image_gen",
   "issue": 352,
-  "status": "Three architectural alternatives; owner selection pending; no production replacement",
+  "status": "C selected by owner as living-city architectural direction, 2026-12-02; alternatives retained; no live replacement",
   "assets": [
     {
       "id": "01-rootwoven-court",
@@ -12,7 +12,7 @@
       "generated_path": "C:\\Users\\jonat\\.codex\\generated_images\\01a14858-bf41-7241-a1a3-335ffc204971\\exec-5f357685-d1ab-4df5-b0ae-8fa89fa7fe46.png",
       "source": "art/source/living-city-elf-v2/01-rootwoven-court.png",
       "reference": "art/source/court-city-v1/portal-view/living-city-view.png",
-      "approval": "Alternative concept proposal; owner selection pending; past attire unresolved",
+      "approval": "Retained alternative; owner selected C on 2026-12-02",
       "sha256": "17d6162aac65328943ee37a0df2f5aaf979d2e7657bc798a9fe763d8d2f01dcf",
       "reference_sha256": "c70c5efbb55661cdf822feb1c65a592afc45778565c8e910dfa408d191132699",
       "size": [
@@ -29,7 +29,7 @@
       "generated_path": "C:\\Users\\jonat\\.codex\\generated_images\\01a14858-bf41-7241-a1a3-335ffc204971\\exec-fbc4486f-a1ed-4cee-9006-905c17062f7f.png",
       "source": "art/source/living-city-elf-v2/02-water-terraces.png",
       "reference": "art/source/court-city-v1/portal-view/living-city-view.png",
-      "approval": "Alternative concept proposal; owner selection pending; past attire unresolved",
+      "approval": "Retained alternative; owner selected C on 2026-12-02",
       "sha256": "8018c0ad9127b760cf3ca679a48a7004a9c3e6018e6e86d279130ab6403d7a98",
       "reference_sha256": "c70c5efbb55661cdf822feb1c65a592afc45778565c8e910dfa408d191132699",
       "size": [
@@ -46,7 +46,7 @@
       "generated_path": "C:\\Users\\jonat\\.codex\\generated_images\\01a14858-bf41-7241-a1a3-335ffc204971\\exec-1cb496b9-9aa6-4f34-a065-1841ea62582c.png",
       "source": "art/source/living-city-elf-v2/03-appropriated-sanctuary.png",
       "reference": "art/source/court-city-v1/portal-view/living-city-view.png",
-      "approval": "Alternative concept proposal; owner selection pending; past attire unresolved",
+      "approval": "Owner selected architectural concept, 2026-12-02; past attire and precise geography unresolved",
       "sha256": "52c072ebf6d406bca308bd44ee8bdc5fa0fbe8cb008e2050a3dc75d08d909fc9",
       "reference_sha256": "c70c5efbb55661cdf822feb1c65a592afc45778565c8e910dfa408d191132699",
       "size": [
@@ -54,5 +54,6 @@
         1086
       ]
     }
-  ]
+  ],
+  "selected_asset": "03-appropriated-sanctuary"
 }

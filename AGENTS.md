@@ -63,7 +63,8 @@ Templates > Download and Install; already installed on the owner's PC).
   art/source/living-city-elf-v2; comparison art/concepts/living-city-elf-v2/inspector.html.
   Owner clarified long-standing dark-elf inhabitants subsequently colonised by
   humans; reduce Roman emphasis, retain sunshine/stone/water/flowers/nature.
-  Specific forms await selection. Past attire and dark-elf/Keeper relationship
+  Owner selected C, The occupied civic heart, on 2026-12-02; A/B remain alternatives.
+  Past attire and dark-elf/Keeper relationship
   remain open. Earlier view retained; no live replacement. Read
   docs/living-city-elf-views.md.
 

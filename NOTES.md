@@ -13,6 +13,9 @@ Format:
 
 ---
 
+## 2026-12-02 – owner / ChatGPT (living-city selection)
+- Owner selected C, The occupied civic heart, as the living-city architectural direction. Approval recorded in manifest, gallery, catalogue and story notes; A, B and earlier view retained unchanged. Past attire, measured layout and Keeper relationship remain open. No live replacement.
+
 ## 2026-12-02 – ChatGPT (living-city architectural alternatives, #352/#355)
 - Did: three original scenic alternatives with dark-elf foundations and later human alterations; retained earlier Roman view unchanged. Sources/prompts/hashes: `art/source/living-city-elf-v2`; review `art/concepts/living-city-elf-v2/inspector.html`. Recorded the owner's cultural clarification in approved story notes.
 - Checks: 16 source/hash, 7 gallery and 9 native source checks/6 phone-size captures pass. Native private desktop stayed off foreground, stderr empty. No live changes.

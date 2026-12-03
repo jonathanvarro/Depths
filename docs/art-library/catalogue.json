@@ -16871,7 +16871,7 @@
       "thumbnail": "art/source/living-city-elf-v2/01-rootwoven-court.png",
       "manifest": "art/source/living-city-elf-v2/generation.json",
       "review": "art/concepts/living-city-elf-v2/inspector.html",
-      "approval": "Owner selection pending",
+      "approval": "Retained alternative; owner selected C, 2026-12-02",
       "notes": "Old elven stonework fitted around living trees; human occupation visible as infill. Earlier Roman view retained. Past attire, precise geography and Keeper relationship remain open. docs/living-city-elf-views.md."
     },
     {
@@ -17106,7 +17106,7 @@
       "thumbnail": "art/source/living-city-elf-v2/02-water-terraces.png",
       "manifest": "art/source/living-city-elf-v2/generation.json",
       "review": "art/concepts/living-city-elf-v2/inspector.html",
-      "approval": "Owner selection pending",
+      "approval": "Retained alternative; owner selected C, 2026-12-02",
       "notes": "An older city shaped by water and contour; human straight routes cut across it. Earlier Roman view retained. Past attire, precise geography and Keeper relationship remain open. docs/living-city-elf-views.md."
     },
     {
@@ -17340,7 +17340,7 @@
       "thumbnail": "art/source/living-city-elf-v2/03-appropriated-sanctuary.png",
       "manifest": "art/source/living-city-elf-v2/generation.json",
       "review": "art/concepts/living-city-elf-v2/inspector.html",
-      "approval": "Owner selection pending",
+      "approval": "Owner selected architectural concept, 2026-12-02",
       "notes": "Strongest visible colonisation: human authority inserted into a surviving elven sanctuary square. Earlier Roman view retained. Past attire, precise geography and Keeper relationship remain open. docs/living-city-elf-views.md."
     },
     {
@@ -20650,7 +20650,7 @@
       "review": "art/concepts/living-city-elf-v2/inspector.html",
       "manifest": null,
       "files": 2,
-      "bytes": 11124,
+      "bytes": 11466,
       "action": "none",
       "priority": 100,
       "notes": "Browse the existing kit; a reference scan does not establish approval or obsolescence.",
@@ -20676,7 +20676,7 @@
       "review": null,
       "manifest": "art/source/living-city-elf-v2/generation.json",
       "files": 5,
-      "bytes": 11182694,
+      "bytes": 11182741,
       "action": "none",
       "priority": 100,
       "notes": "Retained production inputs.",
@@ -24203,7 +24203,7 @@
   ],
   "summary": {
     "tracked_art_files": 8856,
-    "tracked_art_bytes": 1659516157,
+    "tracked_art_bytes": 1659516546,
     "world_scene_files": 539,
     "scene_objects_after_aliases": 470,
     "status_counts": {
