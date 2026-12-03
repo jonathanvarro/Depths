@@ -560,7 +560,7 @@ func _enemy_action(foe) -> void:
 	var pose := _action_pose(foe, intent, outcome)
 	# A slow swing (the Goblin King's staff, #257): the blow lands when the
 	# clip reaches it, not when the windup starts.
-	var delay: float = foe.type.strike_delay if pose in ["attack", "heavy"] and is_instance_valid(foe.node) and FoeView.is_model(foe.node) and outcome.get("target") != null else 0.0
+	var delay: float = foe.type.strike_delay if (pose in ["attack", "heavy"] or pose.begins_with("heavy-")) and is_instance_valid(foe.node) and FoeView.is_model(foe.node) and outcome.get("target") != null else 0.0
 	_play(foe, pose, maxf(0.4, delay + 0.4))
 	if delay > 0.0:
 		await get_tree().create_timer(delay).timeout
@@ -654,6 +654,9 @@ func _action_pose(foe, intent: int, outcome: Dictionary) -> String:
 			CombatState.Intent.CURL: "curled", CombatState.Intent.GRAB: "grab", CombatState.Intent.DRAIN: "drain",
 			CombatState.Intent.LUNGE: "lunge", CombatState.Intent.RISE: "rise", CombatState.Intent.SWEEP: "sweep",
 			CombatState.Intent.THRUST: "thrust", CombatState.Intent.BLOOM: "bloom", CombatState.Intent.SHOVE: "heavy"}.get(intent, "")
+	# The Executioner's heavy blow follows from the wind-up it came out of.
+	if intent == CombatState.Intent.HEAVY and foe.last_windup != "" and FoeView.is_model(foe.node) and FoeView.has_pose(foe.node, "heavy-" + foe.last_windup):
+		return "heavy-" + foe.last_windup
 	if gesture != "" and FoeView.is_model(foe.node) and FoeView.has_pose(foe.node, gesture):
 		return gesture
 	# The Goblin King (#257) plants his staff to call his guards or bellow.
@@ -709,7 +712,10 @@ func _rest_pose(foe, node: Node) -> String:
 		EnemyType.Tactic.SWOOPER:
 			pose = "idle" if foe.in_back() else "landed"
 		EnemyType.Tactic.BRUTE:
-			pose = {CombatState.Intent.HEAVY: "wind-up", CombatState.Intent.RECOVER: "recover"}.get(foe.intent, "idle")
+			pose = {CombatState.Intent.HEAVY: "wind-up", CombatState.Intent.RECOVER: "recover", CombatState.Intent.PINNED: "pinned"}.get(foe.intent, "idle")
+			# The Executioner's own stance for each wind-up (owner, 2026-12-02).
+			if pose == "wind-up" and foe.windup != "" and FoeView.has_pose(node, "wind-up-" + foe.windup):
+				pose = "wind-up-" + foe.windup
 		EnemyType.Tactic.BLOAT:
 			pose = "swell" if foe.intent == CombatState.Intent.SWELL else "idle"
 		EnemyType.Tactic.GRABBER:

@@ -1,0 +1,29 @@
+{
+  "source": "Owner-approved painting art/source/jail-execution-sharp-v3/06-executioner-undead-study.png -> TripoSG (local ComfyUI, seed 7, shape only) -> tools/executioner_3d/shape.py (axe cut away, cleaned) -> textures.py (colours from the painting, axe painted out) -> rig.py (axe rebuilt from the painting, rig, weights, clips). No AI texturer.",
+  "runtime": "One skinned mesh, one opaque material (executioner.tres, 2048x1024 painted atlas); +Z front, feet at y=0.",
+  "model": "res://art/enemies/executioner-v1/executioner.glb",
+  "triangles": 9163,
+  "bones": 21,
+  "height_m": 2.15,
+  "fps": 24,
+  "clips": {
+    "idle": 2.0,
+    "walk": 1.0,
+    "attack": 0.75,
+    "heavy": 0.75,
+    "heavy-right": 0.75,
+    "heavy-left": 0.75,
+    "heavy-back": 0.75,
+    "heavy-brace": 0.75,
+    "wind-up": 1.0,
+    "wind-up-right": 1.0,
+    "wind-up-left": 1.0,
+    "wind-up-back": 1.0,
+    "wind-up-brace": 1.0,
+    "hurt": 0.5,
+    "recover": 1.0,
+    "pinned": 1.0,
+    "fall": 1.083
+  },
+  "sha256": "c91b7df2b7bc0978d18dd820be3a250f5f3c9c4e6ba565cca6858c0b73f494f7"
+}

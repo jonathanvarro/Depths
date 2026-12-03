@@ -13,6 +13,24 @@ Format:
 
 ---
 
+## 2026-12-02 – Claude (the Executioner's own 3D model)
+- Did: built the Executioner from his approved painting (`art/enemies/executioner-v1`).
+  - TripoSG shape, with the fused axe cut off.
+  - The axe is rebuilt from the painting as its own part.
+  - Colours come from the painting, with the axe painted out.
+  - He has his own rig and clips: idle, walk, attack, hurt, recover, fall, a held stance and blow for each of the four wind-ups, and pinned on the spikes.
+  - He replaces the goblin-brute stand-in in `headsman.tres`, and combat_screen picks his wind-up, blow and pinned poses.
+  - Tools: `tools/executioner_3d/`. Docs: `docs/executioner-3d.md`.
+- Checks:
+  - `tools/executioner_3d/check.gd`: 52 pass, with native captures (`build/local-executioner-v1/native`).
+  - `tools/execution_fight_check.gd`: 50 pass, natively, with the new model in the real arena.
+  - named_elites, fortress, hollows_creatures, safeguards, push_and_items and animation_smooth pass.
+- Next: owner looks and plays the fight. A painted back view would sharpen him from behind. The arena prop layout still waits on the owner.
+- Watch out:
+  - His back faces use a blurred, darker copy of the front painting.
+  - The weights are distance-based; check the skirt in walk and the crouch poses on a phone.
+  - The art library registry doesn't list this set yet, nor the goblin, carving or Galleries sets.
+
 ## 2026-12-02 – Claude (Galleries waterworks in 3D)
 - Did: the Galleries' flat dripping channels and silted lamps are 3D (`art/dressing/waterworks-3d-v1`): a stone conduit with iron straps and a spout (existing drip effect, paused in still mode) and the mine lantern tipped in a silt mound. Built in Blender (`tools/galleries_props_3d/build.py`); `galleries.gd` uses them, same placement.
 - Checks: `tools/galleries_props_3d/check.gd` 23 pass with native captures (`build/local-galleries-props-v1/captures`); symbols, descent_finish, area_network pass.

@@ -8,6 +8,25 @@ out of git (see `docs/blender-expedition-kit-tasks.md`).
 
 ## Where the files live
 
+### The Executioner (2026-12-02)
+
+`art/enemies/executioner-v1/executioner.glb`: his own 21-bone rig (19 body bones plus the axe and
+root). The clips are authored in `tools/executioner_3d/rig.py`, with no recorded or downloaded
+motion. All run at 24 fps:
+
+- idle 48 (loop);
+- walk 24 (loop);
+- attack 18;
+- heavy, plus heavy-left/-right/-back/-brace, 18 each;
+- wind-up, plus wind-up-left/-right/-back/-brace, 24 each (held);
+- hurt 12;
+- recover 24 (held);
+- pinned 24 (held);
+- fall 26 (holds).
+
+Blows land at frame 7. The hands hold the axe through IK, baked into the exported keys. Status
+and details: `docs/executioner-3d.md`.
+
 ### Fungal Hollows / Grove (2026-11-29, #320)
 
 `art/enemies/hollows-grove-v1` adds six original rigs and authored clips from

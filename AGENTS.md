@@ -84,6 +84,12 @@ Templates > Download and Install; already installed on the owner's PC).
   report `docs/texture-sharpness-audit.md`. ChatGPT's surface brief is
   `docs/painted-surfaces-brief.md`. Don't add new 64/128 px sharp surfaces.
 
+- The Executioner in 3D (Claude, 2026-12-02): his own skinned model from the approved #339
+  painting, `art/enemies/executioner-v1` (TripoSG shape, axe rebuilt, colours from the painting,
+  own rig and clips incl. four wind-ups/blows and pinned), live in `headsman.tres`; combat_screen
+  picks `wind-up-<kind>`/`heavy-<kind>`/`pinned`. Tools/check `tools/executioner_3d/`;
+  see `docs/executioner-3d.md`.
+
 - Galleries waterworks in 3D (Claude, 2026-12-02): `art/dressing/waterworks-3d-v1` dripping
   channel (ambient drip, still in still mode) and silted lamp (mine lantern tipped in a silt
   mound), used by `galleries.gd`. Built by `tools/galleries_props_3d/build.py`; check

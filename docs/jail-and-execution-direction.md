@@ -111,6 +111,8 @@ Still to do (owner's notes, in their order):
 - **Danger edge**: a wide red glow fading inward from the screen's edge (about a sixth of the
   way in) that fades in when you stand on a marked tile, in place of the thin border.
 - His name is now **Executioner** (`data/enemies/headsman.tres`; the file keeps its id).
+- **His own model** (2026-12-02): made from his approved painting, with a held stance for each wind-up, the blow that
+  follows from it, and a pinned pose on the spikes. It replaces the goblin-brute stand-in. See `docs/executioner-3d.md`.
 
 Check: `tools/execution_fight_check.gd` (50 checks; with an output folder on the hidden
 desktop it also captures a wind-up and the real fight panel).
