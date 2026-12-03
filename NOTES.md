@@ -13,6 +13,17 @@ Format:
 
 ---
 
+## 2026-12-03 – Claude (rats converted and live, #356)
+- Did: all four rats built from the owner-approved paintings by the creatures_v2 route. See `docs/creatures-v2-pipeline.md`, "Rats: converted".
+  - Live: `data/enemies/rat.tres`, `great_rat.tres`, `starved_rat.tres` (gains a 3D model: the tutorial's first fight), `scripts/mine_life.gd` MOUSE, `scripts/elites.gd` whisker.
+  - Each inside budget; overlap 84.5–91%; `check.gd` 46 each, and the game checks pass.
+  - Fixes from real paintings: `rebuild.py` traces and cuts TripoSG's own tail wherever it lies (the starved rat had two tails), and uses separate across/up pixel scales (a tail sat too high). `shape.py` reserves the tail's triangles.
+- Next: owner look and play (and a real iPhone). The goblins come next, from ChatGPT's paintings.
+- Watch out:
+  - TripoSG sees only the side painting and guesses width; seeds were picked by the top overlap (rat 123, starved 5, others 42).
+  - ComfyUI may still be running in the background from this session.
+  - ChatGPT's goblin source files and its AGENTS/NOTES lines are uncommitted and left out of this commit.
+
 ## 2026-12-03 – Claude (past city chapter 2 built, #305/#122)
 - Did: built chapter 2 to `docs/past-city-chapter-two.md` and the owner's answers (section "Built" there).
   - `scripts/past_city.gd`: lasting gift (`give_gift`, grows with renewals), story missions one attempt each (`MISSIONS`, `mission_in`, `objective_met`, `abandon`, `beaten`, `settle`), chapters (`advance_chapter`), H03 escort and triage, the chapter-dependent city map.

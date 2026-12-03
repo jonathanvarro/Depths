@@ -1,0 +1,5 @@
+{
+  "source_checks": 20,
+  "checks_cover": "Four approved-source hashes unchanged; four new exact copies/RGBA/near-transparent corners/complete core framing. No model checks.",
+  "native_model_checks": false
+}

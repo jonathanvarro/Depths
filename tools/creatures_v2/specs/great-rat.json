@@ -1,0 +1,111 @@
+{
+ "id": "great-rat",
+ "name": "great-rat",
+ "title": "Great rat",
+ "family": "quadruped",
+ "role": "rat",
+ "note": "Made from tools/creatures_v2/templates/rat.json by new_spec.py. Fill in every TODO before the first run.",
+ "source": "Owner-approved paintings art/source/creature-remake-v1/great-rat/ -> TripoSG (local ComfyUI, seed 42, 25 steps, octree 8, from body-side.png padded with transparent margin, shape only) -> tools/creatures_v2 (tail rebuilt from the side painting, colours from the paintings, quadruped rig and clips). No AI texturer.",
+ "raw": "build/local-creatures-v2/great-rat/raw/great-rat-side-input_raw.glb",
+ "work": "build/local-creatures-v2/great-rat",
+ "out": "art/enemies/remake-v1/great-rat",
+ "godot": {
+  "res_dir": "res://art/enemies/remake-v1/great-rat",
+  "tag_clearance": 0.14,
+  "tag_gap": 0.12
+ },
+ "height": 0.54,
+ "budget": 4000,
+ "raw_facing": "-X",
+ "plant_feet": true,
+ "floor_guard": true,
+ "min_overlap": 0.85,
+ "shape": {
+  "ops": []
+ },
+ "rebuild": [
+  {
+   "name": "tail",
+   "view": "left",
+   "bones": [
+    "tail1",
+    "tail2",
+    "tail3"
+   ],
+   "path": [
+    [
+     1409,
+     454.0
+    ],
+    [
+     1477,
+     515.5
+    ],
+    [
+     1545,
+     548.5
+    ],
+    [
+     1613,
+     567.0
+    ],
+    [
+     1680,
+     574.5
+    ],
+    [
+     1748,
+     574.0
+    ],
+    [
+     1816,
+     565.5
+    ],
+    [
+     1884,
+     549.0
+    ],
+    [
+     1951,
+     524.5
+    ]
+   ],
+   "depth": 0.0,
+   "_depth": "0: down the middle, as the top painting shows (TripoSG curled it sideways)",
+   "_traced": "centreline traced automatically from body-side.png alpha, root where the outline thickens into the rump"
+  }
+ ],
+ "atlas": {
+  "size": [
+   1024,
+   1024
+  ],
+  "regions": [
+   {
+    "name": "left",
+    "painting": "art/source/creature-remake-v1/great-rat/body-side.png",
+    "camera": "left"
+   },
+   {
+    "name": "top",
+    "painting": "art/source/creature-remake-v1/great-rat/body-top.png",
+    "camera": "top"
+   },
+   {
+    "name": "right",
+    "from": "left",
+    "camera": "right",
+    "mirror": true
+   },
+   {
+    "name": "bottom",
+    "from": "top",
+    "camera": "bottom",
+    "project": "top",
+    "blur": 4,
+    "dark": 0.6
+   }
+  ],
+  "_other_side": "If the second painting is the other flank (head on the painting's right) instead of the top: make 'right' {\"name\": \"right\", \"painting\": \".../body-other-side.png\", \"camera\": \"right\"}, and derive 'top' and 'bottom' from 'left' with blur and dark."
+ }
+}

@@ -1,0 +1,72 @@
+{
+  "source": "Owner-approved paintings art/source/creature-remake-v1/starved-rat/ -> TripoSG (local ComfyUI, seed 5 (best of 10 seeds tried), 25 steps, octree 8, from body-side.png padded with transparent margin, shape only) -> tools/creatures_v2 (tail rebuilt from the side painting, colours from the paintings, quadruped rig and clips). No AI texturer.",
+  "pipeline": "tools/creatures_v2 (spec tools/creatures_v2/specs/starved-rat.json)",
+  "runtime": "One skinned mesh, one opaque material (starved-rat.tres, 1024x1024 painted atlas); +Z front, feet at y=0.",
+  "model": "res://art/enemies/remake-v1/starved-rat/starved-rat.glb",
+  "family": "quadruped",
+  "role": "rat",
+  "triangles": 2966,
+  "bones": 25,
+  "height_m": 0.35,
+  "fps": 24,
+  "held": [],
+  "clips": {
+    "idle": 2.0,
+    "walk": 1.0,
+    "run": 0.667,
+    "attack": 0.75,
+    "hurt": 0.5,
+    "fall": 1.0
+  },
+  "sha256": "414d6594b951e612095a408b9d7648a14753dfd08704cc950c9d320cc941479c",
+  "pose_bounds": {
+    "idle": [
+      -0.1283,
+      -0.0007,
+      -0.6925,
+      0.2596,
+      0.3584,
+      1.3783
+    ],
+    "walk": [
+      -0.1283,
+      -0.0009,
+      -0.6913,
+      0.2596,
+      0.3517,
+      1.3771
+    ],
+    "run": [
+      -0.1283,
+      -0.0,
+      -0.6953,
+      0.2596,
+      0.3842,
+      1.3811
+    ],
+    "attack": [
+      -0.1283,
+      -0.0007,
+      -0.7536,
+      0.2596,
+      0.3537,
+      1.5685
+    ],
+    "hurt": [
+      -0.1283,
+      -0.0007,
+      -0.7463,
+      0.2596,
+      0.3805,
+      1.4321
+    ],
+    "fall": [
+      -0.2307,
+      -0.0007,
+      -0.757,
+      0.5053,
+      0.399,
+      1.4427
+    ]
+  }
+}

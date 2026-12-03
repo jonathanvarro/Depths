@@ -1,0 +1,15 @@
+[gd_scene load_steps=4 format=3]
+
+[ext_resource type="Script" path="res://art/enemies/creatures-v2/actor.gd" id="1"]
+[ext_resource type="Material" path="res://art/enemies/remake-v1/old-whisker/old-whisker.tres" id="2"]
+[ext_resource type="PackedScene" path="res://art/enemies/remake-v1/old-whisker/old-whisker.glb" id="3"]
+
+[node name="OldWhisker" type="Node3D"]
+script = ExtResource("1")
+palette_material = ExtResource("2")
+pose_bounds = {"attack": AABB(-0.3044, -0.0000, -1.1724, 0.6114, 0.6019, 2.4552), "fall": AABB(-0.4202, -0.0000, -1.1777, 0.8705, 0.7546, 2.2633), "hurt": AABB(-0.3044, 0.0000, -1.1655, 0.6114, 0.6252, 2.2510), "idle": AABB(-0.3044, 0.0000, -1.0753, 0.6114, 0.6023, 2.1609), "run": AABB(-0.3044, -0.0000, -1.0786, 0.6114, 0.6506, 2.1642), "walk": AABB(-0.3044, 0.0000, -1.0739, 0.6114, 0.6013, 2.1594)}
+tag_gap = 0.12
+metadata/visual_height = 0.6
+metadata/board_tag_clearance = 0.16
+
+[node name="Model" parent="." instance=ExtResource("3")]

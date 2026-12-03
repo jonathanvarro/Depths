@@ -117,6 +117,10 @@ Templates > Download and Install; already installed on the owner's PC).
   (`run.py --testbed biped --kits`) rebuild every prop within 1-5 mm through every role clip.
   `new_spec.py` makes all nine goblins' specs; hookup table in the pipeline doc. The Executioner's
   back is now ChatGPT's approved painted back (2026-12-03).
+  Rats live (Claude, 2026-12-03): all four from approved side/top paintings in
+  `art/enemies/remake-v1/<id>` (rat, great rat, starved rat, Old Whisker); bound in rat/great_rat/
+  starved_rat.tres (the tutorial's first fight is now 3D), `mine_life.gd` MOUSE and elites.gd
+  whisker. Old rat folders kept. Results and fixes: pipeline doc, "Rats: converted".
 
 - The Executioner in 3D (Claude, 2026-12-02): his own skinned model from the approved #339
   painting, `art/enemies/executioner-v1` (TripoSG shape, axe rebuilt, colours from the painting,

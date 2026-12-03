@@ -1,0 +1,73 @@
+{
+  "tool": "built-in image_gen",
+  "issue": 356,
+  "id": "great-rat",
+  "name": "Great Rat · side and top sources",
+  "approval": "Owner approved both Great Rat side and top paintings, 2026-12-03",
+  "assets": [
+    {
+      "id": "body-side",
+      "source": "art/source/creature-remake-v1/great-rat/body-side.png",
+      "generated_path": "C:/Users/jonat/.codex/generated_images/01a14858-bf41-7241-a1a3-335ffc204971/exec-f0340bfb-20cc-4fc4-aedf-29d223f2d7a7.png",
+      "prompt": "Use case: stylized-concept / original same-family creature variation.\nPaint exactly ONE GREAT RAT for Depths #356, as a whole source painting for 3D reconstruction and colour projection. Attached image is the ORIGINAL approved common rat, used for family anatomy, palette and gritty material finish only. Create its stronger Great Rat relative, NOT a different species or a simple enlarged copy.\nView: clean SIDE PROFILE FACING LEFT, camera level, orthographic-like minimal perspective. Exactly FOUR FEET DOWN in a calm neutral standing pose, with near/far paws slightly staggered so each is readable. Full nose, both ears, all feet and entire tail tip inside at least 5 percent clear margin. Landscape canvas; no extra views or scale figures.\nGreat Rat identity: broader and LOWER-SLUNG body relative to its length; heavier muscular forequarters, thick neck and substantial shoulders, powerful haunches, slightly shorter sturdy tucked legs, larger grounded rodent paws. Physically plausible predatory rat, lean strength rather than round obesity or a bear/dog body. Long tapered rat muzzle, stronger broad cheek/jaw attachment narrowing to pointed leathery nose, small round rear-set ears behind eyes. Strong dirty-ivory paired incisors slightly visible beneath a mostly closed upper lip; no fangs/tusks, huge open mouth or roaring expression. Small deep reddish-brown eye with natural catchlight, no glow. Alert still stance, not lunging, running or crouching mid-attack.\nCoat: matte coarse dark umber/sooty brown fur with grouped ash-brown variation, slightly lighter dirty grey-brown underside. More pronounced broad bristled fur masses over shoulder ridge and rump than common rat, but solid readable clumps, no thin loose strands, fuzzy halo or whiskers. Preserve the common rat family's colour relationships, not ash-white leader markings or mange. No exposed wounds, fantasy mutation, horns, armour, gear or costume.\nTail: one thicker continuous dusty grey-pink/brown fleshy ringed rat tail, proportionate to its stronger body, gradually tapered to a solid slender tip. It exits rump to RIGHT and extends behind in a shallow relaxed curve separate from feet, entirely in frame; no loop, crossing or broken pieces. Same neutral tail language as common rat. Paws/ears/nose/tail are skin, not fur. Short dirty claws and grouped solid toes.\nSharp gritty original painterly material realism, same evenly lit finish as common rat, broad readable anatomy and tactile fur/skin. Clear neutral diffuse lighting for colour projection; no torch shadows, rim light, stylised emission or photoreal studio effect.\nTRUE transparent ALPHA background. No scenery, ground plane, contact/cast shadow, halo, vignette, labels, measurements, borders, text, swatches, secondary creature or scale figure. No weapons, held objects, flames, glow, mist or water. OMIT ALL WHISKERS. One whole neutral side-view Great Rat, not a contact sheet.",
+      "reference": "art/source/creature-remake-v1/rat/body-side.png",
+      "view": "Left-facing side profile; four feet down",
+      "approval": "Owner approved Great Rat body-side painting, 2026-12-03",
+      "sha256": "9dcfc18995d6d897f2795dd5c8e75e3e78b0737378f82409284bd27851e063cc",
+      "reference_sha256": "2238732203bf334d0d5d4d3677d7d55b142eb006d4d41240fe325b56bcb5d73d",
+      "size": [
+        1983,
+        793
+      ],
+      "alpha_range": [
+        0,
+        255
+      ],
+      "corner_alpha": [
+        1,
+        0,
+        0,
+        0
+      ],
+      "alpha_bbox_128": [
+        39,
+        140,
+        1952,
+        672
+      ]
+    },
+    {
+      "id": "body-top",
+      "source": "art/source/creature-remake-v1/great-rat/body-top.png",
+      "generated_path": "C:/Users/jonat/.codex/generated_images/01a14858-bf41-7241-a1a3-335ffc204971/exec-7450efd7-f327-4e39-97c7-20109c12eef2.png",
+      "prompt": "Use case: precise-object-edit / matching reverse camera source painting.\nCreate the DIRECT TOP VIEW of the EXACT SAME GREAT RAT in the attached original side painting, for Depths #356 body-top.png. Same animal, same proportions, same neutral four-feet-down stance, same materials. Do not return to the slimmer common rat or invent a different variant.\nCamera: true DIRECT OVERHEAD DORSAL VIEW, orthographic-like, looking vertically down along the spine. HEAD points UP to top of portrait canvas; TAIL extends DOWN toward bottom. Not three-quarter, not side, no face/chest/underside view. Whole nose, ears, four paws where naturally visible, entire body and full tail tip within clear transparent margins.\nMatch the reference's heavier BROAD shoulders and thick muscular neck, low-slung robust torso and strong haunches, small rounded rear-set ears, long tapering rat snout, small reddish-brown eyes at the sides, dark leathery nose and strong but natural jaw. In top silhouette the forequarters must clearly be heavier/broader than the approved ordinary rat. Powerful rat, not dog, bear, hamster, obese blob or mutant.\nCoarse matte dark umber/sooty brown fur with ash-brown grouped variation and broad bristled shoulder/rump masses. Preserve exact subdued coat colour and fur direction, bare dusty pink-brown paws and fleshy grey-pink/brown tail skin with subtle scale rings. No invented stripe, white leader patch, mange, sores or new markings. Spine fur goes naturally toward rump. Eyes not large/front-facing and no glow.\nExactly FOUR short limbs, paws planted and tucked near body, not an X-spread or running pose, no extra legs/toes. Match the reference's near/far foot placements as closely as overhead projection allows, keeping slight neutral stagger. Tail root emerges centrally from rump and tail follows mostly backward down the canvas, thick at base and steadily tapering to a solid slender tip. SAME TAIL LENGTH RELATIVE TO BODY AS ATTACHED GREAT RAT SIDE; do not lengthen into a whip, shorten or invent a loop. Its side-view shallow curve is mainly vertical, so top view remains near centreline with at most very gentle lateral deviation. Tail continuous, entirely in frame, not crossing feet.\nSharp gritty original painted material realism matching the side view, even neutral diffuse lighting for albedo projection, no dramatic rim light, heavy baked shadow or blur. No fine flying hairs or fur-card halo. OMIT ALL WHISKERS.\nOne complete creature in one camera view, TRUE transparent ALPHA background, no scenery, floor, ground shadow, vignette, gradient, labels, text, inset views, measurement lines, swatches, borders, extra creatures or scale figures. No gear, weapons, flames, mist, magic or glowing effects. A matched second-view painting only, no model claims.",
+      "reference": "art/source/creature-remake-v1/great-rat/body-side.png",
+      "view": "Direct overhead, head up/tail down",
+      "approval": "Owner approved Great Rat body-top painting, 2026-12-03",
+      "sha256": "a9fe070ca7201ab04507a62b6aaa38c95d60fb353be8d64143d962fa096183c6",
+      "reference_sha256": "9dcfc18995d6d897f2795dd5c8e75e3e78b0737378f82409284bd27851e063cc",
+      "size": [
+        887,
+        1774
+      ],
+      "alpha_range": [
+        0,
+        255
+      ],
+      "corner_alpha": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "alpha_bbox_128": [
+        169,
+        22,
+        722,
+        1753
+      ]
+    }
+  ],
+  "next": "Claude conversion through creatures_v2, then owner model/play review; no model approval implied",
+  "scope": "Original same-family creature variation and matched top, using only original project paintings as input. No third-party images, model generation or live changes."
+}

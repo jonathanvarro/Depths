@@ -2,11 +2,13 @@
 
 [ext_resource type="Script" path="res://scripts/enemy_type.gd" id="1"]
 [ext_resource type="PackedScene" path="res://art/enemies/tutorial-v1/starved-rat/scene.tscn" id="2"]
+[ext_resource type="PackedScene" path="res://art/enemies/remake-v1/starved-rat/starved-rat.tscn" id="model3d"]
 
 [resource]
 script = ExtResource("1")
 display_name = "Starved rat"
 scene = ExtResource("2")
+model = ExtResource("model3d")
 max_health = 5
 damage_min = 1
 damage_max = 2

@@ -1,0 +1,66 @@
+{
+  "tool": "built-in image_gen",
+  "issue": 356,
+  "id": "rat",
+  "name": "Common rat · side and top sources",
+  "approval": "Owner approved common rat side and top source paintings, 2026-12-03",
+  "assets": [
+    {
+      "id": "body-side",
+      "source": "art/source/creature-remake-v1/rat/body-side.png",
+      "generated_path": "C:/Users/jonat/.codex/generated_images/01a14858-bf41-7241-a1a3-335ffc204971/exec-d0bed0a7-ae93-4ab9-9eb7-0ec4cb481bee.png",
+      "prompt": "Use case: stylized-concept.\nPaint exactly ONE original COMMON RAT for Depths, a dark gritty first-person dungeon crawler, as a primary side source painting for a 3D model (#356). Use written description only; no third-party reference or borrowed mesh design. This is the ordinary hungry upper-mine rat, not Great Rat, Starved Rat or Old Whisker.\nView: clean strict SIDE PROFILE facing LEFT, camera level with body, orthographic-like with minimal perspective. Show the entire animal including nose, all four planted feet and complete long tail, uncropped, centered with at least 5 percent truly transparent margin on every edge. Landscape composition fitting body plus tail. No turning toward viewer, no front/three-quarter view and no second view in the canvas.\nAnatomy: physically plausible adult brown rat, low elongated body, muscular modest hindquarters, lean alert but not skeletal or fantastical. Long tapered pointed muzzle, dark leathery nose, small rounded thin-skinned ears positioned behind the eyes, small deep reddish-brown eye with a tiny natural catchlight, NO glow. Calm neutral standing pose, head level/very slightly lowered, mouth closed; a hint of normal incisors at most, not snarling wolf teeth. Exactly FOUR short tucked legs with realistic rodent joints, all four feet resting flat at the same ground height; near and far feet slightly staggered within a neutral stance so each can be identified, no running/lunging or lifted paws. Small grounded pink-brown paws with solid grouped toes and short dirty claws. Do not give it human hands, bear paws, dog legs, bat ears or a hamster face.\nTail: one clearly visible long continuous fleshy rat tail, approximately body length, moderately thick at base and tapering gradually to a solid rounded slender tip, no needle-thin strands. Tail leaves the rump to the RIGHT and follows a shallow relaxed curve behind the animal, fully separate from feet and body silhouette, no loop crossing, no severed segments. Muted dusty brown-pink/grey tail skin with subtle scaly rings. It is rebuilt from this outline in Blender, so the exact visible unbroken contour matters.\nMaterials: sharp gritty original painterly finish, grounded worn/grimy detail like the approved Executioner's material realism. Coarse matte dark umber/sooty brown fur with ash-brown and muted warmer grouped variation, a slightly lighter dirty grey-brown underside. Fur follows anatomy in broad readable clumps with a few strong bristled masses; no fuzzy halo, individual flying hairs, alpha hair cards or glossy plush toy finish. Sparse dusty/scuffed areas but no exposed viscera, sores, costume, harness or supernatural mutation. Hungry animal in an abandoned mine, threatening through believable anatomy rather than exaggerated gore. Nose/ears/paws/tail are skin; never fur all the way over them.\nLighting: even neutral diffuse illumination showing actual colour and forms, no dramatic torch shadow, blue rim light or baked glow. Full-resolution clear fine painted texture; no pixel art, low-poly render, vector/cartoon, photoreal studio photograph or blurry airbrushing.\nTRUE transparent ALPHA background. No scenery, ground plane, plinth, contact/cast shadow, gradient, vignette, labels, text, scale figures, measurement marks, borders, swatches or additional creatures/views. Animal holds nothing. OMIT WHISKERS ENTIRELY and omit loose hair strands. No props, flames, mist, water or effects. One whole rat, four feet down.",
+      "view": "Left-facing side profile; neutral four-feet-down stance",
+      "references": [],
+      "approval": "Owner approved side view, 2026-12-03",
+      "sha256": "2238732203bf334d0d5d4d3677d7d55b142eb006d4d41240fe325b56bcb5d73d",
+      "size": [
+        1983,
+        793
+      ],
+      "alpha_range": [
+        0,
+        255
+      ],
+      "alpha_bbox_128": [
+        52,
+        140,
+        1942,
+        657
+      ]
+    },
+    {
+      "id": "body-top",
+      "source": "art/source/creature-remake-v1/rat/body-top.png",
+      "generated_path": "C:/Users/jonat/.codex/generated_images/01a14858-bf41-7241-a1a3-335ffc204971/exec-d63ccdef-9c2b-4493-a456-efd38a936d95.png",
+      "prompt": "Use case: precise-object-edit / matched second-view production painting.\nPaint the SAME COMMON RAT from the attached owner-approved side painting, now viewed STRAIGHT FROM ABOVE for the second body-top.png source for Depths #356. This is a camera change of the same animal in the same neutral pose, NOT a new rat design.\nInput: the original approved side painting is the sole identity/material/proportion reference. Preserve exact long tapered muzzle, small rounded ears behind eyes, modest low elongated brown body and rounded muscular hindquarters, short tucked legs, bare dusty pink-brown paws and long fleshy ringed tail. Same coarse matte umber/sooty brown fur with grouped ash-brown variation, same subdued reddish-brown eyes, dark nose and skin material. Do not change it into the Great Rat, Starved Rat or Old Whisker.\nCAMERA AND ORIENTATION: true orthographic-like DIRECT OVERHEAD DORSAL VIEW, camera looking vertically down at the rat's spine. HEAD AT TOP OF CANVAS, TAIL AT BOTTOM. Full body plus entire tail. Both ears, nape, dorsal back, rump and the upper surfaces of four paws visible where not naturally occluded. Do not tilt to see the face/chest, belly or underside; no three-quarter angle, no side profile, no perspective foreshortening. Natural narrower shoulders and broader hindquarters consistent with the side painting, not a spherical hamster. Eyes appear subtly at the sides of the head, not large forward-facing eyes.\nPOSE: the same calm neutral FOUR FEET DOWN standing stance. Four short limbs are naturally tucked close, not splayed wide, no running stride or raised paws. Preserve slight fore/aft staggering of near/far feet from the side reference while giving a coherent top silhouette. No extra paws or legs. Tail exits centrally from the rump and extends downwards behind the animal with the same root thickness, total length, taper and flesh colour as the side reference. The side image's shallow tail bend is principally vertical: from overhead it should remain largely along the centreline, with at most a very gentle lateral deviation, no new loop or elaborate curl. Tail is one continuous clear solid shape, full tip in frame. The tail is rebuilt from the approved side outline; do not shorten it.\nDORSAL MATERIAL: project the visible side coat naturally over the crown/back, dark umber spine and slightly warmer ash-brown flanks, coherent coarse fur directions from head toward rump, no invented stripes, white patches, scars, bald wounds or decorative markings. Sharp gritty ORIGINAL painted material realism, same even neutral diffuse illumination as side, not photoreal studio photography or a game screenshot. No separate flying hairs, fuzzy alpha halo or thin fur cards.\nExactly ONE whole uncropped rat in ONE view, centered in portrait composition with generous genuinely transparent margins around nose, feet, ears and tail tip. True transparent ALPHA background. No ground plane, cast/contact shadow, scenery, gradient, vignette, measurements, text, labels, borders, inset view, comparison sheet, scale figures or other creatures. OMIT ALL WHISKERS and loose strands. No props, armour, magic, glow, mist, flames or water. Model conversion and final projection fitting are separate later work; deliver the matched top painting only.",
+      "view": "Direct overhead dorsal view, head up and tail down",
+      "reference": "art/source/creature-remake-v1/rat/body-side.png",
+      "approval": "Owner approved matching top view, 2026-12-03",
+      "sha256": "e97cb0e65ce992bbfe2cdbe31085ca67c6c99ab05fa2f4a8502f398c6fc3e825",
+      "reference_sha256": "2238732203bf334d0d5d4d3677d7d55b142eb006d4d41240fe325b56bcb5d73d",
+      "size": [
+        1024,
+        1536
+      ],
+      "alpha_range": [
+        0,
+        254
+      ],
+      "alpha_bbox_128": [
+        330,
+        43,
+        694,
+        1513
+      ],
+      "corner_alpha": [
+        0,
+        0,
+        0,
+        0
+      ]
+    }
+  ],
+  "next": "Claude converts approved common rat pair through creatures_v2, then owner model/play review; no model approval implied",
+  "scope": "Written-description-only original painting; no third-party image inputs, borrowed model, new stats, runtime binding or model generation"
+}

@@ -1,0 +1,73 @@
+{
+  "tool": "built-in image_gen",
+  "issue": 356,
+  "id": "old-whisker",
+  "name": "Old Whisker · side and top sources",
+  "approval": "Owner approved side and top source paintings, 2026-12-03",
+  "assets": [
+    {
+      "id": "body-side",
+      "source": "art/source/creature-remake-v1/old-whisker/body-side.png",
+      "generated_path": "C:/Users/jonat/.codex/generated_images/01a14858-bf41-7241-a1a3-335ffc204971/exec-c076a7bc-387b-4bc7-bdc2-6a71c2805177.png",
+      "prompt": "Use case: stylized-concept. Original Depths #356 RAT FAMILY source painting for 3D reconstruction and colour projection. Input is an original approved project rat, a family anatomy/material reference only; no third-party picture. One physically plausible rat variation, not fantasy hybrid.\nCLEAN LEFT-FACING SIDE PROFILE, camera level, orthographic-like, minimal perspective. Calm neutral FOUR FEET DOWN standing pose, short tucked legs with proper rodent joints and slightly staggered near/far feet so all four grounded paws read. Long tapering muzzle, small rounded rear-set ears behind small non-glowing reddish-brown eyes, dark leathery nose. Same family anatomy and fine sharp gritty matte painted material realism as reference. One whole creature, head/ears/all paws/entire tail tip inside generous clear margins, landscape format. Do not crop the nose or tail.\nOne long unbroken fleshy rat tail extends to RIGHT behind rump in a shallow relaxed curve, clear of feet, gradually tapered to solid slender tip, no loop or needle-thin fragments. Solid toes and short claws, skin on ears/paws/tail/nose, matte fur on body with coherent grouped fur directions. OMIT ALL WHISKERS and loose flying strands. No furry alpha-card halo, three-quarter view, running, lunging, extra limbs or open roaring mouth.\nEven neutral diffuse lighting for painted colour sampling, no dramatic shadow/rim light. TRUE TRANSPARENT ALPHA background. No ground/contact/cast shadow, backdrop, scenery, halo, vignette, text, labels, measurement marks, scale figures, extra views or other creatures. No props, gear, weapons, flame, glow, mist or water. No comic style, plush toy, glossy fur or low-poly render. Detailed original painting, same finish as approved rat.\nRole: OLD WHISKER, an aged FEMALE named rat leader, grey as ash and big as a dog in game. No companions, pups, scale figures or gender labels. More substantial than Great Rat: broad low muscular body, heavy mature shoulders, powerful haunches, thick neck, experienced predatory bearing; not merely obese. Characteristic ASH-GREY coat with darker charcoal spine/shoulder shading and paler weathered grey muzzle, dirty silver-grey grouped coarse fur and broad bristled masses. Skin is weathered muted grey-pink/brown; larger strong ringed tail, normal anatomical rodent paws. Mature long tapered head with pronounced cheek/jaw and visible paired worn dirty-ivory incisors at the mostly closed lip, small rear-set round ears with subtly uneven worn edges, one restrained dark muzzle crease/mark to suggest age without a new dramatic scar. Keep physically plausible as upper-mine animal, no supernatural mutations, horns, armour or jewellery. NO WHISKERS despite name: add them later as authored geometry if wanted. No green glow painted into fur or eyes; any live leader light effect is separate. A healthy formidable survivor with age apparent in coat/face, unlike the wasted Starved Rat.",
+      "reference": "art/source/creature-remake-v1/great-rat/body-side.png",
+      "view": "Left-facing side profile; four feet down",
+      "approval": "Owner approved old-whisker body-side painting, 2026-12-03",
+      "sha256": "3ffed726c992b75a82296267baba352135a2746022bf82baf8b3931ae135ce5b",
+      "reference_sha256": "9dcfc18995d6d897f2795dd5c8e75e3e78b0737378f82409284bd27851e063cc",
+      "size": [
+        1983,
+        793
+      ],
+      "alpha_range": [
+        0,
+        255
+      ],
+      "corner_alpha": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "alpha_bbox_128": [
+        27,
+        109,
+        1958,
+        690
+      ]
+    },
+    {
+      "id": "body-top",
+      "source": "art/source/creature-remake-v1/old-whisker/body-top.png",
+      "generated_path": "C:/Users/jonat/.codex/generated_images/01a14858-bf41-7241-a1a3-335ffc204971/exec-b6ff71e9-3c88-4c19-bba8-d30e105d775a.png",
+      "prompt": "Use case: precise-object-edit / matching second camera source. Create the DIRECT OVERHEAD TOP VIEW of the EXACT SAME OLD WHISKER in the attached original project side painting, for Depths #356 body-top.png. Camera changes; identity, anatomy, proportions, colour and neutral four-feet-down pose do not.\nTRUE DIRECT DORSAL VIEW, orthographic-like, looking straight vertically down the spine. HEAD UP at top of portrait canvas, TAIL DOWN. Show entire nose, both ears, body, four paws where naturally visible and complete continuous tail with clear transparent margins. No three-quarter tilt, side profile, face-on camera, belly view, extra views or comparison sheet. Small eyes at the sides of tapered head, not large forward-facing eyes.\nMatch side's exact head shape, rear-set rounded ears, short tucked limbs, fore/hind body mass and coat. Feet planted close to body in neutral stance, preserve slight near/far stagger where visible, no legs splayed into X, no extra paws. Tail emerges centrally from rump, same tail length/root thickness/taper as this reference, extending down along centreline with at most a slight lateral bend. Side tail's shallow bend is principally vertical, so do not create a lateral loop or curled tail in top. Entire tip in frame, solid unbroken tail silhouette.\nOLD WHISKER is the SAME aged powerful female leader: broad heavy mature forequarters/haunches, low robust anatomy, ASH-GREY coat, charcoal shoulder/spine shading, paler weathered grey muzzle, subtly worn ear edges and strong grey-pink ringed tail. Preserve the side painting's colour distribution including pale muzzle and darker dorsal masses; no brown healthy-rat repaint or all-white albino. No new scars or patches. No painted green glow; live leader light is separate.\nSharp gritty ORIGINAL painted material finish matching attached side, matte coarse grouped fur directions toward rump, no fuzzy halo or fine flying strands. No whiskers at all despite Old Whisker's name. Even neutral diffuse lighting for colour sampling, no strong cast shadow, rim light, glow or blur.\nOne whole uncropped animal, head/tail clear of canvas boundaries, no proportions scale figure. TRUE transparent ALPHA background, no ground plane, contact/cast shadow, scenery, vignette, gradient, labels, text, measurements, border, swatches, second creature, extra view, gear, weapon, flame, mist or water. Original matched top painting only, not a new design or model.",
+      "reference": "art/source/creature-remake-v1/old-whisker/body-side.png",
+      "view": "Direct overhead; head up, tail down",
+      "approval": "Owner approved old-whisker body-top painting, 2026-12-03",
+      "sha256": "cb5178186d9a8c71ca592a809d79fbebeb7b9105613d2f6004c10092a7baf85c",
+      "reference_sha256": "3ffed726c992b75a82296267baba352135a2746022bf82baf8b3931ae135ce5b",
+      "size": [
+        887,
+        1774
+      ],
+      "alpha_range": [
+        0,
+        255
+      ],
+      "corner_alpha": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "alpha_bbox_128": [
+        159,
+        7,
+        728,
+        1766
+      ]
+    }
+  ],
+  "scope": "Original project-painted rat family references only. No third-party picture, borrowed mesh, model/runtime/rule changes.",
+  "next": "Claude conversion and cross-view/model/native/play review through creatures_v2. Source approval does not approve a model."
+}

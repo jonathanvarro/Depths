@@ -1,0 +1,113 @@
+{
+ "id": "starved-rat",
+ "name": "starved-rat",
+ "title": "Starved rat",
+ "family": "quadruped",
+ "role": "rat",
+ "note": "Made from tools/creatures_v2/templates/rat.json by new_spec.py. Fill in every TODO before the first run.",
+ "source": "Owner-approved paintings art/source/creature-remake-v1/starved-rat/ -> TripoSG (local ComfyUI, seed 5 (best of 10 seeds tried), 25 steps, octree 8, from body-side.png padded with transparent margin, shape only) -> tools/creatures_v2 (tail rebuilt from the side painting, colours from the paintings, quadruped rig and clips). No AI texturer.",
+ "raw": "build/local-creatures-v2/starved-rat/raw/seed5/starved-rat-side-input_raw.glb",
+ "work": "build/local-creatures-v2/starved-rat",
+ "out": "art/enemies/remake-v1/starved-rat",
+ "godot": {
+  "res_dir": "res://art/enemies/remake-v1/starved-rat",
+  "tag_clearance": 0.12,
+  "tag_gap": 0.12
+ },
+ "height": 0.35,
+ "budget": 3200,
+ "raw_facing": "-X",
+ "plant_feet": true,
+ "floor_guard": true,
+ "min_overlap": 0.85,
+ "shape": {
+  "ops": []
+ },
+ "rebuild": [
+  {
+   "name": "tail",
+   "view": "left",
+   "bones": [
+    "tail1",
+    "tail2",
+    "tail3"
+   ],
+   "path": [
+    [
+     1258,
+     461.5
+    ],
+    [
+     1344,
+     519.5
+    ],
+    [
+     1429,
+     556.5
+    ],
+    [
+     1515,
+     577.0
+    ],
+    [
+     1600,
+     584.5
+    ],
+    [
+     1685,
+     582.5
+    ],
+    [
+     1771,
+     572.0
+    ],
+    [
+     1856,
+     556.5
+    ],
+    [
+     1941,
+     527.0
+    ]
+   ],
+   "depth": 0.0,
+   "_depth": "0: down the middle, as the top painting shows (TripoSG curled it sideways)",
+   "_traced": "centreline traced automatically from body-side.png alpha, root where the outline thickens into the rump"
+  }
+ ],
+ "atlas": {
+  "size": [
+   1024,
+   1024
+  ],
+  "regions": [
+   {
+    "name": "left",
+    "painting": "art/source/creature-remake-v1/starved-rat/body-side.png",
+    "camera": "left"
+   },
+   {
+    "name": "top",
+    "painting": "art/source/creature-remake-v1/starved-rat/body-top.png",
+    "camera": "top",
+    "min_overlap": 0.84,
+    "min_overlap_why": "TripoSG sees only the side painting and guesses the width; for this wasted, narrow body the best of 10 seeds overlaps the top painting 84.5% (side 86%)"
+   },
+   {
+    "name": "right",
+    "from": "left",
+    "camera": "right",
+    "mirror": true
+   },
+   {
+    "name": "bottom",
+    "from": "top",
+    "camera": "bottom",
+    "project": "top",
+    "blur": 4,
+    "dark": 0.6
+   }
+  ],
+  "_other_side": "If the second painting is the other flank (head on the painting's right) instead of the top: make 'right' {\"name\": \"right\", \"painting\": \".../body-other-side.png\", \"camera\": \"right\"}, and derive 'top' and 'bottom' from 'left' with blur and dark."
+ }
+}

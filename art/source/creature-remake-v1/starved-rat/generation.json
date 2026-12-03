@@ -1,0 +1,73 @@
+{
+  "tool": "built-in image_gen",
+  "issue": 356,
+  "id": "starved-rat",
+  "name": "Starved Rat · side and top sources",
+  "approval": "Owner approved side and top source paintings, 2026-12-03",
+  "assets": [
+    {
+      "id": "body-side",
+      "source": "art/source/creature-remake-v1/starved-rat/body-side.png",
+      "generated_path": "C:/Users/jonat/.codex/generated_images/01a14858-bf41-7241-a1a3-335ffc204971/exec-21740f4c-6b20-4697-88de-8f6b65cbf90c.png",
+      "prompt": "Use case: stylized-concept. Original Depths #356 RAT FAMILY source painting for 3D reconstruction and colour projection. Input is an original approved project rat, a family anatomy/material reference only; no third-party picture. One physically plausible rat variation, not fantasy hybrid.\nCLEAN LEFT-FACING SIDE PROFILE, camera level, orthographic-like, minimal perspective. Calm neutral FOUR FEET DOWN standing pose, short tucked legs with proper rodent joints and slightly staggered near/far feet so all four grounded paws read. Long tapering muzzle, small rounded rear-set ears behind small non-glowing reddish-brown eyes, dark leathery nose. Same family anatomy and fine sharp gritty matte painted material realism as reference. One whole creature, head/ears/all paws/entire tail tip inside generous clear margins, landscape format. Do not crop the nose or tail.\nOne long unbroken fleshy rat tail extends to RIGHT behind rump in a shallow relaxed curve, clear of feet, gradually tapered to solid slender tip, no loop or needle-thin fragments. Solid toes and short claws, skin on ears/paws/tail/nose, matte fur on body with coherent grouped fur directions. OMIT ALL WHISKERS and loose flying strands. No furry alpha-card halo, three-quarter view, running, lunging, extra limbs or open roaring mouth.\nEven neutral diffuse lighting for painted colour sampling, no dramatic shadow/rim light. TRUE TRANSPARENT ALPHA background. No ground/contact/cast shadow, backdrop, scenery, halo, vignette, text, labels, measurement marks, scale figures, extra views or other creatures. No props, gear, weapons, flame, glow, mist or water. No comic style, plush toy, glossy fur or low-poly render. Detailed original painting, same finish as approved rat.\nRole: The TUTORIAL STARVED RAT, smaller and visibly wasted. Lean narrow bony body, pinched abdomen, hollow flanks with ribs and hip contours visible under thin patchy matted umber/ash-brown fur, sharp shoulders and reduced haunches. Thin but continuous skin-covered neck, paws/tail a little bony. Alive, weak but alert and physically plausible: skin intact, no flayed flesh, blood, exposed organs, undead rot, skeletal holes or monster deformity. Colour is a duller dusty version of common rat brown, lighter sparse undercoat visible, bare skin subdued dusty pink-grey. Ears remain small and round, tapered rat head not a skull or mouse. Tail relatively slender from malnutrition but a clear solid shape, same natural near-body-length tail proportion as common rat. Tiny normal incisors at closed lip at most. Neutral stable stance, never collapsed or attacking. Do not keep the common rat's healthy round belly; wasted silhouette must be evident.",
+      "reference": "art/source/creature-remake-v1/rat/body-side.png",
+      "view": "Left-facing side profile; four feet down",
+      "approval": "Owner approved starved-rat body-side painting, 2026-12-03",
+      "sha256": "da09edbebe1c2a785b97e04a10e76a14cedece42d608445a34e6ec3f01368854",
+      "reference_sha256": "2238732203bf334d0d5d4d3677d7d55b142eb006d4d41240fe325b56bcb5d73d",
+      "size": [
+        1983,
+        793
+      ],
+      "alpha_range": [
+        0,
+        255
+      ],
+      "corner_alpha": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "alpha_bbox_128": [
+        61,
+        185,
+        1942,
+        664
+      ]
+    },
+    {
+      "id": "body-top",
+      "source": "art/source/creature-remake-v1/starved-rat/body-top.png",
+      "generated_path": "C:/Users/jonat/.codex/generated_images/01a14858-bf41-7241-a1a3-335ffc204971/exec-7bdf06f2-9546-4f88-9d1e-f8c389d60641.png",
+      "prompt": "Use case: precise-object-edit / matching second camera source. Create the DIRECT OVERHEAD TOP VIEW of the EXACT SAME STARVED RAT in the attached original project side painting, for Depths #356 body-top.png. Camera changes; identity, anatomy, proportions, colour and neutral four-feet-down pose do not.\nTRUE DIRECT DORSAL VIEW, orthographic-like, looking straight vertically down the spine. HEAD UP at top of portrait canvas, TAIL DOWN. Show entire nose, both ears, body, four paws where naturally visible and complete continuous tail with clear transparent margins. No three-quarter tilt, side profile, face-on camera, belly view, extra views or comparison sheet. Small eyes at the sides of tapered head, not large forward-facing eyes.\nMatch side's exact head shape, rear-set rounded ears, short tucked limbs, fore/hind body mass and coat. Feet planted close to body in neutral stance, preserve slight near/far stagger where visible, no legs splayed into X, no extra paws. Tail emerges centrally from rump, same tail length/root thickness/taper as this reference, extending down along centreline with at most a slight lateral bend. Side tail's shallow bend is principally vertical, so do not create a lateral loop or curled tail in top. Entire tip in frame, solid unbroken tail silhouette.\nThis STARVED RAT must be clearly WASTED from above: narrow shoulders and torso, visibly pinched flanks/waist, prominent hip contours and spine under thin patchy matted umber/ash-brown fur. Same dusty skin and flesh tones as side. Alive and alert with intact skin, no gore, skeleton holes or undead rot. Do not fill its waist into the plump healthy common rat silhouette or make it broad like Great Rat.\nSharp gritty ORIGINAL painted material finish matching attached side, matte coarse grouped fur directions toward rump, no fuzzy halo or fine flying strands. No whiskers at all despite Old Whisker's name. Even neutral diffuse lighting for colour sampling, no strong cast shadow, rim light, glow or blur.\nOne whole uncropped animal, head/tail clear of canvas boundaries, no proportions scale figure. TRUE transparent ALPHA background, no ground plane, contact/cast shadow, scenery, vignette, gradient, labels, text, measurements, border, swatches, second creature, extra view, gear, weapon, flame, mist or water. Original matched top painting only, not a new design or model.",
+      "reference": "art/source/creature-remake-v1/starved-rat/body-side.png",
+      "view": "Direct overhead; head up, tail down",
+      "approval": "Owner approved starved-rat body-top painting, 2026-12-03",
+      "sha256": "37e662b50a5d98e851097f81a72451dcce33f2ba803fb422383a4da5271ce28c",
+      "reference_sha256": "da09edbebe1c2a785b97e04a10e76a14cedece42d608445a34e6ec3f01368854",
+      "size": [
+        887,
+        1774
+      ],
+      "alpha_range": [
+        0,
+        255
+      ],
+      "corner_alpha": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "alpha_bbox_128": [
+        270,
+        13,
+        614,
+        1758
+      ]
+    }
+  ],
+  "scope": "Original project-painted rat family references only. No third-party picture, borrowed mesh, model/runtime/rule changes.",
+  "next": "Claude conversion and cross-view/model/native/play review through creatures_v2. Source approval does not approve a model."
+}

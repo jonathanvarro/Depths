@@ -7,7 +7,7 @@ Reads spec["raw"] (TripoSG's mesh of the approved body painting), then:
   (spec["raw_facing"] turns a raw mesh that faces elsewhere);
 - runs spec["shape"]["ops"] in order (all coordinates in those normalised metres, measured on
   a metre-gridded render of the mesh: TripoSG follows the painting closely but not exactly);
-- decimates to spec["budget"] triangles.
+- decimates to spec["budget"] triangles (less what rebuild.py's tubes will add).
 
 Writes WORK/shape.blend (objects "Body" and the untouched normalised "Raw", hidden) and
 WORK/shape.json (the normalised raw box the paintings span, face counts).
@@ -32,6 +32,10 @@ from common import load_spec, rel, work_dir, in_poly, blender_args
 spec = load_spec(blender_args()[0])
 work = work_dir(spec)
 HEIGHT = spec['height']; BUDGET = spec.get('budget', 4000)
+# Rebuilt thin parts (rebuild.py) are added after this step: leave their triangles, plus a little
+# for the holes filled where the old part is cut away, out of the body's share.
+TUBES = sum((r.get('rings', 16) - 1) * r.get('sides', 8) * 2 + r.get('sides', 8) for r in spec.get('rebuild', []) if r.get('path'))
+if TUBES: BUDGET = int(BUDGET - TUBES - 0.02 * BUDGET)
 
 bpy.ops.wm.read_factory_settings(use_empty=True)
 bpy.ops.import_scene.gltf(filepath=str(rel(spec['raw'])))

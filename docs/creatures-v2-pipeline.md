@@ -244,3 +244,37 @@ Clip names are the live ones, so no fight rules change. Things to keep at the sw
 - `goblin_queen.tres` stays as it is, for old saves.
 - Checks to run after switching: `tools/fortress_check.gd`, `tools/named_elites_check.gd`,
   `tools/animation_audit.gd`, `tools/animation_smooth_check.gd`, `tools/clip_reset_check.gd`.
+
+## Rats: converted (wave 1, 2026-12-03)
+
+All four rats are live from their owner-approved side and top paintings
+(`art/source/creature-remake-v1/<id>`), in `art/enemies/remake-v1/<id>` on the creatures-v2 actor.
+
+| Rat | TripoSG seed | Triangles | Overlap side / top | In game |
+|---|---|---|---|---|
+| rat | 123 (best of 4) | 3,294 of 3,600 | 87% / 88% | `rat.tres`, ambient mouse (`mine_life.gd`) |
+| great rat | 42 | 3,765 of 4,000 | 89% / 87% | `great_rat.tres` |
+| starved rat | 5 (best of 10) | 2,966 of 3,200 | 86% / 84.5% | `starved_rat.tres` (new: the tutorial's first fight is 3D) |
+| Old Whisker | 42 | 3,977 of 4,200 | 89% / 91% | `elites.gd` `LEADER_MODELS["whisker"]` |
+
+- **Shape:** TripoSG from each side painting, padded with transparent margin (the paintings touch
+  their canvas edges, and carry faint alpha noise to them). It sees only the side, so it guesses
+  the width; the seed was chosen by the top painting's overlap. The starved rat's top region has
+  its own 0.84 floor, with the reason in its spec.
+- **Tails:** each centreline was traced automatically from the side painting's outline (rump to
+  tip, `_traced` in the specs). The tail is laid down the middle (`depth` 0), as the top
+  paintings show; TripoSG curled every tail sideways.
+- **Pipeline fixes found on real paintings:**
+  - `rebuild.py` now also traces TripoSG's own tail in the raw side silhouette and cuts it away
+    wherever it lies. Before, a tail that hung lower than the painted one (the starved rat's)
+    was left behind as a second tail.
+  - Painting pixels become metres with separate across and up scales. The fit is not always
+    even, and one scale put the tail too high. This also improved the testbed tail from
+    9.7 mm to 3.6 mm.
+  - `shape.py` reserves the rebuilt tail's triangles, so finished rats stay in budget.
+- **Checks:** run.py (measure and compare) and `check.gd` (46 each) for all four; captures in
+  `build/local-creatures-v2/<id>/native`. Game checks pass: enemy_models, framing, mine_life,
+  named_elites, elites, monsters, map_fights, first_days, rows, encounter_save,
+  animation_smooth, clip_reset (56 models), and animation_audit (a report).
+- The older rat models stay in their folders (art library rule); only the references moved. The
+  bat still uses `creatures-refined-v2`/`creatures-predatory-v3`.
