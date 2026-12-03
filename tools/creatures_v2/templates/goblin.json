@@ -16,7 +16,7 @@
  "plant_feet": true,
  "floor_guard": true,
  "min_overlap": 0.85,
- "shape": {"ops": [], "_ops": "TODO after the first shape run: cut away anything held that TripoSG fused to the body (see the Executioner's spec), so the props come only from their own paintings."},
+ "shape": {"profile": {"painting": "art/source/creature-remake-v1/{ID}/body-side.png"}, "_profile": "Depth from the side painting: TripoSG only sees the front.", "ops": [], "_ops": "TODO after the first shape run: cut away anything held that TripoSG fused to the body (see the Executioner's spec), so the props come only from their own paintings."},
  "atlas": {
   "size": [2048, 1024],
   "regions": [

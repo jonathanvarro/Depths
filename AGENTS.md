@@ -59,6 +59,14 @@ Templates > Download and Install; already installed on the owner's PC).
 
 ## Project structure
 
+- #356 side-view standard (owner 2026-12-03): future goblin body sources require
+  front/back/left-facing side plus separate props. Original new base/Archer
+  `body-side.png` proposals added beside their existing approved sources;
+  exact prompts/hashes retained, 8 added source checks pass. Archer's original
+  front/back/bow approved; new sides owner-approved 2026-12-03. Use profiles for shape and
+  colour, compare side renders; no automatic model approval/runtime changes.
+  `docs/creature-remake-brief.md` and `docs/goblin-side-sources.md` govern.
+
 - #356 base goblin source set: body-front/back plus separate knife/buckler in
   art/source/creature-remake-v1/goblin. Written-only original front/props, back
   references new front; no third-party inputs. All four owner-approved 2026-12-03.
@@ -155,7 +163,8 @@ Templates > Download and Install; already installed on the owner's PC).
   Pipeline doc "Goblin: converted". The other eight goblins wait for paintings.
   Bipeds take a third painting, the left flank (`body-side.png`); `templates/goblin.json` shares
   it as the mirrored right, and `"occlusion": true` stops the arm's colours landing on the ribs.
-  Measured on the testbed: pipeline doc "Side paintings for bipeds". The live goblin waits for its.
+  Measured on the testbed: pipeline doc "Side paintings for bipeds". The live goblin now uses its
+  side for depth too (`shape.profile`): side match 80% -> 92%; pipeline doc "Goblin rebuilt ...".
 
 - The Executioner in 3D (Claude, 2026-12-02): his own skinned model from the approved #339
   painting, `art/enemies/executioner-v1` (TripoSG shape, axe rebuilt, colours from the painting,

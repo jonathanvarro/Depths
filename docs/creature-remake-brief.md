@@ -31,15 +31,15 @@ the simplest bodies and prove the format before the larger families.
 | | great rat | 0.54 m | same | same |
 | | starved rat (tutorial) | ~0.35 m | same | same (replaces its sprite) |
 | | Old Whisker (named leader) | ~0.6 m, "big as a dog", grey as ash | same | same |
-| 2 Goblins | goblin | 1.26 m | body front, body back, knife, buckler | idle, attack, hurt, fall |
-| | goblin guard | 1.43 m (helm) | front, back, helm on, round shield, weapon | + brace |
-| | goblin archer | 1.33 m | front, back, crooked bow | + draw |
-| | goblin drummer | 1.26 m | front, back, war drum, beater | + drum |
-| | goblin trapper | 1.26 m | front, back, snare, weapon | + snare |
-| | goblin brute | 1.41 m | front, back, weapon | + heavy, wind-up, recover |
-| | gate captain | 1.40 m | front, back, horn, weapon | + heavy, wind-up, horn, rally |
-| | Goblin King | 1.97 m | front, back, horned-skull staff | + plant |
-| | Skarn (named leader, a brute) | ~1.45 m | front, back, weapon | brute's |
+| 2 Goblins | goblin | 1.26 m | body front, body back, body side, knife, buckler | idle, attack, hurt, fall |
+| | goblin guard | 1.43 m (helm) | front, back, side, helm on, round shield, weapon | + brace |
+| | goblin archer | 1.33 m | front, back, side, crooked bow | + draw |
+| | goblin drummer | 1.26 m | front, back, side, war drum, beater | + drum |
+| | goblin trapper | 1.26 m | front, back, side, snare, weapon | + snare |
+| | goblin brute | 1.41 m | front, back, side, weapon | + heavy, wind-up, recover |
+| | gate captain | 1.40 m | front, back, side, horn, weapon | + heavy, wind-up, horn, rally |
+| | Goblin King | 1.97 m | front, back, side, horned-skull staff | + plant |
+| | Skarn (named leader, a brute) | ~1.45 m | front, back, side, weapon | brute's |
 | 3 Spiders | small spider (tutorial) | small | body from above-front, body from below or behind* | idle, walk, attack, hurt, fall |
 | | spider | | same | + web, venom |
 | | venom spider | | same | same |
@@ -74,8 +74,11 @@ these:
    - Hands stay open or loosely curled, a hand-width from the body.
 2. **Painted from the side that shows the most of it**, because the painting is projected onto
    the model as its colours. A steep three-quarter view leaves half the creature uncoloured.
-   - Goblins: straight on from the front (turned 15° at most). A second painting from straight
-     behind.
+   - Goblins: straight on from the front (turned 15° at most), straight behind, and
+     a clean left-facing side profile. Owner added the side view as standard on
+     2026-12-03 after side-profile weaknesses in the converted models. Match
+     anatomy, stance and clothing across all three. Use the side for shape depth
+     and colour projection, then compare the model from all three directions.
    - Rats: a clean side profile, facing left. Rats are symmetric, so it colours both flanks. A
      second painting from above.
    - Spiders: a high view from above and in front, legs spread so none crosses another. A

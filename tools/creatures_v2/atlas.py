@@ -232,7 +232,10 @@ def pack(k, free_items, taken):
         w2 = int(np.ceil(w * k)) if kind != 'tube' else w
         h2 = int(np.ceil(h * k))
         while True:
-            if x + w2 > AW: x = 0; y += shelf; shelf = 0
+            if x + w2 > AW:
+                if not shelf:    # nothing placed on this row: drop below the highest bottom in its way
+                    y = min((o[1] + o[3] for o in occupied if o[1] + o[3] > y and o[1] < y + h2), default=y + 1)
+                x = 0; y += shelf; shelf = 0
             if y + h2 > AH: return None
             clash = next((o for o in occupied if x < o[0] + o[2] and o[0] < x + w2 and y < o[1] + o[3] and o[1] < y + h2), None)
             if clash is None: break

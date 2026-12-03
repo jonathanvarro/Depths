@@ -13,6 +13,20 @@ Format:
 
 ---
 
+## 2026-12-03 – Claude (goblin rebuilt with its side painting, #356)
+- Did: the owner approved the side paintings. The live goblin is rebuilt with its side for depth and colour. See `docs/creatures-v2-pipeline.md`, "Goblin rebuilt with its side painting".
+  - `shape.py` `shape.profile`: each height's front-to-back extent follows the side painting. Side match went from 80–83% to 90–92% on every seed; seed 5 picked (front 92.7%, back 91.0%, side 91.6%).
+  - 3,720 of 3,800 triangles; `check.gd` 41; the game checks pass.
+  - `atlas.py`: fixed a packing loop that never ended once three full-height paintings left little room.
+  - `templates/goblin.json` gives every new goblin the profile.
+- Next: owner look and play. Then the archer (front/back/side/bow approved) and the guard (needs a side painting). The drummer's paintings wait for approval.
+- Watch out: ChatGPT's guard, archer and drummer files and their notes are left out of this commit; its side-view standard (brief, `docs/goblin-side-sources.md`, notes) is in.
+
+## 2026-12-03 – ChatGPT (goblin side source standard, #356)
+- Did: recorded Archer front/back/bow approval; added base and Archer `body-side.png` proposals with exact original prompts/output/reference hashes. Existing PNGs unchanged. Existing galleries updated; 8 new source checks pass. Goblin brief/roster now require front/back/side.
+- Next: owner approves new profiles, Claude uses them for shape depth and colours, then compares actual side renders. `docs/goblin-side-sources.md`.
+- Watch out: drawings need multiview alignment, not just extra texture projection; preserve source alpha and exclude edge haze from reconstruction. No live model changes; concurrent work untouched.
+
 ## 2026-12-03 – Claude (side paintings for bipeds, #356)
 - Did: the owner found the goblin rough from the side. Made the pipeline ready for a third, side painting. See `docs/creatures-v2-pipeline.md`, "Side paintings for bipeds".
   - `build.py` `"occlusion": true`: a face takes the painting that can actually see it.

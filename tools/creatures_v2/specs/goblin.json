@@ -5,8 +5,8 @@
  "family": "biped",
  "role": "goblin",
  "note": "Made from templates/goblin.json by new_spec.py and filled in from the owner-approved paintings (2026-12-03).",
- "source": "Owner-approved paintings art/source/creature-remake-v1/goblin/ -> TripoSG (local ComfyUI, seed 7 of 42/7/123, shape only, from body-front.png) -> tools/creatures_v2 (colours from the front and back paintings, props rebuilt from their own paintings, biped rig and clips). No AI texturer.",
- "raw": "build/local-creatures-v2/goblin/raw/seed7/goblin-front-input_raw.glb",
+ "source": "Owner-approved paintings art/source/creature-remake-v1/goblin/ -> TripoSG (local ComfyUI, seed 5 of 42/7/123/5/2024, shape only, from body-front.png) -> tools/creatures_v2 (depth from the side painting, colours from the front, back and side paintings, props rebuilt from their own paintings, biped rig and clips). No AI texturer.",
+ "raw": "build/local-creatures-v2/goblin/raw/seed5/goblin-front-input_raw.glb",
  "work": "build/local-creatures-v2/goblin",
  "out": "art/enemies/remake-v1/goblin",
  "godot": {
@@ -24,7 +24,11 @@
  "min_overlap": 0.85,
  "shape": {
   "ops": [],
-  "_ops": "Nothing to cut: the body painting holds nothing."
+  "_ops": "Nothing to cut: the body painting holds nothing.",
+  "profile": {
+   "painting": "art/source/creature-remake-v1/goblin/body-side.png"
+  },
+  "_profile": "TripoSG guesses depth from the front painting; each height's front-to-back extent is mapped onto the side painting's (shape.py)."
  },
  "atlas": {
   "size": [
@@ -53,9 +57,33 @@
      640,
      1024
     ]
+   },
+   {
+    "name": "left",
+    "painting": "art/source/creature-remake-v1/goblin/body-side.png",
+    "camera": "left",
+    "rect": [
+     1280,
+     0,
+     320,
+     1024
+    ]
+   },
+   {
+    "name": "right",
+    "from": "left",
+    "camera": "right",
+    "project": "left",
+    "rect": [
+     1280,
+     0,
+     320,
+     1024
+    ]
    }
   ],
-  "_sides": "When body-side.png (left flank, face to the canvas's left) is approved: add the template's 'left' and 'right' regions and \"occlusion\": true (templates/goblin.json), and rerun from shape, picking the seed by the side overlap too."
+  "_sides": "body-side.png is the goblin's left flank (owner-approved 2026-12-03); the right flank shares its pixels, projected from the left. occlusion: each face takes the painting that can see it.",
+  "occlusion": true
  },
  "props": [
   {
@@ -140,5 +168,5 @@
    "_grip": "the boss, where the fist sits behind it"
   }
  ],
- "_raw": "TripoSG input is body-front.png centred on a transparent square 1.12 times its height (raw/goblin-front-input.png). Seed 7 overlapped best (42 was as good; 123 left a loose piece under the feet)."
+ "_raw": "TripoSG input is body-front.png centred on a transparent square 1.12 times its height (raw/goblin-front-input.png). With the side painting (profile below), seed 5 overlapped best on all three views (front 92.7%, back 91.0%, side 91.6%); without the profile every seed's side was 80-83%. Seed 123 left a loose piece under the feet."
 }

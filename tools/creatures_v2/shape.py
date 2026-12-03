@@ -63,6 +63,44 @@ cy = (min(ys) + max(ys)) / 2
 for v in me.vertices:
     v.co = Vector(((v.co.x - (MX0 + MX1) / 2) * s, (v.co.y - cy) * s, (v.co.z - MZ0) * s))
 W = (MX1 - MX0) * s; D = (max(ys) - min(ys)) * s
+PROFILE = spec.get('shape', {}).get('profile')
+if PROFILE:
+    # TripoSG sees only the front painting and guesses the depth. With an approved side painting
+    # (the left flank, face to the canvas's left), each height's front-to-back extent is mapped
+    # onto the painting's at that height: lean, hunch, chest and foot depth follow the side view.
+    # x and z are untouched, so the front and back silhouettes stay as they were.
+    import numpy as np
+    img = bpy.data.images.load(str(rel(PROFILE['painting'])))
+    pw, ph = img.size
+    alpha = np.array(img.pixels[:], dtype=np.float32).reshape(ph, pw, 4)[::-1, :, 3] >= 0.5   # top row first
+    rows = np.where(alpha.any(1))[0]; top, bot = rows[0], rows[-1]
+    cols = np.where(alpha.any(0))[0]
+    ppm = (bot - top + 1) / HEIGHT; uc = (cols[0] + cols[-1]) / 2
+    N = 240; zgrid = np.linspace(0, HEIGHT, N)
+    pa = np.full(N, np.nan); pb = np.full(N, np.nan)
+    for i, z in enumerate(zgrid):
+        c = np.where(alpha[int(np.clip(round(bot - z * ppm), top, bot))])[0]
+        if len(c): pa[i], pb[i] = (c[0] - uc) / ppm, (c[-1] + 1 - uc) / ppm       # u grows towards its back (+Y)
+    co = np.empty(len(me.vertices) * 3, np.float32); me.vertices.foreach_get('co', co); co = co.reshape(-1, 3)
+    co[:, 1] -= (co[:, 1].min() + co[:, 1].max()) / 2
+    bins = np.clip((co[:, 2] / HEIGHT * (N - 1)).round().astype(int), 0, N - 1)
+    ma = np.full(N, np.nan); mb = np.full(N, np.nan)
+    for i in range(N):
+        sel = co[np.abs(bins - i) <= 1, 1]
+        if len(sel): ma[i], mb[i] = sel.min(), sel.max()
+
+    def filled(a, k=5):            # gaps take their neighbours; then a short running mean
+        idx = np.arange(N); ok = ~np.isnan(a)
+        a = np.interp(idx, idx[ok], a[ok])
+        return np.convolve(np.pad(a, k, mode='edge'), np.ones(2 * k + 1) / (2 * k + 1), mode='valid')
+    pa, pb, ma, mb = filled(pa), filled(pb), filled(ma), filled(mb)
+    scale = np.clip((pb - pa) / np.maximum(mb - ma, 1e-4), *PROFILE.get('limits', (0.6, 1.6)))
+    y = np.interp(co[:, 2], zgrid, pa) + (co[:, 1] - np.interp(co[:, 2], zgrid, ma)) * np.interp(co[:, 2], zgrid, scale)
+    co[:, 1] = y; me.vertices.foreach_set('co', co.ravel()); me.update()
+    D = float(y.max() - y.min()); cy2 = (y.max() + y.min()) / 2
+    for v in me.vertices: v.co.y -= cy2
+    print('PROFILE depth %.3f m (was %.3f), stretched x%.2f-x%.2f (median x%.2f) from %s'
+          % (D, (max(ys) - min(ys)) * s, scale.min(), scale.max(), float(np.median(scale)), PROFILE['painting']), flush=True)
 box = [[-W / 2, -D / 2, 0.0], [W / 2, D / 2, HEIGHT]]
 obj.name = 'Body'; me.name = 'Body'
 raw = obj.copy(); raw.data = me.copy(); raw.name = 'Raw'; raw.data.name = 'Raw'

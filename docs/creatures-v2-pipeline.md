@@ -350,3 +350,24 @@ prop within 5 mm. The Executioner rebuilds byte-identically.
 Next: the goblin's `body-side.png` (and one for every goblin, including the approved guard and
 archer). Then rebuild the goblin from the shape step with the template's regions.
 
+## Goblin rebuilt with its side painting (2026-12-03)
+
+The owner approved the goblin's `body-side.png` (left flank). Rebuilt from the shape step:
+- **Depth from the side painting** (`shape.profile`, `shape.py`): TripoSG guesses depth from the
+  front painting, and every seed's side silhouette matched only 80–83% of the side painting
+  (lean, hunch, face and foot depth off). At each height the shape's front-to-back extent is now
+  mapped onto the painting's (smoothed over about 3 cm, stretch limited to ×0.6–×1.6); x and z
+  are untouched, so the front and back stay as they were. It prints `PROFILE depth ...`.
+- With it, every seed reaches 90–92% from the side. Seed 5 was best on all three views:
+  front 92.7%, back 91.0%, side 91.6% (was seed 7: 91% / 89%, side not compared).
+- Colours from front, back and side with `occlusion` (474 of 3,080 faces take a view that sees
+  them). 3,720 of 3,800 triangles (body 3,048, props 672). `check.gd` 41; animation_smooth,
+  clip_reset, enemy_models, framing, fortress, monsters, map_fights, encounter_save pass.
+- `atlas.py`: the prop packer looped for ever when a prop was wider than the space left beside
+  full-height regions (front, back and side now fill 1,600 of 2,048 px). It now drops below
+  them; earlier layouts never reached that branch, so they are unchanged (the Executioner still
+  rebuilds identically).
+
+Left: the side painting holds the hands a little further forward than the model's rig. Every new
+goblin spec gets the profile and three-view comparison from `templates/goblin.json`.
+

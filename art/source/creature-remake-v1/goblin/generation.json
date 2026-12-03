@@ -3,7 +3,7 @@
   "issue": 356,
   "id": "goblin",
   "name": "Base goblin · body front/back and separate knife/buckler",
-  "approval": "All four source paintings owner-approved 2026-12-03. Claude conversion and model review remain.",
+  "approval": "All source paintings including side view owner-approved 2026-12-03; Claude conversion and model review remain.",
   "assets": [
     {
       "id": "body-front",
@@ -127,6 +127,40 @@
         55,
         1177,
         1191
+      ]
+    },
+    {
+      "id": "body-side",
+      "source": "art/source/creature-remake-v1/goblin/body-side.png",
+      "generated_path": "C:\\Users\\jonat\\.codex\\generated_images\\01a14858-bf41-7241-a1a3-335ffc204971\\exec-ce84fadb-d42b-438c-8e4f-b41c6ddb40ce.png",
+      "prompt": "Paint an additional matching SIDE VIEW for our original goblin source set for Depths #356. This original front reference defines identity, proportions, materials and clothing. Exactly one whole uncropped adult goblin, clean LEFT-FACING SIDE PROFILE, eye-level orthographic-like camera, neutral planted stance, both empty hands slightly clear of hips. Preserve original wiry build, olive-grey skin, long pointed ears, hooked nose, deep-set amber eye, short legs and slight natural hunch. Show true side depth of face/muzzle/jaw, ear attachment, neck, chest, abdomen, pelvis, knees, heels and feet. Do not simply rotate a flat front silhouette; anatomically coherent profile. Arms relaxed slightly out from torso, hands empty, near arm not fused into ribs; no weapon, tool, shield, quiver or accessory added. Same worn leather vest, oatmeal chest wrap, plain belt, simple waist panels, knee trousers, forearm/ankle wraps and bare feet. Fine gritty painterly material realism, neutral even diffuse illumination for colour projection. Whole subject entirely within generous clear margins including nose/ear tips/fingers/feet. TRUE TRANSPARENT ALPHA background, no coloured haze/backdrop, ground plane, cast/contact shadow, text, labels, scale figures, extra views, dramatic light, glow or effects. BARE HEAD base common goblin: preserve sparse close scalp hair, no hood, helmet or armour. Match the referenced original common goblin.",
+      "references": [
+        "art/source/creature-remake-v1/goblin/body-front.png"
+      ],
+      "approval": "Owner-approved side source painting 2026-12-03; model review remains",
+      "sha256": "b77433b89c0e77436e714af4033d8945895c45bcf22a0ee65f79f06e11b16036",
+      "reference_hashes": {
+        "art/source/creature-remake-v1/goblin/body-front.png": "732cd50196ffa092671b5603e2839718b05ba26920acff16c8955e451d58fe3d"
+      },
+      "size": [
+        1024,
+        1536
+      ],
+      "alpha_range": [
+        0,
+        254
+      ],
+      "corner_alpha": [
+        1,
+        0,
+        0,
+        0
+      ],
+      "alpha_bbox_128": [
+        259,
+        26,
+        701,
+        1511
       ]
     }
   ],
