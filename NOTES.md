@@ -13,6 +13,16 @@ Format:
 
 ---
 
+## 2026-12-02 – Claude (creature remake brief: rats, goblins, spiders)
+- Did: the owner wants 3D creatures made consistently and truthfully from approved paintings, with rats, spiders and goblins first. Wrote `docs/creature-remake-brief.md`:
+  - why the current ones look rough (recoloured CC0 base meshes, not made from paintings);
+  - the roster in three waves (rats, then goblins, then spiders, including the tutorial creatures and the named leaders Old Whisker, Skarn and the Pale Spinner);
+  - painting rules learned from the Executioner (holding nothing; carried objects painted separately; painted from the side that shows most, plus a second view);
+  - a fill-in prompt;
+  - the conversion route and a check against the painting.
+- Next: **ChatGPT** paints wave 1, the four rats, two paintings each, into `art/source/creature-remake-v1/<id>/`. The owner approves them, then Claude converts. No models change until then.
+- Watch out: two references in the 2026-11-11 goblin lineup carry another artist's signature. New goblin paintings follow the written notes only.
+
 ## 2026-12-02 – Claude (the Executioner's own 3D model)
 - Did: built the Executioner from his approved painting (`art/enemies/executioner-v1`).
   - TripoSG shape, with the fused axe cut off.
