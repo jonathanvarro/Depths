@@ -84,7 +84,7 @@ Templates > Download and Install; already installed on the owner's PC).
   report `docs/texture-sharpness-audit.md`. ChatGPT's surface brief is
   `docs/painted-surfaces-brief.md`. Don't add new 64/128 px sharp surfaces.
 
-- **Creature remake (owner, 2026-12-02):** 3D creatures must be derived consistently and
+- **Creature remake (owner, 2026-12-02, #356):** 3D creatures must be derived consistently and
   truthfully: approved painting -> shape -> colours from that painting -> rig. Rats, then goblins,
   then spiders go first (current ones are recoloured CC0 bases). Painting rules (one creature,
   holding nothing, painted from the side that shows most, second view for the hidden side, props

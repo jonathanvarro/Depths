@@ -13,6 +13,14 @@ Format:
 
 ---
 
+## 2026-12-02 – Claude (creature remake: issue #356, signed references deleted)
+- Did:
+  - opened #356 to track the three waves (rats, goblins, spiders);
+  - the owner is fine with straight-on or side views in place of three-quarter;
+  - at the owner's request, deleted the signed November goblin references: 1 and 2 (© Ev Ganin) and 4 (an artist's monogram), from `build/local-fortress-goblin-direction-v1/references`. Hashes are kept in `art/concepts/fortress-goblins-v1/generation.json`; 3 and 5 had no visible signature and remain.
+- Next: ChatGPT paints wave 1 (rats) per `docs/creature-remake-brief.md`.
+- Watch out: the 2026-11-11 lineup sheet was generated from those references, and its guard and archer follow them closely. Never use it as an image input; it remains in the repo for now.
+
 ## 2026-12-02 – Claude (creature remake brief: rats, goblins, spiders)
 - Did: the owner wants 3D creatures made consistently and truthfully from approved paintings, with rats, spiders and goblins first. Wrote `docs/creature-remake-brief.md`:
   - why the current ones look rough (recoloured CC0 base meshes, not made from paintings);

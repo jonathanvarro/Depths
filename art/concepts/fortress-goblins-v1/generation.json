@@ -14,13 +14,15 @@
       "file": "reference-1.png",
       "role": "guard and fortress goblin silhouette",
       "status": "used",
-      "sha256": "761eb22373e986c3500765f9e8560041b6ea56a09b6e1b86002bb5b63c9cc641"
+      "sha256": "761eb22373e986c3500765f9e8560041b6ea56a09b6e1b86002bb5b63c9cc641",
+      "deleted": "2026-12-02, owner: carried an artist's signature or monogram"
     },
     {
       "file": "reference-2.png",
       "role": "archer silhouette",
       "status": "used",
-      "sha256": "2336fa9f283e5f601875e191553a91daac6078de5ef3c4a87bd91a9b1b79e523"
+      "sha256": "2336fa9f283e5f601875e191553a91daac6078de5ef3c4a87bd91a9b1b79e523",
+      "deleted": "2026-12-02, owner: carried an artist's signature or monogram"
     },
     {
       "file": "reference-3.png",
@@ -32,7 +34,8 @@
       "file": "reference-4.png",
       "role": "three-headed ritual figure study",
       "status": "deferred",
-      "sha256": "15e520b94362a7bee790eb0fc77886247e6d7b514e2dbe15c7af7b07821bfc53"
+      "sha256": "15e520b94362a7bee790eb0fc77886247e6d7b514e2dbe15c7af7b07821bfc53",
+      "deleted": "2026-12-02, owner: carried an artist's signature or monogram"
     },
     {
       "file": "reference-5.png",

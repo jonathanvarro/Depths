@@ -1,4 +1,4 @@
-# Rats, spiders and goblins: painting first, then the model (owner, 2026-12-02)
+# Rats, spiders and goblins: painting first, then the model (owner, 2026-12-02, #356)
 
 The owner wants the 3D creatures made **consistently and truthfully**, and asked that the rough
 rats, spiders and goblins come first. In practice that means every creature follows the route
@@ -57,8 +57,10 @@ Existing direction to keep:
 - The "upper mine" stage of `docs/enemy-art-direction.md`: recognisable, worn, hungry, and
   physically plausible.
 
-**New paintings must be original.** Two of that lineup's references carry another artist's
-signature, so use the written descriptions, never those images.
+**New paintings must be original.** Use the written descriptions only. Never use a
+third-party picture, or the 2026-11-11 lineup sheet made from them, as an image input. The
+signed references were deleted on 2026-12-02 at the owner's request; they were only ever
+meant as broad inspiration.
 
 ## What each painting must be
 
@@ -79,8 +81,9 @@ these:
    - Spiders: a high view from above and in front, legs spread so none crosses another. A
      second painting from below or behind.
 
-   (This differs from the general "three-quarter view" rule on purpose. The shape generator
-   handled the Executioner's front view well.)
+   (The owner is fine with this in place of the general "three-quarter view" rule,
+   2026-12-02: use whichever works more easily. The shape generator handled the
+   Executioner's front view well.)
 3. **A calm, neutral standing pose**, the same in every painting of that creature.
    - Feet flat and apart.
    - Arms clear of the torso.
