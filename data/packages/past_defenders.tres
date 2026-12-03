@@ -1,0 +1,22 @@
+[gd_resource type="Resource" script_class="QuestPackage" format=3]
+
+[ext_resource type="Script" path="res://scripts/quest_package.gd" id="pkg"]
+[ext_resource type="Script" path="res://scripts/room_event.gd" id="event_script"]
+[ext_resource type="Script" path="res://scripts/enemy_type.gd" id="enemy_script"]
+[ext_resource type="Resource" path="res://data/events/quest_past_defenders.tres" id="e0"]
+[ext_resource type="Resource" path="res://data/enemies/underhound.tres" id="f0"]
+[ext_resource type="Resource" path="res://data/enemies/unfolding.tres" id="f1"]
+
+[resource]
+script = ExtResource("pkg")
+id = "past_defenders"
+min_depth = 7
+max_depth = 7
+area = "past_breach"
+quest = "past_defence"
+stages = Array[int]([2])
+unless_flags = PackedStringArray("found", "failed", "rescued")
+rows = PackedStringArray("#######", "#,,1,,#", "#,,,,,#", "#,,E,,#", "###.###")
+events = Array[ExtResource("event_script")]([ExtResource("e0")])
+fight = Array[ExtResource("enemy_script")]([ExtResource("f0"), ExtResource("f1")])
+full_party_extra = Array[ExtResource("enemy_script")]([ExtResource("f0")])

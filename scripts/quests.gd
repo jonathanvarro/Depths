@@ -26,6 +26,8 @@ const INFO := {
 	"temple_way": {"title": "The Sealed Temple", "giver": "", "floor": 7, "hidden": false},
 	# The past city's first errand (2026-12-02, past_city.gd).
 	"past_errand": {"title": "Medicine for the Lower Ward", "giver": "", "floor": 7, "hidden": false},
+	"past_defence": {"title": "Beyond the Barricade", "giver": "", "floor": 7, "hidden": false},
+	"past_clinic": {"title": "The Clinic's Water", "giver": "", "floor": 7, "hidden": false},
 }
 ## The ruined city's three finds (city_story.gd), in the order told.
 const TEMPLE_FINDS := ["preservation", "boundary", "routing"]
@@ -103,6 +105,20 @@ static func brief(camp, id: String) -> String:
 			if has_flag(camp, id, "done"):
 				return "The lower ward has its medicine."
 			return "Back to the Square." if has_flag(camp, id, "delivered") else "Carry the medicine through the under-streets."
+		"past_defence":
+			if has_flag(camp, id, "failed"):
+				return "The defenders were lost."
+			if has_flag(camp, id, "done"):
+				return "The defenders are back on the walls."
+			if has_flag(camp, id, "rescued"):
+				return "A girl waits outside the Sanctuary."
+			return "Walk them back to the stair." if has_flag(camp, id, "escorting") else "Find the cut-off defenders."
+		"past_clinic":
+			if has_flag(camp, id, "failed"):
+				return "The clinic stays capped."
+			if has_flag(camp, id, "done"):
+				return "The clinic has what it needs."
+			return "Back to the Square." if has_flag(camp, id, "connected") or has_flag(camp, id, "funded") else "Open the clinic's junction."
 	return ""
 
 
@@ -163,6 +179,12 @@ static func next_step(camp, id: String) -> String:
 			if has_flag(camp, id, "delivered"):
 				return "The medicine is delivered. The healer will want to thank you in the Square."
 			return "In the living city: carry the lower ward's medicine from the Sanctuary through the under-streets to the ward's door."
+		"past_defence":
+			if has_flag(camp, id, "rescued") and stage(camp, id) != Stage.RESOLVED:
+				return "The defenders are in the Sanctuary, ahead of the queue. A girl with a bad wound was turned away. Decide on the city map."
+			return "In the living city: two wounded defenders, Tertia and Brennus, are cut off beyond the outer ward's barricade. Bring them back up to the Square alive. One attempt."
+		"past_clinic":
+			return "In the living city: carry a bronze fitting through the waterworks under the Public Infirmary and open the clinic's capped junction, or fund its ordinary medicine instead. One attempt."
 		"temple_way":
 			var missing: Array[String] = []
 			if not has_flag(camp, id, "preservation"):

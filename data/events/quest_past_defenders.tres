@@ -1,0 +1,28 @@
+[gd_resource type="Resource" script_class="RoomEvent" format=3]
+
+[ext_resource type="Script" path="res://scripts/event_choice.gd" id="choice"]
+[ext_resource type="Script" path="res://scripts/event_outcome.gd" id="outcome"]
+[ext_resource type="Script" path="res://scripts/room_event.gd" id="event"]
+[ext_resource type="PackedScene" path="res://art/props/buried-city-v1/city-fallen-masonry.tscn" id="prop"]
+
+[sub_resource type="Resource" id="o0_0"]
+script = ExtResource("outcome")
+text = "Behind the fallen stones, two defenders in the watch's colours, propped against the wall: Tertia, her arm strapped across her chest, and Brennus, grey with blood lost. They know the sergeant's name and get up when they hear it. They'll follow, slowly."
+quest = "past_defence"
+quest_flag = "found"
+
+[sub_resource type="Resource" id="c0"]
+script = ExtResource("choice")
+label = "Get them on their feet"
+time_cost = 2
+outcomes = Array[ExtResource("outcome")]([SubResource("o0_0")])
+
+[resource]
+script = ExtResource("event")
+kind = 4
+title = "The cut-off cellar"
+clue = "Fallen masonry half fills the doorway. Behind it, someone is breathing hard and trying not to."
+choices = Array[ExtResource("choice")]([SubResource("c0")])
+min_depth = 99
+prop = ExtResource("prop")
+prop_on_wall = false

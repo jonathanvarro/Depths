@@ -1361,7 +1361,7 @@ func _hit_escort(foe: Foe, target: Companion, reaching: bool) -> Dictionary:
 	if foe.intent == Intent.HEAVY:
 		damage *= HEAVY_MULTIPLIER
 	builder["health"] = int(builder["health"]) - damage
-	var text := "The %s gets past the party to %s the builder, for %d" % [foe.name.to_lower(), builder["name"], damage]
+	var text := "The %s gets past the party to %s the %s, for %d" % [foe.name.to_lower(), builder["name"], builder.get("role", "builder"), damage]
 	text += (". %s falls!" % builder["name"]) if int(builder["health"]) <= 0 else " (%d/%d)." % [int(builder["health"]), int(builder["max"])]
 	_check_end()
 	return {"target": null, "hit": true, "damage": damage, "injury": null, "text": text, "builder": builder["name"]}

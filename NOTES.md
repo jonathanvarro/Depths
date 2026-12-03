@@ -13,6 +13,15 @@ Format:
 
 ---
 
+## 2026-12-03 – Claude (past city chapter 2 built, #305/#122)
+- Did: built chapter 2 to `docs/past-city-chapter-two.md` and the owner's answers (section "Built" there).
+  - `scripts/past_city.gd`: lasting gift (`give_gift`, grows with renewals), story missions one attempt each (`MISSIONS`, `mission_in`, `objective_met`, `abandon`, `beaten`, `settle`), chapters (`advance_chapter`), H03 escort and triage, the chapter-dependent city map.
+  - Areas `past_breach` (H03) and `past_clinic` (H04); packages `past_defenders`, `past_junction`; quests `past_defence`, `past_clinic`.
+  - Main: barred story stairs on the Square, the leave prompt on the way up, `_past_after_event` (defenders follow), escort in fights (`CombatState.escort` gets a `role`), gift/triage rows, fresh patrol floors, the mother at the first Sanctuary visit.
+- Checks: `tools/past_city_check.gd` 61 passes (both chapters, every outcome); full suite (see the commit).
+- Next: owner playtest; then H05–H06 (rear wing, ledger, informed Sanctuary choice). H05's willing donor still needs writing (not the mother).
+- Watch out: the medicine errand is now one attempt too. Restoring a save on the Square still doesn't open the map by itself (walk into the archway). ChatGPT's rat files and NOTES/AGENTS lines were uncommitted; left out.
+
 ## 2026-12-03 – Claude (past city answers and endings outline, #305/#122)
 - Did: recorded the owner's answers in `docs/past-city-chapter-two.md`:
   - Lasting gifts grow with use, also after the reveal.

@@ -40,9 +40,12 @@ const AREAS := {
 	# The past city (owner, 2026-12-02, docs/past-city-crossing-design.md):
 	# through the opened archway. Its Square is safe ground with the city map
 	# (past_city.gd); its missions are short floors below it.
-	"past": {"name": "The Living City", "depth": 7, "parent": "temple", "main": "", "side": ["past_cellars", "past_ward"], "theme": "past", "safe": true, "groups": "past", "past": true},
+	"past": {"name": "The Living City", "depth": 7, "parent": "temple", "main": "", "side": ["past_cellars", "past_ward", "past_breach", "past_clinic"], "theme": "past", "safe": true, "groups": "past", "past": true},
 	"past_cellars": {"name": "The Under-streets", "depth": 7, "parent": "past", "main": "", "side": [], "theme": "past_cellars", "groups": "past", "past": true},
 	"past_ward": {"name": "The Outer Ward", "depth": 7, "parent": "past", "main": "", "side": [], "theme": "past_ward", "groups": "past", "past": true},
+	# Chapter 2's story missions (2026-12-03): H03 and H04.
+	"past_breach": {"name": "Beyond the Barricade", "depth": 7, "parent": "past", "main": "", "side": [], "theme": "past_ward", "groups": "past", "past": true},
+	"past_clinic": {"name": "The Infirmary Waterworks", "depth": 7, "parent": "past", "main": "", "side": [], "theme": "past_cellars", "groups": "past", "past": true},
 	"grove": {"name": "Grove", "depth": 3, "parent": "hollows", "main": "", "side": [], "theme": "fungal", "lair": "heartrot", "groups": "hollows", "wall_height": 3.2},
 }
 

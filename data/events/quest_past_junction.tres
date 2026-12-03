@@ -1,0 +1,54 @@
+[gd_resource type="Resource" script_class="RoomEvent" format=3]
+
+[ext_resource type="Script" path="res://scripts/event_choice.gd" id="choice"]
+[ext_resource type="Script" path="res://scripts/event_outcome.gd" id="outcome"]
+[ext_resource type="Script" path="res://scripts/room_event.gd" id="event"]
+[ext_resource type="PackedScene" path="res://art/props/buried-city-v1/waterworks-valve.tscn" id="prop"]
+
+[sub_resource type="Resource" id="o0_0"]
+script = ExtResource("outcome")
+text = "Under the verdigris, the cap is sealed with older work: dark fitted stone, cut with the same marks as the boundary controls in the Keepers' Watch, the ones you found in the ruins centuries from now. The stone is warm. Something on the other side of it is running."
+quest = "past_clinic"
+quest_flag = "seal"
+
+[sub_resource type="Resource" id="c0"]
+script = ExtResource("choice")
+label = "Look closer at the seal"
+time_cost = 1
+investigation = true
+outcomes = Array[ExtResource("outcome")]([SubResource("o0_0")])
+
+[sub_resource type="Resource" id="o1_0"]
+script = ExtResource("outcome")
+text = "The fitting seats with a clang that runs away down the pipe. A long breath of warm air, then water, then a sound under the water like a pulse a long way off. Somewhere above you, the clinic's basins start to fill."
+quest = "past_clinic"
+quest_flag = "connected"
+
+[sub_resource type="Resource" id="c1"]
+script = ExtResource("choice")
+label = "Open the junction"
+time_cost = 2
+outcomes = Array[ExtResource("outcome")]([SubResource("o1_0")])
+
+[sub_resource type="Resource" id="o2_0"]
+script = ExtResource("outcome")
+text = "You leave the cap where it is and turn back with the fitting. Your gold will buy the clinic ordinary medicine instead: slower, and nobody else's."
+quest = "past_clinic"
+quest_flag = "funded"
+
+[sub_resource type="Resource" id="c2"]
+script = ExtResource("choice")
+label = "Leave it capped: fund ordinary medicine"
+time_cost = 1
+gold_cost = 60
+outcomes = Array[ExtResource("outcome")]([SubResource("o2_0")])
+
+[resource]
+script = ExtResource("event")
+kind = 4
+title = "The capped junction"
+clue = "A bronze junction where three channels meet. Two run warm and full towards the Court's districts; the third, to the clinic, ends in a cap green with age."
+choices = Array[ExtResource("choice")]([SubResource("c0"), SubResource("c1"), SubResource("c2")])
+min_depth = 99
+prop = ExtResource("prop")
+prop_on_wall = false

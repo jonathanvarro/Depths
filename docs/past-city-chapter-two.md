@@ -191,6 +191,38 @@ So that chapter 2 has someone to lose:
 Rough size: about the same as the first slice again, plus a check in the style of
 `tools/past_city_check.gd` that plays every outcome of each mission.
 
+## Built, 2026-12-03 (Claude): chapter 2
+
+Built to the owner's answers above. Numbers are placeholders.
+
+- **Lasting gift** (`PastCity.give_gift`): after each story mission resolves (done,
+  abandoned, or the ward's defenders lost), the Sanctuary row offers to strengthen one
+  hero for good (`Companion.hp_bonus`). Size `1 + renewals / 3`, at most +4; every
+  treatment, gift and rescue counts as a renewal. Being carried out closes an open gift.
+  Healing at the Sanctuary stays unlimited.
+- **One attempt** (`PastCity.MISSIONS`, `mission_in`, `objective_met`, `abandon`): the
+  stair up from a story mission asks first ("Leave them to their fate?"); leaving
+  fails it for good and keeps the finds. The medicine errand follows this rule now
+  too. The Square's stairs down to story areas are barred unless that mission is
+  under way (`barred_stair`); missions are taken on the city map.
+- **Chapter 1 additions:** the mother and baby at the first Sanctuary visit, then a
+  line on the Square.
+- **Chapter 2** (`advance_chapter`, when the errand resolves): tents on the Square,
+  the stall sells food and dressings only, defenders first at the Sanctuary.
+  - **H03, Beyond the Barricade** (area `past_breach`, package `past_defenders`): find
+    Tertia and Brennus; they follow as an escort (`past["escort"]`, struck in fights
+    like the Rest Area builders). At least one back up the stair is success; the
+    triage choice (let it stand / give your place, which spends the gift / pay a
+    healer 40 gold) is made on the city map. All dead, abandoned or beaten: the ward
+    falls, and the patrol holds "the barricade" instead.
+  - **H04, The Clinic's Water** (area `past_clinic`, package `past_junction`): at the
+    capped junction, look closer (the Keepers' marks; free), open it (`connected`), or
+    fund ordinary medicine (60 gold, `funded`).
+- **Chapter 3** starts with its card when both are resolved; the rest of it (the
+  rear wing, the ledger, the informed Sanctuary choice) is the next design to build.
+- The patrol now makes a fresh floor every time.
+- Check: `tools/past_city_check.gd` (chapter 1 and 2, every outcome).
+
 ## Owner's answers, 2026-12-03
 
 These replace the open questions this doc first ended with. Where they differ from

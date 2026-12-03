@@ -1598,6 +1598,9 @@ func _on_party_entered_cell(cell: Vector2i) -> void:
 			if dest == "temple" and not _temple_unsealed():
 				_show_message(Quests.next_step(_camp_state, "temple_way"))
 				return
+			if _area == "past" and PastCity.barred_stair(_camp_state, dest) != "":
+				_show_message(PastCity.barred_stair(_camp_state, dest))  # story missions are taken on the city map (2026-12-03)
+				return
 			var go_down := func():
 				Sounds.play(self, "stairs_down", -6.0, 0.0)
 				_go_to_area(dest, Arrival.FROM_ABOVE)
@@ -1625,6 +1628,15 @@ func _on_party_entered_cell(cell: Vector2i) -> void:
 						_end_expedition.bind(Expedition.Ending.RETURNED))
 			else:
 				var left := _area
+				var story: String = PastCity.mission_in(_camp_state, _area) if Areas.in_past(_area) else ""
+				if story != "" and not PastCity.objective_met(_camp_state, story):
+					# One attempt (owner, 2026-12-03): climbing back up leaves them to it.
+					_ask(PastCity.MISSIONS[story]["leave"], func():
+						_past_note = PastCity.abandon(_camp_state, story)
+						_refresh_escort()
+						Sounds.play(self, "stairs_up", -6.0, 0.0)
+						_go_to_area(parent, Arrival.FROM_BELOW, left), Callable(), ["Leave", "Stay"])
+					return
 				_ask(environment_theme.ascent_prompt if Areas.children(parent).size() == 1 else "Climb back up to the %s?" % Areas.area_name(parent), func():
 					Sounds.play(self, "stairs_up", -6.0, 0.0)
 					_go_to_area(parent, Arrival.FROM_BELOW, left))
@@ -1736,6 +1748,7 @@ func _run_event(cell: Vector2i, at_overlook := false) -> void:
 		await _stonework_vision()
 	if Quests.has_flag(_camp_state, "keeper", "helped") and not Quests.has_flag(_camp_state, "keeper", "heard"):
 		await _keeper_talk()
+	_past_after_event()
 	if Quests.is_active(_camp_state, "left_behind") and Quests.has_flag(_camp_state, "left_behind", "found"):
 		_tip("report_left_behind", "You have what Commander Vael wanted. Report to him at camp: he keeps his post by the path to the mine.")  # what next, said plainly (#230)
 	if _in_opening and cell in _opening_body_cells():
@@ -1819,7 +1832,7 @@ func _start_combat(cell: Vector2i, types: Array[EnemyType] = []) -> void:
 	if types.is_empty():
 		types.assign(encounter_pool(_groups_depth(), _party_state.living_members().size()).pick_random())
 	var state = CombatState.new(_party_state, types)
-	state.escort = _camp_state.builders  # the builders huddle behind (#189)
+	state.escort = _camp_state.builders + PastCity.state(_camp_state)["escort"]  # the builders huddle behind (#189); H03's wounded defenders (2026-12-03)
 	state.steadfast = _fight_kind != ""  # set fights don't scare (a Bottled Echo)
 	_party_state.anchored = false  # a climbing spike goes in fresh each fight
 	if not _in_opening:
@@ -6553,13 +6566,28 @@ func _past_arrival(id: String, arrival: Arrival, previous: String) -> void:
 	if note == "" and arrival == Arrival.FROM_ABOVE:
 		note = "Back through the archway, into the living city." if past["crossed"] else "You step through. The hum of the archway fades behind you. This is the square you crossed in the ruins, but the fountain runs, lamps are lit along the colonnade, and nobody here has heard of a fall. An attendant in pale linen is already coming down the Sanctuary steps to meet you."
 		past["crossed"] = true
-	elif note == "" and Quests.stage(_camp_state, PastCity.ERRAND) == Quests.Stage.ACTIVE and Quests.has_flag(_camp_state, PastCity.ERRAND, "delivered"):
-		Quests.set_flag(_camp_state, PastCity.ERRAND, "done")
-		Quests.set_stage(_camp_state, PastCity.ERRAND, Quests.Stage.RESOLVED)
-		_party_state.supplies.gold += PastCity.ERRAND_REWARD
-		_party_state.supplies.changed.emit()
-		note = "The healer is waiting on the Sanctuary steps. She has already heard: the boy ran all the way. She presses a purse into your hands and won't take it back. (+%d gold)" % PastCity.ERRAND_REWARD
+	elif note == "":
+		var settled: Dictionary = PastCity.settle(_camp_state, previous)  # a mission done (2026-12-03)
+		note = settled["note"]
+		if settled["gold"] > 0:
+			_party_state.supplies.gold += settled["gold"]
+			_party_state.supplies.changed.emit()
+		_refresh_escort()
+	var card: String = PastCity.advance_chapter(_camp_state)  # the city moves on (chapter 2, 2026-12-03)
+	if card != "":
+		note = (note + "
+
+" if note != "" else "") + card
 	_open_past_map.call_deferred(note)
+
+
+## After a room event in the past: H03's defenders, once found, follow the
+## party (2026-12-03).
+func _past_after_event() -> void:
+	if Quests.has_flag(_camp_state, PastCity.DEFENCE, "found") and not Quests.has_flag(_camp_state, PastCity.DEFENCE, "escorting") 			and Quests.stage(_camp_state, PastCity.DEFENCE) == Quests.Stage.ACTIVE:
+		PastCity.start_escort(_camp_state)
+		_refresh_escort()
+		_tip("past_escort", "The defenders follow behind your back row. Foes that reach past your front row can strike them; get at least one back up the stair alive.")
 
 
 ## The city map: its places and what they offer (past_city_screen.gd).
@@ -6581,22 +6609,29 @@ func _past_site(id: String) -> void:
 			past["treatments"] += 1
 			Sounds.play(self, "level_up", -12.0, 0.0)
 			said = "The attendant settles you on clean linen in a quiet ward. Warmth, then sleep. You wake whole: wounds closed, old injuries gone, as if they'd never been."
+			if not past["mother"]:  # the mother and her baby (chapter 1, 2026-12-03)
+				past["mother"] = true
+				said = "In the doorway a young mother waits with a baby who has stopped crying, which is worse. The attendant takes him from her arms without a word and carries him inside; in a little while he is brought back pink and furious, and she laughs out loud.
+
+" + said
 		"lodging":
 			if supplies.gold < PastCity.LODGING_PRICE:
 				return
 			supplies.gold -= PastCity.LODGING_PRICE
 			PastCity.lodge(_party_state)
 			said = "A night behind a locked door, a hot meal, the city quiet outside. Rested, though old injuries ache as they did."
-		"errand":
-			if Quests.stage(_camp_state, PastCity.ERRAND) != Quests.Stage.ACTIVE:
-				Quests.set_stage(_camp_state, PastCity.ERRAND, Quests.Stage.ACTIVE)
-				said = "The healer presses the crate into your arms: bandages, tinctures, bitter-moss. \"The stair down is by the fountain. Mind the cisterns.\" (New quest: Medicine for the Lower Ward.)"
-			else:
+		PastCity.ERRAND, PastCity.DEFENCE, PastCity.CLINIC:  # story missions (2026-12-03)
+			var taken: Dictionary = PastCity.take_mission(_camp_state, id)
+			if taken["area"] != "":
 				_past_map.finish()
 				Sounds.play(self, "stairs_down", -6.0, 0.0)
-				_go_to_area("past_cellars", Arrival.FROM_ABOVE)
+				_go_to_area(taken["area"], Arrival.FROM_ABOVE)
 				return
+			if taken["said"] == "":
+				return
+			said = taken["said"]
 		"patrol":
+			_floors.erase(Areas.key("past_ward"))  # a fresh patrol each time (2026-12-03)
 			_past_map.finish()
 			Sounds.play(self, "stairs_down", -6.0, 0.0)
 			_go_to_area("past_ward", Arrival.FROM_ABOVE)
@@ -6607,20 +6642,45 @@ func _past_site(id: String) -> void:
 			_go_to_area("temple", Arrival.FROM_BELOW, "past")
 			return
 		_:
-			if not id.begins_with("buy:"):
+			if id.begins_with("gift:"):  # the Sanctuary's lasting gift (2026-12-03)
+				var hero: Companion = _party_state.members[int(id.trim_prefix("gift:"))]
+				var size: int = PastCity.give_gift(_camp_state, hero)
+				if size == 0:
+					return
+				Sounds.play(self, "level_up", -8.0, 0.0)
+				said = "The attendant lays a hand flat on %s's chest and holds it there. Warmth, deeper than healing, and something settles that wasn't there before. (+%d maximum health, for good)" % [hero.display_name, size]
+			elif id.begins_with("triage:"):  # H03's choice outside the Sanctuary
+				said = PastCity.choose_triage(_camp_state, _party_state, id.trim_prefix("triage:"))
+				if said == "":
+					return
+				var card: String = PastCity.advance_chapter(_camp_state)
+				if card != "":
+					said += "
+
+" + card
+			elif not id.begins_with("buy:") or int(id.trim_prefix("buy:")) >= PastCity.STALL_OPEN.get(PastCity.chapter(_camp_state), 1):
 				return
-			var item: SupplyItem = PastCity.STALL[int(id.trim_prefix("buy:"))]
-			var price: int = maxi(1, item.price)
-			if supplies.gold < price or supplies.room_for(item) <= 0:
-				return
-			supplies.gold -= price
-			supplies.add(item)
-			Sounds.play(self, "coins", -8.0, 0.05)
-			said = "You buy %s." % item.display_name.to_lower()
+			if id.begins_with("buy:"):
+				said = _past_buy(int(id.trim_prefix("buy:")))
+				if said == "":
+					return
 	supplies.changed.emit()
 	_refresh_cards()
 	_save_now()
 	_past_map.say(said, PastCity.sites(_camp_state, _party_state))
+
+
+## Buying at the Square's stall. Returns what was said, "" if it couldn't.
+func _past_buy(i: int) -> String:
+	var supplies = _party_state.supplies
+	var item: SupplyItem = PastCity.STALL[i]
+	var price: int = maxi(1, item.price)
+	if supplies.gold < price or supplies.room_for(item) <= 0:
+		return ""
+	supplies.gold -= price
+	supplies.add(item)
+	Sounds.play(self, "coins", -8.0, 0.05)
+	return "You buy %s." % item.display_name.to_lower()
 
 
 ## Beaten in the past (owner chose rule B, 2026-12-02): the watch carries the
@@ -6635,12 +6695,8 @@ func _carried_out() -> void:
 		if hero.health <= 0 and (hero.main_hero or hero.display_name in standing):
 			hero.health = 1
 	var lost: Array[String] = PastCity.lose_finds(_party_state.supplies, past.get("pack", {}))
-	var failed := ""
-	if was == "past_cellars" and Quests.stage(_camp_state, PastCity.ERRAND) == Quests.Stage.ACTIVE \
-			and not Quests.has_flag(_camp_state, PastCity.ERRAND, "delivered"):
-		Quests.set_flag(_camp_state, PastCity.ERRAND, "failed")
-		Quests.set_stage(_camp_state, PastCity.ERRAND, Quests.Stage.RESOLVED)
-		failed = " The medicine never reached the lower ward."
+	var failed: String = PastCity.beaten(_camp_state, was)  # the story mission fails for good; the rescue uses the gift
+	_refresh_escort()
 	PastCity.renew(_party_state)
 	past["treatments"] += 1
 	past["carried"] += 1
@@ -6766,7 +6822,10 @@ func _refresh_escort() -> void:
 	if not is_instance_valid(_escort_label):
 		return
 	var text: String = _camp_state.builders_text()
-	_escort_label.text = "Builders: " + text if text != "" else ""
+	text = "Builders: " + text if text != "" else ""
+	if PastCity.escort_text(_camp_state) != "":
+		text = "Defenders: " + PastCity.escort_text(_camp_state)  # H03's wounded (2026-12-03)
+	_escort_label.text = text
 	_escort_label.visible = text != ""
 	var cards_top := 0.0
 	if not _cards.is_empty() and is_instance_valid(_cards[0]):
@@ -6778,9 +6837,12 @@ func _refresh_escort() -> void:
 ## After a fight (#189): a builder who fell ends the escort.
 func _builders_after_fight() -> void:
 	var fallen: Array = _camp_state.builders_after_fight()
+	var defenders: Dictionary = PastCity.escort_after_fight(_camp_state)  # H03 (2026-12-03)
 	_refresh_escort()
 	if not fallen.is_empty():
 		_show_message("%s is dead. The other builder won't go on, and slips back up the scouts' marks. Garran will need new builders." % " and ".join(PackedStringArray(fallen)))
+	elif not defenders["fallen"].is_empty():
+		_show_message(("%s is dead. " % " and ".join(PackedStringArray(defenders["fallen"]))) + (defenders["note"] if defenders["note"] != "" else "Keep the other one alive."))
 
 
 func _refresh_cards() -> void:

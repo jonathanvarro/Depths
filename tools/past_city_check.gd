@@ -79,9 +79,9 @@ func _initialize() -> void:
 	check("the stall sells for the same gold", party.supplies.count(ration) == rations + 1 and party.supplies.gold == gold - maxi(1, ration.price))
 
 	# --- The errand, failed: carried out ----------------------------------------------
-	main._past_site("errand")
+	main._past_site(PastCity.ERRAND)
 	check("the healer's errand becomes a quest", Quests.stage(camp, PastCity.ERRAND) == Quests.Stage.ACTIVE)
-	main._past_site("errand")
+	main._past_site(PastCity.ERRAND)
 	check("...and its stair goes down to the under-streets", main._area == "past_cellars" and not main._past_map.visible)
 	var package: QuestPackage = Packages.find("past_delivery")
 	check("the lower ward's door is there, guarded", "past_delivery" in main._map.packages and main._map.events.values().has(package.events[0]) and main._map.fight_groups.values().any(func(g): return g == package.fight))
@@ -99,12 +99,14 @@ func _initialize() -> void:
 	check("...but the errand is failed for good", Quests.has_flag(camp, PastCity.ERRAND, "failed") and Quests.stage(camp, PastCity.ERRAND) == Quests.Stage.RESOLVED)
 	check("...and what you found down there is lost", party.supplies.count(ration) == rations + 1 and party.supplies.gold == gold_before)
 	check("...and it counts as a treatment", past["carried"] == 1 and past["treatments"] == 2)
+	check("...and a rescue never leaves a lasting gift open", not past["gift"])
+	check("the errand settled, the city moves on to chapter 2", past["chapter"] == 2 and main._past_map._intro.text.contains("Wounded defenders"), main._past_map._intro.text)
 	check("the map says what happened", main._past_map.visible and main._past_map._intro.text.contains("carried you up"), main._past_map._intro.text)
 
 	# --- The errand, done (asked again of a fresh record) --------------------------------
 	camp.quests.erase(PastCity.ERRAND)
-	main._past_site("errand")
-	main._past_site("errand")
+	main._past_site(PastCity.ERRAND)
+	main._past_site(PastCity.ERRAND)
 	var door: RoomEvent = package.events[0]
 	main._room_events.resolve(party, door.choices[0], 0)
 	check("handing over the medicine marks it delivered", Quests.has_flag(camp, PastCity.ERRAND, "delivered"))
@@ -113,6 +115,85 @@ func _initialize() -> void:
 	await process_frame
 	check("back on the Square, the healer thanks and pays you", Quests.has_flag(camp, PastCity.ERRAND, "done") and party.supplies.gold == purse + PastCity.ERRAND_REWARD)
 	check("...and the place is back where you came up", main._party.cell == main._exit_to("past_cellars"))
+
+	# --- Chapter 2 (2026-12-03) -------------------------------------------------------
+	var sites: Array = PastCity.sites(camp, party)
+	var ids: Array = sites.map(func(s): return s["id"])
+	check("chapter 2: the stall sells only food and dressings", ids.has("buy:1") and not ids.has("buy:2"), ids)
+	gold = party.supplies.gold
+	main._past_site("buy:2")
+	check("...and won't sell oil through the back door", party.supplies.gold == gold)
+	check("chapter 2 offers the outer ward's defence and the clinic", ids.has(PastCity.DEFENCE) and ids.has(PastCity.CLINIC))
+	check("the errand opened a lasting gift", past["gift"] and ids.has("gift:0"))
+	var strong: Companion = party.members[0]
+	var bonus_before: int = strong.hp_bonus
+	var max_before: int = strong.effective_max_health()
+	var size: int = PastCity.gift_size(camp)
+	main._past_site("gift:0")
+	check("the gift makes a hero stronger for good", strong.hp_bonus == bonus_before + size and strong.effective_max_health() == max_before + size and not past["gift"], [size, strong.effective_max_health()])
+	main._past_site("gift:1")
+	check("...once per story mission", party.members[1].hp_bonus == 0 or not past["gift"])
+	past["treatments"] = 9
+	check("the more the relic is used, the bigger the next gift", PastCity.gift_size(camp) > 1)
+	check("a mission's stair is barred until it's taken", PastCity.barred_stair(camp, "past_breach") != "")
+
+	# H03: beyond the barricade, escorted back, then the triage.
+	main._past_site(PastCity.DEFENCE)
+	check("the sergeant's request becomes a quest", Quests.stage(camp, PastCity.DEFENCE) == Quests.Stage.ACTIVE and PastCity.barred_stair(camp, "past_breach") == "")
+	main._past_site(PastCity.DEFENCE)
+	check("...and goes down beyond the barricade", main._area == "past_breach")
+	var cellar: RoomEvent = Packages.find("past_defenders").events[0]
+	check("the cut-off cellar is there, guarded", main._map.events.values().has(cellar) and main._map.fight_groups.values().any(func(g): return g == Packages.find("past_defenders").fight))
+	main._room_events.resolve(party, cellar.choices[0], 0)
+	main._past_after_event()
+	check("the defenders get up and follow", past["escort"].size() == 2 and main._escort_label.text.begins_with("Defenders:"), main._escort_label.text)
+	var state = load("res://scripts/combat_state.gd").new(party, [load("res://data/enemies/unfolding.tres")] as Array[EnemyType])
+	state.escort = camp.builders + past["escort"]
+	check("in a fight they huddle behind, where blows can find them", state.escort.size() == 2)
+	past["escort"][0]["health"] = 0
+	var after: Dictionary = PastCity.escort_after_fight(camp)
+	check("a fallen defender is gone, the other still follows", after["fallen"].size() == 1 and past["escort"].size() == 1 and after["note"] == "")
+	check("with one alive, climbing up is success, not leaving them", PastCity.objective_met(camp, PastCity.DEFENCE))
+	main._go_to_area("past", main.Arrival.FROM_BELOW, "past_breach")
+	await process_frame
+	check("back on the Square the orderlies take them in first", Quests.has_flag(camp, PastCity.DEFENCE, "rescued") and main._past_map._intro.text.contains("defenders first"), main._past_map._intro.text)
+	ids = PastCity.sites(camp, party).map(func(s): return s["id"])
+	check("...and the girl outside waits on your choice", ids.has("triage:triage") and ids.has("triage:gave") and ids.has("triage:paid"))
+	main._past_site("triage:gave")
+	check("giving her your place resolves it, and spends the mission's gift", Quests.stage(camp, PastCity.DEFENCE) == Quests.Stage.RESOLVED and past["ward"] == "gave" and not past["gift"])
+
+	# H04: the clinic, abandoned (one attempt).
+	main._past_site(PastCity.CLINIC)
+	main._past_site(PastCity.CLINIC)
+	check("the clinic's fitting goes down to the infirmary waterworks", main._area == "past_clinic")
+	var junction: RoomEvent = Packages.find("past_junction").events[0]
+	check("the capped junction is there, with a look, a connection and a gold choice", main._map.events.values().has(junction) and junction.choices.size() == 3 and junction.choices[0].investigation and junction.choices[2].gold_cost == PastCity.CLINIC_FUND)
+	check("climbing back up before it's done counts as leaving", PastCity.mission_in(camp, "past_clinic") == PastCity.CLINIC and not PastCity.objective_met(camp, PastCity.CLINIC))
+	party.supplies.add(ration, 1)
+	var kept: int = party.supplies.count(ration)
+	main._past_note = PastCity.abandon(camp, PastCity.CLINIC)
+	main._go_to_area("past", main.Arrival.FROM_BELOW, "past_clinic")
+	await process_frame
+	check("abandoned: the clinic stays capped for good", Quests.has_flag(camp, PastCity.CLINIC, "abandoned") and Quests.stage(camp, PastCity.CLINIC) == Quests.Stage.RESOLVED)
+	check("...but you keep what you found", party.supplies.count(ration) == kept)
+	check("...and the next gift still opens", past["gift"])
+	check("both chapter 2 missions settled: chapter 3's card", past["chapter"] == 3 and main._past_map._intro.text.contains("checkpoints"), main._past_map._intro.text)
+	check("the stairs back down are barred again", PastCity.barred_stair(camp, "past_clinic") != "" and PastCity.barred_stair(camp, "past_breach") != "")
+
+	# The other outcomes, asked of fresh records.
+	camp.quests.erase(PastCity.CLINIC)
+	Quests.set_stage(camp, PastCity.CLINIC, Quests.Stage.ACTIVE)
+	Quests.set_flag(camp, PastCity.CLINIC, "connected")
+	check("connecting the clinic settles it on the Square", PastCity.settle(camp, "past_clinic")["note"].contains("basins run warm") and Quests.has_flag(camp, PastCity.CLINIC, "done"))
+	camp.quests.erase(PastCity.DEFENCE)
+	Quests.set_stage(camp, PastCity.DEFENCE, Quests.Stage.ACTIVE)
+	Quests.set_flag(camp, PastCity.DEFENCE, "found")
+	PastCity.start_escort(camp)
+	for d in past["escort"]:
+		d["health"] = 0
+	after = PastCity.escort_after_fight(camp)
+	check("if every defender falls, the mission is lost", after["note"] != "" and Quests.has_flag(camp, PastCity.DEFENCE, "failed"))
+	check("...and the patrol holds the barricade instead", PastCity.sites(camp, party).any(func(s): return s["id"] == "patrol" and s["title"] == "The barricade"))
 
 	# --- The dead stay dead ---------------------------------------------------------------
 	var fallen: Companion = party.members[2]

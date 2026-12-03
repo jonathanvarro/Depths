@@ -64,9 +64,10 @@ Templates > Download and Install; already installed on the owner's PC).
   owner's last descent to the sleeping god. Story missions in the past are one
   attempt each (done / abandoned / beaten). Not built.
 
-- **Past city chapter 2 (proposal, 2026-12-03):** `docs/past-city-chapter-two.md`
+- **Past city chapter 2 (built 2026-12-03):** `docs/past-city-chapter-two.md`
   designs H03–H06 (First losses, the donor reveal, the lasting Sanctuary gift).
-  Not built; waits for the owner's decisions listed at its end.
+  Built: `scripts/past_city.gd` (gift, one-attempt missions, chapters), areas
+  `past_breach`/`past_clinic`; check `tools/past_city_check.gd`. H05–H06 not built.
 
 - **Approved story, 2026-12-02:** `docs/approved-relic-story.md` is the current
   narrative handoff (#305/#122); it supersedes conflicting earlier portal/relic
