@@ -1,0 +1,19 @@
+[gd_scene load_steps=4 format=3]
+[ext_resource type="Script" path="res://art/dressing/waterworks-3d-v1/waterworks.gd" id="script"]
+[ext_resource type="PackedScene" path="res://art/dressing/waterworks-3d-v1/dripping-channel.glb" id="model"]
+[ext_resource type="SpriteFrames" path="res://art/effects/ambient-v1/drip.tres" id="drip"]
+[node name="dripping-channel" type="Node3D"]
+script = ExtResource("script")
+metadata/art_issue = 166
+metadata/mount = "wall-centre"
+[node name="Model" parent="." instance=ExtResource("model")]
+[node name="Drip" type="AnimatedSprite3D" parent="."]
+position = Vector3(0, -0.95, 0.22)
+pixel_size = 0.006
+billboard = 2
+shaded = false
+texture_filter = 0
+cast_shadow = 0
+modulate = Color(1, 1, 1, 0.85)
+sprite_frames = ExtResource("drip")
+animation = &"loop"

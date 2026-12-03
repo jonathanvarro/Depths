@@ -1,0 +1,45 @@
+{
+  "source": "Authored in Blender by tools/galleries_props_3d/build.py after the #166 waterworks paintings (art/dressing/waterworks-v1); the silted lamp reuses art/dressing/mine-refined-v2/lantern-standing.",
+  "runtime": "Opaque shared worked-props-v2 materials over vertex colour; drip is the existing ambient effect; static.",
+  "assets": [
+    {
+      "id": "dripping-channel",
+      "model": "res://art/dressing/waterworks-3d-v1/dripping-channel.glb",
+      "triangles": 324,
+      "surfaces": [
+        "Stone",
+        "Iron"
+      ],
+      "min": [
+        -0.20000000298023224,
+        -0.7799999713897705,
+        -0.0
+      ],
+      "max": [
+        0.20000000298023224,
+        0.800000011920929,
+        0.25999999046325684
+      ],
+      "sha256": "1ac61893fcb5e11eb4038ef1e3faf885aed3040b699be4358ca529580fc80abd"
+    },
+    {
+      "id": "silt-mound",
+      "model": "res://art/dressing/waterworks-3d-v1/silt-mound.glb",
+      "triangles": 378,
+      "surfaces": [
+        "Stone"
+      ],
+      "min": [
+        -0.3100000023841858,
+        0.0,
+        -0.25999999046325684
+      ],
+      "max": [
+        0.3100000023841858,
+        0.12999999523162842,
+        0.25999999046325684
+      ],
+      "sha256": "171d9dae665d1f226dc765a26b3d656e99496c0c25c3b2141fc4c0d5591f843c"
+    }
+  ]
+}

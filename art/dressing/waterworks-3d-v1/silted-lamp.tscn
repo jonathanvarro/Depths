@@ -1,0 +1,12 @@
+[gd_scene load_steps=4 format=3]
+[ext_resource type="Script" path="res://art/dressing/waterworks-3d-v1/waterworks.gd" id="script"]
+[ext_resource type="PackedScene" path="res://art/dressing/waterworks-3d-v1/silt-mound.glb" id="model"]
+[ext_resource type="PackedScene" path="res://art/dressing/mine-refined-v2/lantern-standing.tscn" id="lantern"]
+[node name="silted-lamp" type="Node3D"]
+script = ExtResource("script")
+metadata/art_issue = 166
+metadata/mount = "floor"
+[node name="Model" parent="." instance=ExtResource("model")]
+[node name="Lantern" parent="." instance=ExtResource("lantern")]
+transform = Transform3D(0.1503, -0.8529, 0.5, 0.9848, 0.1736, 0, -0.0868, 0.4924, 0.866, 0.17, 0.07, -0.1)
+lit = false

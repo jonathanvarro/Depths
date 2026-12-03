@@ -84,6 +84,11 @@ Templates > Download and Install; already installed on the owner's PC).
   report `docs/texture-sharpness-audit.md`. ChatGPT's surface brief is
   `docs/painted-surfaces-brief.md`. Don't add new 64/128 px sharp surfaces.
 
+- Galleries waterworks in 3D (Claude, 2026-12-02): `art/dressing/waterworks-3d-v1` dripping
+  channel (ambient drip, still in still mode) and silted lamp (mine lantern tipped in a silt
+  mound), used by `galleries.gd`. Built by `tools/galleries_props_3d/build.py`; check
+  `tools/galleries_props_3d/check.gd`; see `docs/galleries-waterworks-3d.md`.
+
 - City wall carvings in 3D (Claude, 2026-12-02): `art/dressing/city-carvings-v1` relief
   fragment, lamp niche and inscription band are height-field stone from their #139 paintings
   (`tools/city_carvings_3d/textures.py` then `build.py`), used by `city_dressing.gd`;

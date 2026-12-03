@@ -13,6 +13,12 @@ Format:
 
 ---
 
+## 2026-12-02 – Claude (Galleries waterworks in 3D)
+- Did: the Galleries' flat dripping channels and silted lamps are 3D (`art/dressing/waterworks-3d-v1`): a stone conduit with iron straps and a spout (existing drip effect, paused in still mode) and the mine lantern tipped in a silt mound. Built in Blender (`tools/galleries_props_3d/build.py`); `galleries.gd` uses them, same placement.
+- Checks: `tools/galleries_props_3d/check.gd` 23 pass with native captures (`build/local-galleries-props-v1/captures`); symbols, descent_finish, area_network pass.
+- Next: owner looks. Last flat scenery: the Reservoir's painted water-edge insets (needs an owner call). Then creature models, starting with the Executioner.
+- Watch out: the art library registry doesn't list this set, the carvings or the goblin props yet.
+
 ## 2026-12-02 – Claude (City wall carvings in 3D)
 - Did: the Buried City/Infirmary/past city's flat wall carvings (relief fragment, lamp niche, inscription band) are now shallow 3D stone in `art/dressing/city-carvings-v1`, built as height fields from their own paintings (`tools/city_carvings_3d/textures.py`, then Blender `build.py`); `city_dressing.gd` uses them. Same placement and odds.
 - Checks: `tools/city_carvings_3d/check.gd` 36 pass with native captures (`build/local-city-carvings-v1/captures`); city, city_temple, past_city and city_props_3d checks pass.

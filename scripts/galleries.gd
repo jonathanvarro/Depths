@@ -40,12 +40,12 @@ const WATER_EDGE_ODDS := 3
 ## The galleries' waterworks dressing (#166; docs/waterworks-art.md): wall
 ## pieces with the centre height each needs, and the dead lamp on dry floor.
 const WATERWORKS := {
-	"dripping-channel": [preload("res://art/dressing/waterworks-v1/dripping-channel.tscn"), 1.23],
+	"dripping-channel": [preload("res://art/dressing/waterworks-3d-v1/dripping-channel.tscn"), 1.23],  # 3D (2026-12-02)
 	# The 3D pipe and gutter (#246) mount at 1.2 m on the real wall face.
 	"broken-pipe": [preload("res://art/props/fortress-waterworks-3d-v1/broken-pipe.tscn"), 1.2],
 	"wall-gutter": [preload("res://art/props/fortress-waterworks-3d-v1/wall-gutter.tscn"), 1.2],
 }
-const SILTED_LAMP := preload("res://art/dressing/waterworks-v1/silted-lamp.tscn")
+const SILTED_LAMP := preload("res://art/dressing/waterworks-3d-v1/silted-lamp.tscn")  # 3D: the mine lantern tipped in silt
 ## Bigger waterworks pieces standing against a room wall (#345, art/props/buried-city-v1): a seized
 ## shutoff valve and a silt-choked culvert mouth. Rooms only: a 1 m deep culvert would crowd a
 ## corridor. Looks only; the sluice and flow gate stay the working machinery.
