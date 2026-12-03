@@ -78,13 +78,66 @@ for r in mapping['regions']:
     regions.append((facing, up, right, box_bounds(box, r['project']), r['rect']))
 bm = bmesh.new(); bm.from_mesh(me)
 uv = bm.loops.layers.uv.verify()
+OCCLUSION = spec['atlas'].get('occlusion', False)
+if OCCLUSION:
+    # A face takes the view it faces most that can see it: with side paintings, the arm hides the
+    # flank behind it, which would otherwise get the arm's colours. A face no view sees keeps the
+    # one it faces most.
+    from mathutils.bvhtree import BVHTree
+    bm.faces.ensure_lookup_table(); tree = BVHTree.FromBMesh(bm); eps = 0.002 * spec['height']
+seen_by = {'blocked': 0}
 for fc in bm.faces:
-    best = max(range(len(regions)), key=lambda i: (fc.normal.dot(regions[i][0]), -i))
+    order = sorted(range(len(regions)), key=lambda i: (-fc.normal.dot(regions[i][0]), i))
+    best = order[0]
+    if OCCLUSION:
+        c = fc.calc_center_median()
+        for i in order:
+            if fc.normal.dot(regions[i][0]) < 0.05: break
+            if tree.ray_cast(c + fc.normal * eps, regions[i][0])[0] is None:
+                if i != best: seen_by['blocked'] += 1
+                best = i; break
     _, up, right, (u0, u1, v0, v1), (rx, ry, rw, rh) = regions[best]
     for loop in fc.loops:
         u = loop.vert.co.dot(right); v = loop.vert.co.dot(up)
         loop[uv].uv = atlas_uv(rx + (u - u0) / (u1 - u0) * rw, ry + (v1 - v) / (v1 - v0) * rh)
 
+
+if OCCLUSION: print('OCCLUSION', seen_by['blocked'], 'of', len(bm.faces), 'faces take a view that sees them, not the one they face most', flush=True)
+if spec.get('testbed_colours'):
+    # Testbed only: the raw shape carries the true colours. Each face's painted colour (the atlas at
+    # its UV centre) against the true colour there, by area; "between" are faces no painting faces
+    # squarely (at most 0.8 of the way), where a missing view shows.
+    import numpy as np
+    from mathutils.kdtree import KDTree
+    bpy.ops.import_scene.gltf(filepath=str(ROOT / spec['raw']))
+    truth = next(o for o in bpy.context.selected_objects if o.type == 'MESH')
+    ca = truth.data.color_attributes[0]; tm = truth.matrix_world
+    tcol = [None] * len(truth.data.vertices)           # per vertex, whichever domain the import used
+    if ca.domain == 'CORNER':
+        for l in truth.data.loops: tcol[l.vertex_index] = ca.data[l.index].color[:3]
+    else:
+        for v in truth.data.vertices: tcol[v.index] = ca.data[v.index].color[:3]
+    kd = KDTree(len(truth.data.vertices))
+    for v in truth.data.vertices: kd.insert(tm @ v.co, v.index)
+    kd.balance()
+    ti = bpy.data.images.load(str(OUT / mapping['image']))
+    px = np.array(ti.pixels[:]).reshape(ti.size[1], ti.size[0], 4)
+    lin = lambda c: [x / 12.92 if x <= 0.04045 else ((x + .055) / 1.055) ** 2.4 for x in c]   # image is sRGB, colour attribute linear
+    err_all = err_between = area_all = area_between = far = err_sq = area_sq = 0.0; halves = [[0.0, 0.0], [0.0, 0.0]]
+    for fc in bm.faces:
+        u = sum(l[uv].uv.x for l in fc.loops) / len(fc.loops); v = sum(l[uv].uv.y for l in fc.loops) / len(fc.loops)
+        got = lin(px[min(ti.size[1] - 1, max(0, int(v * ti.size[1]))), min(ti.size[0] - 1, max(0, int(u * ti.size[0])))][:3])
+        hit = kd.find(fc.calc_center_median()); want = tcol[hit[1]]; far = max(far, hit[2])
+        e = sum((a - b) ** 2 for a, b in zip(got, want)) ** .5; a_ = fc.calc_area()
+        err_all += e * a_; area_all += a_
+        h_ = halves[fc.calc_center_median().x < 0]; h_[0] += e * a_; h_[1] += a_   # its left (+X), its right
+        if max(fc.normal.dot(r[0]) for r in regions) < 0.8: err_between += e * a_; area_between += a_
+        else:
+            err_sq += e * a_; area_sq += a_
+    print('COLOURS error %.4f overall, %.4f square-on, %.4f between views (%.0f%% of the surface), its left half %.4f, right half %.4f; truth up to %.3f m away'
+          % (err_all / area_all, err_sq / max(area_sq, 1e-9), err_between / max(area_between, 1e-9), 100 * area_between / area_all,
+             halves[0][0] / halves[0][1], halves[1][0] / halves[1][1], far), flush=True)
+    bpy.data.objects.remove(truth)
 
 # ---- Carried things, in the shape's frame (before the shift). ----
 props = []          # (spec, set of BMVerts, info)

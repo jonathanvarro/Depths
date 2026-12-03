@@ -21,8 +21,12 @@
   "size": [2048, 1024],
   "regions": [
    {"name": "front", "painting": "art/source/creature-remake-v1/{ID}/body-front.png", "camera": "front", "rect": [0, 0, 640, 1024]},
-   {"name": "back", "painting": "art/source/creature-remake-v1/{ID}/body-back.png", "camera": "back", "rect": [640, 0, 640, 1024]}
+   {"name": "back", "painting": "art/source/creature-remake-v1/{ID}/body-back.png", "camera": "back", "rect": [640, 0, 640, 1024]},
+   {"name": "left", "painting": "art/source/creature-remake-v1/{ID}/body-side.png", "camera": "left", "rect": [1280, 0, 320, 1024]},
+   {"name": "right", "from": "left", "camera": "right", "project": "left", "rect": [1280, 0, 320, 1024]}
   ],
+  "occlusion": true,
+  "_sides": "body-side.png is the goblin's left flank, face to the canvas's left. The right flank shares its pixels (projected from the left, so it is mirrored). occlusion: a face takes the view that can see it (the arm hides the ribs in a side painting).",
   "_fit": "Without a fit, atlas.py finds it from the raw silhouette. If the body painting shows less than the raw shape (a prop fused on), measure it against views/<view>-body.png and write \"fit\" in, as for the Executioner's back."
  },
  "props": {PROPS}

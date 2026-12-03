@@ -19,6 +19,8 @@ def setup_scene(mode='silhouette'):
         sh.light = 'FLAT'; sh.color_type = 'TEXTURE'
     elif mode == 'vertex':
         sh.light = 'STUDIO'; sh.color_type = 'VERTEX'
+    elif mode == 'vertex_flat':          # unlit true colours (testbed colour score)
+        sh.light = 'FLAT'; sh.color_type = 'VERTEX'
     sc.render.resolution_percentage = 100
     return sc
 

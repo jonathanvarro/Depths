@@ -13,6 +13,17 @@ Format:
 
 ---
 
+## 2026-12-03 – Claude (side paintings for bipeds, #356)
+- Did: the owner found the goblin rough from the side. Made the pipeline ready for a third, side painting. See `docs/creatures-v2-pipeline.md`, "Side paintings for bipeds".
+  - `build.py` `"occlusion": true`: a face takes the painting that can actually see it.
+  - `templates/goblin.json`: left flank from `body-side.png`; the right flank reuses it mirrored.
+  - Testbed: flat-lit stand-ins, colours that change front to back, a colour-error score, variants `sides` / `mirror` / `occlusion`.
+  - Measured: sides with occlusion cut the error where no painting faces squarely by about 30%; sides without occlusion make it worse.
+- Next: ChatGPT paints `body-side.png` (left flank, face to the canvas's left, same pose) for the goblin, guard and archer. Then I rebuild the goblin from the shape step with the template's regions and convert the guard and archer.
+- Watch out:
+  - ChatGPT's edit to `docs/creature-remake-brief.md` (side view now standard) and its guard/archer files are uncommitted and left out.
+  - TripoSG still makes the shape from the front painting alone; the side helps choose the seed and colours the sides, but doesn't shape them directly.
+
 ## 2026-12-03 – Claude (base goblin converted and live, #356)
 - Did: the base goblin built from the owner-approved front/back, knife and buckler paintings by the creatures_v2 route; live in `data/enemies/goblin.tres`. See `docs/creatures-v2-pipeline.md`, "Goblin: converted".
   - 3,655 of 3,800 triangles; overlap 91% front / 89% back; `check.gd` 41; the game checks pass.

@@ -150,7 +150,8 @@ def build_kits(base, work):
         spec = copy.deepcopy(base)
         spec.update(id=f'testbed-biped-{kit}', name=f'testbed-biped-{kit}', title=f'Testbed biped ({kit} kit)', role=role,
                     work=f'build/local-creatures-v2/testbed-biped-{kit}', out=f'build/local-creatures-v2/testbed-biped-{kit}/out',
-                    shared_shape=base['work'])
+                    shared_shape=base['work'],
+                    max_tris=base['budget'] + 1000)   # props on the shared body cut for one club: kits test the prop route, not the budget
         spec['props'] = []; spec['testbed_props'] = {}
         seen = {}
         for name, bone, mount in props:

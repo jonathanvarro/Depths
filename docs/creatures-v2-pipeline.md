@@ -306,3 +306,47 @@ Pipeline changes:
   rebuilds byte-identically.
 - Checks after the switch: animation_smooth, clip_reset (57 models), enemy_models, framing,
   fortress, named_elites, map_fights, rows, encounter_save, monsters: all pass.
+
+## Side paintings for bipeds (2026-12-03)
+
+The owner found the first goblin rough from the side: with only front and back paintings, every
+face that points sideways (the side of the head, the ears, the flanks) is coloured by a front or
+back painting seen edge-on, so it stretches. Bipeds now get a third painting, `body-side.png`:
+the **left** flank (face to the canvas's left), in the same pose. The brief records the owner's
+decision.
+
+How it is used (`templates/goblin.json`):
+- `left` region from `body-side.png` (atlas 1280–1600 × 1024); `right` reads the same pixels,
+  projected from the left (`"from": "left", "project": "left"`, same rect), so the right flank is
+  its mirror. Props pack into the remaining 448 px strip.
+- `"occlusion": true` (build.py): a face takes the view it faces most **that can see it** (a ray
+  from the face towards that painting hits nothing). In a side painting the arm hides the ribs;
+  without this, the ribs get the arm's colours. A face no painting sees keeps the one it faces most.
+  Off by default, so earlier builds (the Executioner, the rats) are unchanged; it prints
+  `OCCLUSION n of m faces ...`.
+- The side silhouette is compared too, so the TripoSG seed can be picked by the side overlap as
+  well (TripoSG itself still sees only the front).
+
+Measured on the biped testbed (`run.py --testbed biped [sides|mirror] [occlusion]`). The testbed
+now paints flat-lit stand-ins and its colours change front to back as well as up and down; with
+`testbed_colours` build.py prints the error between each face's painted colour and the true
+colour (RGB distance, linear, area-weighted):
+
+| Paintings | Between views | Overall | Its left half |
+|---|---|---|---|
+| front, back | 0.030 | 0.026 | 0.031 |
+| + left and right, no occlusion | 0.046 | 0.050 | |
+| + left and right, occlusion | **0.021** | **0.025** | 0.029 |
+| + left shared as the right (template), occlusion | | | **0.027** |
+
+The template's mirrored right half scores 0.087 only because the testbed's right side is painted
+25% darker on purpose; a goblin is near-symmetric. The testbed's colour pattern is plainer than a
+real goblin's side (no ears, no vest edge), so the gain on a real painting should be larger.
+
+Also: the testbed's club and the goblin kits sit on a body cut for the full budget, so their
+specs set `prop_reserve` 40 and `max_tris` (budget + 1,000); all seven kits still rebuild every
+prop within 5 mm. The Executioner rebuilds byte-identically.
+
+Next: the goblin's `body-side.png` (and one for every goblin, including the approved guard and
+archer). Then rebuild the goblin from the shape step with the template's regions.
+

@@ -54,7 +54,8 @@
      1024
     ]
    }
-  ]
+  ],
+  "_sides": "When body-side.png (left flank, face to the canvas's left) is approved: add the template's 'left' and 'right' regions and \"occlusion\": true (templates/goblin.json), and rerun from shape, picking the seed by the side overlap too."
  },
  "props": [
   {

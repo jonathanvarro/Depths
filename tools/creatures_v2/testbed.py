@@ -20,12 +20,15 @@ from common import ROOT, blender_args, box_bounds, work_dir
 from blendlib import render_ortho, only_visible
 
 FAMILY = blender_args()[0]
+VARIANT = blender_args()[1:]          # biped: "sides" adds left and right paintings, "mirror" the left only (shared), "occlusion" skips blocked views
+SUFFIX = ''.join('-' + v for v in VARIANT)
 fam = importlib.import_module('families.' + FAMILY)
 BOX = {'biped': (0.80, 0.42, 1.26), 'quadruped': (0.34, 1.0, 0.41), 'octopod': (1.4, 1.3, 0.5)}[FAMILY]   # W, D, H
 ROLE = {'biped': 'all', 'quadruped': 'rat', 'octopod': 'all'}[FAMILY]
 W, D, H = BOX
-spec = {'id': 'testbed-' + FAMILY, 'name': 'testbed-' + FAMILY, 'title': 'Testbed ' + FAMILY, 'family': FAMILY, 'role': ROLE,
-        'work': f'build/local-creatures-v2/testbed-{FAMILY}', 'out': f'build/local-creatures-v2/testbed-{FAMILY}/out',
+spec = {'id': 'testbed-' + FAMILY + SUFFIX, 'name': 'testbed-' + FAMILY + SUFFIX, 'title': 'Testbed ' + FAMILY + SUFFIX, 'family': FAMILY, 'role': ROLE,
+        'work': f'build/local-creatures-v2/testbed-{FAMILY}{SUFFIX}', 'out': f'build/local-creatures-v2/testbed-{FAMILY}{SUFFIX}/out',
+        'testbed_colours': True, 'prop_reserve': 40,
         'height': H, 'budget': 4000, 'source': f'Testbed stand-in for the {FAMILY} family (#356); not game art.'}
 work = work_dir(spec)
 spec['raw'] = str((work / 'raw.glb').relative_to(ROOT).as_posix())
@@ -112,7 +115,7 @@ if painted:                                    # the same normalisation, so the 
 xs = [v.co.x for v in me.vertices]; ys = [v.co.y for v in me.vertices]
 box = [[min(xs), min(ys), 0.0], [max(xs), max(ys), H]]
 
-# Colours: one hue per body part, stripes across height, darker on the creature's right.
+# Colours: one hue per body part, shifting front to back, stripes across height, darker on the creature's right.
 segs = [(n, fit(h) - Vector((cx, cy, z0)), fit(t) - Vector((cx, cy, z0))) for n, (h, t, _) in fam.BONES.items() if n in fam.THICK]
 for i, (n, a, b) in enumerate(segs):
     segs[i] = (n, (a * s), (b * s))
@@ -130,6 +133,7 @@ for m_ in [me] + ([painted.data] if painted else []):
     for v in m_.vertices:
         n = min(segs, key=lambda sg: seg_dist(v.co, sg[1], sg[2]))[0]
         hue = (hash(n.split('.')[0]) % 997) / 997.0
+        hue = (hue + 0.12 * math.sin(v.co.y / H * 30)) % 1.0     # changes front to back too, as a real body's sides do
         stripe = 0.78 + 0.22 * math.sin(v.co.z / H * 40)
         side = 0.75 if v.co.x < 0 else 1.0
         r, g, b = colorsys.hsv_to_rgb(hue, 0.55, 0.85 * stripe * side)
@@ -148,7 +152,10 @@ def project_px(q, cam, covered, px):
 # ---- Stand-in paintings: off-centre, margins, the family's views. ----
 regions = []
 truth = {}
-for cam, fname in fam.PAINTINGS.items():
+PAINTINGS = dict(fam.PAINTINGS)
+if 'sides' in VARIANT: PAINTINGS.update({'left': 'body-left.png', 'right': 'body-right.png'})
+if 'mirror' in VARIANT: PAINTINGS['left'] = 'body-left.png'      # the goblin template's way: one flank, shared
+for cam, fname in PAINTINGS.items():
     u0, u1, v0, v1 = box_bounds(box, cam)
     du, dv = u1 - u0, v1 - v0
     size = (1024, 1536) if dv > du else (1536, 1024)
@@ -157,7 +164,8 @@ for cam, fname in fam.PAINTINGS.items():
     cu = (u0 + u1) / 2 - 0.04 * cw; cv = (v0 + v1) / 2 + 0.03 * ch   # nudged off-centre
     bounds = [cu - cw / 2, cu + cw / 2, cv - ch / 2, cv + ch / 2]
     only_visible([painted or obj])
-    covered, px = render_ortho(cam, bounds, None, work / fname, mode='vertex', size=size)
+    # Flat-lit, so a painted colour is the true colour and build.py's colour score measures only the projection.
+    covered, px = render_ortho(cam, bounds, None, work / fname, mode='vertex_flat', size=size)
     if cam == 'left' and tail_line:          # the tail as someone would trace it: a few rough points
         rough = [tail_line[i] for i in (0, 6, 14, 22, 30, 40, 50, len(tail_line) - 1)]
         jit = [(1.5, -2), (-2, 1), (2, 2), (-1, -2), (2, 1), (-2, 2), (1, -1), (0, 0)]
@@ -173,7 +181,11 @@ for cam, fname in fam.PAINTINGS.items():
 if FAMILY == 'quadruped':
     regions.append({'name': 'right', 'from': 'left', 'camera': 'right', 'mirror': True})
     regions.append({'name': 'bottom', 'from': 'top', 'camera': 'bottom', 'project': 'top', 'blur': 4, 'dark': 0.6})
-spec['atlas'] = {'size': [1024, 1024], 'regions': regions}
+if 'mirror' in VARIANT:          # as templates/goblin.json: the right flank reads the left's pixels, projected from the left
+    for r in regions:
+        if r['name'] == 'left': r['rect'] = [800, 0, 224, 1024]
+    regions.append({'name': 'right', 'from': 'left', 'camera': 'right', 'project': 'left', 'rect': [800, 0, 224, 1024]})
+spec['atlas'] = {'size': [1024, 1024], 'regions': regions, 'occlusion': 'occlusion' in VARIANT}
 spec['testbed_true_fit'] = truth
 
 # ---- A separately painted carried thing: a club for the biped's right hand. ----
@@ -204,7 +216,7 @@ if FAMILY == 'biped':
     bpy.data.objects.remove(club)
     # The goblin kits: every prop kind, each on its own stand-in painting (testbed_props.py).
     from testbed_props import build_kits
-    spec['kits'] = build_kits(spec, work)
+    if not VARIANT: spec['kits'] = build_kits(spec, work)
 
 (work / 'spec.json').write_text(json.dumps(spec, indent=1))
 print('TESTBED', FAMILY, 'box', [[round(a, 3) for a in c] for c in box], 'faces', len(me.polygons), 'true fits', truth, flush=True)

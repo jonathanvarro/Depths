@@ -153,6 +153,9 @@ Templates > Download and Install; already installed on the owner's PC).
   back, knife and buckler paintings, bound in `data/enemies/goblin.tres`. Specs can set
   `prop_reserve` (shape keeps triangles for props) and builds over budget now fail (`max_tris`).
   Pipeline doc "Goblin: converted". The other eight goblins wait for paintings.
+  Bipeds take a third painting, the left flank (`body-side.png`); `templates/goblin.json` shares
+  it as the mirrored right, and `"occlusion": true` stops the arm's colours landing on the ribs.
+  Measured on the testbed: pipeline doc "Side paintings for bipeds". The live goblin waits for its.
 
 - The Executioner in 3D (Claude, 2026-12-02): his own skinned model from the approved #339
   painting, `art/enemies/executioner-v1` (TripoSG shape, axe rebuilt, colours from the painting,
