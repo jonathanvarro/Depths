@@ -13,6 +13,10 @@ Format:
 
 ---
 
+## 2026-12-02 – Claude (goblin lineup sheet deleted)
+- Did: at the owner's request, deleted `art/concepts/fortress-goblins-v1/fortress-lineup.png`, the 2026-11-11 sheet generated from the signed references. The README and generation record note the deletion (hash kept). Rebuilt the art library catalogue, which also picks up the sets added since its last build.
+- Watch out: the current Goblin King painting (`art/source/fortress-king-v1`) used that sheet as one of its inputs. The King is redone from a new original painting in wave 2 of #356.
+
 ## 2026-12-02 – Claude (creature remake: issue #356, signed references deleted)
 - Did:
   - opened #356 to track the three waves (rats, goblins, spiders);

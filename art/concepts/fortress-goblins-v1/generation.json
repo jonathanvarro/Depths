@@ -43,5 +43,6 @@
       "status": "used",
       "sha256": "8c4c0315a1022310d8a2cf5a82f4995f1fd182037e11948e9ee6036dc09b2845"
     }
-  ]
+  ],
+  "deleted": "2026-12-02, owner: the output was generated from signed third-party references; file removed (hash kept)"
 }

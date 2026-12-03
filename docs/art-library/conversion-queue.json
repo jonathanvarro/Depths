@@ -407,72 +407,6 @@
     "retention": "Keep source, state variants and build inputs; alias does not authorize deletion."
   },
   {
-    "id": "dressing/waterworks-v1/dripping-channel",
-    "name": "Dripping channel",
-    "category": "dressing",
-    "regions": [
-      "Drowned Galleries",
-      "Black Reservoir"
-    ],
-    "status": "current_2d",
-    "format": "2D",
-    "scene": "art/dressing/waterworks-v1/dripping-channel.tscn",
-    "models": [],
-    "aliases": [],
-    "manifest": null,
-    "thumbnail": "art/dressing/waterworks-v1/dripping-channel.png",
-    "thumbnail_role": "Painting / texture reference",
-    "source": null,
-    "approval": "Current binding is not a separate concept approval",
-    "action": "review",
-    "priority": 90,
-    "notes": "",
-    "evidence": [
-      "scripts/galleries.gd"
-    ],
-    "active_paths": [
-      "art/dressing/waterworks-v1/dripping-channel.tscn"
-    ],
-    "binding_state": "canonical_referenced",
-    "dynamic_evidence": [
-      "scripts/fungal_dressing.gd"
-    ],
-    "retention": "Keep source, state variants and build inputs; alias does not authorize deletion."
-  },
-  {
-    "id": "dressing/cave-v2/empty-lamp-niche",
-    "name": "Empty lamp niche",
-    "category": "dressing",
-    "regions": [
-      "Shared / review"
-    ],
-    "status": "current_2d",
-    "format": "2D",
-    "scene": "art/dressing/cave-v2/empty-lamp-niche.tscn",
-    "models": [],
-    "aliases": [],
-    "manifest": "art/dressing/cave-v2/catalog.json",
-    "thumbnail": "art/dressing/cave-v2/empty-lamp-niche.png",
-    "thumbnail_role": "Painting / texture reference",
-    "source": null,
-    "approval": "Current binding is not a separate concept approval",
-    "action": "review",
-    "priority": 90,
-    "notes": "",
-    "evidence": [
-      "scripts/city_dressing.gd"
-    ],
-    "active_paths": [
-      "art/dressing/cave-v2/empty-lamp-niche.tscn"
-    ],
-    "binding_state": "canonical_referenced",
-    "dynamic_evidence": [
-      "scripts/city_dressing.gd",
-      "scripts/fungal_dressing.gd"
-    ],
-    "retention": "Keep source, state variants and build inputs; alias does not authorize deletion."
-  },
-  {
     "id": "dressing/landmarks-v1/fallen-banner",
     "name": "Fallen banner",
     "category": "dressing",
@@ -572,70 +506,6 @@
     "retention": "Keep source, state variants and build inputs; alias does not authorize deletion."
   },
   {
-    "id": "dressing/cave-v1/goblin-litter",
-    "name": "Goblin litter",
-    "category": "dressing",
-    "regions": [
-      "Shared / review"
-    ],
-    "status": "current_2d",
-    "format": "2D",
-    "scene": "art/dressing/cave-v1/goblin-litter.tscn",
-    "models": [],
-    "aliases": [],
-    "manifest": "art/dressing/cave-v1/catalog.json",
-    "thumbnail": "art/dressing/cave-v1/goblin-litter.png",
-    "thumbnail_role": "Painting / texture reference",
-    "source": null,
-    "approval": "Current binding is not a separate concept approval",
-    "action": "review",
-    "priority": 90,
-    "notes": "",
-    "evidence": [
-      "scripts/dressing.gd"
-    ],
-    "active_paths": [
-      "art/dressing/cave-v1/goblin-litter.tscn"
-    ],
-    "binding_state": "canonical_referenced",
-    "dynamic_evidence": [
-      "scripts/dressing.gd",
-      "scripts/fungal_dressing.gd"
-    ],
-    "retention": "Keep source, state variants and build inputs; alias does not authorize deletion."
-  },
-  {
-    "id": "props/fortress-v1/goblin-mark",
-    "name": "Goblin mark",
-    "category": "props",
-    "regions": [
-      "Goblin Fortress"
-    ],
-    "status": "current_2d",
-    "format": "2D",
-    "scene": "art/props/fortress-v1/goblin-mark.tscn",
-    "models": [],
-    "aliases": [],
-    "manifest": null,
-    "thumbnail": "art/props/fortress-v1/goblin-mark.png",
-    "thumbnail_role": "Painting / texture reference",
-    "source": null,
-    "approval": "Current binding is not a separate concept approval",
-    "action": "review",
-    "priority": 90,
-    "notes": "",
-    "evidence": [
-      "scripts/landmarks.gd",
-      "scripts/main.gd"
-    ],
-    "active_paths": [
-      "art/props/fortress-v1/goblin-mark.tscn"
-    ],
-    "binding_state": "canonical_referenced",
-    "dynamic_evidence": [],
-    "retention": "Keep source, state variants and build inputs; alias does not authorize deletion."
-  },
-  {
     "id": "props/cave-events-v1/goblin-stash",
     "name": "Goblin stash",
     "category": "props",
@@ -663,72 +533,6 @@
     ],
     "binding_state": "canonical_referenced",
     "dynamic_evidence": [],
-    "retention": "Keep source, state variants and build inputs; alias does not authorize deletion."
-  },
-  {
-    "id": "dressing/cave-v1/hanging-trophies",
-    "name": "Hanging trophies",
-    "category": "dressing",
-    "regions": [
-      "Shared / review"
-    ],
-    "status": "current_2d",
-    "format": "2D",
-    "scene": "art/dressing/cave-v1/hanging-trophies.tscn",
-    "models": [],
-    "aliases": [],
-    "manifest": "art/dressing/cave-v1/catalog.json",
-    "thumbnail": "art/dressing/cave-v1/hanging-trophies.png",
-    "thumbnail_role": "Painting / texture reference",
-    "source": null,
-    "approval": "Current binding is not a separate concept approval",
-    "action": "review",
-    "priority": 90,
-    "notes": "",
-    "evidence": [
-      "scripts/dressing.gd"
-    ],
-    "active_paths": [
-      "art/dressing/cave-v1/hanging-trophies.tscn"
-    ],
-    "binding_state": "canonical_referenced",
-    "dynamic_evidence": [
-      "scripts/dressing.gd",
-      "scripts/fungal_dressing.gd"
-    ],
-    "retention": "Keep source, state variants and build inputs; alias does not authorize deletion."
-  },
-  {
-    "id": "dressing/cave-v2/inscription-band",
-    "name": "Inscription band",
-    "category": "dressing",
-    "regions": [
-      "Shared / review"
-    ],
-    "status": "current_2d",
-    "format": "2D",
-    "scene": "art/dressing/cave-v2/inscription-band.tscn",
-    "models": [],
-    "aliases": [],
-    "manifest": "art/dressing/cave-v2/catalog.json",
-    "thumbnail": "art/dressing/cave-v2/inscription-band.png",
-    "thumbnail_role": "Painting / texture reference",
-    "source": null,
-    "approval": "Current binding is not a separate concept approval",
-    "action": "review",
-    "priority": 90,
-    "notes": "",
-    "evidence": [
-      "scripts/city_dressing.gd"
-    ],
-    "active_paths": [
-      "art/dressing/cave-v2/inscription-band.tscn"
-    ],
-    "binding_state": "canonical_referenced",
-    "dynamic_evidence": [
-      "scripts/city_dressing.gd",
-      "scripts/fungal_dressing.gd"
-    ],
     "retention": "Keep source, state variants and build inputs; alias does not authorize deletion."
   },
   {
@@ -822,39 +626,6 @@
     "retention": "Keep source, state variants and build inputs; alias does not authorize deletion."
   },
   {
-    "id": "dressing/cave-v2/relief-fragment",
-    "name": "Relief fragment",
-    "category": "dressing",
-    "regions": [
-      "Shared / review"
-    ],
-    "status": "current_2d",
-    "format": "2D",
-    "scene": "art/dressing/cave-v2/relief-fragment.tscn",
-    "models": [],
-    "aliases": [],
-    "manifest": "art/dressing/cave-v2/catalog.json",
-    "thumbnail": "art/dressing/cave-v2/relief-fragment.png",
-    "thumbnail_role": "Painting / texture reference",
-    "source": null,
-    "approval": "Current binding is not a separate concept approval",
-    "action": "review",
-    "priority": 90,
-    "notes": "",
-    "evidence": [
-      "scripts/city_dressing.gd"
-    ],
-    "active_paths": [
-      "art/dressing/cave-v2/relief-fragment.tscn"
-    ],
-    "binding_state": "canonical_referenced",
-    "dynamic_evidence": [
-      "scripts/city_dressing.gd",
-      "scripts/fungal_dressing.gd"
-    ],
-    "retention": "Keep source, state variants and build inputs; alias does not authorize deletion."
-  },
-  {
     "id": "dressing/landmarks-v1/root-curtain-a",
     "name": "Root curtain a",
     "category": "dressing",
@@ -917,39 +688,6 @@
     "dynamic_evidence": [
       "scripts/fungal_dressing.gd",
       "scripts/landmarks.gd"
-    ],
-    "retention": "Keep source, state variants and build inputs; alias does not authorize deletion."
-  },
-  {
-    "id": "dressing/waterworks-v1/silted-lamp",
-    "name": "Silted lamp",
-    "category": "dressing",
-    "regions": [
-      "Drowned Galleries",
-      "Black Reservoir"
-    ],
-    "status": "current_2d",
-    "format": "2D",
-    "scene": "art/dressing/waterworks-v1/silted-lamp.tscn",
-    "models": [],
-    "aliases": [],
-    "manifest": null,
-    "thumbnail": "art/dressing/waterworks-v1/silted-lamp.png",
-    "thumbnail_role": "Painting / texture reference",
-    "source": null,
-    "approval": "Current binding is not a separate concept approval",
-    "action": "review",
-    "priority": 90,
-    "notes": "",
-    "evidence": [
-      "scripts/galleries.gd"
-    ],
-    "active_paths": [
-      "art/dressing/waterworks-v1/silted-lamp.tscn"
-    ],
-    "binding_state": "canonical_referenced",
-    "dynamic_evidence": [
-      "scripts/fungal_dressing.gd"
     ],
     "retention": "Keep source, state variants and build inputs; alias does not authorize deletion."
   },

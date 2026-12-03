@@ -58,8 +58,8 @@ Existing direction to keep:
   physically plausible.
 
 **New paintings must be original.** Use the written descriptions only. Never use a
-third-party picture, or the 2026-11-11 lineup sheet made from them, as an image input. The
-signed references were deleted on 2026-12-02 at the owner's request; they were only ever
+third-party picture as an image input. At the owner's request, the signed November references
+and the 2026-11-11 lineup sheet made from them were deleted on 2026-12-02; they were only ever
 meant as broad inspiration.
 
 ## What each painting must be

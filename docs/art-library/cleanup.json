@@ -2077,7 +2077,6 @@
           "scripts/fungal_dressing.gd"
         ],
         "art/dressing/cave-v2/floor-fungus.png": [
-          "scripts/city_dressing.gd",
           "scripts/fungal_dressing.gd"
         ]
       }
@@ -2545,7 +2544,6 @@
       },
       "dynamic_prefix_consumers": {
         "art/dressing/cave-v2/stranger-mark-ink.png": [
-          "scripts/city_dressing.gd",
           "scripts/fungal_dressing.gd"
         ],
         "art/source/cave-dressing-v2/native/stranger-mark-ink.png": []
