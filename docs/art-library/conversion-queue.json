@@ -49,15 +49,15 @@
     ],
     "status": "concept",
     "format": "Original transparent character painting",
-    "source": "art/source/court-vampires-v2/pale-warden.png",
-    "thumbnail": "art/source/court-vampires-v2/pale-warden.png",
+    "source": "art/source/court-warden-v4/pale-warden.png",
+    "thumbnail": "art/source/court-warden-v4/pale-warden.png",
     "thumbnail_role": "Concept proposal, not a model",
-    "manifest": "art/source/court-vampires-v2/generation.json",
-    "review": "art/concepts/court-vampires-v2/inspector.html",
-    "approval": "Owner has not accepted v2 direction; hold further Warden design work pending owner thought",
+    "manifest": "art/source/court-warden-v4/generation.json",
+    "review": "art/concepts/court-warden-v4/inspector.html",
+    "approval": "New Warden concept proposal; owner review pending",
     "action": "review",
     "priority": 20,
-    "notes": "#352 A1 v2 imperfect renewal proposal. Owner found v1 too perfect; v1 sources/gallery retained unchanged. See docs/court-vampires-imperfect-renewal.md."
+    "notes": "#352 A1 new withered human-like Warden direction commissioned. New painting approval pending; earlier Warden variants retained unchanged. No model approval. docs/court-warden-withered.md."
   },
   {
     "id": "jail.execution.sharp-v2.05-false-king",

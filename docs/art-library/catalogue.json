@@ -357,15 +357,15 @@
       ],
       "status": "concept",
       "format": "Original transparent character painting",
-      "source": "art/source/court-vampires-v2/pale-warden.png",
-      "thumbnail": "art/source/court-vampires-v2/pale-warden.png",
+      "source": "art/source/court-warden-v4/pale-warden.png",
+      "thumbnail": "art/source/court-warden-v4/pale-warden.png",
       "thumbnail_role": "Concept proposal, not a model",
-      "manifest": "art/source/court-vampires-v2/generation.json",
-      "review": "art/concepts/court-vampires-v2/inspector.html",
-      "approval": "Owner has not accepted v2 direction; hold further Warden design work pending owner thought",
+      "manifest": "art/source/court-warden-v4/generation.json",
+      "review": "art/concepts/court-warden-v4/inspector.html",
+      "approval": "New Warden concept proposal; owner review pending",
       "action": "review",
       "priority": 20,
-      "notes": "#352 A1 v2 imperfect renewal proposal. Owner found v1 too perfect; v1 sources/gallery retained unchanged. See docs/court-vampires-imperfect-renewal.md."
+      "notes": "#352 A1 new withered human-like Warden direction commissioned. New painting approval pending; earlier Warden variants retained unchanged. No model approval. docs/court-warden-withered.md."
     },
     {
       "id": "hollows.shelfbound",
@@ -17811,6 +17811,58 @@
       "retention": "Keep until curated reconciliation."
     },
     {
+      "id": "concepts/court-warden-v4",
+      "name": "Court warden",
+      "category": "concepts",
+      "regions": [
+        "Shared / review"
+      ],
+      "status": "review",
+      "format": "Library",
+      "scene": null,
+      "models": [],
+      "aliases": [],
+      "thumbnail": null,
+      "thumbnail_role": "Library sample",
+      "source": null,
+      "review": "art/concepts/court-warden-v4/inspector.html",
+      "manifest": null,
+      "files": 2,
+      "bytes": 5623,
+      "action": "none",
+      "priority": 100,
+      "notes": "Browse the existing kit; a reference scan does not establish approval or obsolescence.",
+      "evidence": [],
+      "approval": "See selected concepts and provenance in the linked kit.",
+      "retention": "Keep until curated reconciliation."
+    },
+    {
+      "id": "source/court-warden-v4",
+      "name": "Court warden",
+      "category": "source",
+      "regions": [
+        "Shared / review"
+      ],
+      "status": "source",
+      "format": "Library",
+      "scene": null,
+      "models": [],
+      "aliases": [],
+      "thumbnail": "art/source/court-warden-v4/pale-warden.png",
+      "thumbnail_role": "Library sample",
+      "source": "art/source/court-warden-v4",
+      "review": null,
+      "manifest": "art/source/court-warden-v4/generation.json",
+      "files": 4,
+      "bytes": 1937899,
+      "action": "none",
+      "priority": 100,
+      "notes": "Retained production inputs.",
+      "evidence": [],
+      "approval": "See selected concepts and provenance in the linked kit.",
+      "retention": "Keep until curated reconciliation."
+    },
+    {
       "id": "symbols/crest-v1",
       "name": "Crest",
       "category": "symbols",
@@ -23645,8 +23697,8 @@
     }
   ],
   "summary": {
-    "tracked_art_files": 8811,
-    "tracked_art_bytes": 1587027712,
+    "tracked_art_files": 8817,
+    "tracked_art_bytes": 1588971234,
     "world_scene_files": 539,
     "scene_objects_after_aliases": 470,
     "status_counts": {
@@ -23655,8 +23707,8 @@
       "current_2d": 35,
       "current_3d": 260,
       "current_art": 71,
-      "review": 291,
-      "source": 100
+      "review": 292,
+      "source": 101
     },
     "conversion_queue": 45,
     "tracked_3d_exports": 371

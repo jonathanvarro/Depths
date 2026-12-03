@@ -1,0 +1,51 @@
+{
+  "tool": "built-in image_gen",
+  "issue": 352,
+  "status": "Withered human-like Warden concept proposal; owner approval pending; earlier Warden concepts retained",
+  "assets": [
+    {
+      "id": "pale-warden",
+      "name": "The Pale Warden",
+      "role": "Withered former Court officer",
+      "anchors": "Sunken human face; carefully arranged worn mantle; habitual clasp gesture",
+      "prompt": "Paint ONE original full-body Pale Warden concept for Depths, gritty ancient fantasy. Image 1 is an EARLIER REJECTED direction: retain only old Court officer identity, bronze/charcoal/ivory/oxblood palette and recognisable bronze mantle clasp. REMOVE its mutated body, swollen arm, exposed regrowth, erased half-face and youthful physique entirely. Image 2 is facial MOOD ONLY: hollow hunger, exhaustion, severe judgement, recognise the person beneath centuries. Do not copy its exact face, high collar or modern coat. He was a significant proud officer in the ancient Court; his life prolonged 500-800 years in darkness. Now a withered husk of former pride, compassion gone, recognisably human yet frighteningly hungry. Adult masculine man, visibly aged and skeletal but anatomically coherent: narrow wasted torso and limbs, bony hands of normal matching size, long drawn face with deeply sunken cheeks beneath sharp cheekbones, intact dry skin, heavily hollowed eye sockets containing small lucid dark human eyes, thin closed lips and severe exhausted expression. NO malformation, tumours, exposed ribs through holes in flesh, missing face, giant claws, enlarged limbs or gaping mouth. Sparse swept-back silver-grey hair, thinning at temples. Posture an old officer's upright spine held with effort, slightly lowered chin and assessing gaze; composed, no heroic chest thrust. One bony hand lightly touches/straightens the surviving bronze clasp near chest as a habitual gesture of pride, the other hangs clearly beside him. Clothing unmistakably antiquity-influenced Court officer, not Victorian or literal Roman uniform: old narrow fitted dark breastplate with a simple tarnished bronze border, shallow corroded shoulder fittings, plain dark worn boots, a frayed charcoal tunic and faded ivory one-shoulder mantle with trace oxblood lining. Clothing still recognisable and carefully arranged but visibly threadbare, patched using broad crude repairs, stained, abraded, some broad missing hem sections; not intact fresh finery, not a heap of shredded ribbons. Armour centuries old, pitted, verdigris in joints, dented and repaired rather than glossy. Worn formality and hollow human face carry authority. The Thrall and Noble lose their human faces; THIS WARDEN retains an identifiable human face and cold intelligence. Exactly one whole uncropped character head to both feet, centred in ONE three-quarter view with clear transparent margins, calm readable pose. Genuine transparent alpha background, no scenery, ground plane, cast shadow, pedestal, haze, glow, flames, scale figures, labels, text, insets or extra views. Clear even painterly light explaining solid form, broad readable masses and grounded muted materials for later 3D construction. Simple solid hair and cloth hems, no weapon, crown, spiked collar or ornate filigree.",
+      "reference_paths": [
+        "E:/GitHub/Depths/build/court-vampire-concepts-checkout/art/source/court-vampires-v2/pale-warden.png",
+        "C:/Users/jonat/AppData/Local/Temp/codex-clipboard-4ace6d55-7564-47b9-9ae5-b09eb62e6094.png"
+      ],
+      "generated_path": "C:\\Users\\jonat\\.codex\\generated_images\\01a14858-bf41-7241-a1a3-335ffc204971\\exec-f8f38497-2183-4699-a51f-fb2f6f427ff9.png",
+      "source": "art/source/court-warden-v4/pale-warden.png",
+      "prior_source": "art/source/court-vampires-v2/pale-warden.png",
+      "prior_generated_path": "E:/GitHub/Depths/build/court-vampire-concepts-checkout/art/source/court-vampires-v2/pale-warden.png",
+      "approval": "New Warden concept proposal; owner review pending",
+      "reference_sha256": [
+        {
+          "path": "E:/GitHub/Depths/build/court-vampire-concepts-checkout/art/source/court-vampires-v2/pale-warden.png",
+          "sha256": "d416cdeef2c51f26e7c8d389f561d43838a3c67f0876f7e5f184558a896f4af1",
+          "role": "earlier rejected Warden, costume identity only"
+        },
+        {
+          "path": "C:/Users/jonat/AppData/Local/Temp/codex-clipboard-4ace6d55-7564-47b9-9ae5-b09eb62e6094.png",
+          "sha256": "e0aae53b6d1f999bdb66b511f11559eff8bc9e1d26f72166f82ff23c6f474a17",
+          "role": "owner face mood reference, not redistributed"
+        }
+      ],
+      "sha256": "1f846b681f92dc54962577e4047e26a60298c1a448f0ae7cbc6d5e148c2e9757",
+      "prior_sha256": "d416cdeef2c51f26e7c8d389f561d43838a3c67f0876f7e5f184558a896f4af1",
+      "size": [
+        1024,
+        1536
+      ],
+      "alpha_range": [
+        0,
+        254
+      ],
+      "body_bounds_alpha_gt128": [
+        233,
+        8,
+        748,
+        1526
+      ]
+    }
+  ]
+}

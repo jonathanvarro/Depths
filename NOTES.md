@@ -13,6 +13,11 @@ Format:
 
 ---
 
+## 2026-12-02 – ChatGPT (withered Warden concept, #352 A1)
+- Did: new human-like Warden proposal: sunken hungry face, sparse grey hair, wasted coherent anatomy, worn/repaired Court dress, corroded armour and a hand at the surviving clasp. Earlier Wardens retained unchanged. Exact built-in prompt/reference/output hashes and gallery supplied.
+- Review: owner commissioned this new direction, not approved the resulting painting. Former duties/dormancy/dialogue remain proposals. Thrall/Noble unchanged, no live models/rules/saves.
+- Checks: source/hash verification, 10 gallery checks and 5 native Mobile checks / four phone-size dark-light captures pass; clean stderr/private desktop. Owner art and physical iPhone review remain. `docs/court-warden-withered.md`.
+
 ## 2026-12-02 – ChatGPT (Thrall/Noble obscured faces, #352 A1)
 - Did: two new full-body three-quarter edits with hollow eye recesses and facial structure erased by wrong renewal, keeping v2 body/clothing direction. Earlier PNGs retained unchanged; exact prompts/reference/output hashes and comparison gallery supplied.
 - Review: v2 body/clothing approval remains; v3 face approval pending. Warden stays held, with a more human-like face as the owner's intended distinction. No Warden revision or live change.

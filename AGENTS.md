@@ -59,6 +59,14 @@ Templates > Download and Install; already installed on the owner's PC).
 
 ## Project structure
 
+- #352 Warden new direction commissioned: withered, sunken hunger and lost
+  compassion with a recognisable human face; worn Court officer dress and clasp
+  gesture. New proposal `art/source/court-warden-v4`, review
+  `art/concepts/court-warden-v4/inspector.html`; exact prompt/hashes retained.
+  This supersedes the design-work hold for this commission, not owner concept or
+  model approval. Earlier Wardens retained. Read `docs/court-warden-withered.md`.
+  Thrall/Noble unchanged; no live changes.
+
 - #352 latest Thrall/Noble face review: `art/concepts/court-vampires-v3/inspector.html`.
   Two anatomical facial obscuring edits; v2 body/clothing concepts stay approved,
   v3 faces await review. Warden remains held; owner wants his more human-like
