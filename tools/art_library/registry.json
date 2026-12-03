@@ -2253,6 +2253,23 @@
       "review": "art/concepts/living-city-characters-v2/inspector.html",
       "approval": "Appearance and costume proposal; not model or live binding approval",
       "notes": "Elegance, silk and longevity; no laurels. Earlier v1 retained. Eye-mask versus eye-pigment proposals; no live changes."
+    },
+    {
+      "id": "city.character.leaf-v3.attendant",
+      "name": "Human Attendant · leaf embellishment revision",
+      "category": "characters",
+      "format": "Character concept painting",
+      "status": "concept",
+      "action": "keep_2d",
+      "regions": [
+        "Past City"
+      ],
+      "source": "art/source/living-city-characters-v3/01-human-sanctuary-attendant.png",
+      "thumbnail": "art/source/living-city-characters-v3/01-human-sanctuary-attendant.png",
+      "manifest": "art/source/living-city-characters-v3/generation.json",
+      "review": "art/concepts/living-city-characters-v3/inspector.html",
+      "approval": "Owner requested revision; final appearance approval pending. Earlier versions retained.",
+      "notes": "Owner prefers uncovered face/head, retained blue silk and botanical belt/arm/neck embellishments. V2 retained; worker unchanged. Source-only."
     }
   ],
   "deliveries": [

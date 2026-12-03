@@ -13,6 +13,10 @@ Format:
 
 ---
 
+## 2026-12-02 – ChatGPT (Attendant leafwork revision)
+- Did: v3 removes head/face jewellery, retains blue silk and adds gold belt, climbing arm ornament, light leaf collar and selective botanical embroidery per owner sample. Immutable source/edit prompt/reference hashes in art/source/living-city-characters-v3; matching concept gallery. Owner sample retained locally unchanged. Exact copy/alpha/core framing checked.
+- Next: owner review. Earlier versions and worker retained; no runtime or model change.
+
 ## 2026-12-02 – ChatGPT (silk and adornment character drafts)
 - Did: two revised full-figure concepts after owner requested elegance, silk, fragility and longevity wealth, excluding laurels/Roman motifs. Human Attendant with mask/circular head ornament; dark-elf artisan with eye pigment and smaller circle. Immutable PNGs/prompts/hashes: art/source/living-city-characters-v2; gallery in matching art/concepts folder. Original copy/alpha/core framing verified, v1 retained.
 - Next: owner concept review; modern-looking worker adjustment tool needs redesign before production. Thin jewellery/cloth remain model work. No live assignments or rules changed.

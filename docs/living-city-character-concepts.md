@@ -1,5 +1,20 @@
 # Living-city character concepts: ivory and blue
 
+## Attendant leafwork revision, 2026-12-02
+
+[Review v3](../art/concepts/living-city-characters-v3/inspector.html). Owner liked
+the silk direction but requested removal of the human Attendant's hair/face
+jewellery, retaining the blue silk and moving embellishment toward the supplied
+dress reference: belt, leafwork up arm/neck and garment embroidery. V3 keeps her
+face and palette, with an oval-fastened gold belt, asymmetric leaf collar, climbing
+arm ornament and selective botanical embroidery. No laurel/head wreath or mask.
+Final revision awaits review; v1/v2 and the dark-elf worker remain unchanged.
+Original PNG, exact built-in edit prompt and both reference hashes are retained
+under art/source/living-city-characters-v3. Supplied garment reference is archived
+locally under build/art-references/living-city-attire, not redistributed. Copy,
+alpha and complete core-silhouette checks pass. Fine ornaments remain later
+model work; no runtime/rig/native model approval is implied.
+
 ## Silk and adornment revision, 2026-12-02
 
 [Review the two v2 concepts](../art/concepts/living-city-characters-v2/inspector.html).

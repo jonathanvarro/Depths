@@ -59,6 +59,13 @@ Templates > Download and Install; already installed on the owner's PC).
 
 ## Project structure
 
+- Human Attendant v3: owner requested uncovered face/head, retained blue silk
+  and botanical belt/arm/neck embellishments closer to supplied dress sample.
+  New source proposal art/source/living-city-characters-v3; review matching
+  art/concepts folder. Awaiting owner review; v1/v2 and worker unchanged.
+  Original PNG/prompts/reference hashes retained; supplied reference archived
+  locally, not publicly redistributed. docs/living-city-character-concepts.md.
+
 - Living-city character v2 explores owner-requested silk/elegance/fragility and
   longevity wealth, with drapes but no laurels/definitively Roman motifs. Two
   source-only proposals in art/source/living-city-characters-v2; review

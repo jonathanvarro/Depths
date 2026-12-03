@@ -21,6 +21,7 @@ sources, superseded comparisons and material needing review have separate views.
 - [Living-city overview painting with proposed site overlay](concepts/living-city-overview-v1/inspector.html)
 - [Living-city characters: human Attendant and dark-elf worker](concepts/living-city-characters-v1/inspector.html)
 - [Living-city silk revision: eye mask, pigment and circular jewellery](concepts/living-city-characters-v2/inspector.html)
+- [Attendant revision: uncovered face and gold botanical embellishment](concepts/living-city-characters-v3/inspector.html)
 
 Existing game paths remain authoritative. An old version number does not mean
 the asset is unused: sprite fallbacks, state variants, masters and build inputs

@@ -20145,6 +20145,23 @@
       "retention": "Keep until curated reconciliation."
     },
     {
+      "id": "city.character.leaf-v3.attendant",
+      "name": "Human Attendant · leaf embellishment revision",
+      "category": "characters",
+      "format": "Character concept painting",
+      "status": "concept",
+      "action": "keep_2d",
+      "regions": [
+        "Past City"
+      ],
+      "source": "art/source/living-city-characters-v3/01-human-sanctuary-attendant.png",
+      "thumbnail": "art/source/living-city-characters-v3/01-human-sanctuary-attendant.png",
+      "manifest": "art/source/living-city-characters-v3/generation.json",
+      "review": "art/concepts/living-city-characters-v3/inspector.html",
+      "approval": "Owner requested revision; final appearance approval pending. Earlier versions retained.",
+      "notes": "Owner prefers uncovered face/head, retained blue silk and botanical belt/arm/neck embellishments. V2 retained; worker unchanged. Source-only."
+    },
+    {
       "id": "city.character.silk-v2.01-human-sanctuary-attendant",
       "name": "Human Sanctuary Attendant · silk revision",
       "category": "characters",
@@ -20736,6 +20753,32 @@
       "retention": "Keep until curated reconciliation."
     },
     {
+      "id": "concepts/living-city-characters-v3",
+      "name": "Living city characters",
+      "category": "concepts",
+      "regions": [
+        "Shared / review"
+      ],
+      "status": "review",
+      "format": "Library",
+      "scene": null,
+      "models": [],
+      "aliases": [],
+      "thumbnail": null,
+      "thumbnail_role": "Library sample",
+      "source": null,
+      "review": "art/concepts/living-city-characters-v3/inspector.html",
+      "manifest": null,
+      "files": 2,
+      "bytes": 3915,
+      "action": "none",
+      "priority": 100,
+      "notes": "Browse the existing kit; a reference scan does not establish approval or obsolescence.",
+      "evidence": [],
+      "approval": "See selected concepts and provenance in the linked kit.",
+      "retention": "Keep until curated reconciliation."
+    },
+    {
       "id": "source/living-city-characters-v1",
       "name": "Living city characters",
       "category": "source",
@@ -20780,6 +20823,32 @@
       "manifest": "art/source/living-city-characters-v2/generation.json",
       "files": 4,
       "bytes": 3756770,
+      "action": "none",
+      "priority": 100,
+      "notes": "Retained production inputs.",
+      "evidence": [],
+      "approval": "See selected concepts and provenance in the linked kit.",
+      "retention": "Keep until curated reconciliation."
+    },
+    {
+      "id": "source/living-city-characters-v3",
+      "name": "Living city characters",
+      "category": "source",
+      "regions": [
+        "Shared / review"
+      ],
+      "status": "source",
+      "format": "Library",
+      "scene": null,
+      "models": [],
+      "aliases": [],
+      "thumbnail": "art/source/living-city-characters-v3/01-human-sanctuary-attendant.png",
+      "thumbnail_role": "Library sample",
+      "source": "art/source/living-city-characters-v3",
+      "review": null,
+      "manifest": "art/source/living-city-characters-v3/generation.json",
+      "files": 3,
+      "bytes": 1955372,
       "action": "none",
       "priority": 100,
       "notes": "Retained production inputs.",
@@ -24444,18 +24513,18 @@
     }
   ],
   "summary": {
-    "tracked_art_files": 8875,
-    "tracked_art_bytes": 1675223548,
+    "tracked_art_files": 8880,
+    "tracked_art_bytes": 1677182835,
     "world_scene_files": 539,
     "scene_objects_after_aliases": 470,
     "status_counts": {
       "archive": 1,
-      "concept": 24,
+      "concept": 25,
       "current_2d": 35,
       "current_3d": 260,
       "current_art": 71,
-      "review": 294,
-      "source": 133
+      "review": 295,
+      "source": 134
     },
     "conversion_queue": 60,
     "tracked_3d_exports": 371
