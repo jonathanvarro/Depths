@@ -59,6 +59,12 @@ Templates > Download and Install; already installed on the owner's PC).
 
 ## Project structure
 
+- Artisan v5 explores owner-favoured Court clothing structure: white inner silk,
+  blue anatomical right-shoulder mantle/hip panel, simpler gold and work tools.
+  Blue skin retained. art/source/living-city-characters-v5 with matching review
+  gallery; new derivative awaits review. Earlier sources kept, no live changes.
+  docs/living-city-character-concepts.md.
+
 - Living-era Court representative first concept: art/source/living-court-representative-v1
   and matching concept gallery. Exploratory human male envoy, right-shoulder
   mantle, richer silk/botanical gold; owner will supply samples next. Not Warden,

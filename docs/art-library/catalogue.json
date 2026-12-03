@@ -18580,6 +18580,23 @@
       "notes": "Anatomical drape convention: women left, men right. Earlier paintings retained. Source-only."
     },
     {
+      "id": "city.character.white-base-v5.artisan",
+      "name": "Dark-elf artisan · white base revision",
+      "category": "characters",
+      "format": "Character concept painting",
+      "status": "concept",
+      "action": "keep_2d",
+      "regions": [
+        "Past City"
+      ],
+      "source": "art/source/living-city-characters-v5/02-dark-elf-artisan.png",
+      "thumbnail": "art/source/living-city-characters-v5/02-dark-elf-artisan.png",
+      "manifest": "art/source/living-city-characters-v5/generation.json",
+      "review": "art/concepts/living-city-characters-v5/inspector.html",
+      "approval": "Owner favours Court's white-base clothing structure and suggested applying it to artisan; derived artisan v5 awaits review. Court source remains a working appearance proposal, not a named identity.",
+      "notes": "Court-inspired simple white base, blue overlayer and hip panel. Earlier sources retained. No live/model changes."
+    },
+    {
       "id": "city.character.silk-v2.02-dark-elf-civic-artisan",
       "name": "Dark-elf civic artisan · silk revision",
       "category": "characters",
@@ -20839,6 +20856,32 @@
       "retention": "Keep until curated reconciliation."
     },
     {
+      "id": "concepts/living-city-characters-v5",
+      "name": "Living city characters",
+      "category": "concepts",
+      "regions": [
+        "Shared / review"
+      ],
+      "status": "review",
+      "format": "Library",
+      "scene": null,
+      "models": [],
+      "aliases": [],
+      "thumbnail": null,
+      "thumbnail_role": "Library sample",
+      "source": null,
+      "review": "art/concepts/living-city-characters-v5/inspector.html",
+      "manifest": null,
+      "files": 2,
+      "bytes": 3544,
+      "action": "none",
+      "priority": 100,
+      "notes": "Browse the existing kit; a reference scan does not establish approval or obsolescence.",
+      "evidence": [],
+      "approval": "See selected concepts and provenance in the linked kit.",
+      "retention": "Keep until curated reconciliation."
+    },
+    {
       "id": "source/living-city-characters-v1",
       "name": "Living city characters",
       "category": "source",
@@ -20935,6 +20978,32 @@
       "manifest": "art/source/living-city-characters-v4/generation.json",
       "files": 4,
       "bytes": 3731920,
+      "action": "none",
+      "priority": 100,
+      "notes": "Retained production inputs.",
+      "evidence": [],
+      "approval": "See selected concepts and provenance in the linked kit.",
+      "retention": "Keep until curated reconciliation."
+    },
+    {
+      "id": "source/living-city-characters-v5",
+      "name": "Living city characters",
+      "category": "source",
+      "regions": [
+        "Shared / review"
+      ],
+      "status": "source",
+      "format": "Library",
+      "scene": null,
+      "models": [],
+      "aliases": [],
+      "thumbnail": "art/source/living-city-characters-v5/02-dark-elf-artisan.png",
+      "thumbnail_role": "Library sample",
+      "source": "art/source/living-city-characters-v5",
+      "review": null,
+      "manifest": "art/source/living-city-characters-v5/generation.json",
+      "files": 3,
+      "bytes": 1849223,
       "action": "none",
       "priority": 100,
       "notes": "Retained production inputs.",
@@ -24806,18 +24875,18 @@
     }
   ],
   "summary": {
-    "tracked_art_files": 8901,
-    "tracked_art_bytes": 1686721780,
+    "tracked_art_files": 8906,
+    "tracked_art_bytes": 1688574547,
     "world_scene_files": 539,
     "scene_objects_after_aliases": 470,
     "status_counts": {
       "archive": 1,
-      "concept": 30,
+      "concept": 31,
       "current_2d": 35,
       "current_3d": 260,
       "current_art": 71,
-      "review": 299,
-      "source": 138
+      "review": 300,
+      "source": 139
     },
     "conversion_queue": 60,
     "tracked_3d_exports": 371

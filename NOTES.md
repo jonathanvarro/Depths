@@ -13,6 +13,9 @@ Format:
 
 ---
 
+## 2026-12-02 – ChatGPT (artisan white-base revision)
+- Owner favours the Court white-base/blue overlayer and hip-panel structure. V5 adapts it to artisan with simpler fittings, blue skin and working accessories preserved. Source/prompt/two reference hashes in art/source/living-city-characters-v5; matching gallery. Exact copy/alpha/core framing verified; owner review pending. Earlier sources retained, no runtime/model changes.
+
 ## 2026-12-02 – ChatGPT (living-era Court representative first concept)
 - Did: exploratory human male envoy in richer sapphire/ivory silk and botanical gold, anatomical right-shoulder mantle. Original PNG/prompt/reference hash and matching gallery in living-court-representative-v1. Copy/alpha/core framing verified. No named role, Warden identity, uniform, runtime or model change.
 - Next: owner samples and review before refinement.

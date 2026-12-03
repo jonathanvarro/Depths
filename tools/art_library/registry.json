@@ -2355,6 +2355,23 @@
       "review": "art/concepts/living-court-representative-v1/inspector.html",
       "approval": "First exploratory concept awaiting owner samples/review. Human male envoy is an appearance proposal, not a named ruler, Warden, final Court uniform or model approval.",
       "notes": "First proposal before owner supplies samples. No runtime/story/portrait/model changes."
+    },
+    {
+      "id": "city.character.white-base-v5.artisan",
+      "name": "Dark-elf artisan · white base revision",
+      "category": "characters",
+      "format": "Character concept painting",
+      "status": "concept",
+      "action": "keep_2d",
+      "regions": [
+        "Past City"
+      ],
+      "source": "art/source/living-city-characters-v5/02-dark-elf-artisan.png",
+      "thumbnail": "art/source/living-city-characters-v5/02-dark-elf-artisan.png",
+      "manifest": "art/source/living-city-characters-v5/generation.json",
+      "review": "art/concepts/living-city-characters-v5/inspector.html",
+      "approval": "Owner favours Court's white-base clothing structure and suggested applying it to artisan; derived artisan v5 awaits review. Court source remains a working appearance proposal, not a named identity.",
+      "notes": "Court-inspired simple white base, blue overlayer and hip panel. Earlier sources retained. No live/model changes."
     }
   ],
   "deliveries": [

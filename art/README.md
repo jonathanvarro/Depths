@@ -27,6 +27,8 @@ sources, superseded comparisons and material needing review have separate views.
 
 - [Living-era Court representative: first concept](concepts/living-court-representative-v1/inspector.html)
 
+- [Artisan revision: white base, blue mantle and hip panel](concepts/living-city-characters-v5/inspector.html)
+
 Existing game paths remain authoritative. An old version number does not mean
 the asset is unused: sprite fallbacks, state variants, masters and build inputs
 can still be needed. Use the catalogue rather than moving folders by appearance.
