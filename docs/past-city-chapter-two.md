@@ -116,6 +116,8 @@ orderlies escorting grey-faced people into the Sanctuary's side door.
 
 ## 4. H05, "Behind the Sanctuary": the reveal
 
+*Superseded 2026-12-03 by the [donor reveal design](past-city-donor-reveal.md): the mother is no longer the willing donor.*
+
 - **The way in:** the neighbour asks the party to find the mother. Or, if the party
   helped the clinic, its healer asks them to find a missing patient. Either leads to
   the Sanctuary's rear service wing (new area `past_rear_wing`, a short floor under

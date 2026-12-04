@@ -105,6 +105,9 @@ Templates > Download and Install; already installed on the owner's PC).
   Matching body-top.png also approved 2026-12-03; Claude conversion/model review next.
   Source-only, existing models/rules untouched. docs/rat-remake-source.md.
 
+- **Donor reveal (proposal, 2026-12-03):** `docs/past-city-donor-reveal.md` designs
+  H05–H06 (the rear wing, the ledger, the first informed Sanctuary choice). Not built.
+
 - **Story endings outline (2026-12-03):** `docs/story-endings-outline.md`. Endings come
   from mission outcomes, relic use and a few decisive acts; candidates include the
   owner's last descent to the sleeping god. Story missions in the past are one

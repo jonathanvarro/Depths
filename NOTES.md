@@ -13,6 +13,15 @@ Format:
 
 ---
 
+## 2026-12-03 – Claude (donor reveal designed, H05–H06, #305/#122)
+- Did: the owner asked to "Design H05–H06". `docs/past-city-donor-reveal.md` (proposal, nothing built):
+  - Willing donor Decimus the stallholder (his wife Livia asks); coerced donor Brennus from H03 (or a refugee boy).
+  - H05 rear wing: the donor rolls, the ledger with the party's own renewals, a blood-starved noble; free / expose to Father [name] / bargain.
+  - H06: the Keepers' small flow (free, half), amplified renewal (cost shown), or lodging. The renewal count feeds H08/H09 and the endings.
+  - Supersedes the chapter 2 doc's first H05–H06 sketch. Five decisions for the owner at the end.
+- Next: owner's decisions, then build.
+- Watch out: other sessions' rat-remake files were uncommitted in the working copy; left out.
+
 ## 2026-12-03 – Claude (Goblin Archer converted, #356)
 - Did: converted the archer from its approved front/back/side/bow paintings and put him in the game (`data/enemies/goblin_archer.tres`). See `docs/creatures-v2-pipeline.md`, "Goblin Archer: converted".
   - Seed 5 with the side-painting depth: front 92.1%, back 88.9%, side 92.6%; 3,879 of 4,000 triangles; `check.gd` 44 with no failures; the game checks pass.
