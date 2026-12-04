@@ -426,3 +426,37 @@ both goblin specs) fix it:
 Taking the whole head from the front and back only was tried: the second face went, but the sides
 of the head smeared. Rebuilt the goblin and the archer (no shape change: the same match scores);
 `check.gd` 41 and 44, game checks pass; the Executioner (none of these options) is unchanged.
+
+## Goblin Guard and Goblin Drummer: converted (2026-12-03)
+
+Both from their owner-approved front, back, left side and prop paintings, live in
+`data/enemies/goblin_guard.tres` and `goblin_drummer.tres` (`art/enemies/remake-v1/goblin-guard`,
+`goblin-drummer`). Surface weights and the goblin template's face settings, as the archer.
+
+| | Guard (1.43 m, helm painted on) | Drummer (1.26 m) |
+|---|---|---|
+| Seeds front/back/side | 5: 93.4/90.1/94.3 (7, 42, 2024, 123 lower) | 2024: 92.4/89.0/90.3 (5: 92.8/88.4/89.2) |
+| Triangles | 4,246 of 4,300 (props 770) | 4,249 of 4,300 (props 888) |
+| Props | shield 0.50 m across (domed plate, on hand.L); cudgel 0.55 m (rod, cap comes out round, held as the knife) | drum 0.40 m across, 0.28 m tall (lathe on the spine); one beater painting, 0.38 m, in each hand |
+| `check.gd` | 44, no failures | 44, no failures |
+
+Sizes: the briefs give none, so they were chosen for the body heights and recorded in each spec's
+`_px_per_m`.
+
+New and changed:
+- **Tilted lathe** (`atlas.py`, `build.py`): the drum was painted from above at an angle. A lathe
+  part can now take `y` [top, bottom] (rows from the walls only), `max_hw` (handles don't widen
+  the body) and `tilt_px` (each ring is read along its painted ellipse; the top cap comes from the
+  painted top skin). The drum stays upright.
+- **brace** (`families/biped.py`): the raised shield arm tipped the shield flat like a tray; the
+  wrist now turns it back to face forward (`hand.L` 95°).
+- **drum**: the hands work at the height of the drum's top skin, and the wrists roll so the
+  beaters (held like knives) point inward and come down on the skin. They had stood upright.
+  Pose angles turn about the body's axes in its standing pose: a roll of the hanging hand is a
+  turn about the vertical (Z).
+- The base goblin is rebuilt with surface weights: swinging the knife no longer drags the vest
+  and skirt (`check.gd` 41).
+
+Left for review: the drummer's forearms crumple a little at the elbows when raised; the raised beater
+passes in front of his face on the up-stroke; the drum's side handles are part of the painted wall,
+not modelled.

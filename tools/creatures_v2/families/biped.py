@@ -82,8 +82,8 @@ def clips(ctx, role):
                        'shin.R': (10, 0, 0), 'upper_arm.R': (0, -75, 0), 'upper_arm.L': (0, 70, 0)})],
     }
     extra = set(sum(ROLES.values(), [])) if role == 'all' else set(ROLES.get(role, []))
-    if 'brace' in extra:        # shield up in front, weapon cocked, low
-        B = plus(CROUCH, **{'upper_arm.L': (-75, 0, -15), 'forearm.L': (-40, 0, 0), 'upper_arm.R': (-110, 0, 0),
+    if 'brace' in extra:        # shield up in front (the wrist turns it back to face forward), weapon cocked, low
+        B = plus(CROUCH, **{'upper_arm.L': (-75, 0, -15), 'forearm.L': (-40, 0, 0), 'hand.L': (95, 0, 0), 'upper_arm.R': (-110, 0, 0),
                             'forearm.R': (-45, 0, 0), 'chest': (12, 0, 5), 'head': (-10, 0, 0)})
         out['brace'] = [(0, STAND), (6, B), (16, plus(B, chest=(10, 0, 5))), (24, STAND)]
     if 'draw' in extra:         # bow arm out, string hand back to the cheek
@@ -91,10 +91,15 @@ def clips(ctx, role):
         FULL = plus(NOCK, **{'upper_arm.R': (-85, 0, 55), 'forearm.R': (-130, 0, 0), 'head': (5, 0, 15)})
         out['draw'] = [(0, STAND), (8, NOCK), (16, FULL), (19, plus(FULL, **{'forearm.R': (-90, 0, 0)})), (24, STAND)]
     if 'drum' in extra:         # both beaters, right then left (frame 11 shows a beat)
-        UPR = {'upper_arm.R': (-60, 0, 0), 'forearm.R': (-70, 0, 0), 'upper_arm.L': (-35, 0, 0), 'forearm.L': (-50, 0, 0), 'chest': (5, 0, 0)}
-        UPL = {'upper_arm.L': (-60, 0, 0), 'forearm.L': (-70, 0, 0), 'upper_arm.R': (-35, 0, 0), 'forearm.R': (-50, 0, 0), 'chest': (5, 0, 0)}
-        HITR = plus(UPR, **{'upper_arm.R': (-35, 0, 0), 'forearm.R': (-30, 0, 0)})
-        HITL = plus(UPL, **{'upper_arm.L': (-35, 0, 0), 'forearm.L': (-30, 0, 0)})
+        # The hands work at the height of the drum's top skin (raised, then down onto it).
+        UPR = {'upper_arm.R': (-80, 0, 0), 'forearm.R': (-80, 0, 0), 'upper_arm.L': (-50, 0, 0), 'forearm.L': (-55, 0, 0), 'chest': (5, 0, 0)}
+        UPL = {'upper_arm.L': (-80, 0, 0), 'forearm.L': (-80, 0, 0), 'upper_arm.R': (-50, 0, 0), 'forearm.R': (-55, 0, 0), 'chest': (5, 0, 0)}
+        HITR = plus(UPR, **{'upper_arm.R': (-50, 0, 0), 'forearm.R': (-55, 0, 0)})
+        HITL = plus(UPL, **{'upper_arm.L': (-50, 0, 0), 'forearm.L': (-55, 0, 0)})
+        # Wrists rolled so the beaters (held like knives, pointing out of the fist) point inward and
+        # strike the skin between the hands instead of standing upright.
+        WR = {'hand.R': (0, 0, 90), 'hand.L': (0, 0, -90)}     # about the hanging hand's own length
+        UPR, UPL, HITR, HITL = (plus(P_, **WR) for P_ in (UPR, UPL, HITR, HITL))
         out['drum'] = [(0, STAND), (5, UPR), (8, HITR), (11, HITL), (14, UPR), (17, HITR), (24, STAND)]
     if 'snare' in extra:        # low throw of the snare (frame 9)
         BACK_ = plus(CROUCH, **{'upper_arm.R': (40, 0, 0), 'forearm.R': (-20, 0, 0), 'chest': (20, 0, -20)})

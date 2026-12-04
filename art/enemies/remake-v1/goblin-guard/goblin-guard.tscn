@@ -1,0 +1,15 @@
+[gd_scene load_steps=4 format=3]
+
+[ext_resource type="Script" path="res://art/enemies/creatures-v2/actor.gd" id="1"]
+[ext_resource type="Material" path="res://art/enemies/remake-v1/goblin-guard/goblin-guard.tres" id="2"]
+[ext_resource type="PackedScene" path="res://art/enemies/remake-v1/goblin-guard/goblin-guard.glb" id="3"]
+
+[node name="Goblinguard" type="Node3D"]
+script = ExtResource("1")
+palette_material = ExtResource("2")
+pose_bounds = {"attack": AABB(-0.4206, 0.0000, -0.4930, 0.9121, 1.5999, 1.2652), "brace": AABB(-0.3612, 0.0000, -0.1481, 0.8520, 1.5212, 0.7911), "fall": AABB(-0.5167, -0.0000, -1.4062, 1.0076, 1.4312, 1.8697), "hurt": AABB(-0.3612, -0.0009, -0.3493, 0.8520, 1.4321, 0.8556), "idle": AABB(-0.3612, -0.0000, -0.1547, 0.8520, 1.4312, 0.6339), "walk": AABB(-0.3612, -0.0000, -0.2674, 0.8520, 1.4313, 0.8643)}
+tag_gap = 0.12
+metadata/visual_height = 1.43
+metadata/board_tag_clearance = 0.4
+
+[node name="Model" parent="." instance=ExtResource("3")]

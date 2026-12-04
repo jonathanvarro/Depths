@@ -1,0 +1,4 @@
+{
+  "source_checks": 20,
+  "checks_cover": "Exact source copies, RGBA, near-transparent corners and complete core silhouettes; reference hashes retained. Original four owner-approved; additional side owner-approved 2026-12-03. No model tests."
+}

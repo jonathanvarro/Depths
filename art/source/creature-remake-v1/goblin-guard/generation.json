@@ -1,0 +1,170 @@
+{
+  "tool": "built-in image_gen",
+  "issue": 356,
+  "id": "goblin-guard",
+  "approval": "All five sources including side owner-approved 2026-12-03; conversion and model review remain.",
+  "assets": [
+    {
+      "id": "body-front",
+      "source": "art/source/creature-remake-v1/goblin-guard/body-front.png",
+      "generated_path": "C:\\Users\\jonat\\.codex\\generated_images\\01a14858-bf41-7241-a1a3-335ffc204971\\exec-715bbb6e-0daa-4893-bef0-8998351bb33f.png",
+      "prompt": "Create an original GOBLIN GUARD source painting for Depths #356. Reference image is our own approved base goblin: match its anatomy, dirty olive-grey skin, angular hooked nose, long broad pointed ears, deep amber eyes, wiry adult frame, sharp gritty painterly surface realism and coarse brown leather/cloth. Adapt him into a fortress guard, slightly more upright and watchful, SAME wiry species and modest musculature. Exactly ONE whole uncropped creature, straight FRONT view at eye level, orthographic-like. Neutral feet flat apart; empty open hands a hand-width away from hips, arms clear of torso. Holds NOTHING, no attached weapons or shield. Narrow dark hammered iron helmet fitted close to skull, modest tall solid blade-shaped central crest, exposed ears and eyes, simple nose guard, no horns or hair plume. Worn sleeveless brown leather jack with a few broad iron reinforcement plates at upper chest, plain belt, short simple solid cloth waist panels over knee-length coarse trousers, close forearm/ankle wraps and bare feet. Keep gear humble, functional, corroded and battered; no royal armour, spikes everywhere, dangling trophy clutter or fine fringes. Both ears, helmet crest, fingers and feet entirely within at least 6 percent transparent margin. Transparent background TRUE ALPHA, no coloured haze or painted backdrop, no floor or contact/cast shadow, no scale figures, text or labels. Even neutral diffuse illumination for colour projection, no rim light, glow, effects or dramatic shadows. Image must contain only the single empty-handed guard. Preserve plausible five-digit hands.",
+      "references": [
+        "art/source/creature-remake-v1/goblin/body-front.png"
+      ],
+      "approval": "Owner-approved source painting 2026-12-03; model review remains",
+      "sha256": "37145676f495d9d4cd72f4e1064acfa083193e91cd7138798ebcf19d7974dc4a",
+      "reference_hashes": {
+        "art/source/creature-remake-v1/goblin/body-front.png": "732cd50196ffa092671b5603e2839718b05ba26920acff16c8955e451d58fe3d"
+      },
+      "size": [
+        1024,
+        1536
+      ],
+      "alpha_range": [
+        0,
+        254
+      ],
+      "corner_alpha": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "alpha_bbox_128": [
+        136,
+        9,
+        883,
+        1518
+      ]
+    },
+    {
+      "id": "body-back",
+      "source": "art/source/creature-remake-v1/goblin-guard/body-back.png",
+      "generated_path": "C:\\Users\\jonat\\.codex\\generated_images\\01a14858-bf41-7241-a1a3-335ffc204971\\exec-7645eef2-0f39-4716-9e1c-0b727af0b311.png",
+      "prompt": "Paint the matching straight BACK view of this original goblin guard source, for Depths #356 model colour projection. Reference is the new original front painting, not third-party art. EXACT same creature, proportions, helmet crest, brown reinforced leather jack, short waist panels, knee trousers, forearm/ankle wraps and bare feet. Exactly ONE creature whole and uncropped, full rear view orthographic-like at eye level, no face or front buckle drawn on back. Feet flat apart at same ground height, arms slightly out, empty hands away from hips, preserve front stance and anatomy. Show actual back-of-head narrow hammered iron helmet with simple rear rivet bands, solid central blade crest and exposed ears. Jacket rear leather centre seam with sensible restrained iron reinforcement across upper back, no duplicate chest wrap on back. Rear belt plain with loops, matching panel hem. Actual heels/Achilles and back of fingers. Keep small wiry frame and dirty olive-grey skin. Sharp fine gritty painted realism with even neutral diffuse illumination, worn muted leather, iron and cloth, no dramatic shadows. TRUE TRANSPARENT ALPHA background, no haze, ground/contact shadow, text, labels, extra figures or extra views. Hands hold NOTHING, no shield, weapon, sling, cape or trophy clutter. Full crest, ears, fingers, heels within frame; allow generous clear margins especially above helmet. One matching rear body source only.",
+      "references": [
+        "art/source/creature-remake-v1/goblin-guard/body-front.png"
+      ],
+      "approval": "Owner-approved source painting 2026-12-03; model review remains",
+      "sha256": "cb1bb0ebf8c91616f974159aa3ce50fd3847d506f144c7e8d11a6fd2c0b10e1e",
+      "reference_hashes": {
+        "art/source/creature-remake-v1/goblin-guard/body-front.png": "37145676f495d9d4cd72f4e1064acfa083193e91cd7138798ebcf19d7974dc4a"
+      },
+      "size": [
+        1024,
+        1536
+      ],
+      "alpha_range": [
+        0,
+        254
+      ],
+      "corner_alpha": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "alpha_bbox_128": [
+        121,
+        8,
+        899,
+        1496
+      ]
+    },
+    {
+      "id": "shield",
+      "source": "art/source/creature-remake-v1/goblin-guard/shield.png",
+      "generated_path": "C:\\Users\\jonat\\.codex\\generated_images\\01a14858-bf41-7241-a1a3-335ffc204971\\exec-dcf75f0d-b833-435d-9b36-92c8a2fdd189.png",
+      "prompt": "Original single-object source painting for Depths #356 goblin guard. Sharp gritty painterly material realism, muted worn wood, brown leather, dark corroded iron. Whole uncropped object with generous 8 percent clear margins, even neutral diffuse illumination suitable for projection, TRUE transparent alpha background. No backdrop, coloured haze, floor, cast/contact shadow, text, labels, scale figures, hands, character, effects, flames, glow, extra objects or extra views. No fine dangling cords. Exactly ONE full ROUND WOODEN SHIELD, broader and larger than a buckler, straight front almost orthographic, full circular silhouette. Broad vertical irregular dark oak planks, narrow thick battered black iron rim, modest raised central iron boss with a few functional rivets. Gouges, worn edges, restrained rust and old repairs. Simple goblin fortress craft, not heraldic or royal, no spikes, skull or painted insignia. Solid readable construction. Front only; no floating detached grip.",
+      "references": [],
+      "approval": "Owner-approved source painting 2026-12-03; model review remains",
+      "sha256": "e1223879b87252a7e6096a2fe7a403c20473ea5c9b9630f27de38607e7bc606c",
+      "reference_hashes": {},
+      "size": [
+        1246,
+        1263
+      ],
+      "alpha_range": [
+        0,
+        255
+      ],
+      "corner_alpha": [
+        1,
+        0,
+        0,
+        0
+      ],
+      "alpha_bbox_128": [
+        41,
+        48,
+        1197,
+        1223
+      ]
+    },
+    {
+      "id": "cudgel",
+      "source": "art/source/creature-remake-v1/goblin-guard/cudgel.png",
+      "generated_path": "C:\\Users\\jonat\\.codex\\generated_images\\01a14858-bf41-7241-a1a3-335ffc204971\\exec-21fac291-e226-4821-8e14-bca776d11151.png",
+      "prompt": "Original single-object source painting for Depths #356 goblin guard. Sharp gritty painterly material realism, muted worn wood, brown leather, dark corroded iron. Whole uncropped object with generous 8 percent clear margins, even neutral diffuse illumination suitable for projection, TRUE transparent alpha background. No backdrop, coloured haze, floor, cast/contact shadow, text, labels, scale figures, hands, character, effects, flames, glow, extra objects or extra views. No fine dangling cords. Exactly ONE short GOBLIN GUARD CUDGEL, whole object vertical with head up and grip down, broad side view almost orthographic. Thick worn brown wooden haft with plain close leather grip, a compact heavy roughly faceted dark iron striking cap on its upper end, restrained rust and battered corners. Functional blunt club, not a sharp mace, flail, giant hammer or spiked weapon. One joined coherent object, solid simple silhouette, no loose straps or extra hardware.",
+      "references": [],
+      "approval": "Owner-approved source painting 2026-12-03; model review remains",
+      "sha256": "4e84b0ca3a442a1db128c4e861deb4e1cc3efe55208137dc7e2ce30b8cfc1183",
+      "reference_hashes": {},
+      "size": [
+        1024,
+        1536
+      ],
+      "alpha_range": [
+        0,
+        254
+      ],
+      "corner_alpha": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "alpha_bbox_128": [
+        329,
+        61,
+        676,
+        1485
+      ]
+    },
+    {
+      "id": "body-side",
+      "source": "art/source/creature-remake-v1/goblin-guard/body-side.png",
+      "generated_path": "C:\\Users\\jonat\\.codex\\generated_images\\01a14858-bf41-7241-a1a3-335ffc204971\\exec-394ee2b8-562c-4a17-858d-6cb34e2cc795.png",
+      "prompt": "Additional matching SIDE source painting of our original Goblin Guard for Depths #356. Reference is our own approved front painting: keep same wiry olive-grey adult goblin anatomy, hooked nose, pointed ears, worn brown leather sleeveless jack with corroded upper-chest/shoulder reinforcement, narrow hammered iron helmet with modest solid blade crest, nose guard and simple cheek guards, plain waist belt, waist panels, knee trousers, close forearm/ankle wraps and bare feet. Exactly ONE whole uncropped empty-handed guard, clean LEFT-FACING SIDE PROFILE, eye-level orthographic-like camera. Show true skull/helmet shell depth and crest running along top, cheek guard with ear exposed, muzzle and jaw projection, neck, torso depth, pelvis, knees, heels and feet. No invention of long horns, elaborate crest, heavy shoulder bulk or larger brute muscles. Neutral planted stance consistent with front, arms relaxed slightly clear of torso, hands EMPTY and not fused into hips. No shield, cudgel, weapon, quiver, tool or other prop held or attached. Keep same fine gritty painterly material realism and neutral even diffuse illumination for colour projection. TRUE transparent alpha, no coloured haze or backdrop, ground plane, contact/cast shadow, text, labels, scale figures, inset or extra view. Generous clear transparent margins around every extremity including crest, nose, fingers and feet. Preserve entire original design; reveal the previously unseen side construction rather than redesigning it.",
+      "references": [
+        "art/source/creature-remake-v1/goblin-guard/body-front.png"
+      ],
+      "approval": "Owner-approved side source painting 2026-12-03; model review remains",
+      "sha256": "6dcd8cf564875d7fa42000c68628eb65a177e35b944c63f9ad8db5bec95360ef",
+      "reference_hashes": {
+        "art/source/creature-remake-v1/goblin-guard/body-front.png": "37145676f495d9d4cd72f4e1064acfa083193e91cd7138798ebcf19d7974dc4a"
+      },
+      "size": [
+        1024,
+        1536
+      ],
+      "alpha_range": [
+        0,
+        254
+      ],
+      "corner_alpha": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "alpha_bbox_128": [
+        335,
+        11,
+        682,
+        1515
+      ]
+    }
+  ]
+}

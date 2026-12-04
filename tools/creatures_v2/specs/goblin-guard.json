@@ -1,0 +1,167 @@
+{
+ "id": "goblin-guard",
+ "name": "goblin-guard",
+ "title": "Goblin guard",
+ "family": "biped",
+ "role": "guard",
+ "note": "Made from tools/creatures_v2/templates/goblin.json by new_spec.py. Fill in every TODO before the first run; a prop with \"todo\": true is left out until its painting is approved and its numbers are filled in.",
+ "source": "Owner-approved paintings art/source/creature-remake-v1/goblin-guard/ -> TripoSG (local ComfyUI, seed TODO, shape only, from body-front.png) -> tools/creatures_v2 (colours from the front and back paintings, props rebuilt from their own paintings, biped rig and clips). No AI texturer.",
+ "raw": "build/local-creatures-v2/goblin-guard/raw/seed5/goblin-guard-front-input_raw.glb",
+ "work": "build/local-creatures-v2/goblin-guard",
+ "out": "art/enemies/remake-v1/goblin-guard",
+ "godot": {
+  "res_dir": "res://art/enemies/remake-v1/goblin-guard",
+  "tag_clearance": 0.4,
+  "tag_gap": 0.12
+ },
+ "height": 1.43,
+ "budget": 4300,
+ "prop_reserve": 800,
+ "weights": "surface",
+ "_weights": "Bones reach along the surface; hands painted against the body are parted from it (build.py).",
+ "raw_facing": "-Y",
+ "plant_feet": true,
+ "floor_guard": true,
+ "min_overlap": 0.85,
+ "shape": {
+  "profile": {
+   "painting": "art/source/creature-remake-v1/goblin-guard/body-side.png"
+  },
+  "_profile": "Depth from the side painting: TripoSG only sees the front.",
+  "ops": [],
+  "_ops": "TODO after the first shape run: cut away anything held that TripoSG fused to the body (see the Executioner's spec), so the props come only from their own paintings."
+ },
+ "atlas": {
+  "size": [
+   2048,
+   1024
+  ],
+  "regions": [
+   {
+    "name": "front",
+    "painting": "art/source/creature-remake-v1/goblin-guard/body-front.png",
+    "camera": "front",
+    "rect": [
+     0,
+     0,
+     640,
+     1024
+    ]
+   },
+   {
+    "name": "back",
+    "painting": "art/source/creature-remake-v1/goblin-guard/body-back.png",
+    "camera": "back",
+    "rect": [
+     640,
+     0,
+     640,
+     1024
+    ]
+   },
+   {
+    "name": "left",
+    "painting": "art/source/creature-remake-v1/goblin-guard/body-side.png",
+    "camera": "left",
+    "rect": [
+     1280,
+     0,
+     320,
+     1024
+    ]
+   },
+   {
+    "name": "right",
+    "from": "left",
+    "camera": "right",
+    "project": "left",
+    "rect": [
+     1280,
+     0,
+     320,
+     1024
+    ]
+   }
+  ],
+  "occlusion": true,
+  "prefer": {
+   "front": 0.3,
+   "back": 0.15
+  },
+  "_prefer": "The front painting holds the face: a side painting's profile on the cheeks made a second face.",
+  "smooth": 3,
+  "normal_radius": 0.03,
+  "occlusion_below": 0.76,
+  "face": {
+   "below": 0.76,
+   "depth": 0.4,
+   "prefer": {
+    "front": 0.6
+   }
+  },
+  "_face": "The front of the head favours the front painting: around 45 degrees the side painting's profile eye showed beside the front eye as a second face.",
+  "_occlusion_below": "Only below the neck: the nose hid the cheeks from the front, which then took the side painting's profile.",
+  "_sides": "body-side.png is the goblin's left flank, face to the canvas's left. The right flank shares its pixels (projected from the left, so it is mirrored). occlusion: a face takes the view that can see it (the arm hides the ribs in a side painting).",
+  "_fit": "Without a fit, atlas.py finds it from the raw silhouette. If the body painting shows less than the raw shape (a prop fused on), measure it against views/<view>-body.png and write \"fit\" in, as for the Executioner's back."
+ },
+ "props": [
+  {
+   "name": "shield",
+   "painting": "art/source/creature-remake-v1/goblin-guard/shield.png",
+   "px_per_m": 2302,
+   "mount": {
+    "bone": "hand.L",
+    "grip_px": [
+     618,
+     635
+    ]
+   },
+   "parts": [
+    {
+     "kind": "plate",
+     "poly": "alpha",
+     "thickness": 0.016,
+     "bulge": 0.045
+    }
+   ],
+   "_px_per_m": "1,151 px across taken as 0.50 m: a round shield a third of the guard's height.",
+   "_grip": "the boss, the fist behind it"
+  },
+  {
+   "name": "cudgel",
+   "painting": "art/source/creature-remake-v1/goblin-guard/cudgel.png",
+   "px_per_m": 2600,
+   "mount": {
+    "bone": "hand.R",
+    "grip_px": [
+     502,
+     1150
+    ],
+    "turn": [
+     90,
+     90,
+     0
+    ],
+    "_turn": "As the knife: painted head-up, turned to point forward out of the fist."
+   },
+   "parts": [
+    {
+     "kind": "rod",
+     "from": [
+      497,
+      1480
+     ],
+     "to": [
+      515,
+      66
+     ],
+     "radius": "alpha",
+     "rings": 16,
+     "strip": 24,
+     "_": "butt to the top of the iron cap; the cap comes out round"
+    }
+   ],
+   "_px_per_m": "1,423 px long taken as 0.55 m; the leather grip (about 420 px) is then 0.16 m, a fist and a bit."
+  }
+ ]
+}

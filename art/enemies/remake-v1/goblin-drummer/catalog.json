@@ -1,0 +1,72 @@
+{
+  "source": "Owner-approved paintings art/source/creature-remake-v1/goblin-drummer/ -> TripoSG (local ComfyUI, seed TODO, shape only, from body-front.png) -> tools/creatures_v2 (colours from the front and back paintings, props rebuilt from their own paintings, biped rig and clips). No AI texturer.",
+  "pipeline": "tools/creatures_v2 (spec tools/creatures_v2/specs/goblin-drummer.json)",
+  "runtime": "One skinned mesh, one opaque material (goblin-drummer.tres, 2048x1024 painted atlas); +Z front, feet at y=0.",
+  "model": "res://art/enemies/remake-v1/goblin-drummer/goblin-drummer.glb",
+  "family": "biped",
+  "role": "drummer",
+  "triangles": 4249,
+  "bones": 23,
+  "height_m": 1.26,
+  "fps": 24,
+  "held": [],
+  "clips": {
+    "idle": 2.0,
+    "walk": 1.0,
+    "attack": 0.75,
+    "hurt": 0.5,
+    "fall": 1.083,
+    "drum": 1.0
+  },
+  "sha256": "da2a3ccdb6c604e181265e51faf542f4573c246c715893b3cfcb40262a154681",
+  "pose_bounds": {
+    "idle": [
+      -0.3193,
+      -0.0,
+      -0.1943,
+      0.6387,
+      1.26,
+      0.5952
+    ],
+    "walk": [
+      -0.3197,
+      -0.0,
+      -0.245,
+      0.6392,
+      1.2618,
+      0.7253
+    ],
+    "attack": [
+      -0.3703,
+      0.0,
+      -0.3884,
+      0.6918,
+      1.4045,
+      1.0237
+    ],
+    "hurt": [
+      -0.3193,
+      -0.0004,
+      -0.3378,
+      0.6387,
+      1.2603,
+      0.7387
+    ],
+    "fall": [
+      -0.3193,
+      -0.0,
+      -1.2352,
+      0.6533,
+      1.26,
+      1.636
+    ],
+    "drum": [
+      -0.3193,
+      -0.0,
+      -0.1943,
+      0.6387,
+      1.262,
+      0.6718
+    ]
+  }
+}

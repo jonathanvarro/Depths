@@ -268,24 +268,31 @@ for p, pm in zip(props_of(spec), mapping['props']):
             # Turned round the painting's vertical axis: front half as painted, back half mirrored.
             n = part.get('sides', 12); axp = got['axis_px']; (pax, pay), k, (c0x, c0y) = got['at'], got['k'], got['crop0']
             rings = []; lf = []
+            # "tilt_px": painted from above at an angle, each ring shows as an ellipse that half-height
+            # deep: the wall facing the viewer is read that much lower in the painting, the top cap from
+            # the painted top. The lathe stays upright (a tilted painting, not a tilted drum).
+            e_ = part.get('tilt_px', 0)
             for Y, hw in got['profile']:
                 c = world(axp, Y); r = max(hw / K, .001)
                 rings.append([(bm.verts.new(c + r * (math.sin(2 * math.pi * i / n) * ex - math.cos(2 * math.pi * i / n) * en)),
-                               axp + hw * math.sin(2 * math.pi * i / n), Y) for i in range(n + 1)])
+                               axp + hw * math.sin(2 * math.pi * i / n), Y + e_ * abs(math.cos(2 * math.pi * i / n)), Y, i) for i in range(n + 1)])
             for ra, rb in zip(rings, rings[1:]):
                 for i in range(n):
                     fc = bm.faces.new([ra[i][0], rb[i][0], rb[i + 1][0], ra[i + 1][0]])
                     for loop in fc.loops:
-                        (v, X, Y) = next(t_ for t_ in ra + rb if t_[0] == loop.vert)
+                        (v, X, Y) = next(t_ for t_ in ra + rb if t_[0] == loop.vert)[:3]
                         loop[uv].uv = atlas_uv(pax + (X - c0x) * k, pay + (Y - c0y) * k)
                     lf.append(fc)
             for ring in (rings[0], rings[-1]):
-                Y = ring[0][2]; ctr = bm.verts.new(world(axp, Y))
+                Y = ring[0][3]; ctr = bm.verts.new(world(axp, Y))
                 for i in range(n):
                     fc = bm.faces.new([ring[i][0], ring[i + 1][0], ctr])
                     for loop in fc.loops:
-                        X = axp if loop.vert == ctr else next(t_[1] for t_ in ring if t_[0] == loop.vert)
-                        loop[uv].uv = atlas_uv(pax + (X - c0x) * k, pay + (Y - c0y) * k)
+                        if loop.vert == ctr: X, Yc = axp, Y
+                        else:
+                            t_ = next(t_ for t_ in ring if t_[0] == loop.vert)
+                            X, Yc = t_[1], Y + e_ * math.cos(2 * math.pi * t_[4] / n)     # the painted top ellipse
+                        loop[uv].uv = atlas_uv(pax + (X - c0x) * k, pay + (Yc - c0y) * k)
                     lf.append(fc)
                 verts.add(ctr)
             bmesh.ops.recalc_face_normals(bm, faces=lf)

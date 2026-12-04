@@ -1,0 +1,72 @@
+{
+  "source": "Owner-approved paintings art/source/creature-remake-v1/goblin-guard/ -> TripoSG (local ComfyUI, seed TODO, shape only, from body-front.png) -> tools/creatures_v2 (colours from the front and back paintings, props rebuilt from their own paintings, biped rig and clips). No AI texturer.",
+  "pipeline": "tools/creatures_v2 (spec tools/creatures_v2/specs/goblin-guard.json)",
+  "runtime": "One skinned mesh, one opaque material (goblin-guard.tres, 2048x1024 painted atlas); +Z front, feet at y=0.",
+  "model": "res://art/enemies/remake-v1/goblin-guard/goblin-guard.glb",
+  "family": "biped",
+  "role": "guard",
+  "triangles": 4246,
+  "bones": 22,
+  "height_m": 1.43,
+  "fps": 24,
+  "held": [],
+  "clips": {
+    "idle": 2.0,
+    "walk": 1.0,
+    "attack": 0.75,
+    "hurt": 0.5,
+    "fall": 1.083,
+    "brace": 1.0
+  },
+  "sha256": "ff7ff0faf1e55958e677016b3f6d7a71ec4e94842af4a1015d92107deb881d1d",
+  "pose_bounds": {
+    "idle": [
+      -0.3612,
+      -0.0,
+      -0.1547,
+      0.852,
+      1.4312,
+      0.6339
+    ],
+    "walk": [
+      -0.3612,
+      -0.0,
+      -0.2674,
+      0.852,
+      1.4313,
+      0.8643
+    ],
+    "attack": [
+      -0.4206,
+      0.0,
+      -0.493,
+      0.9121,
+      1.5999,
+      1.2652
+    ],
+    "hurt": [
+      -0.3612,
+      -0.0009,
+      -0.3493,
+      0.852,
+      1.4321,
+      0.8556
+    ],
+    "fall": [
+      -0.5167,
+      -0.0,
+      -1.4062,
+      1.0076,
+      1.4312,
+      1.8697
+    ],
+    "brace": [
+      -0.3612,
+      0.0,
+      -0.1481,
+      0.852,
+      1.5212,
+      0.7911
+    ]
+  }
+}

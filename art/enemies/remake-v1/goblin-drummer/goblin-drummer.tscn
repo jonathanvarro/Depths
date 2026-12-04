@@ -1,0 +1,15 @@
+[gd_scene load_steps=4 format=3]
+
+[ext_resource type="Script" path="res://art/enemies/creatures-v2/actor.gd" id="1"]
+[ext_resource type="Material" path="res://art/enemies/remake-v1/goblin-drummer/goblin-drummer.tres" id="2"]
+[ext_resource type="PackedScene" path="res://art/enemies/remake-v1/goblin-drummer/goblin-drummer.glb" id="3"]
+
+[node name="Goblindrummer" type="Node3D"]
+script = ExtResource("1")
+palette_material = ExtResource("2")
+pose_bounds = {"attack": AABB(-0.3703, 0.0000, -0.3884, 0.6918, 1.4045, 1.0237), "drum": AABB(-0.3193, -0.0000, -0.1943, 0.6387, 1.2620, 0.6718), "fall": AABB(-0.3193, -0.0000, -1.2352, 0.6533, 1.2600, 1.6360), "hurt": AABB(-0.3193, -0.0004, -0.3378, 0.6387, 1.2603, 0.7387), "idle": AABB(-0.3193, -0.0000, -0.1943, 0.6387, 1.2600, 0.5952), "walk": AABB(-0.3197, -0.0000, -0.2450, 0.6392, 1.2618, 0.7253)}
+tag_gap = 0.12
+metadata/visual_height = 1.26
+metadata/board_tag_clearance = 0.4
+
+[node name="Model" parent="." instance=ExtResource("3")]

@@ -1,0 +1,186 @@
+{
+  "tool": "built-in image_gen",
+  "issue": 356,
+  "id": "goblin-drummer",
+  "approval": "All five selected source paintings owner-approved 2026-12-03; conversion/model review remain.",
+  "assets": [
+    {
+      "id": "body-front",
+      "prompt": "Original GOBLIN DRUMMER source painting for Depths #356, match the supplied original approved base goblin's same wiry adult anatomy, dirty olive-grey skin, broad long pointed ears, hooked nose, deep amber eyes and sharp fine gritty painterly materials. Exactly ONE complete uncropped creature in straight FRONT view, level orthographic-like camera. Neutral feet flat apart, arms slightly out, EMPTY open five-digit hands a hand-width clear of hips; holds NOTHING. No drum, beater, weapon, shield, tool or quiver attached to body. Same short wiry family build and slight hunch, not a brute. Drummer clothing: sleeveless worn dark-brown leather vest over dirty oatmeal chest wrap, plain belt, short solid-edged cloth waist panels over knee trousers, close forearm/ankle wraps, bare rough feet. A modest faded OCHRE cloth band tied CLOSE around nearly bare scalp with no dangling tails, and a simple broad diagonal leather drum-support baldric from anatomical right shoulder to left hip, plain small fastening, fitted flat to body. The baldric is part of clothing but drum is painted separately. Upper arms free for drumming, no armour, helmet, hood, royal ornament or trophies. No elaborate fringe or loose cords. Watchful intent face, not an attack pose. Neutral even diffuse illumination for colour projection. TRUE transparent alpha background, no haze or coloured backdrop, ground plane, cast/contact shadow, text, labels, scale figures or extra views. Generous 6 percent clear margin above head and below feet and beside ears/hands; keep every tip fully within frame.",
+      "references": [
+        "art/source/creature-remake-v1/goblin/body-front.png"
+      ],
+      "generated_path": "C:\\Users\\jonat\\.codex\\generated_images\\01a14858-bf41-7241-a1a3-335ffc204971\\exec-813a9555-2131-48d7-8dc1-eed43ff1287a.png",
+      "source": "art/source/creature-remake-v1/goblin-drummer/body-front.png",
+      "approval": "Owner-approved source painting 2026-12-03; model review remains",
+      "sha256": "0797004e225d04ba5fce242a115a3feedd37ca619746edce6afe4c51d62d10cd",
+      "reference_hashes": {
+        "art/source/creature-remake-v1/goblin/body-front.png": "732cd50196ffa092671b5603e2839718b05ba26920acff16c8955e451d58fe3d"
+      },
+      "size": [
+        1024,
+        1536
+      ],
+      "alpha_range": [
+        0,
+        254
+      ],
+      "corner_alpha": [
+        0,
+        0,
+        1,
+        0
+      ],
+      "alpha_bbox_128": [
+        121,
+        21,
+        876,
+        1517
+      ]
+    },
+    {
+      "id": "body-back",
+      "prompt": "Matching source view for this original Goblin Drummer for Depths #356. Reference is our own newly painted front: same wiry adult body, olive-grey skin, pointed ears, hooked nose, sparse scalp hair, close faded ochre headband, brown sleeveless worn vest, oatmeal chest wrap, plain belt, simple waist panels over knee trousers, close forearm/ankle wraps, bare feet. Broad leather drum baldric runs from anatomical RIGHT shoulder to LEFT hip; preserve continuous logical wrap around shoulder/back to hip, no new straps or mirrored attachment. No drum, beater, weapon, tool or shield held or attached. Exactly one whole uncropped creature with neutral feet flat apart, arms slightly out, hands EMPTY and clear of hips. Fine gritty painterly surface realism, neutral even diffuse light, no dramatic shadows. True transparent alpha background, no haze, backdrop, ground plane, contact shadow, labels, extra views or figures. Generous clear margins at all extremities, do not crop head, ears, hands or feet. Straight BACK view, orthographic-like level camera. Actual back of head with short hair and headband, back of ears, vest rear centre seam, plain rear belt loops, rear hands and heels/Achilles. No face or front buckle duplicated on rear. Match front stance.",
+      "references": [
+        "art/source/creature-remake-v1/goblin-drummer/body-front.png"
+      ],
+      "generated_path": "C:\\Users\\jonat\\.codex\\generated_images\\01a14858-bf41-7241-a1a3-335ffc204971\\exec-b64eface-bdfc-4848-b73b-67b1e30a44c9.png",
+      "source": "art/source/creature-remake-v1/goblin-drummer/body-back.png",
+      "approval": "Owner-approved source painting 2026-12-03; model review remains",
+      "sha256": "5b991b908ec68d1bd9d113f26045a48d90e5da6788a9b59dd784b4b3e693191d",
+      "reference_hashes": {
+        "art/source/creature-remake-v1/goblin-drummer/body-front.png": "0797004e225d04ba5fce242a115a3feedd37ca619746edce6afe4c51d62d10cd"
+      },
+      "size": [
+        1024,
+        1536
+      ],
+      "alpha_range": [
+        0,
+        254
+      ],
+      "corner_alpha": [
+        0,
+        0,
+        1,
+        0
+      ],
+      "alpha_bbox_128": [
+        118,
+        19,
+        902,
+        1505
+      ]
+    },
+    {
+      "id": "body-side",
+      "prompt": "Correct only the leather drum baldric routing on this original goblin drummer SIDE source painting. Keep exactly the same face, body, left-facing profile, proportions, headband, clothes, hands, feet, pose, framing, light and transparent alpha. This is the creature's LEFT side. His broad strap goes over his anatomical RIGHT shoulder, which is the FAR shoulder in this view, and joins at his anatomical LEFT HIP, the NEAR hip. REMOVE the broad strap running over the NEAR shoulder/near upper chest and down the visible side: that makes the side contradict the approved front/back. The visible left shoulder and left upper side of vest should have NO broad diagonal strap across them. Only show a short joining section of baldric low down at the visible left waist/hip fastening; the long front and rear diagonals run away toward the far/right shoulder and are mostly hidden by this strict profile. Preserve small plain waist belt and vest seams. Do not add any drum, prop or attachment. One unchanged whole goblin with this strap correction only. True transparent background, no backdrop/shadows/text/extra view. Keep all extremities uncropped.",
+      "references": [
+        "art/source/creature-remake-v1/goblin-drummer/iterations/body-side-strap-trial.png"
+      ],
+      "generated_path": "C:\\Users\\jonat\\.codex\\generated_images\\01a14858-bf41-7241-a1a3-335ffc204971\\exec-7c48bbb3-daa0-4b51-bf2f-083cf0acbc5e.png",
+      "source": "art/source/creature-remake-v1/goblin-drummer/body-side.png",
+      "approval": "Owner-approved source painting 2026-12-03; model review remains",
+      "sha256": "5d296e25cdb43d7d361e9b60e29f95a901142baa2070b5f55debee2947d80ced",
+      "reference_hashes": {
+        "art/source/creature-remake-v1/goblin-drummer/iterations/body-side-strap-trial.png": "d3fe59da9005309ca0a9610683affd3671fdf79edddc2ecd6a912a7f4da09155"
+      },
+      "size": [
+        1024,
+        1536
+      ],
+      "alpha_range": [
+        0,
+        254
+      ],
+      "corner_alpha": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "alpha_bbox_128": [
+        227,
+        26,
+        671,
+        1516
+      ]
+    },
+    {
+      "id": "drum",
+      "prompt": "Original single-object fantasy game source painting for Depths goblin drummer #356. Fine gritty painterly wood, aged leather and muted coarse materials, neutral even diffuse illumination for colour projection. Exactly ONE whole uncropped object on TRUE transparent alpha, generous clear margins. No people, hands, text, labels, scale figures, extra view, detached parts, haze, backdrop, ground plane, shadows or effects. One compact squat cylindrical WAR DRUM, three-quarter view showing complete upper skin head, barrel side and bottom rim. Coarse weathered dark-brown wooden shell made of broad staves, thick circular wooden hoops, worn pale ochre hide head pulled taut, a few simple stout close leather tension straps down side, solid functional rectangular mounting loops on shell for later body baldric attachment. No long dangling strap, cords or fringe. Humble goblin craft, no skulls, spikes, emblems, metal machinery, sticks or second drum. All components joined and simple, full silhouette readable.",
+      "references": [],
+      "generated_path": "C:\\Users\\jonat\\.codex\\generated_images\\01a14858-bf41-7241-a1a3-335ffc204971\\exec-d5db026c-cfad-4673-9434-f02a29a99d9d.png",
+      "source": "art/source/creature-remake-v1/goblin-drummer/drum.png",
+      "approval": "Owner-approved source painting 2026-12-03; model review remains",
+      "sha256": "b89c96f1c12d9865dab95322c49aa2d6b4a0414091416c5b53e19613fc20116e",
+      "reference_hashes": {},
+      "size": [
+        1330,
+        1183
+      ],
+      "alpha_range": [
+        0,
+        255
+      ],
+      "corner_alpha": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "alpha_bbox_128": [
+        73,
+        44,
+        1256,
+        1136
+      ]
+    },
+    {
+      "id": "beater",
+      "prompt": "Original single-object fantasy game source painting for Depths goblin drummer #356. Fine gritty painterly wood, aged leather and muted coarse materials, neutral even diffuse illumination for colour projection. Exactly ONE whole uncropped object on TRUE transparent alpha, generous clear margins. No people, hands, text, labels, scale figures, extra view, detached parts, haze, backdrop, ground plane, shadows or effects. One short simple wooden DRUM BEATER, vertical with padded head up and grip down, flat broad side view. Stout weathered dark wood handle, modest rounded oval head wrapped tightly in worn tan leather, close binding around head neck. No dangling cord, fine fringe, ornament, second stick or drum. Solid simple silhouette suitable for a small goblin hand. One whole joined object, full head and end visible.",
+      "references": [],
+      "generated_path": "C:\\Users\\jonat\\.codex\\generated_images\\01a14858-bf41-7241-a1a3-335ffc204971\\exec-9d04b0b4-4abb-49f9-ae9e-568300a17f03.png",
+      "source": "art/source/creature-remake-v1/goblin-drummer/beater.png",
+      "approval": "Owner-approved source painting 2026-12-03; model review remains",
+      "sha256": "a729021f76a40bd242e4f71858891f905b1ff87d43a1a8bb22da76426d63b5ee",
+      "reference_hashes": {},
+      "size": [
+        1024,
+        1536
+      ],
+      "alpha_range": [
+        0,
+        254
+      ],
+      "corner_alpha": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "alpha_bbox_128": [
+        305,
+        63,
+        720,
+        1474
+      ]
+    }
+  ],
+  "iterations": [
+    {
+      "id": "body-side-strap-trial",
+      "source": "art/source/creature-remake-v1/goblin-drummer/iterations/body-side-strap-trial.png",
+      "generated_path": "C:\\Users\\jonat\\.codex\\generated_images\\01a14858-bf41-7241-a1a3-335ffc204971\\exec-52b6c886-9679-4652-96e6-762088f9ff15.png",
+      "prompt": "Matching source view for this original Goblin Drummer for Depths #356. Reference is our own newly painted front: same wiry adult body, olive-grey skin, pointed ears, hooked nose, sparse scalp hair, close faded ochre headband, brown sleeveless worn vest, oatmeal chest wrap, plain belt, simple waist panels over knee trousers, close forearm/ankle wraps, bare feet. Broad leather drum baldric runs from anatomical RIGHT shoulder to LEFT hip; preserve continuous logical wrap around shoulder/back to hip, no new straps or mirrored attachment. No drum, beater, weapon, tool or shield held or attached. Exactly one whole uncropped creature with neutral feet flat apart, arms slightly out, hands EMPTY and clear of hips. Fine gritty painterly surface realism, neutral even diffuse light, no dramatic shadows. True transparent alpha background, no haze, backdrop, ground plane, contact shadow, labels, extra views or figures. Generous clear margins at all extremities, do not crop head, ears, hands or feet. Clean LEFT-FACING SIDE PROFILE, orthographic-like level camera. Show true muzzle/nose/jaw and skull depth, ear attachment, neck, torso depth, hips, knees and feet. Keep body in profile, not front three-quarter. Near arm relaxed slightly out so torso contour remains readable; preserve natural build and slight hunch. Baldric's front crossing and rear wrap consistent with right-shoulder-to-left-hip construction.",
+      "references": [
+        "art/source/creature-remake-v1/goblin-drummer/body-front.png"
+      ],
+      "selection": "Unselected: baldric crossed near left shoulder; replaced by targeted correction.",
+      "sha256": "d3fe59da9005309ca0a9610683affd3671fdf79edddc2ecd6a912a7f4da09155",
+      "reference_hashes": {
+        "art/source/creature-remake-v1/goblin-drummer/body-front.png": "0797004e225d04ba5fce242a115a3feedd37ca619746edce6afe4c51d62d10cd"
+      }
+    }
+  ]
+}

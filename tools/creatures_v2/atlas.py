@@ -29,7 +29,8 @@ spec["props"][*]["parts"]: carried objects cut from their own paintings (see bui
      rod   {"from": [x, y], "to": [x, y], "strip": px, "radius": metres | "alpha", "rings": n}
            a round part along any painted line (a haft, a beater, a bow string); with "alpha" its
            thickness at each ring is measured across the painted outline
-     lathe {"axis_px": x (optional), "rows": n}  turned round the painting's vertical axis (a helm,
+     lathe {"axis_px": x (optional), "rows": n, "y": [top, bottom], "max_hw": px, "tilt_px": e}
+                                                turned round the painting's vertical axis (a helm,
            a drum): the outline gives the radius of each row, the painting colours the front and,
            mirrored, the back
    Any part may name its own "painting" (default: the prop's).
@@ -179,10 +180,12 @@ def lathe_profile(alpha, part):
     ys, xs = np.nonzero(alpha >= 128)
     ax_ = part.get('axis_px', (xs.min() + xs.max()) / 2)
     top, bot = int(ys.min()), int(ys.max()); n = part.get('rows', 12); prof = []
+    if 'y' in part: top, bot = part['y']            # rows from a painted range only (a tilted drum's walls)
     for i in range(n):
         Y = top + (bot - top) * i / (n - 1)
         row = np.nonzero(alpha[int(round(Y))] >= 128)[0]
         hw = (max(abs(row.max() - ax_), abs(ax_ - row.min())) + .5) if len(row) else 0.0
+        hw = min(hw, part.get('max_hw', hw))        # handles or lugs sticking out don't widen the body
         prof.append([round(float(Y), 2), round(float(hw), 2)])
     return float(ax_), prof
 

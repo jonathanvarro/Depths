@@ -13,6 +13,16 @@ Format:
 
 ---
 
+## 2026-12-03 – Claude (Goblin Guard and Drummer converted, base goblin rebuilt, #356)
+- Did: converted the Guard and the Drummer from all their approved paintings and put them in the game (`goblin_guard.tres`, `goblin_drummer.tres`). Rebuilt the base goblin with surface weights. See `docs/creatures-v2-pipeline.md`, "Goblin Guard and Goblin Drummer: converted".
+  - Guard: seed 5 (front 93.4%, back 90.1%, side 94.3%), 4,246 triangles; shield 0.50 m, cudgel 0.55 m.
+  - Drummer: seed 2024 (92.4/89.0/90.3), 4,249 triangles; drum 0.40 m, two 0.38 m beaters from one painting.
+  - `check.gd` 44 each; the base goblin 41. animation_smooth, clip_reset, enemy_models, framing, fortress, monsters, map_fights, encounter_save, named_elites and rows pass.
+  - Lathe parts now take a tilted painting (`tilt_px`, `y`, `max_hw`): the drum was painted from above.
+  - `families/biped.py`: brace turns the wrist so the shield faces forward; drum raises the hands to the skin and rolls the wrists so the beaters strike it.
+- Next: owner look and play. Trapper, Brute, Gate Captain, King and Skarn sources are arriving from ChatGPT; convert each once approved.
+- Watch out: the briefs give no prop sizes, so I chose them (recorded in each spec's `_px_per_m`). The drummer's forearms crumple a little when raised. ChatGPT's newer source files and their AGENTS/NOTES blocks are left out of this commit.
+
 ## 2026-12-03 – Claude (no second face from the side painting, #356)
 - Did: the owner saw a second, partial face beside the archer's face from three-quarters. Each triangle chose front or side painting on its own, so the side painting's profile eye and mouth landed on the cheek and hood. The archer and the base goblin are rebuilt with new atlas options: `normal_radius`, `prefer`, `face`, `occlusion_below` and `smooth`. See `docs/creatures-v2-pipeline.md`, "No second face from the side painting".
   - Same shapes and match scores; `check.gd` 44 / 41; animation_smooth, clip_reset, enemy_models, framing and fortress pass.

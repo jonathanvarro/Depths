@@ -59,6 +59,23 @@ Templates > Download and Install; already installed on the owner's PC).
 
 ## Project structure
 
+- #356 Guard additional `body-side.png` proposal supplied 2026-12-03 beside
+  its approved front/back/props; additional side owner-approved 2026-12-03.
+  Existing gallery/manifest/handoff updated, exact built-in prompt/reference
+  hashes retained. Four added source checks pass; no model/runtime changes.
+  Drummer's five selected sources now owner-approved (initial strap trial
+  remains unselected). `docs/goblin-guard-remake-source.md`.
+
+- #356 Goblin Drummer source proposals: empty-handed front/back/left side,
+  separate drum and beater in `art/source/creature-remake-v1/goblin-drummer`.
+  Ochre headband/right-shoulder-to-left-hip baldric distinguish his base-family
+  build. Side strap correction selected; initial side retained unselected.
+  Exact built-in prompts/output/reference hashes retained; 20 selected-source
+  checks pass. Five selected paintings owner-approved 2026-12-03; no models/runtime changes.
+  Review `art/concepts/goblin-drummer-remake-v1/inspector.html`; handoff
+  `docs/goblin-drummer-remake-source.md`. One beater source can serve both
+  hand instances; fit drum/strap to actual rig and verify all three model views.
+
 - #356 side-view standard (owner 2026-12-03): future goblin body sources require
   front/back/left-facing side plus separate props. Original new base/Archer
   `body-side.png` proposals added beside their existing approved sources;
@@ -76,6 +93,16 @@ Templates > Download and Install; already installed on the owner's PC).
   `art/concepts/goblin-archer-remake-v1/inspector.html`; conversion/masking/rig
   notes in `docs/goblin-archer-remake-source.md`. Guard's four sources approved
   2026-12-03; approval recorded in its manifest, gallery and handoff.
+
+- #356 Goblin Guard source proposals: helmeted empty-handed front/back and
+  separate round shield/iron-capped cudgel in
+  `art/source/creature-remake-v1/goblin-guard`. Front uses approved original
+  base goblin, back uses new front, props use written descriptions only.
+  Four paintings owner-approved 2026-12-03; no third-party inputs or model/runtime
+  changes. 16 copy/alpha/core-framing checks pass. Crest margin is tight but
+  complete; use an explicit reconstruction mask for transparent-edge haze.
+  Review `art/concepts/goblin-guard-remake-v1/inspector.html`; handoff
+  `docs/goblin-guard-remake-source.md`. Exact prompts/output/reference hashes kept.
 
 - #356 base goblin source set: body-front/back plus separate knife/buckler in
   art/source/creature-remake-v1/goblin. Written-only original front/props, back
@@ -184,6 +211,10 @@ Templates > Download and Install; already installed on the owner's PC).
   from it); hand props now rest on the floor instead of sinking. Pipeline doc "Goblin Archer: converted".
   Goblins' atlases favour the front painting on the face, so a side painting's profile no longer
   shows as a second face (`prefer`, `face`, `normal_radius`, `smooth`; pipeline doc "No second face").
+  Goblin Guard and Drummer live (Claude, 2026-12-03): `art/enemies/remake-v1/goblin-guard` (shield,
+  cudgel) and `goblin-drummer` (drum, two beaters), bound in `goblin_guard.tres`/`goblin_drummer.tres`.
+  Lathe parts take a tilted painting (`tilt_px`, `y`, `max_hw`); brace keeps the shield facing
+  forward, drum brings the beaters down on the skin. Pipeline doc "Goblin Guard and Goblin Drummer".
 
 - The Executioner in 3D (Claude, 2026-12-02): his own skinned model from the approved #339
   painting, `art/enemies/executioner-v1` (TripoSG shape, axe rebuilt, colours from the painting,

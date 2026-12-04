@@ -17,6 +17,8 @@
  "height": 1.26,
  "budget": 3800,
  "prop_reserve": 720,
+ "weights": "surface",
+ "_weights": "Bones reach along the surface; hands painted against the vest are parted from it (build.py).",
  "_prop_reserve": "The knife and buckler took 672 triangles on the first build; this keeps them inside the budget.",
  "raw_facing": "-Y",
  "plant_feet": true,
@@ -84,12 +86,21 @@
   ],
   "_sides": "body-side.png is the goblin's left flank (owner-approved 2026-12-03); the right flank shares its pixels, projected from the left. occlusion: each face takes the painting that can see it.",
   "occlusion": true,
-  "prefer": {"front": 0.3, "back": 0.15},
+  "prefer": {
+   "front": 0.3,
+   "back": 0.15
+  },
   "_prefer": "The front painting holds the face: a side painting's profile on the cheeks made a second face.",
   "smooth": 3,
   "normal_radius": 0.03,
   "occlusion_below": 0.76,
-  "face": {"below": 0.76, "depth": 0.4, "prefer": {"front": 0.6}},
+  "face": {
+   "below": 0.76,
+   "depth": 0.4,
+   "prefer": {
+    "front": 0.6
+   }
+  },
   "_face": "The front of the head favours the front painting: around 45 degrees the side painting's profile eye showed beside the front eye as a second face.",
   "_occlusion_below": "Only below the neck: the nose hid the cheeks from the front, which then took the side painting's profile."
  },
