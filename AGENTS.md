@@ -182,6 +182,8 @@ Templates > Download and Install; already installed on the owner's PC).
   approved paintings, bound in `goblin_archer.tres`. Specs can set `"weights": "surface"` (bones
   reach along the mesh, blend only with neighbouring bones, and hands fused to the coat are parted
   from it); hand props now rest on the floor instead of sinking. Pipeline doc "Goblin Archer: converted".
+  Goblins' atlases favour the front painting on the face, so a side painting's profile no longer
+  shows as a second face (`prefer`, `face`, `normal_radius`, `smooth`; pipeline doc "No second face").
 
 - The Executioner in 3D (Claude, 2026-12-02): his own skinned model from the approved #339
   painting, `art/enemies/executioner-v1` (TripoSG shape, axe rebuilt, colours from the painting,

@@ -403,3 +403,26 @@ From the owner-approved front, back, left side and bow paintings
 Left for review: in `attack` a coat flap near the right hand still follows the hand a little,
 and the armpits stretch at the full draw. The base goblin was built before surface weights; rebuild
 it with them to clear its attack shards.
+
+## No second face from the side painting (2026-12-03)
+
+Owner review: seen from three-quarters, the archer showed a whole face and part of a second one
+beside it. Each triangle picked its painting on its own, so the head was a patchwork of front and
+side triangles. The side painting's profile eye and mouth landed on the cheek and the hood beside
+the front painting's face. Four atlas options (in `build.py`, set in `templates/goblin.json` and
+both goblin specs) fix it:
+- `normal_radius` (0.03 of height): choose by the surface's direction averaged over about 4 cm
+  (only triangles facing the same way, so thin ears keep their two sides), not by each lumpy triangle.
+- `prefer` {front 0.3, back 0.15}: a triangle turns to a side painting only once it faces it
+  clearly more than the front or back.
+- `face` {below 0.76, depth 0.4, prefer {front 0.6}}: the front 40% of the head, above the
+  neck, favours the front painting much more. The side painting colours only the parts of the
+  face turned well to the side (about 65° or more), where it shows cheek and temple.
+- `occlusion_below` 0.76: the "can this painting see it" test runs only below the neck. Above it,
+  the nose "hid" the cheeks from the front and handed them the side profile.
+- `smooth` 3: each triangle takes the painting most of its neighbours use, so the joins between
+  paintings run in lines.
+
+Taking the whole head from the front and back only was tried: the second face went, but the sides
+of the head smeared. Rebuilt the goblin and the archer (no shape change: the same match scores);
+`check.gd` 41 and 44, game checks pass; the Executioner (none of these options) is unchanged.

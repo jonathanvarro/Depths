@@ -13,6 +13,13 @@ Format:
 
 ---
 
+## 2026-12-03 – Claude (no second face from the side painting, #356)
+- Did: the owner saw a second, partial face beside the archer's face from three-quarters. Each triangle chose front or side painting on its own, so the side painting's profile eye and mouth landed on the cheek and hood. The archer and the base goblin are rebuilt with new atlas options: `normal_radius`, `prefer`, `face`, `occlusion_below` and `smooth`. See `docs/creatures-v2-pipeline.md`, "No second face from the side painting".
+  - Same shapes and match scores; `check.gd` 44 / 41; animation_smooth, clip_reset, enemy_models, framing and fortress pass.
+  - The Executioner is byte-identical; the biped sides+occlusion testbed passes.
+- Next: owner look. Every new goblin gets these options from `templates/goblin.json`.
+- Watch out: the far sides of the face (turned 65°+) still use the side painting. If a profile feature shows there, raise `face.prefer.front`.
+
 ## 2026-12-03 – Claude (donor reveal designed, H05–H06, #305/#122)
 - Did: the owner asked to "Design H05–H06". `docs/past-city-donor-reveal.md` (proposal, nothing built):
   - Willing donor Decimus the stallholder (his wife Livia asks); coerced donor Brennus from H03 (or a refugee boy).

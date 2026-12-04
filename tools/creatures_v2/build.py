@@ -86,17 +86,74 @@ if OCCLUSION:
     from mathutils.bvhtree import BVHTree
     bm.faces.ensure_lookup_table(); tree = BVHTree.FromBMesh(bm); eps = 0.002 * spec['height']
 seen_by = {'blocked': 0}
+# "prefer" {camera: bonus}: a face turns to a less favoured painting only once it faces that one by
+# more than the bonus. The front painting holds the face; a side painting's profile eye and mouth
+# landing on the cheeks make a second, partial face.
+PREFER = [spec['atlas'].get('prefer', {}).get(r['camera'], 0.0) for r in mapping['regions']]
+# "occlusion_below" (fraction of height): occlusion is for arms hiding the body. Above it (the head)
+# a face's own nose would "hide" its cheek from the front and hand it the side painting's profile.
+OCC_TOP = spec['atlas'].get('occlusion_below', 99) * spec['height']
+# "normal_radius" (fraction of height): choose by the surface's direction averaged over that radius,
+# not each triangle's own. TripoSG's lumpy surfaces otherwise flip triangle by triangle between paintings.
+NR = spec['atlas'].get('normal_radius', 0) * spec['height']
+facing_of = {}
+bm.faces.ensure_lookup_table()
 for fc in bm.faces:
-    order = sorted(range(len(regions)), key=lambda i: (-fc.normal.dot(regions[i][0]), i))
+    if not NR: facing_of[fc] = fc.normal; continue
+    c0 = fc.calc_center_median(); acc = fc.normal * fc.calc_area(); seen = {fc}; ring = [fc]
+    while ring:
+        nxt = []
+        for f in ring:
+            for e in f.edges:
+                for g in e.link_faces:
+                    if g not in seen and g.normal.dot(fc.normal) > 0 and (g.calc_center_median() - c0).length < NR:
+                        seen.add(g); nxt.append(g); acc += g.normal * g.calc_area()
+        ring = nxt
+    facing_of[fc] = acc.normalized() if acc.length > 1e-12 else fc.normal
+# "face" {"below": fraction of height, "depth": fraction of the head's depth, "prefer": {camera: bonus}}:
+# the front of the head (above "below", within "depth" of its front) favours these paintings more.
+# A side painting's profile eye and the front painting's eye both show around 45 degrees as a second,
+# partial face; with a stronger front preference the side painting colours only the parts of the
+# face turned well to the side, where it shows cheek and temple.
+FACE = spec['atlas'].get('face')
+if FACE:
+    FACE_TOP = FACE['below'] * spec['height']
+    _hy = [v.co.y for v in bm.verts if v.co.z >= FACE_TOP]
+    FACE_Y = min(_hy) + FACE.get('depth', 0.4) * (max(_hy) - min(_hy))
+    FACE_PREFER = [FACE.get('prefer', {}).get(r['camera'], 0.0) for r in mapping['regions']]
+in_face = lambda c: bool(FACE) and c.z >= FACE_TOP and c.y < FACE_Y
+choice = {}; allowed = {}
+for fc in bm.faces:
+    fn = facing_of[fc]
+    bonus = [PREFER[i] + (FACE_PREFER[i] if in_face(fc.calc_center_median()) else 0.0) for i in range(len(regions))]
+    order = sorted(range(len(regions)), key=lambda i: (-(fn.dot(regions[i][0]) + bonus[i]), i))
     best = order[0]
-    if OCCLUSION:
-        c = fc.calc_center_median()
+    if OCCLUSION and fc.calc_center_median().z < OCC_TOP:
+        c = fc.calc_center_median(); ok = []
         for i in order:
-            if fc.normal.dot(regions[i][0]) < 0.05: break
-            if tree.ray_cast(c + fc.normal * eps, regions[i][0])[0] is None:
-                if i != best: seen_by['blocked'] += 1
-                best = i; break
-    _, up, right, (u0, u1, v0, v1), (rx, ry, rw, rh) = regions[best]
+            if fn.dot(regions[i][0]) < 0.05: continue
+            if tree.ray_cast(c + fc.normal * eps, regions[i][0])[0] is None: ok.append(i)
+        if ok:
+            if ok[0] != best: seen_by['blocked'] += 1
+            best = ok[0]
+        allowed[fc] = set(ok) or {best}
+    choice[fc] = best
+SMOOTH = spec['atlas'].get('smooth', 0)
+for _ in range(SMOOTH):
+    # Patches, not a patchwork: a face takes the painting most of its neighbours (by area) use, if
+    # that painting can see it, so the seams between paintings run in lines.
+    new_ = {}
+    for fc in bm.faces:
+        votes = {}
+        for e in fc.edges:
+            for g in e.link_faces:
+                if g is not fc: votes[choice[g]] = votes.get(choice[g], 0) + g.calc_area()
+        top = max(votes, key=votes.get) if votes else choice[fc]
+        ok = allowed.get(fc, {i for i in range(len(regions)) if facing_of[fc].dot(regions[i][0]) >= 0.05} or {choice[fc]})
+        new_[fc] = top if top in ok and votes[top] > 0.5 * sum(votes.values()) else choice[fc]
+    choice = new_
+for fc in bm.faces:
+    _, up, right, (u0, u1, v0, v1), (rx, ry, rw, rh) = regions[choice[fc]]
     for loop in fc.loops:
         u = loop.vert.co.dot(right); v = loop.vert.co.dot(up)
         loop[uv].uv = atlas_uv(rx + (u - u0) / (u1 - u0) * rw, ry + (v1 - v) / (v1 - v0) * rh)
