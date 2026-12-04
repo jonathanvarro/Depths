@@ -1,0 +1,4 @@
+{
+  "source_checks": 20,
+  "checks_cover": "Exact output copies, RGBA, near-transparent corners and full core silhouettes; reference hashes retained. No model tests."
+}

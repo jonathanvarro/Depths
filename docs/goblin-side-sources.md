@@ -5,8 +5,10 @@ base goblin, Archer and future renders. Future goblin body sets now require
 front/back/left-facing side, plus separate props. The roster and painting rules
 in `creature-remake-brief.md` reflect this. Existing rat side/top convention and
 spider-specific coverage remain appropriate; choose extra views for unshown
-geometry when needed. Existing Guard front/back/props remain approved; no new
-Guard side was commissioned in this delivery.
+geometry when needed. Guard front/back/props remain approved; owner subsequently
+commissioned a matching Guard side, supplied at
+`art/source/creature-remake-v1/goblin-guard/body-side.png`, separately approved
+on 2026-12-03. Its existing gallery and handoff include it.
 
 ## Side sources approved 2026-12-03
 

@@ -1,0 +1,140 @@
+{
+  "tool": "built-in image_gen",
+  "issue": 356,
+  "id": "skarn",
+  "approval": "All four source paintings owner-approved 2026-12-03; conversion/model review remain.",
+  "assets": [
+    {
+      "id": "body-front",
+      "prompt": "Original SKARN named goblin brute-leader source painting for Depths #356. Reference is our own approved Brute: preserve same goblin family face, olive-grey weathered skin, hooked nose, long pointed ears, deep amber eyes, broad hunched shoulders, thick neck, powerful squat legs and heavy working forearms/hands. Make a distinct veteran leader through his existing written kit, not royal clothing. Nearly bare head with sparse close hair, stern crafty face, NO crown, helmet, hood, mantle or cape. Uneven overlapping battered dark iron plates on anatomical RIGHT SHOULDER ONLY (image LEFT), with THREE short thick solid BONE SPIKES mounted firmly close to plate top, not long fragile needles. Simple small DARK RED TROPHY CLOTH panel secured flat over upper chest, with THREE modest scavenged ivory TEETH fastened closely to cloth with short solid bindings; no dangling strings. Other shoulder bare. Worn sleeveless brown leather vest over oatmeal chest wrap, broad plain leather belt with small dull brass ring detail, short solid leather waist panels over coarse knee trousers, close forearm/ankle wraps, bare rough feet. No long King tabard, no scarf, fancy jewellery or trophy clutter beyond the three teeth. Exactly ONE whole uncropped creature in straight FRONT view, level orthographic-like camera. Neutral planted feet apart, arms slightly out, empty loosely open five-digit hands a hand-width clear of hips. Holds NOTHING; no cleaver, weapon, shield or tool attached. Fine gritty painterly material realism matching approved goblins, neutral even diffuse lighting for projection. TRUE transparent alpha background, no haze/backdrop, floor/shadows, text/labels/scale figures, extra views or effects. Generous clear margins around ears/spikes/hands/feet; entire silhouette complete and uncropped.",
+      "references": [
+        "art/source/creature-remake-v1/goblin-brute/body-front.png"
+      ],
+      "generated_path": "C:\\Users\\jonat\\.codex\\generated_images\\01a14858-bf41-7241-a1a3-335ffc204971\\exec-081d8d8c-cfdc-4fb3-a043-6d3a712ace8d.png",
+      "source": "art/source/creature-remake-v1/skarn/body-front.png",
+      "approval": "Owner-approved source painting 2026-12-03; model review remains",
+      "sha256": "84585920234f8256354fc2ef40ff24b7cb279173da2e20cb6e1961241669008b",
+      "reference_hashes": {
+        "art/source/creature-remake-v1/goblin-brute/body-front.png": "0e84e7f20cf596cfd5dc5ff895f108a0c78ffc73434f71c606036f1958a407f8"
+      },
+      "size": [
+        1024,
+        1536
+      ],
+      "alpha_range": [
+        0,
+        254
+      ],
+      "corner_alpha": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "alpha_bbox_128": [
+        23,
+        38,
+        1004,
+        1524
+      ]
+    },
+    {
+      "id": "body-back",
+      "prompt": "Matching source view of this original SKARN goblin brute-leader for Depths #356. Reference is our new original front. Exactly same heavy goblin anatomy, olive-grey skin, hooked face, wide ears, short sparse scalp hair, broad hunch, muscular working forearms and squat legs. Worn sleeveless brown vest, oatmeal chest wrap, short dark red front trophy cloth bearing THREE closely fastened teeth, broad belt with small brass ring at anatomical left front hip, leather waist panels over knee trousers, close forearm/ankle wraps, bare feet. Uneven three-layer iron shoulder plates with THREE short stout bone spikes on anatomical RIGHT SHOULDER ONLY, other shoulder unarmoured. No crown, helmet, hood, mantle or long tabard. Exactly one whole uncropped empty-handed creature, neutral planted stance, arms slightly out and hands clear of hips; no cleaver, weapon, shield, tool or prop held/attached. Fine gritty painterly material realism, neutral even diffuse light for colour projection. TRUE transparent alpha, no haze/backdrop, floor/shadow, text/labels, scale figures, extra views/effects/glow. Generous clear margins including ears/spikes/hands/feet. Straight BACK view, orthographic-like level camera. Actual back of scalp/ears, vest centre seam, plain rear belt loops and rear waist panels/heels. Anatomical RIGHT shoulder spikes/plates appear IMAGE RIGHT from back, image-left shoulder unarmoured. Front trophy cloth/teeth and front brass ring/buckle must NOT be duplicated onto rear. Maintain actual strap construction.",
+      "references": [
+        "art/source/creature-remake-v1/skarn/body-front.png"
+      ],
+      "generated_path": "C:\\Users\\jonat\\.codex\\generated_images\\01a14858-bf41-7241-a1a3-335ffc204971\\exec-aa4decd3-0084-4671-ab9f-feefdc5f52c6.png",
+      "source": "art/source/creature-remake-v1/skarn/body-back.png",
+      "approval": "Owner-approved source painting 2026-12-03; model review remains",
+      "sha256": "555ae74d66bc15f2e9557d19c47dabb9d4dd6f8b87997238758e15ea61a457ca",
+      "reference_hashes": {
+        "art/source/creature-remake-v1/skarn/body-front.png": "84585920234f8256354fc2ef40ff24b7cb279173da2e20cb6e1961241669008b"
+      },
+      "size": [
+        1024,
+        1536
+      ],
+      "alpha_range": [
+        0,
+        254
+      ],
+      "corner_alpha": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "alpha_bbox_128": [
+        20,
+        28,
+        1004,
+        1518
+      ]
+    },
+    {
+      "id": "body-side",
+      "prompt": "Matching source view of this original SKARN goblin brute-leader for Depths #356. Reference is our new original front. Exactly same heavy goblin anatomy, olive-grey skin, hooked face, wide ears, short sparse scalp hair, broad hunch, muscular working forearms and squat legs. Worn sleeveless brown vest, oatmeal chest wrap, short dark red front trophy cloth bearing THREE closely fastened teeth, broad belt with small brass ring at anatomical left front hip, leather waist panels over knee trousers, close forearm/ankle wraps, bare feet. Uneven three-layer iron shoulder plates with THREE short stout bone spikes on anatomical RIGHT SHOULDER ONLY, other shoulder unarmoured. No crown, helmet, hood, mantle or long tabard. Exactly one whole uncropped empty-handed creature, neutral planted stance, arms slightly out and hands clear of hips; no cleaver, weapon, shield, tool or prop held/attached. Fine gritty painterly material realism, neutral even diffuse light for colour projection. TRUE transparent alpha, no haze/backdrop, floor/shadow, text/labels, scale figures, extra views/effects/glow. Generous clear margins including ears/spikes/hands/feet. Clean LEFT-FACING SIDE PROFILE, orthographic-like level camera. Near LEFT shoulder unarmoured, RIGHT spiked shoulder is far side mostly naturally hidden; don't mirror spikes to near shoulder. Show muzzle/skull depth, neck and hunch, chest/abdomen/pelvis, thick limbs and heels/feet. Front red cloth/teeth visible only where front edge naturally appears; no extra trophies. Same stature, posture and garment construction, not front three-quarter.",
+      "references": [
+        "art/source/creature-remake-v1/skarn/body-front.png"
+      ],
+      "generated_path": "C:\\Users\\jonat\\.codex\\generated_images\\01a14858-bf41-7241-a1a3-335ffc204971\\exec-e705e39a-f814-4eb3-84b1-40e26646055e.png",
+      "source": "art/source/creature-remake-v1/skarn/body-side.png",
+      "approval": "Owner-approved source painting 2026-12-03; model review remains",
+      "sha256": "1375ff2c29e9f5941cdceb0581d60bfb3865f30ccef2fcc9f93d5700a07e7ed3",
+      "reference_hashes": {
+        "art/source/creature-remake-v1/skarn/body-front.png": "84585920234f8256354fc2ef40ff24b7cb279173da2e20cb6e1961241669008b"
+      },
+      "size": [
+        1024,
+        1536
+      ],
+      "alpha_range": [
+        0,
+        254
+      ],
+      "corner_alpha": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "alpha_bbox_128": [
+        246,
+        31,
+        782,
+        1518
+      ]
+    },
+    {
+      "id": "weapon",
+      "prompt": "Original separate fantasy game prop source painting for Depths Skarn goblin brute-leader #356. Exactly ONE heavy short CLEAVER, flat broad side view, upright with tip up and grip down, whole and uncropped with generous transparent margins. Broad roughly forged dark iron blade, squat forward-weighted angular shape, thick battered spine, strong pointed outer end and worn cutting bevel, short sturdy dark wood grip tightly wrapped in brown leather, plain iron ferrule/guard and solid pommel. Functional scavenged goblin craft, slightly cruder heavier blade than Gate Captain's, not giant ornate sword. Restrained rust/scratches, solid readable silhouette, no blood, skull motifs, symbols, serrations, sheath, long cord, hands/character, extra object or detached parts. Fine gritty painterly iron/wood/leather materials matching worn goblin family sources, even neutral diffuse illumination for projection. TRUE transparent alpha background, no haze/backdrop, ground plane/cast or contact shadow, text/labels/scale figures, extra views, glow or effects. Full tip/guard/handle visible.",
+      "references": [],
+      "generated_path": "C:\\Users\\jonat\\.codex\\generated_images\\01a14858-bf41-7241-a1a3-335ffc204971\\exec-958e36fb-00e3-47c8-9f51-87d4828a396d.png",
+      "source": "art/source/creature-remake-v1/skarn/weapon.png",
+      "approval": "Owner-approved source painting 2026-12-03; model review remains",
+      "sha256": "4aed5f292606e9376a7a5c4b09218a0c1d825826e0a5714ec15f962752a8b9b6",
+      "reference_hashes": {},
+      "size": [
+        1024,
+        1536
+      ],
+      "alpha_range": [
+        0,
+        254
+      ],
+      "corner_alpha": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "alpha_bbox_128": [
+        269,
+        18,
+        819,
+        1517
+      ]
+    }
+  ]
+}

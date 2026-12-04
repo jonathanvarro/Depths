@@ -59,6 +59,77 @@ Templates > Download and Install; already installed on the owner's PC).
 
 ## Project structure
 
+- #356 small tutorial spider proposals: high front/underside/left side in
+  `art/source/creature-remake-v1/small-spider`. Eight legs, warm chestnut/umber
+  shell, ochre joints, dark oval abdomen; no webs/props. Written-only primary,
+  other views original-image lineage; initial side angle retained unselected.
+  Exact built-in prompts/output/reference hashes kept; 12 source checks pass.
+  Three await owner approval; no model/runtime changes. Review
+  `art/concepts/small-spider-remake-v1/inspector.html`; handoff
+  `docs/small-spider-remake-source.md`. Spider brief now includes side alongside
+  primary/underside coverage, carrying owner side standard forward. Skarn's
+  four sources now owner-approved 2026-12-03.
+
+- #356 Skarn source proposals: empty-handed front/back/left side and separate
+  heavy cleaver in `art/source/creature-remake-v1/skarn`. Named Brute-family
+  build with uneven anatomical-right shoulder plates/three bone spikes, red
+  trophy cloth/three teeth and small belt ring follows retained written kit.
+  Exact built-in prompts/output/reference hashes retained; 16 source checks
+  pass. Four owner-approved 2026-12-03; no model/runtime changes. Review
+  `art/concepts/skarn-remake-v1/inspector.html`; handoff
+  `docs/skarn-remake-source.md`. King clothing v2 and retained staff now
+  owner-approved 2026-12-03; original earlier King bodies remain variants.
+
+- #356 King clothing v2 (owner requested stronger dim-light distinction from
+  Brute): three revised body proposals in
+  `art/source/creature-remake-v1/goblin-king-v2`, broad oxblood mantle above
+  elbows, long central tabard and battered iron clasp. Original bodies retained
+  as earlier variants; original staff referenced unchanged, no second painting.
+  Revised sources owner-approved 2026-12-03; exact built-in prompts/hashes retained.
+  12 new body checks + 4 unchanged-staff checks pass. Review
+  `art/concepts/goblin-king-remake-v2/inspector.html`; handoff
+  `docs/goblin-king-clothing-v2-source.md`. No model/runtime changes; actual
+  dim-light silhouette review remains after conversion.
+
+- #356 Goblin King source proposals: empty-handed front/back/left side and
+  separate horned-skull staff in `art/source/creature-remake-v1/goblin-king`.
+  Broad low hunch, heavy forearms, broken circlet and oxblood waist panels
+  retain goblin family face/materials. Front uses approved original common
+  goblin, other body views new front; staff written only. Exact built-in
+  prompts/output/reference hashes retained; 16 source checks pass. Four await
+  owner approval, no model/runtime changes. Review
+  `art/concepts/goblin-king-remake-v1/inspector.html`; conversion/framing notes
+  in `docs/goblin-king-remake-source.md`. Align differing source dimensions.
+
+- #356 Gate Captain source proposals: empty-handed front/back/left side and
+  separate signal horn/cleaver in `art/source/creature-remake-v1/gate-captain`.
+  Forked helm crest, layered anatomical left shoulder plates and maroon waist
+  tabard distinguish rank. Front references approved original Guard, other
+  body views new front; props written only. Exact built-in prompts/hashes
+  retained; 20 source checks pass. Five owner-approved 2026-12-03, no model/runtime
+  changes. Review `art/concepts/gate-captain-remake-v1/inspector.html`; handoff
+  `docs/gate-captain-remake-source.md`. Brute's four sources now owner-approved.
+
+- #356 Goblin Brute source proposals: empty-handed front/back/left side and
+  separate stone-headed maul in `art/source/creature-remake-v1/goblin-brute`.
+  Broader low hunch/thicker limbs preserve family face/materials; one iron
+  cap on anatomical right shoulder only. Exact built-in prompts/output/reference
+  hashes retained; 16 source checks pass. Four owner-approved 2026-12-03; no model
+  or runtime changes. Review `art/concepts/goblin-brute-remake-v1/inspector.html`;
+  handoff `docs/goblin-brute-remake-source.md`. Trapper's five sources now
+  owner-approved 2026-12-03; original PNGs unchanged.
+
+- #356 Goblin Trapper source proposals: empty-handed front/back/left side,
+  separate bundled cord snare and hooked utility knife in
+  `art/source/creature-remake-v1/goblin-trapper`. Moss neck scarf, work apron
+  and fitted hip pouches distinguish base-family anatomy. Front references
+  approved original base, back/side reference new front; props written only.
+  Exact built-in prompts/output/reference hashes retained; 20 source checks
+  pass. Five owner-approved 2026-12-03, no model/runtime changes. Review
+  `art/concepts/goblin-trapper-remake-v1/inspector.html`; handoff
+  `docs/goblin-trapper-remake-source.md`. Preserve coil opening in authored
+  geometry (placeholder alpha plate fills holes); fit pouches across views.
+
 - #356 Guard additional `body-side.png` proposal supplied 2026-12-03 beside
   its approved front/back/props; additional side owner-approved 2026-12-03.
   Existing gallery/manifest/handoff updated, exact built-in prompt/reference

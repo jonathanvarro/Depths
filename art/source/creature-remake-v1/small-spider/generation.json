@@ -1,0 +1,122 @@
+{
+  "tool": "built-in image_gen",
+  "issue": 356,
+  "id": "small-spider",
+  "approval": "Three source proposals await owner approval; no model/runtime changes.",
+  "assets": [
+    {
+      "id": "body-front",
+      "prompt": "Original SMALL CAVE SPIDER source painting for Depths #356 creature-remake. Written description only, no third-party reference. Exactly ONE whole uncropped physically plausible spider, high view from ABOVE AND IN FRONT at roughly 55 degrees down so the entire dorsal body and all leg roots can be seen. Head toward BOTTOM of image, abdomen toward TOP. Neutral calm standing pose: EIGHT walking legs TOTAL, FOUR on each side, each leg has clear sturdy articulated segments, all eight tips planted on one invisible level floor. Fan legs apart evenly into separate readable lanes, no leg crosses or hides another, no raised attack legs. Two body regions: modest low cephalothorax and oval slightly larger abdomen joined by a short narrow waist. Restrained realistic cave spider proportions, alert predatory rather than cute, small tutorial species not giant queen. Weathered deep warm umber/chestnut carapace with muted ochre joint bands, dark brown abdomen with subtle darker chevron patches, short matte velvety hair indicated as painted texture rather than loose strands. Small dark glassy eyes in a compact natural cluster at front, two modest short mouth fangs tucked below head, short pedipalps close to mouth clearly not additional walking legs. No extra horns, shell spikes, armour, legs, tail, eggs, webs, silk threads, props or victims. Stout continuous leg silhouettes suitable for reconstruction, tapered solid tips not wispy hairs. Fine gritty painterly material realism consistent with dark dungeon art, even neutral diffuse illumination suitable for colour projection, no dramatic specular shine/glow or effects. TRUE transparent alpha background, no haze/backdrop, ground plane or cast/contact shadows, no text/labels/scale figures, no extra view/inset. Large clear transparent margin around every leg tip, whole creature including every foot visible. Single spider only.",
+      "references": [],
+      "generated_path": "C:\\Users\\jonat\\.codex\\generated_images\\01a14858-bf41-7241-a1a3-335ffc204971\\exec-5e0ef3c7-715c-47b7-b7de-407a60e1afd2.png",
+      "source": "art/source/creature-remake-v1/small-spider/body-front.png",
+      "approval": "Source proposal awaiting owner approval",
+      "sha256": "58ceaa6b34b456829f266450420159f5ff2bf66d742527c2682fcadc63f429da",
+      "reference_hashes": {},
+      "size": [
+        1536,
+        1024
+      ],
+      "alpha_range": [
+        0,
+        254
+      ],
+      "corner_alpha": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "alpha_bbox_128": [
+        69,
+        15,
+        1464,
+        1011
+      ]
+    },
+    {
+      "id": "body-under",
+      "prompt": "Matching source painting of the SAME original small cave spider for Depths #356. Reference is our original high front/dorsal painting, preserve exact warm umber/chestnut shell, dark oval abdomen with muted chevron texture, ochre joint bands, compact cephalothorax, short solid mouthparts and exactly EIGHT walking legs, four per side. Short pedipalps are mouthparts not extra legs. Same leg lengths and neutral spread standing pose, all eight tips on one invisible common floor plane. Fine gritty painterly material realism with short matte hair as texture, not loose thin strands. One whole uncropped spider only, no eggs/web/thread/props/other creatures. Even neutral diffuse illumination for colour projection, TRUE transparent alpha background, no haze/backdrop, floor/shadow, text/labels/scale figures, inset/extra views or effects. Generous clear margin around every tip. VIEW FROM DIRECTLY BELOW the neutral standing spider, orthographic-like, as though seen through an invisible glass floor, NOT a spider curled dead on its back. Keep head toward BOTTOM and abdomen toward TOP matching primary image orientation. Show actual ventral abdomen muted dark brown, small sternum plate, eight leg coxal roots four per side, short mouth fangs/pedipalps and modest rear spinnerets. No dorsal eyes or dorsal shell pattern duplicated onto belly. All eight full legs individually separated with clear joint anatomy and same spread footprint; no crossings, missing or extra limbs.",
+      "references": [
+        "art/source/creature-remake-v1/small-spider/body-front.png"
+      ],
+      "generated_path": "C:\\Users\\jonat\\.codex\\generated_images\\01a14858-bf41-7241-a1a3-335ffc204971\\exec-711b5834-fd3e-441f-bf2b-a585df277078.png",
+      "source": "art/source/creature-remake-v1/small-spider/body-under.png",
+      "approval": "Source proposal awaiting owner approval",
+      "sha256": "6db24a2b258e995ae4315056486df7b1e2adf3c5542bd883ea1128a5f37d023f",
+      "reference_hashes": {
+        "art/source/creature-remake-v1/small-spider/body-front.png": "58ceaa6b34b456829f266450420159f5ff2bf66d742527c2682fcadc63f429da"
+      },
+      "size": [
+        1536,
+        1024
+      ],
+      "alpha_range": [
+        0,
+        254
+      ],
+      "corner_alpha": [
+        0,
+        0,
+        1,
+        0
+      ],
+      "alpha_bbox_128": [
+        57,
+        17,
+        1479,
+        1010
+      ]
+    },
+    {
+      "id": "body-side",
+      "prompt": "Correct the camera angle ONLY for this original small cave spider source painting. Need a STRICT 90-DEGREE LEFT-FACING SIDE ELEVATION, as a scientific lateral profile, not a front three-quarter. Head at LEFT, abdomen RIGHT, camera exactly perpendicular to body long axis and level with body, orthographic-like. Preserve exact chestnut/umber spider identity, shell pattern, body proportions, ochre joints, eight walking legs and neutral planted pose. Its face must be seen from SIDE, not facing viewer: far half of eye cluster naturally hidden. Four NEAR walking legs clearly articulated, far-side legs naturally occluded/overlap as a real strict profile requires. Do NOT turn camera to show all feet separately. Preserve total eight legs, don't add extra limbs. Show true oval abdomen side depth, low cephalothorax, narrow waist and foot-plane clearance. Whole spider uncropped with transparent margins around tips. TRUE transparent alpha, no haze/backdrop, floor/shadow, labels/text, inset or extra view. Same fine gritty painted realism, neutral even diffuse light. One strict lateral profile only.",
+      "references": [
+        "art/source/creature-remake-v1/small-spider/iterations/body-side-angle-trial.png"
+      ],
+      "generated_path": "C:\\Users\\jonat\\.codex\\generated_images\\01a14858-bf41-7241-a1a3-335ffc204971\\exec-e9e761dc-1906-422d-b847-35a039142d37.png",
+      "source": "art/source/creature-remake-v1/small-spider/body-side.png",
+      "approval": "Source proposal awaiting owner approval",
+      "sha256": "7ff0d16d009d8e6d79a4e5a334586983ef0cd43d7440bb7610d026ffb98d90b1",
+      "reference_hashes": {
+        "art/source/creature-remake-v1/small-spider/iterations/body-side-angle-trial.png": "28e87dea604743deecc67e8ef5531463974ed9040e046896e5b3e124a5a3eaa5"
+      },
+      "size": [
+        2172,
+        724
+      ],
+      "alpha_range": [
+        0,
+        255
+      ],
+      "corner_alpha": [
+        1,
+        0,
+        0,
+        0
+      ],
+      "alpha_bbox_128": [
+        107,
+        85,
+        1998,
+        680
+      ]
+    }
+  ],
+  "iterations": [
+    {
+      "id": "body-side-angle-trial",
+      "source": "art/source/creature-remake-v1/small-spider/iterations/body-side-angle-trial.png",
+      "generated_path": "C:\\Users\\jonat\\.codex\\generated_images\\01a14858-bf41-7241-a1a3-335ffc204971\\exec-b9bd5e61-6327-408c-9dbd-2f8c86ca0c17.png",
+      "prompt": "Matching source painting of the SAME original small cave spider for Depths #356. Reference is our original high front/dorsal painting, preserve exact warm umber/chestnut shell, dark oval abdomen with muted chevron texture, ochre joint bands, compact cephalothorax, short solid mouthparts and exactly EIGHT walking legs, four per side. Short pedipalps are mouthparts not extra legs. Same leg lengths and neutral spread standing pose, all eight tips on one invisible common floor plane. Fine gritty painterly material realism with short matte hair as texture, not loose thin strands. One whole uncropped spider only, no eggs/web/thread/props/other creatures. Even neutral diffuse illumination for colour projection, TRUE transparent alpha background, no haze/backdrop, floor/shadow, text/labels/scale figures, inset/extra views or effects. Generous clear margin around every tip. Clean LEFT-FACING SIDE PROFILE, low level orthographic-like camera. Head at LEFT, abdomen at RIGHT. Show actual body elevation above foot plane, low cephalothorax and oval abdomen depth with narrow waist, ventral clearance and articulated knees. Four near legs must read clearly with far-side legs naturally visible where not occluded, maintain eight walking legs total; do not invent extra limbs to fill gaps. Near/far feet may be slightly offset for readability without changing anatomy. No front three-quarter view or jumping pose. Same restrained small tutorial spider, no longer fangs or oversized abdomen.",
+      "references": [
+        "art/source/creature-remake-v1/small-spider/body-front.png"
+      ],
+      "selection": "Unselected initial low front-three-quarter; corrected to more lateral camera angle.",
+      "sha256": "28e87dea604743deecc67e8ef5531463974ed9040e046896e5b3e124a5a3eaa5",
+      "reference_hashes": {
+        "art/source/creature-remake-v1/small-spider/body-front.png": "58ceaa6b34b456829f266450420159f5ff2bf66d742527c2682fcadc63f429da"
+      }
+    }
+  ]
+}

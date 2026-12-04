@@ -1,0 +1,140 @@
+{
+  "tool": "built-in image_gen",
+  "issue": 356,
+  "id": "goblin-king",
+  "approval": "Four source proposals await owner approval; no model/runtime changes.",
+  "assets": [
+    {
+      "id": "body-front",
+      "prompt": "Original GOBLIN KING source painting for Depths #356. The reference is our own approved common goblin, species/style guide only. Create his imposing veteran KING: substantially larger stature, broad LOW HUNCH across upper back, massive heavy working forearms and hands, powerful bent squat legs, deep chest and heavy torso. Same goblin species with very wide long pointed ears, hooked angular nose, deep-set watchful amber eyes, olive-grey weathered skin, a proud cruel intelligent face. Not a human king or a giant ogre. Nearly bald skull with sparse short dark hair. A battered BROKEN IRON CIRCLET fitted low around brow, several uneven short solid points and one missing section, rusted humble stolen authority, no jewels or tall royal crown. Worn dark-brown sleeveless leather/hide vest over coarse dirty oatmeal torso wrap; broad plain leather waist belt with a battered dull brass clasp, substantial dark oxblood waist panels over coarse knee trousers, thick close forearm bindings and ankle wraps, bare rough feet. Heavy leather reinforcements, no plate knight suit, cape, trophy clutter, long fringe, chains or loose cords. Exactly ONE whole uncropped empty-handed creature, straight FRONT view, level orthographic-like camera. Neutral standing pose with natural low hunch, feet flat apart at same ground level, arms slightly out, open or loosely curled five-digit hands a hand-width clear of hips. Hands hold NOTHING: no staff, weapon, shield, tool or holstered item fused to body. Fine gritty painterly material realism, worn leather/rust/grime, neutral even diffuse light suitable for colour projection. TRUE transparent alpha background, no coloured haze/backdrop, ground plane, cast/contact shadow, text/labels/scale figures, extra views or glow. Generous clear margins around crown, ears, hands and feet. Whole subject complete, not cropped.",
+      "references": [
+        "art/source/creature-remake-v1/goblin/body-front.png"
+      ],
+      "generated_path": "C:\\Users\\jonat\\.codex\\generated_images\\01a14858-bf41-7241-a1a3-335ffc204971\\exec-f18dc540-81a1-4223-b807-b38d993a3b51.png",
+      "source": "art/source/creature-remake-v1/goblin-king/body-front.png",
+      "approval": "Source proposal awaiting owner approval",
+      "sha256": "a911403c6eee3805a05f77c1f0fedc38abf29b1c275c193bffb7bf866e02e2c3",
+      "reference_hashes": {
+        "art/source/creature-remake-v1/goblin/body-front.png": "732cd50196ffa092671b5603e2839718b05ba26920acff16c8955e451d58fe3d"
+      },
+      "size": [
+        1024,
+        1536
+      ],
+      "alpha_range": [
+        0,
+        254
+      ],
+      "corner_alpha": [
+        0,
+        0,
+        1,
+        0
+      ],
+      "alpha_bbox_128": [
+        9,
+        17,
+        1016,
+        1532
+      ]
+    },
+    {
+      "id": "body-back",
+      "prompt": "Matching source painting of this original Goblin King for Depths #356. Use newly created original front as reference, exactly same huge broad low hunched upper back and shoulders, heavy forearms/hands, thick torso, squat bent legs, wide pointed ears, hooked nose, amber eyes and olive-grey weathered skin. Same nearly bare head with battered broken iron circlet, several short uneven points and front missing section. Sleeveless dark worn hide/leather vest with thick simple shoulder reinforcements, oatmeal chest wrap, wide belt and oxblood waist panels over coarse knee trousers, close forearm/ankle wraps and bare feet. Exactly one whole uncropped creature, neutral planted stance, empty hands clear of hips, arms relaxed slightly out. No staff/weapon/tool/shield or other prop held or attached. Fine gritty painterly material realism, even neutral diffuse illumination, TRUE transparent alpha background. No haze/backdrop, floor, shadow, text/labels, scale figures, extra views, glow or dramatic light. Leave genuinely generous clear margins around extremities; do not let large shoulders, hands or feet touch frame. Straight BACK view, level orthographic-like camera. Actual massive rear hunch and neck, rear of iron circlet not duplicated face, leather vest rear centre seam with simple shoulder reinforcement, rear belt loops, oxblood rear waist panels and heels/Achilles. No front buckle or oatmeal chest wrap painted on rear. Preserve same broad proportions and stance.",
+      "references": [
+        "art/source/creature-remake-v1/goblin-king/body-front.png"
+      ],
+      "generated_path": "C:\\Users\\jonat\\.codex\\generated_images\\01a14858-bf41-7241-a1a3-335ffc204971\\exec-bfcdd906-737e-4548-b9c2-29df0bf3654f.png",
+      "source": "art/source/creature-remake-v1/goblin-king/body-back.png",
+      "approval": "Source proposal awaiting owner approval",
+      "sha256": "8d6693c4495ce8a44a0629a105a7280fe6e8a78b21f92c07659ce1d52b245b2c",
+      "reference_hashes": {
+        "art/source/creature-remake-v1/goblin-king/body-front.png": "a911403c6eee3805a05f77c1f0fedc38abf29b1c275c193bffb7bf866e02e2c3"
+      },
+      "size": [
+        1024,
+        1536
+      ],
+      "alpha_range": [
+        0,
+        254
+      ],
+      "corner_alpha": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "alpha_bbox_128": [
+        18,
+        41,
+        998,
+        1513
+      ]
+    },
+    {
+      "id": "body-side",
+      "prompt": "Matching source painting of this original Goblin King for Depths #356. Use newly created original front as reference, exactly same huge broad low hunched upper back and shoulders, heavy forearms/hands, thick torso, squat bent legs, wide pointed ears, hooked nose, amber eyes and olive-grey weathered skin. Same nearly bare head with battered broken iron circlet, several short uneven points and front missing section. Sleeveless dark worn hide/leather vest with thick simple shoulder reinforcements, oatmeal chest wrap, wide belt and oxblood waist panels over coarse knee trousers, close forearm/ankle wraps and bare feet. Exactly one whole uncropped creature, neutral planted stance, empty hands clear of hips, arms relaxed slightly out. No staff/weapon/tool/shield or other prop held or attached. Fine gritty painterly material realism, even neutral diffuse illumination, TRUE transparent alpha background. No haze/backdrop, floor, shadow, text/labels, scale figures, extra views, glow or dramatic light. Leave genuinely generous clear margins around extremities; do not let large shoulders, hands or feet touch frame. Clean LEFT-FACING SIDE PROFILE, level orthographic-like camera, not front three-quarter. Show true forward head/muzzle depth, broad LOW back hump above shoulders, thick neck/chest/abdomen/pelvis depth and heavy forearm/leg/heel/foot profile. Keep head lower in relation to high hunched back as in front, not upright royal posture. Near arm slightly clear to reveal torso contour. Same circlet and garment construction. Side body only.",
+      "references": [
+        "art/source/creature-remake-v1/goblin-king/body-front.png"
+      ],
+      "generated_path": "C:\\Users\\jonat\\.codex\\generated_images\\01a14858-bf41-7241-a1a3-335ffc204971\\exec-7d9f8eb5-a7c9-4503-824f-0dec6626faf3.png",
+      "source": "art/source/creature-remake-v1/goblin-king/body-side.png",
+      "approval": "Source proposal awaiting owner approval",
+      "sha256": "6b37e7336723018328c4b0a8b65e15407ddc6601c2b6d3b79423182d85f23c42",
+      "reference_hashes": {
+        "art/source/creature-remake-v1/goblin-king/body-front.png": "a911403c6eee3805a05f77c1f0fedc38abf29b1c275c193bffb7bf866e02e2c3"
+      },
+      "size": [
+        1199,
+        1312
+      ],
+      "alpha_range": [
+        0,
+        255
+      ],
+      "corner_alpha": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "alpha_bbox_128": [
+        233,
+        50,
+        881,
+        1292
+      ]
+    },
+    {
+      "id": "staff",
+      "prompt": "Original separate fantasy game prop source painting for Depths Goblin King #356. Exactly ONE whole HORNED-SKULL STAFF, upright, whole and uncropped, shallow three-quarter view showing skull front and one side. A thick slightly crooked weathered dark wood staff with robust lower end and a simple close leather handgrip midway. At its top one small bleached weathered animal skull with TWO thick short swept horns, solid unbroken horn silhouettes; skull mounted firmly onto the wood by a few broad close leather bindings, no floating components. Old dull iron collar below skull. No hanging cords, tiny tassels, feathers, chains, extra skulls, symbols or trophy clutter. Simple coherent sturdy goblin craft, worn natural bone/wood/leather/iron. Entire staff from horn tips to bottom within generous clear margins. Fine gritty painterly material realism, neutral even diffuse light for colour projection, TRUE transparent alpha background. No creature, hands, scenery, ground plane, haze, cast/contact shadow, text, labels, scale figure, extra view, detached pieces, flames, glow or magical effects. One joined prop only.",
+      "references": [],
+      "generated_path": "C:\\Users\\jonat\\.codex\\generated_images\\01a14858-bf41-7241-a1a3-335ffc204971\\exec-57646f12-59d0-44b5-bd48-251187cdb42d.png",
+      "source": "art/source/creature-remake-v1/goblin-king/staff.png",
+      "approval": "Source proposal awaiting owner approval",
+      "sha256": "717f12811c1fa47101c81a058b537c56a6cf59d620cef3b3f9df5aecede8d3e8",
+      "reference_hashes": {},
+      "size": [
+        1024,
+        1536
+      ],
+      "alpha_range": [
+        0,
+        254
+      ],
+      "corner_alpha": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "alpha_bbox_128": [
+        341,
+        13,
+        657,
+        1522
+      ]
+    }
+  ]
+}

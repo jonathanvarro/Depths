@@ -21,6 +21,11 @@ Format:
 - Next: owner playtest; then H07 (the limit) and chapter 4. Father [name] still needs a name (the game says "the clinic's people").
 - Watch out: `past["court"]` and the renewal count are recorded but not used yet (H08/H09, Decimus's fate). Other sessions' uncommitted rat-remake files were left out.
 
+## 2026-12-03 – ChatGPT (small tutorial spider sources, #356)
+- Did: recorded Skarn approval; original high-front/underside/side spider paintings. Corrected initial side angle and retained trial. Exact built-in prompts/original hashes in `art/source/creature-remake-v1/small-spider`; review `art/concepts/small-spider-remake-v1/inspector.html`. 12 source checks pass; spider brief includes side coverage.
+- Next: owner approval, then Claude octopod conversion, painted leg reconstruction, three-view shape/colour and planted-tip/play checks. `docs/small-spider-remake-source.md`.
+- Watch out: eight walking legs plus short mouthparts, not ten walking limbs. Side leg overlap needs authored paths; dimensions differ. No models/live rules changed; concurrent work untouched.
+
 ## 2026-12-03 – Claude (Goblin Guard and Drummer converted, base goblin rebuilt, #356)
 - Did: converted the Guard and the Drummer from all their approved paintings and put them in the game (`goblin_guard.tres`, `goblin_drummer.tres`). Rebuilt the base goblin with surface weights. See `docs/creatures-v2-pipeline.md`, "Goblin Guard and Goblin Drummer: converted".
   - Guard: seed 5 (front 93.4%, back 90.1%, side 94.3%), 4,246 triangles; shield 0.50 m, cudgel 0.55 m.
@@ -30,6 +35,21 @@ Format:
   - `families/biped.py`: brace turns the wrist so the shield faces forward; drum raises the hands to the skin and rolls the wrists so the beaters strike it.
 - Next: owner look and play. Trapper, Brute, Gate Captain, King and Skarn sources are arriving from ChatGPT; convert each once approved.
 - Watch out: the briefs give no prop sizes, so I chose them (recorded in each spec's `_px_per_m`). The drummer's forearms crumple a little when raised. ChatGPT's newer source files and their AGENTS/NOTES blocks are left out of this commit.
+
+## 2026-12-03 – ChatGPT (Skarn sources, #356)
+- Did: recorded King clothing-v2 set approval; painted Skarn empty-handed front/back/side and separate heavy cleaver. Exact built-in prompts and unchanged PNG/output/reference hashes in `art/source/creature-remake-v1/skarn`. Review `art/concepts/skarn-remake-v1/inspector.html`; 16 source checks pass.
+- Next: owner approval, then Claude conversion/rig/weapon fitting, three-view shape and heavy/wind-up/recover/play checks. `docs/skarn-remake-source.md`.
+- Watch out: right spiked shoulder stays right; front cloth/teeth not duplicated onto rear. Tight complete margins; side torso turn needs alignment. No live/model changes; concurrent work untouched.
+
+## 2026-12-03 – ChatGPT (King clothing revision, #356)
+- Did: revised King front/back/side with broad oxblood mantle, long tabard and iron clasp. Retained original bodies unchanged; reused original staff directly. Exact built-in prompts and original PNG/output/reference hashes in `art/source/creature-remake-v1/goblin-king-v2`; review `art/concepts/goblin-king-remake-v2/inspector.html`. 12 new body + 4 reused-staff source checks pass.
+- Next: owner visual approval, then Claude models mantle/tabard silhouette and checks actual dim-light gameplay. `docs/goblin-king-clothing-v2-source.md`.
+- Watch out: source edges tight but complete; align side pose/dimensions and one coherent circlet break across views. No live/model changes; concurrent work untouched.
+
+## 2026-12-03 – ChatGPT (Goblin King sources, #356)
+- Did: original empty-handed King front/back/side and separate horned-skull staff. Exact built-in prompts and unchanged PNG/output/reference hashes in `art/source/creature-remake-v1/goblin-king`. Review `art/concepts/goblin-king-remake-v1/inspector.html`; 16 source checks pass.
+- Next: owner approval, then Claude conversion/rig/staff fitting, three-view shape and plant/play checks. `docs/goblin-king-remake-source.md`.
+- Watch out: front/staff margins very tight but uncropped; side dimensions differ and torso turns slightly. Align views, preserve hunch, author skull/horn depth and floor contact. No live/model changes; concurrent work untouched.
 
 ## 2026-12-03 – Claude (no second face from the side painting, #356)
 - Did: the owner saw a second, partial face beside the archer's face from three-quarters. Each triangle chose front or side painting on its own, so the side painting's profile eye and mouth landed on the cheek and hood. The archer and the base goblin are rebuilt with new atlas options: `normal_radius`, `prefer`, `face`, `occlusion_below` and `smooth`. See `docs/creatures-v2-pipeline.md`, "No second face from the side painting".
@@ -47,6 +67,21 @@ Format:
 - Next: owner's decisions, then build.
 - Watch out: other sessions' rat-remake files were uncommitted in the working copy; left out.
 
+## 2026-12-03 – ChatGPT (Gate Captain sources, #356)
+- Did: recorded Brute approval; painted Captain empty-handed front/back/side and separate brass horn/cleaver. Exact built-in prompts and unchanged PNG/output/reference hashes in `art/source/creature-remake-v1/gate-captain`. Review `art/concepts/gate-captain-remake-v1/inspector.html`; 20 source checks pass.
+- Next: owner approval, then Claude conversion, prop/rig fitting and three-view/horn/heavy/rally checks. `docs/gate-captain-remake-source.md`.
+- Watch out: shoulder plates stay anatomical left; crest/feet complete but close margins. Side torso has slight turn to reconcile. No live/model changes; concurrent work untouched.
+
+## 2026-12-03 – ChatGPT (Goblin Brute sources, #356)
+- Did: recorded Trapper approval; painted Brute empty-handed front/back/side and separate stone-headed maul. Exact built-in prompts and unchanged PNG/output/reference hashes in `art/source/creature-remake-v1/goblin-brute`. Review `art/concepts/goblin-brute-remake-v1/inspector.html`; 16 source checks pass.
+- Next: owner approval, then Claude conversion/rig/maul fitting, three-view comparison and wind-up/heavy/recover checks. `docs/goblin-brute-remake-source.md`.
+- Watch out: single iron shoulder cap stays anatomical right; hands/maul ends uncropped but tight margins. No live/model changes; concurrent Claude work untouched.
+
+## 2026-12-03 – ChatGPT (Goblin Trapper sources, #356)
+- Did: original empty-handed front/back/side Trapper, separate bundled snare and hooked utility knife. Exact built-in prompts and unchanged PNG/output/reference hashes in `art/source/creature-remake-v1/goblin-trapper`. Review `art/concepts/goblin-trapper-remake-v1/inspector.html`; 20 source checks pass.
+- Next: owner source approval, then Claude conversion/rig/prop fitting, three-view shape comparison and play checks. `docs/goblin-trapper-remake-source.md`.
+- Watch out: preserve snare coil opening with authored geometry; placeholder plate fills holes. Reconcile pouch placement across body views. No live/model changes; concurrent work untouched.
+
 ## 2026-12-03 – Claude (Goblin Archer converted, #356)
 - Did: converted the archer from its approved front/back/side/bow paintings and put him in the game (`data/enemies/goblin_archer.tres`). See `docs/creatures-v2-pipeline.md`, "Goblin Archer: converted".
   - Seed 5 with the side-painting depth: front 92.1%, back 88.9%, side 92.6%; 3,879 of 4,000 triangles; `check.gd` 44 with no failures; the game checks pass.
@@ -57,6 +92,11 @@ Format:
 - Next: owner look and play. Rebuild the base goblin with surface weights (its attack still shows shards). The guard (side painting now approved) and the drummer (approved) are ready to convert.
 - Watch out: a coat flap still follows the right hand a little in `attack`. ChatGPT's guard and drummer files and their notes are left out of this commit.
 
+## 2026-12-03 – ChatGPT (Guard side source, #356)
+- Did: recorded all five selected Drummer paintings as approved; painted Guard's matching left-facing `body-side.png`. Saved exact built-in prompt/unchanged PNG and hashes; existing Guard gallery updated. Four new source checks pass; earlier PNGs unchanged.
+- Next: owner approves Guard side, Claude uses all three views for shape/colours and model review. `docs/goblin-guard-remake-source.md`.
+- Watch out: original Guard front/back/props remain approved, new side separate; Drummer's initial strap trial remains unselected. No model/live changes; concurrent work untouched.
+
 ## 2026-12-03 – Claude (goblin rebuilt with its side painting, #356)
 - Did: the owner approved the side paintings. The live goblin is rebuilt with its side for depth and colour. See `docs/creatures-v2-pipeline.md`, "Goblin rebuilt with its side painting".
   - `shape.py` `shape.profile`: each height's front-to-back extent follows the side painting. Side match went from 80–83% to 90–92% on every seed; seed 5 picked (front 92.7%, back 91.0%, side 91.6%).
@@ -66,10 +106,10 @@ Format:
 - Next: owner look and play. Then the archer (front/back/side/bow approved) and the guard (needs a side painting). The drummer's paintings wait for approval.
 - Watch out: ChatGPT's guard, archer and drummer files and their notes are left out of this commit; its side-view standard (brief, `docs/goblin-side-sources.md`, notes) is in.
 
-## 2026-12-03 – ChatGPT (goblin side source standard, #356)
-- Did: recorded Archer front/back/bow approval; added base and Archer `body-side.png` proposals with exact original prompts/output/reference hashes. Existing PNGs unchanged. Existing galleries updated; 8 new source checks pass. Goblin brief/roster now require front/back/side.
-- Next: owner approves new profiles, Claude uses them for shape depth and colours, then compares actual side renders. `docs/goblin-side-sources.md`.
-- Watch out: drawings need multiview alignment, not just extra texture projection; preserve source alpha and exclude edge haze from reconstruction. No live model changes; concurrent work untouched.
+## 2026-12-03 – ChatGPT (Goblin Drummer sources, #356)
+- Did: original front/back/side empty-handed Drummer, separate drum and beater; corrected side baldric routing, retained unselected trial. Exact built-in prompts and unchanged output/reference hashes in `art/source/creature-remake-v1/goblin-drummer`. Review `art/concepts/goblin-drummer-remake-v1/inspector.html`; 20 selected-source checks pass.
+- Next: owner approval, then Claude conversion/rig/prop fitting, three-view comparison and drum/play checks. `docs/goblin-drummer-remake-source.md`.
+- Watch out: one beater painting supports two rigid hand instances; drum/baldric fit and unseen geometry need authored completion. Preserve source alpha; explicit reconstruction masks exclude edge haze. No live changes; concurrent Claude work untouched.
 
 ## 2026-12-03 – Claude (side paintings for bipeds, #356)
 - Did: the owner found the goblin rough from the side. Made the pipeline ready for a third, side painting. See `docs/creatures-v2-pipeline.md`, "Side paintings for bipeds".
@@ -82,6 +122,16 @@ Format:
   - ChatGPT's edit to `docs/creature-remake-brief.md` (side view now standard) and its guard/archer files are uncommitted and left out.
   - TripoSG still makes the shape from the front painting alone; the side helps choose the seed and colours the sides, but doesn't shape them directly.
 
+## 2026-12-03 – ChatGPT (goblin side source standard, #356)
+- Did: recorded Archer front/back/bow approval; added base and Archer `body-side.png` proposals with exact original prompts/output/reference hashes. Existing PNGs unchanged. Existing galleries updated; 8 new source checks pass. Goblin brief/roster now require front/back/side.
+- Next: owner approves new profiles, Claude uses them for shape depth and colours, then compares actual side renders. `docs/goblin-side-sources.md`.
+- Watch out: drawings need multiview alignment, not just extra texture projection; preserve source alpha and exclude edge haze from reconstruction. No live model changes; concurrent work untouched.
+
+## 2026-12-03 – ChatGPT (Goblin Archer paintings, #356)
+- Did: recorded Guard source approval with unchanged PNG hashes; painted original Archer front/back and separate crooked stringless bow. Sources/prompts/hashes in `art/source/creature-remake-v1/goblin-archer`; review `art/concepts/goblin-archer-remake-v1/inspector.html`. 12 source checks pass.
+- Next: owner approval, then Claude biped conversion, separate bow/string fitting and draw/play checks. `docs/goblin-archer-remake-source.md`.
+- Watch out: complete tips/feet have closer margins than requested; preserve originals and use explicit reconstruction masks for alpha-edge haze. No live/model changes; concurrent Claude work untouched.
+
 ## 2026-12-03 – Claude (base goblin converted and live, #356)
 - Did: the base goblin built from the owner-approved front/back, knife and buckler paintings by the creatures_v2 route; live in `data/enemies/goblin.tres`. See `docs/creatures-v2-pipeline.md`, "Goblin: converted".
   - 3,655 of 3,800 triangles; overlap 91% front / 89% back; `check.gd` 41; the game checks pass.
@@ -92,6 +142,11 @@ Format:
   - Commits ChatGPT's rat and base goblin source notes/files (now approved).
   - ChatGPT's Goblin Guard files and notes are unapproved and left out.
   - ComfyUI may still be running in the background.
+
+## 2026-12-03 – ChatGPT (Goblin Guard paintings, #356)
+- Did: original helmeted empty-handed front/back plus separate round shield and iron-capped cudgel. Saved unchanged PNGs, exact built-in prompts and reference/output hashes in `art/source/creature-remake-v1/goblin-guard`; review `art/concepts/goblin-guard-remake-v1/inspector.html`. 16 source checks pass.
+- Next: owner source approval, then Claude conversion/rig/prop fitting and model/play review. Handoff `docs/goblin-guard-remake-source.md`.
+- Watch out: complete crest has tight top margin; explicit reconstruction mask must exclude alpha-edge haze. No models, live bindings or rules changed; concurrent Claude work untouched.
 
 ## 2026-12-03 – Claude (rats converted and live, #356)
 - Did: all four rats built from the owner-approved paintings by the creatures_v2 route. See `docs/creatures-v2-pipeline.md`, "Rats: converted".

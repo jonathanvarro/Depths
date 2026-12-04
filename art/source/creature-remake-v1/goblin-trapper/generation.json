@@ -1,0 +1,170 @@
+{
+  "tool": "built-in image_gen",
+  "issue": 356,
+  "id": "goblin-trapper",
+  "approval": "All five source paintings owner-approved 2026-12-03; conversion/model review remain.",
+  "assets": [
+    {
+      "id": "body-front",
+      "prompt": "Original GOBLIN TRAPPER source painting for Depths #356. Reference image is our own approved base goblin; keep SAME wiry adult anatomy, muted olive-grey skin, angular hooked nose, broad pointed ears, deep amber eyes, modest natural hunch and sharp fine gritty painterly surface realism. Exactly ONE whole uncropped creature, straight FRONT view, level orthographic-like camera. Calm neutral planted feet apart, arms slightly out, EMPTY loosely open five-digit hands a hand-width clear of body. Holds nothing. No trap, rope coil, weapon, tool, shield or loose equipment fused to body. Role clothing: bare nearly bald head, a short folded moss-olive neck scarf close around collar with no long tails, worn sleeveless dark-brown leather waistcoat over dirty oatmeal chest wrap, plain waist belt with two small CLOSED solid leather utility pouches fitted close at hips, short leather work-apron waist panels over knee-length coarse trousers, close forearm/ankle wraps and bare rough feet. Practical modest trapper, shoulders and arms free to work, no hood covering head, no helmet, plate armour, ochre headband, drum baldric, royal ornament or trophy clutter. Keep cloth edges simple and solid, no long fringes/loose cords. Watchful crafty expression, not attack pose. Neutral even diffuse illumination for colour projection, no dramatic shadows or glow. TRUE transparent alpha background, no coloured haze/backdrop, floor plane, contact/cast shadow, text, labels, scale figures, extra view or inset. Generous clear margins above head, below feet, beside ears/fingers. Every extremity intact and uncropped.",
+      "references": [
+        "art/source/creature-remake-v1/goblin/body-front.png"
+      ],
+      "generated_path": "C:\\Users\\jonat\\.codex\\generated_images\\01a14858-bf41-7241-a1a3-335ffc204971\\exec-e56b5f2d-1502-412b-9787-081898af67a4.png",
+      "source": "art/source/creature-remake-v1/goblin-trapper/body-front.png",
+      "approval": "Owner-approved source painting 2026-12-03; model review remains",
+      "sha256": "d1fd58d0fef47bb2aa1671e7660206e3571f3afba7e1528dfdfccb587d4ed6f6",
+      "reference_hashes": {
+        "art/source/creature-remake-v1/goblin/body-front.png": "732cd50196ffa092671b5603e2839718b05ba26920acff16c8955e451d58fe3d"
+      },
+      "size": [
+        1024,
+        1536
+      ],
+      "alpha_range": [
+        0,
+        254
+      ],
+      "corner_alpha": [
+        0,
+        0,
+        1,
+        0
+      ],
+      "alpha_bbox_128": [
+        117,
+        24,
+        880,
+        1517
+      ]
+    },
+    {
+      "id": "body-back",
+      "prompt": "Matching source view for this original Goblin Trapper for Depths #356. Reference is our newly painted original front. Keep exact same wiry olive-grey adult, hooked nose, pointed ears, sparse close hair, low moss-olive neck scarf with no hood/tails, sleeveless worn brown leather vest, oatmeal chest wrap, plain belt with two closed solid utility pouches at hips, short leather work-apron waist panels over knee trousers, close forearm/ankle wraps and bare rough feet. Exactly one whole uncropped creature in neutral planted stance, arms relaxed slightly out, EMPTY five-digit hands clear of hips. Holds nothing; no snare, rope coil, weapon, tool or shield fused to body. Fine gritty painterly leather/cloth/skin, even neutral diffuse illumination, TRUE transparent alpha background. No backdrop, haze, floor plane, cast/contact shadow, text, labels, extra figures or extra views. Generous clear margins around all extremities. Straight BACK view, level orthographic-like camera. Actual back of scalp/ears, short scarf back folds around neck only, vest rear centre seam, plain rear belt loops, both pouches located at lateral hips matching front, sensible rear apron panels and heels. No face, front chest wrap or front buckle duplicated on rear. Preserve clothing construction and pose.",
+      "references": [
+        "art/source/creature-remake-v1/goblin-trapper/body-front.png"
+      ],
+      "generated_path": "C:\\Users\\jonat\\.codex\\generated_images\\01a14858-bf41-7241-a1a3-335ffc204971\\exec-2920040c-ef64-441a-9d8e-bdab25bc63d8.png",
+      "source": "art/source/creature-remake-v1/goblin-trapper/body-back.png",
+      "approval": "Owner-approved source painting 2026-12-03; model review remains",
+      "sha256": "e640c6ea1027b1e233c4cf0babde77574d488eee00e96304dbe969e2bda8a575",
+      "reference_hashes": {
+        "art/source/creature-remake-v1/goblin-trapper/body-front.png": "d1fd58d0fef47bb2aa1671e7660206e3571f3afba7e1528dfdfccb587d4ed6f6"
+      },
+      "size": [
+        1024,
+        1536
+      ],
+      "alpha_range": [
+        0,
+        254
+      ],
+      "corner_alpha": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "alpha_bbox_128": [
+        116,
+        24,
+        889,
+        1503
+      ]
+    },
+    {
+      "id": "body-side",
+      "prompt": "Matching source view for this original Goblin Trapper for Depths #356. Reference is our newly painted original front. Keep exact same wiry olive-grey adult, hooked nose, pointed ears, sparse close hair, low moss-olive neck scarf with no hood/tails, sleeveless worn brown leather vest, oatmeal chest wrap, plain belt with two closed solid utility pouches at hips, short leather work-apron waist panels over knee trousers, close forearm/ankle wraps and bare rough feet. Exactly one whole uncropped creature in neutral planted stance, arms relaxed slightly out, EMPTY five-digit hands clear of hips. Holds nothing; no snare, rope coil, weapon, tool or shield fused to body. Fine gritty painterly leather/cloth/skin, even neutral diffuse illumination, TRUE transparent alpha background. No backdrop, haze, floor plane, cast/contact shadow, text, labels, extra figures or extra views. Generous clear margins around all extremities. Clean LEFT-FACING SIDE PROFILE, level orthographic-like camera, not a front three-quarter view. Show actual skull/muzzle/jaw depth, ear attachment, neck, chest/abdomen/pelvis depth, knee and heel/foot profile. Near hip pouch shown at same placement as front and rear, far pouch naturally hidden. Short neck scarf does not become hood or long cape. Near arm slightly clear so side contour visible. Match the original stature and modest natural hunch.",
+      "references": [
+        "art/source/creature-remake-v1/goblin-trapper/body-front.png"
+      ],
+      "generated_path": "C:\\Users\\jonat\\.codex\\generated_images\\01a14858-bf41-7241-a1a3-335ffc204971\\exec-831113e1-8e1a-40a3-93ad-07e87f27c9e9.png",
+      "source": "art/source/creature-remake-v1/goblin-trapper/body-side.png",
+      "approval": "Owner-approved source painting 2026-12-03; model review remains",
+      "sha256": "0b823bd025a04830d0570391b9e2ad5028303271aa9922573017f0be08e223a7",
+      "reference_hashes": {
+        "art/source/creature-remake-v1/goblin-trapper/body-front.png": "d1fd58d0fef47bb2aa1671e7660206e3571f3afba7e1528dfdfccb587d4ed6f6"
+      },
+      "size": [
+        1024,
+        1536
+      ],
+      "alpha_range": [
+        0,
+        254
+      ],
+      "corner_alpha": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "alpha_bbox_128": [
+        283,
+        24,
+        675,
+        1513
+      ]
+    },
+    {
+      "id": "snare",
+      "prompt": "Original single-object fantasy game source painting for Depths Goblin Trapper #356. Sharp fine gritty painterly worn materials, neutral even diffuse illumination, TRUE transparent alpha background, exactly one whole uncropped object with generous clear margins. No person, hand, animal, text, label, scale figure, extra view, scenery, haze, ground plane, shadow or glow. One compact bundled CORD SNARE prop, shown in a shallow three-quarter view: stout worn tan braided cord wound in three neat close turns into a palm-sized oval coil, with a single short blunt weathered wooden anchor peg nested tightly along one edge and secured as part of the same bundle. Thick clear unbroken cord silhouette, short ends tucked into bundle. A simple travel-ready tied bundle, not a deployed trap: no long trailing line, stretched mechanism, fine metal wire, teeth, spikes or separate scattered components. The centre of coil may have one clear small opening; keep all loops visually distinct and physically coherent.",
+      "references": [],
+      "generated_path": "C:\\Users\\jonat\\.codex\\generated_images\\01a14858-bf41-7241-a1a3-335ffc204971\\exec-723d9dd3-b1a8-45fa-8bd5-55a1483b98f2.png",
+      "source": "art/source/creature-remake-v1/goblin-trapper/snare.png",
+      "approval": "Owner-approved source painting 2026-12-03; model review remains",
+      "sha256": "d94e6757585e7ffdcd96dfdff579f2aaa64bb8ded9ad4072deed6f39707980c2",
+      "reference_hashes": {},
+      "size": [
+        1536,
+        1024
+      ],
+      "alpha_range": [
+        0,
+        254
+      ],
+      "corner_alpha": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "alpha_bbox_128": [
+        197,
+        141,
+        1323,
+        860
+      ]
+    },
+    {
+      "id": "weapon",
+      "prompt": "Original single-object fantasy game source painting for Depths Goblin Trapper #356. Sharp fine gritty painterly worn materials, neutral even diffuse illumination, TRUE transparent alpha background, exactly one whole uncropped object with generous clear margins. No person, hand, animal, text, label, scale figure, extra view, scenery, haze, ground plane, shadow or glow. One small rustic goblin utility knife, flat broad side view, vertical with point up and grip down. Short broad dark worn iron blade with gently hooked pruning-style tip and a modest inward curved cutting edge, plain wood handle wrapped closely in brown leather, simple iron ferrule and small solid pommel. Compact practical hand tool silhouette, not an ornate oversized fantasy sword. No sheath, blood, serrations, dangling cord or second object. Fully intact tip, edge and handle.",
+      "references": [],
+      "generated_path": "C:\\Users\\jonat\\.codex\\generated_images\\01a14858-bf41-7241-a1a3-335ffc204971\\exec-6d1adf8e-38db-4f67-84f4-ff6fd09fdba3.png",
+      "source": "art/source/creature-remake-v1/goblin-trapper/weapon.png",
+      "approval": "Owner-approved source painting 2026-12-03; model review remains",
+      "sha256": "7fda78a75bb16f6e6a6e2410737276c6bfb28e600498aae41dd85d775de8199e",
+      "reference_hashes": {},
+      "size": [
+        1024,
+        1536
+      ],
+      "alpha_range": [
+        0,
+        254
+      ],
+      "corner_alpha": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "alpha_bbox_128": [
+        339,
+        77,
+        767,
+        1489
+      ]
+    }
+  ]
+}

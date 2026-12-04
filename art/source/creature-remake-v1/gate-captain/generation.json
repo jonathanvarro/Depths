@@ -1,0 +1,170 @@
+{
+  "tool": "built-in image_gen",
+  "issue": 356,
+  "id": "gate-captain",
+  "approval": "All five source paintings owner-approved 2026-12-03; conversion/model review remain.",
+  "assets": [
+    {
+      "id": "body-front",
+      "prompt": "Original GOBLIN GATE CAPTAIN source painting for Depths #356. Reference is our own approved goblin guard; same species, angular hooked nose, broad long exposed pointed ears, amber eyes, weathered olive-grey skin, gritty fine painterly materials. Distinct veteran leader of guards: lean strong build, slightly broader chest than guard but not the hulking Brute, erect watchful bearing, stern face. Exactly ONE whole uncropped creature, straight FRONT view, level orthographic-like camera, neutral feet flat apart, arms slightly out, EMPTY loosely open five-digit hands a hand-width clear of hips. Holds NOTHING. No horn, cleaver, weapon, shield or tools attached. Narrow battered dark iron helm with a short solid FORKED BLADE crest, exposed eyes/nose and ears, solid cheek guards, no crown/horns/plume. Reinforced worn leather vest with modest dark iron torso plates; three layered solid iron plates on anatomical LEFT shoulder only (image RIGHT) leaving RIGHT upper arm free, close leather straps. Faded dark maroon short solid waist tabard over coarse brown knee trousers, broad plain belt with small plain dull brass clasp, leather forearm bindings and ankle wraps, bare rough feet. Modest battered practical rank distinction, no royal jewels/trophy clutter, cape, fine fringe or dangling cords. Even neutral diffuse lighting for colour projection, TRUE transparent alpha background. No haze/backdrop, ground plane, cast/contact shadow, labels/text/scale figures, extra view or inset, glow or effects. Entire crest, ears, fingers, feet fully visible within generous clear margins. Keep cloth and plate construction simple enough to model.",
+      "references": [
+        "art/source/creature-remake-v1/goblin-guard/body-front.png"
+      ],
+      "generated_path": "C:\\Users\\jonat\\.codex\\generated_images\\01a14858-bf41-7241-a1a3-335ffc204971\\exec-5417feda-4e54-4713-8bc6-b2221a17dcde.png",
+      "source": "art/source/creature-remake-v1/gate-captain/body-front.png",
+      "approval": "Owner-approved source painting 2026-12-03; model review remains",
+      "sha256": "8f72bd41173d56556891754eca0a65e2348abef9bd7d3e8785512640a92d5b9f",
+      "reference_hashes": {
+        "art/source/creature-remake-v1/goblin-guard/body-front.png": "37145676f495d9d4cd72f4e1064acfa083193e91cd7138798ebcf19d7974dc4a"
+      },
+      "size": [
+        1024,
+        1536
+      ],
+      "alpha_range": [
+        0,
+        254
+      ],
+      "corner_alpha": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "alpha_bbox_128": [
+        132,
+        9,
+        886,
+        1521
+      ]
+    },
+    {
+      "id": "body-back",
+      "prompt": "Matching source painting for our original Goblin Gate Captain for Depths #356. Reference is newly painted original front. Same lean strong olive-grey goblin, angular hooked nose, pointed ears, amber eyes, narrow battered iron helmet with short solid forked blade crest, cheek/nose guards, worn leather vest and modest iron upper torso plates. Three layered plates on anatomical LEFT shoulder ONLY. Short faded maroon waist tabard between brown leather waist panels, plain belt with small dull brass front clasp, knee trousers, close forearm/ankle wraps, bare feet. Exactly one whole uncropped creature, neutral feet flat apart, arms slightly out, EMPTY hands clear of hips. No horn, weapon, shield or tool attached. Same fine gritty painterly material realism, even neutral diffuse illumination, TRUE transparent alpha background. No haze/backdrop, floor, cast/contact shadow, text, labels, scale figure, extra view, glow or effects. Generous clear margins including crest tips, ears, fingers and feet. Straight BACK view, level orthographic-like camera. Actual rear helmet construction/crest, rear torso reinforcement and vest seams, plain rear belt loops, rear waist panels and heels. Anatomical LEFT shoulder plates appear IMAGE LEFT in rear view, image right shoulder lacks layered plates. No face, chest wrap or front buckle duplicated on rear. Preserve coherent layered shoulder plate attachment and same stature.",
+      "references": [
+        "art/source/creature-remake-v1/gate-captain/body-front.png"
+      ],
+      "generated_path": "C:\\Users\\jonat\\.codex\\generated_images\\01a14858-bf41-7241-a1a3-335ffc204971\\exec-61560c81-4e3a-4dc6-971d-ab79d43b7f35.png",
+      "source": "art/source/creature-remake-v1/gate-captain/body-back.png",
+      "approval": "Owner-approved source painting 2026-12-03; model review remains",
+      "sha256": "4e92232b4a17231997224981e5e4d6f0f1a1f556162bda185437761a28ad9473",
+      "reference_hashes": {
+        "art/source/creature-remake-v1/gate-captain/body-front.png": "8f72bd41173d56556891754eca0a65e2348abef9bd7d3e8785512640a92d5b9f"
+      },
+      "size": [
+        1024,
+        1536
+      ],
+      "alpha_range": [
+        0,
+        254
+      ],
+      "corner_alpha": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "alpha_bbox_128": [
+        123,
+        9,
+        901,
+        1506
+      ]
+    },
+    {
+      "id": "body-side",
+      "prompt": "Matching source painting for our original Goblin Gate Captain for Depths #356. Reference is newly painted original front. Same lean strong olive-grey goblin, angular hooked nose, pointed ears, amber eyes, narrow battered iron helmet with short solid forked blade crest, cheek/nose guards, worn leather vest and modest iron upper torso plates. Three layered plates on anatomical LEFT shoulder ONLY. Short faded maroon waist tabard between brown leather waist panels, plain belt with small dull brass front clasp, knee trousers, close forearm/ankle wraps, bare feet. Exactly one whole uncropped creature, neutral feet flat apart, arms slightly out, EMPTY hands clear of hips. No horn, weapon, shield or tool attached. Same fine gritty painterly material realism, even neutral diffuse illumination, TRUE transparent alpha background. No haze/backdrop, floor, cast/contact shadow, text, labels, scale figure, extra view, glow or effects. Generous clear margins including crest tips, ears, fingers and feet. Clean LEFT-FACING SIDE PROFILE, level orthographic-like camera, not front three-quarter. Anatomical LEFT shoulder plates are on the NEAR visible shoulder. Show their layered depth and attachment without enlarging them. Correct helmet shell and crest profile, near cheek guard, exposed ear, muzzle/skull/neck/torso/pelvis depth and knees/heels/feet. Keep same posture, lean strong build, maroon tabard construction and empty hands; no new bulk or ornaments.",
+      "references": [
+        "art/source/creature-remake-v1/gate-captain/body-front.png"
+      ],
+      "generated_path": "C:\\Users\\jonat\\.codex\\generated_images\\01a14858-bf41-7241-a1a3-335ffc204971\\exec-20d1da89-0c3f-4f7e-ba03-387226b46c04.png",
+      "source": "art/source/creature-remake-v1/gate-captain/body-side.png",
+      "approval": "Owner-approved source painting 2026-12-03; model review remains",
+      "sha256": "dbfea08847b193b5258961e1e3db91f8d019148933c9c4cc537e52cb8623732c",
+      "reference_hashes": {
+        "art/source/creature-remake-v1/gate-captain/body-front.png": "8f72bd41173d56556891754eca0a65e2348abef9bd7d3e8785512640a92d5b9f"
+      },
+      "size": [
+        1024,
+        1536
+      ],
+      "alpha_range": [
+        0,
+        254
+      ],
+      "corner_alpha": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "alpha_bbox_128": [
+        275,
+        8,
+        677,
+        1521
+      ]
+    },
+    {
+      "id": "horn",
+      "prompt": "Original single-object fantasy game source painting for Depths Goblin Gate Captain #356. Fine gritty painterly material realism, worn muted brown leather/wood and corroded metal, even neutral diffuse illumination for colour projection, TRUE transparent alpha background. Exactly ONE whole uncropped object with generous clear margins. No character, hands, text, labels, scale figure, extra views, backdrop, haze, ground plane, cast/contact shadow, effects or detached parts. One small CURVED SIGNAL HORN of weathered dull brass, shallow three-quarter side view showing full curved taper from short narrow mouthpiece at upper left to modest flared open bell at lower right. Smooth simple joined tube with two close plain dark leather grip bands, visible dark bell interior and worn thick lip. Handheld small goblin scale, practical fortress signal instrument, no animal skull, teeth, emblem, valves, buttons, jewels, hanging cord or ornament. One complete continuous instrument only.",
+      "references": [],
+      "generated_path": "C:\\Users\\jonat\\.codex\\generated_images\\01a14858-bf41-7241-a1a3-335ffc204971\\exec-89a93b11-3e08-47c9-b112-0f4eefe3f887.png",
+      "source": "art/source/creature-remake-v1/gate-captain/horn.png",
+      "approval": "Owner-approved source painting 2026-12-03; model review remains",
+      "sha256": "02934290e70ea795f5a292bd32e7ee9a07f006b5eb942f334df3497ad6438e50",
+      "reference_hashes": {},
+      "size": [
+        1536,
+        1024
+      ],
+      "alpha_range": [
+        0,
+        254
+      ],
+      "corner_alpha": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "alpha_bbox_128": [
+        42,
+        111,
+        1488,
+        964
+      ]
+    },
+    {
+      "id": "weapon",
+      "prompt": "Original single-object fantasy game source painting for Depths Goblin Gate Captain #356. Fine gritty painterly material realism, worn muted brown leather/wood and corroded metal, even neutral diffuse illumination for colour projection, TRUE transparent alpha background. Exactly ONE whole uncropped object with generous clear margins. No character, hands, text, labels, scale figure, extra views, backdrop, haze, ground plane, cast/contact shadow, effects or detached parts. One goblin captain's stout short CLEAVER, flat broad side view, upright with blade tip up and grip down. Heavy asymmetrical broad dark hammered iron blade with slightly forward weighted blunt spine, worn bright cutting bevel and angular pointed end; robust short leather-wrapped wood grip, modest plain iron guard and solid pommel. Restrained rust away from edge and old scratches. Functional goblin craft, compact not giant, no ornate engraving, skull motif, serrations, blood, sheath, dangling straps or second object. Full blade and handle inside frame.",
+      "references": [],
+      "generated_path": "C:\\Users\\jonat\\.codex\\generated_images\\01a14858-bf41-7241-a1a3-335ffc204971\\exec-99a52b3d-d858-482a-9e18-de79e2441f0d.png",
+      "source": "art/source/creature-remake-v1/gate-captain/weapon.png",
+      "approval": "Owner-approved source painting 2026-12-03; model review remains",
+      "sha256": "95ee5cc2d5b8abde2e9eb79ce94cce68dbbfbcffa18e20bc087c5ec918b9c503",
+      "reference_hashes": {},
+      "size": [
+        1024,
+        1536
+      ],
+      "alpha_range": [
+        0,
+        254
+      ],
+      "corner_alpha": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "alpha_bbox_128": [
+        305,
+        15,
+        789,
+        1504
+      ]
+    }
+  ]
+}

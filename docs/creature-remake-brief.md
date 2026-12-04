@@ -40,7 +40,7 @@ the simplest bodies and prove the format before the larger families.
 | | gate captain | 1.40 m | front, back, side, horn, weapon | + heavy, wind-up, horn, rally |
 | | Goblin King | 1.97 m | front, back, side, horned-skull staff | + plant |
 | | Skarn (named leader, a brute) | ~1.45 m | front, back, side, weapon | brute's |
-| 3 Spiders | small spider (tutorial) | small | body from above-front, body from below or behind* | idle, walk, attack, hurt, fall |
+| 3 Spiders | small spider (tutorial) | small | body from above-front, body from below or behind*, side profile | idle, walk, attack, hurt, fall |
 | | spider | | same | + web, venom |
 | | venom spider | | same | same |
 | | webspinner | | same | same |
@@ -82,7 +82,10 @@ these:
    - Rats: a clean side profile, facing left. Rats are symmetric, so it colours both flanks. A
      second painting from above.
    - Spiders: a high view from above and in front, legs spread so none crosses another. A
-     second painting from below or behind.
+     second painting from below or behind, plus a clean side profile for body height
+     and leg-joint depth (owner side-view standard carried forward 2026-12-03).
+     Far-side legs may naturally overlap in the true side view; primary and underside
+     views must show the complete eight-leg anatomy.
 
    (The owner is fine with this in place of the general "three-quarter view" rule,
    2026-12-02: use whichever works more easily. The shape generator handled the
