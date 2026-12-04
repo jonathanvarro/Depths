@@ -5,6 +5,10 @@ Newest entry at the top. Each assistant adds one at the end of a task.
 Format:
 
 ```
+## 2026-12-03 – Claude (merged ChatGPT's open PRs and source deliveries)
+- Did: committed the uncommitted Trapper/Brute/Gate Captain/King/King v2/Skarn/small spider sources (5e47b17b), then merged PRs #347, #349, #351, #353, #354 and #355 into main. Conflicts were only in AGENTS.md/NOTES.md/art/README.md (both sides kept), `tools/art_library/registry.json` (merged by entry id) and the generated art catalogue (rebuilt; 10 catalogue tests pass). Headless import, batch_check and models_3d_check pass.
+- Watch out: #347 adds a second, unbound set of blood materials in `art/textures/execution-blood-v1` beside the live stained tiles; pick one when the arena is composed. Small-spider and donor-reveal edits in progress in the working copy were left alone.
+
 ## YYYY-MM-DD – <who: Claude / ChatGPT / owner>
 - Did: what changed
 - Next: what should happen next
