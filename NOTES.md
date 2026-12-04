@@ -13,6 +13,14 @@ Format:
 
 ---
 
+## 2026-12-03 – Claude (donor reveal built, H05–H06, #305/#122)
+- Did: built `docs/past-city-donor-reveal.md` with the owner's approval (section "Built" there).
+  - H05 "Behind the Sanctuary" (area `past_rear_wing`, package `past_rolls`): Decimus on the rolls, the coerced donor (Brennus if rescued in H03, else Gaius), the ledger counting the party's own renewals, a blood-starved noble. Choices: free (Court hostile), expose (the clinic's people), buy release (100 gold), promise the breach.
+  - H06: once H05 resolves (any outcome), the attendant says her piece; the Sanctuary offers amplified renewal (cost written on it) or the Keepers' small flow (half health, free).
+- Checks: `tools/past_city_check.gd` 81 passes; full suite (see the commit).
+- Next: owner playtest; then H07 (the limit) and chapter 4. Father [name] still needs a name (the game says "the clinic's people").
+- Watch out: `past["court"]` and the renewal count are recorded but not used yet (H08/H09, Decimus's fate). Other sessions' uncommitted rat-remake files were left out.
+
 ## 2026-12-03 – Claude (Goblin Guard and Drummer converted, base goblin rebuilt, #356)
 - Did: converted the Guard and the Drummer from all their approved paintings and put them in the game (`goblin_guard.tres`, `goblin_drummer.tres`). Rebuilt the base goblin with surface weights. See `docs/creatures-v2-pipeline.md`, "Goblin Guard and Goblin Drummer: converted".
   - Guard: seed 5 (front 93.4%, back 90.1%, side 94.3%), 4,246 triangles; shield 0.50 m, cudgel 0.55 m.

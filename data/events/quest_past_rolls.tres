@@ -1,0 +1,28 @@
+[gd_resource type="Resource" script_class="RoomEvent" format=3]
+
+[ext_resource type="Script" path="res://scripts/event_choice.gd" id="choice"]
+[ext_resource type="Script" path="res://scripts/event_outcome.gd" id="outcome"]
+[ext_resource type="Script" path="res://scripts/room_event.gd" id="event"]
+[ext_resource type="PackedScene" path="res://art/props/jail-production-v1/straw-pallet.tscn" id="prop"]
+
+[sub_resource type="Resource" id="o0_0"]
+script = ExtResource("outcome")
+text = "Decimus knows you at once, and smiles as if you'd met at his stall. A bronze line runs from a cut in his arm to the basin under the cot. \"Don't look like that. My boy's on the wall. If they carry him back, he goes first. That's what I'm buying.\" He won't come with you. \"Tell Livia I'm well. Tell her I'll be home when they've done.\""
+quest = "past_rear_wing"
+quest_flag = "decimus"
+
+[sub_resource type="Resource" id="c0"]
+script = ExtResource("choice")
+label = "Sit with Decimus"
+time_cost = 1
+outcomes = Array[ExtResource("outcome")]([SubResource("o0_0")])
+
+[resource]
+script = ExtResource("event")
+kind = 4
+title = "The donor rolls"
+clue = "A long, quiet ward. Cots in rows, a bronze basin under each, and channels in the floor running up towards the temple. The people on the cots are grey and very still, and some of them are awake. On the nearest cot, a face you know: Decimus, from the stall."
+choices = Array[ExtResource("choice")]([SubResource("c0")])
+min_depth = 99
+prop = ExtResource("prop")
+prop_on_wall = false

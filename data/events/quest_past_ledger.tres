@@ -1,0 +1,28 @@
+[gd_resource type="Resource" script_class="RoomEvent" format=3]
+
+[ext_resource type="Script" path="res://scripts/event_choice.gd" id="choice"]
+[ext_resource type="Script" path="res://scripts/event_outcome.gd" id="outcome"]
+[ext_resource type="Script" path="res://scripts/room_event.gd" id="event"]
+[ext_resource type="PackedScene" path="res://art/props/jail-production-v1/warden-desk.tscn" id="prop"]
+
+[sub_resource type="Resource" id="o0_0"]
+script = ExtResource("outcome")
+text = "Every treatment the Sanctuary gives is here, by date and name, and beside each one, a donor's mark. Near the end of the last page, in a clerk's tidy hand: \"Visitors from the archway: {renewals}, drawn from the rolls.\" Every rest you took on clean linen. Every time you woke whole. A few pages back, the Court's own officers: renewed, and renewed, and renewed."
+quest = "past_rear_wing"
+quest_flag = "ledger"
+
+[sub_resource type="Resource" id="c0"]
+script = ExtResource("choice")
+label = "Read the ledger"
+time_cost = 1
+outcomes = Array[ExtResource("outcome")]([SubResource("o0_0")])
+
+[resource]
+script = ExtResource("event")
+kind = 4
+title = "The warden's desk"
+clue = "A clerk's desk at the end of the ward, with a ledger open on it, its pages ruled in red. Nobody has sat here since the fighting started."
+choices = Array[ExtResource("choice")]([SubResource("c0")])
+min_depth = 99
+prop = ExtResource("prop")
+prop_on_wall = false

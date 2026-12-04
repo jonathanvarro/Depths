@@ -28,6 +28,7 @@ const INFO := {
 	"past_errand": {"title": "Medicine for the Lower Ward", "giver": "", "floor": 7, "hidden": false},
 	"past_defence": {"title": "Beyond the Barricade", "giver": "", "floor": 7, "hidden": false},
 	"past_clinic": {"title": "The Clinic's Water", "giver": "", "floor": 7, "hidden": false},
+	"past_rear_wing": {"title": "Behind the Sanctuary", "giver": "", "floor": 7, "hidden": false},
 }
 ## The ruined city's three finds (city_story.gd), in the order told.
 const TEMPLE_FINDS := ["preservation", "boundary", "routing"]
@@ -119,6 +120,12 @@ static func brief(camp, id: String) -> String:
 			if has_flag(camp, id, "done"):
 				return "The clinic has what it needs."
 			return "Back to the Square." if has_flag(camp, id, "connected") or has_flag(camp, id, "funded") else "Open the clinic's junction."
+		"past_rear_wing":
+			if has_flag(camp, id, "failed"):
+				return "The rolls stay as they are."
+			if has_flag(camp, id, "done"):
+				return "You know where the healing comes from."
+			return "Find Decimus behind the Sanctuary."
 	return ""
 
 
@@ -185,6 +192,8 @@ static func next_step(camp, id: String) -> String:
 			return "In the living city: two wounded defenders, Tertia and Brennus, are cut off beyond the outer ward's barricade. Bring them back up to the Square alive. One attempt."
 		"past_clinic":
 			return "In the living city: carry a bronze fitting through the waterworks under the Public Infirmary and open the clinic's capped junction, or fund its ordinary medicine instead. One attempt."
+		"past_rear_wing":
+			return "In the living city: Decimus the stallholder went in through the Sanctuary's side door to give, and hasn't come out. Find him in the rear service wing. One attempt."
 		"temple_way":
 			var missing: Array[String] = []
 			if not has_flag(camp, id, "preservation"):

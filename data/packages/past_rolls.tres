@@ -1,0 +1,24 @@
+[gd_resource type="Resource" script_class="QuestPackage" format=3]
+
+[ext_resource type="Script" path="res://scripts/quest_package.gd" id="pkg"]
+[ext_resource type="Script" path="res://scripts/room_event.gd" id="event_script"]
+[ext_resource type="Script" path="res://scripts/enemy_type.gd" id="enemy_script"]
+[ext_resource type="Resource" path="res://data/events/quest_past_rolls.tres" id="e0"]
+[ext_resource type="Resource" path="res://data/events/quest_past_donor.tres" id="e1"]
+[ext_resource type="Resource" path="res://data/events/quest_past_ledger.tres" id="e2"]
+[ext_resource type="Resource" path="res://data/enemies/blood_noble.tres" id="f0"]
+[ext_resource type="Resource" path="res://data/enemies/court_thrall.tres" id="f1"]
+
+[resource]
+script = ExtResource("pkg")
+id = "past_rolls"
+min_depth = 7
+max_depth = 7
+area = "past_rear_wing"
+quest = "past_rear_wing"
+stages = Array[int]([2])
+unless_flags = PackedStringArray("freed", "exposed", "bargained", "promised", "failed")
+rows = PackedStringArray("#########", "#1,,2,,3#", "#,,,,,,,#", "#,,,E,,,#", "####.####")
+events = Array[ExtResource("event_script")]([ExtResource("e0"), ExtResource("e1"), ExtResource("e2")])
+fight = Array[ExtResource("enemy_script")]([ExtResource("f0"), ExtResource("f1")])
+full_party_extra = Array[ExtResource("enemy_script")]([ExtResource("f1")])

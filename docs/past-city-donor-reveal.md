@@ -1,7 +1,6 @@
 # The past city: the donor reveal (H05–H06)
 
-Claude, 2026-12-03, at the owner's request ("Design H05–H06"). **A proposal for the
-owner's review; nothing here is built.** It continues the built chapter 2
+Claude, 2026-12-03, at the owner's request ("Design H05–H06"). **Owner approved the recommendations on 2026-12-03 and it is built** (see "Built" below). It continues the built chapter 2
 ([chapter 2 doc](past-city-chapter-two.md), "Built" and "Owner's answers") and
 replaces that doc's first sketch of H05–H06 (sections 4–5), which used the mother
 as the willing donor. The owner has since kept her separate.
@@ -132,6 +131,28 @@ the city's draw on its donors. It's shown as people, never as a good/evil score:
 | People | `CampState.past` | `past["court"]`, `past["people"]` (Decimus, the coerced donor) |
 
 About half of chapter 2's size, plus check cases for every outcome.
+
+## Built, 2026-12-03 (Claude)
+
+The owner took the recommendations ("Yes, build it"): Decimus, Brennus, the small flow
+as proposed, the H03 girl's mother left out. Father [name] still has no name, so the
+game says "the clinic's people" for now.
+
+- `scripts/past_city.gd`: story mission `REAR` (area `past_rear_wing`, Court thralls
+  and nobles), `coerced` (Brennus if he came back from H03, else Gaius), `fill_in`
+  (the events' names and the ledger's count), `settle` records `past["court"]`
+  (hostile / exposed / bargained / promised), `reveal_talk` (H06, once, also after an
+  abandoned or beaten H05), `renew_limited` and `drawn_text`.
+- Data: events `quest_past_rolls` (Decimus), `quest_past_donor` (the cot: free,
+  expose, buy release for 100 gold, promise the breach), `quest_past_ledger`; package
+  `past_rolls` (guarded by a blood-starved noble).
+- Main: `_past_event_text` fills the H05 events in (a copy); the Sanctuary's
+  `sanctuary_small` row; the attendant's piece after the chapter card.
+- Simplified: freeing the donor doesn't make him an escort (he walks out with the
+  party), and the clinic healer's way in is text only. The noble guards the ward
+  whichever choice the party makes. Later effects of the count and of the Court's
+  stance (H08/H09, Decimus's fate) are recorded, not used yet.
+- Check: `tools/past_city_check.gd` (81 passes).
 
 ## Decisions for the owner
 

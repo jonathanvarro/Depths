@@ -60,6 +60,7 @@ const AREAS := {
 	"past_ward": {"leans": ["Melee"], "hint": "The ward's cellars, with the watch: Soldier ground.", "rooms": 5, "lights": 1.0, "content": {"E": 2}},
 	"past_breach": {"leans": ["Melee"], "hint": "Cellars beyond the barricade, with wounded to bring back: Soldier ground.", "rooms": 5, "content": {"E": 1}},
 	"past_clinic": {"leans": ["Scout"], "hint": "Channels and cisterns under the infirmary, and things come up them: Scout ground.", "rooms": 5, "lights": 1.0},
+	"past_rear_wing": {"leans": ["Mage"], "hint": "The Sanctuary's rear wing, kept by the Court: an Acolyte is let through where others are stopped.", "rooms": 5, "lights": 1.0},
 	"city": {"leans": ["Scout"], "hint": "Streets that all look alike, fallen lanes and shut houses: Scout ground.",
 		"blocked": 0.14, "lights": 0.3},
 	"galleries": {"leans": ["Fixer", "Scout"], "hint": "Floods, sluices and gates: Sapper and Scout ground.",

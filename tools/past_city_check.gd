@@ -195,6 +195,57 @@ func _initialize() -> void:
 	check("if every defender falls, the mission is lost", after["note"] != "" and Quests.has_flag(camp, PastCity.DEFENCE, "failed"))
 	check("...and the patrol holds the barricade instead", PastCity.sites(camp, party).any(func(s): return s["id"] == "patrol" and s["title"] == "The barricade"))
 
+	# --- Chapter 3: the donor reveal, H05-H06 (2026-12-03) ---------------------------
+	ids = PastCity.sites(camp, party).map(func(s): return s["id"])
+	check("chapter 3: Livia asks after Decimus", ids.has(PastCity.REAR))
+	check("the rear wing's stair is barred until then", PastCity.barred_stair(camp, "past_rear_wing") != "")
+	check("the coerced donor is one of your own rescues", PastCity.coerced(camp) == "Brennus", past["rescued"])
+	main._past_map.finish()
+	main._past_site(PastCity.REAR)
+	main._past_site(PastCity.REAR)
+	check("...down into the rear service wing", main._area == "past_rear_wing")
+	var rolls: QuestPackage = Packages.find("past_rolls")
+	check("the rolls, the strapped cot and the ledger are there, kept by a Court vampire",
+		rolls.events.all(func(e): return main._map.events.values().has(e)) and main._map.fight_groups.values().any(func(g): return g.any(func(f): return f.display_name == load("res://data/enemies/blood_noble.tres").display_name)))
+	var cot: RoomEvent = main._past_event_text(rolls.events[1])
+	check("the cot names him and he speaks", cot.clue.contains("Brennus") and cot.clue.contains("bled for the defence") and cot.choices[0].label == "Free Brennus", cot.clue)
+	var ledger: RoomEvent = main._past_event_text(rolls.events[2])
+	var count: int = past["treatments"]
+	check("the ledger counts your own renewals", ledger.choices[0].outcomes[0].text.contains("%d renewals" % count), ledger.choices[0].outcomes[0].text)
+	check("...and leaves the original event untouched", rolls.events[2].choices[0].outcomes[0].text.contains("{renewals}"))
+	check("the bargain costs the release price", rolls.events[1].choices[2].gold_cost == PastCity.RELEASE_PRICE)
+	main._room_events.resolve(party, rolls.events[0].choices[0], 0)
+	main._room_events.resolve(party, ledger.choices[0], 0)
+	check("before choosing, climbing up would be leaving", not PastCity.objective_met(camp, PastCity.REAR))
+	main._room_events.resolve(party, cot.choices[1], 0)
+	check("taking the ledger to the clinic's people meets the objective", PastCity.objective_met(camp, PastCity.REAR))
+	main._go_to_area("past", main.Arrival.FROM_BELOW, "past_rear_wing")
+	await process_frame
+	check("exposed: the ledger is read out on the Square", past["court"] == "exposed" and main._past_map._intro.text.contains("read the ledger aloud"), main._past_map._intro.text)
+	check("H06: the attendant says her piece, once", main._past_map._intro.text.contains("what they gave is wasted") and past["told"] and PastCity.reveal_talk(camp) == "")
+	sites = PastCity.sites(camp, party)
+	ids = sites.map(func(s): return s["id"])
+	check("the Sanctuary now offers renewal with its cost written on it, and the small flow", ids.has("sanctuary_small") and sites.any(func(s): return s["id"] == "sanctuary" and s["text"].contains("Drawn from the rolls: %d" % count)))
+	hero = party.members[0]
+	hero.add_injury(limp)
+	hero.health = 1
+	main._past_site("sanctuary_small")
+	check("the small flow: half health back, injuries stay, nothing drawn", hero.health >= hero.effective_max_health() / 2 and hero.health < hero.effective_max_health() and not hero.injuries.is_empty() and past["treatments"] == count)
+	main._past_site("sanctuary")
+	check("amplified renewal heals everything and is drawn from the rolls", hero.injuries.is_empty() and hero.health == hero.effective_max_health() and past["treatments"] == count + 1)
+	check("after the reveal, a renewal still opens the next gift", past["gift"])
+
+	# The reveal never depends on winning: abandoned before the ledger.
+	camp.quests.erase(PastCity.REAR)
+	past["revealed"] = false
+	past["told"] = false
+	past["rescued"] = []
+	check("with no defender brought back, the coerced donor is a boy from the tents", PastCity.coerced(camp) == "Gaius")
+	PastCity.take_mission(camp, PastCity.REAR)
+	PastCity.abandon(camp, PastCity.REAR)
+	var told: String = PastCity.reveal_talk(camp)
+	check("abandoned: the attendant tells you anyway", past["revealed"] and told.contains("tells you plainly"), told)
+
 	# --- The dead stay dead ---------------------------------------------------------------
 	var fallen: Companion = party.members[2]
 	fallen.main_hero = false

@@ -9,7 +9,8 @@ extends RefCounted
 ##
 ## Chapters (owner, 2026-12-03): 1 "fragile normality" (the medicine errand);
 ## 2 "first losses" (the outer ward's defence and the public clinic); 3
-## "dependence exposed" opens with its card only (the donor reveal is next).
+## "dependence exposed": H05 the rear wing's donor rolls and ledger, then H06
+## the first informed Sanctuary choice (docs/past-city-donor-reveal.md).
 ## Story missions are one attempt each: done, abandoned (climbing back up:
 ## people lost, finds kept) or beaten (carried out: finds lost). The
 ## Sanctuary's lasting gift opens once per story mission and grows with use.
@@ -21,6 +22,14 @@ const Quests := preload("res://scripts/quests.gd")
 const ERRAND := "past_errand"
 const DEFENCE := "past_defence"
 const CLINIC := "past_clinic"
+const REAR := "past_rear_wing"
+## H05: buying the coerced donor's release.
+const RELEASE_PRICE := 100
+## The coerced donor: one of the party's own H03 rescues, or a boy from the tents.
+const COERCED := {
+	"Brennus": "They said the defence needs it. I told them I'd already bled for the defence, on the wall.",
+	"Gaius": "They said my mother could keep our place in the tents if I gave. I'm fourteen.",
+}
 const LODGING_PRICE := 12
 ## What the Square's stall sells: the same gold works ("they weigh your coins").
 ## From chapter 2 the oil and torches go to the watch (STALL_OPEN).
@@ -56,6 +65,8 @@ const MISSIONS := {
 		"leave": "The cut-off defenders are still down here. Climb back up without them and they're lost, for good. Leave them to their fate?"},
 	CLINIC: {"area": "past_clinic", "done": ["connected", "funded"], "people": "the clinic",
 		"leave": "The fitting is still in your pack. Climb back up and the clinic stays capped, for good. Leave?"},
+	REAR: {"area": "past_rear_wing", "done": ["freed", "exposed", "bargained", "promised"], "people": "the donors",
+		"leave": "Whoever is strapped down on the rolls stays there if you climb back up now, for good. Leave?"},
 }
 
 const DEFAULTS := {
@@ -71,6 +82,10 @@ const DEFAULTS := {
 	"mother": false,  # the mother and her baby have been met (chapter 1)
 	"escort": [],  # H03's defenders following the party: [{name, health, max, role}]
 	"ward": "",  # H03's triage choice: triage / gave / paid
+	"rescued": [],  # H03: the defenders brought back up alive
+	"court": "",  # H05: hostile (freed) / exposed / bargained / promised
+	"revealed": false,  # H05 resolved: the party knows where the healing comes from
+	"told": false,  # H06: the attendant has said her piece
 }
 
 
@@ -124,6 +139,15 @@ static func renew(party) -> void:
 			hero.treat_injuries()
 			hero.change_health(hero.effective_max_health())
 			hero.change_strain(-100.0, true)
+
+
+## The Keepers' small flow (H06): half health back, wounds and sickness end;
+## lasting injuries stay. Nobody else pays for it.
+static func renew_limited(party) -> void:
+	party.rest()
+	for hero: Companion in party.members:
+		if hero.is_with_party() and hero.is_alive():
+			hero.change_health(hero.effective_max_health() / 2)
 
 
 ## The lodging house: a night's ordinary rest. Health and nerves recover,
@@ -190,6 +214,8 @@ static func _resolve(camp, quest: String, flags: Array) -> void:
 		Quests.set_flag(camp, quest, flag)
 	Quests.set_stage(camp, quest, Quests.Stage.RESOLVED)
 	state(camp)["gift"] = true
+	if quest == REAR:
+		state(camp)["revealed"] = true  # the facts are never lost: the attendant tells them (H06)
 
 
 ## Climbing back up before the objective is met: the people are lost for
@@ -204,6 +230,8 @@ static func abandon(camp, quest: String) -> String:
 			return "You climb back up alone. Nobody comes back from beyond the barricade, and the watch pulls the line back to the next street."
 		CLINIC:
 			return "You climb back up with the fitting. The clinic stays capped; the healer says nothing, and goes back to her ordinary medicine."
+		REAR:
+			return "You climb back up and leave the rolls as you found them. Livia looks at your faces and doesn't ask."
 	return ""
 
 
@@ -216,7 +244,8 @@ static func beaten(camp, area: String) -> String:
 		_resolve(camp, quest, ["failed", "beaten"])
 		said = {ERRAND: " The medicine never reached the lower ward.",
 			DEFENCE: " The defenders beyond the barricade weren't so lucky.",
-			CLINIC: " The fitting is gone, and the clinic stays capped."}.get(quest, "")
+			CLINIC: " The fitting is gone, and the clinic stays capped.",
+			REAR: " It was the Court's own orderlies who carried you, and the ledger has another line in it now."}.get(quest, "")
 	state(camp)["escort"].clear()
 	state(camp)["gift"] = false
 	return said
@@ -234,6 +263,7 @@ static func settle(camp, from_area: String) -> Dictionary:
 			return {"note": "The healer is waiting on the Sanctuary steps. She has already heard: the boy ran all the way. She presses a purse into your hands and won't take it back. (+%d gold)" % ERRAND_REWARD, "gold": ERRAND_REWARD}
 		DEFENCE:
 			var names: Array = state(camp)["escort"].map(func(d): return d["name"])
+			state(camp)["rescued"] = names.duplicate()
 			state(camp)["escort"].clear()
 			Quests.set_flag(camp, quest, "rescued")  # resolved once the triage is chosen
 			var who: String = " and ".join(PackedStringArray(names))
@@ -243,7 +273,55 @@ static func settle(camp, from_area: String) -> Dictionary:
 			if Quests.has_flag(camp, quest, "connected"):
 				return {"note": "By evening, the clinic's basins run warm. Families from the poor wards queue at its door instead of the Sanctuary's, and the healer goes from bed to bed. \"We take no one who doesn't offer,\" she tells you. \"That's the whole difference.\"", "gold": 0}
 			return {"note": "The clinic stays off the channels, but its shelves are full: bitter-moss, dressings, tinctures. The healer counts it twice. \"Slower,\" she says, \"but it's ours.\"", "gold": 0}
+		REAR:
+			var donor: String = coerced(camp)
+			var court: String = "bargained"
+			if Quests.has_flag(camp, quest, "freed"):
+				court = "hostile"
+			elif Quests.has_flag(camp, quest, "exposed"):
+				court = "exposed"
+			elif Quests.has_flag(camp, quest, "promised"):
+				court = "promised"
+			state(camp)["court"] = court
+			_resolve(camp, quest, ["done"])
+			return {"note": {
+				"hostile": "You bring %s up into the light. Livia takes one look and goes to fetch him water. By evening an orderly in Court colours stands across the square, watching you, and doesn't pretend otherwise." % donor,
+				"exposed": "The clinic's people read the ledger aloud from the fountain's rim, page by page. A crowd gathers and stays. Orderlies come, look at the crowd, and go away again.",
+				"bargained": "%s is in the attendant's ward, sleeping. The clerk's receipt is in your pack: released, debt paid." % donor,
+				"promised": "%s is in the attendant's ward, sleeping. Somewhere in a ledger, your names are written down for the breach." % donor,
+			}[court], "gold": 0}
 	return {"note": "", "gold": 0}
+
+
+## H05's coerced donor: Brennus if the party brought him back from beyond the
+## barricade, otherwise Gaius, a boy from the tents.
+static func coerced(camp) -> String:
+	return "Brennus" if "Brennus" in state(camp)["rescued"] else "Gaius"
+
+
+## The rear wing's events name the coerced donor and count the party's renewals.
+static func fill_in(camp, text: String) -> String:
+	var donor := coerced(camp)
+	var count := int(state(camp)["treatments"])
+	return text.replace("{donor}", donor).replace("{said}", COERCED[donor]) \
+		.replace("{renewals}", "%d renewal%s" % [count, "" if count == 1 else "s"])
+
+
+## H06: the first time back at the Sanctuary after H05, the attendant says her
+## piece. Returns it once, "" otherwise.
+static func reveal_talk(camp) -> String:
+	var past := state(camp)
+	if not past["revealed"] or past["told"]:
+		return ""
+	past["told"] = true
+	var seen := Quests.has_flag(camp, REAR, "ledger")
+	return ("" if seen else "The attendant doesn't wait to be asked. She tells you plainly where the healing comes from: the rolls under the temple, a little of someone for each of you, every time. ") \
+		+ "\"Every one of them chose, or was chosen by someone who had the right to choose for them. If you refuse, what they gave is wasted.\" She means it. From now on she'll offer you the Keepers' small flow as well: slower, and nobody else pays for it."
+
+
+## H06: the Sanctuary's cost, written on the button once the party knows.
+static func drawn_text(camp) -> String:
+	return "Drawn from the rolls: %d so far." % int(state(camp)["treatments"])
 
 
 ## H03's triage, chosen on the Square. Returns the line said, "" if it can't.
@@ -327,12 +405,21 @@ static func sites(camp, party) -> Array[Dictionary]:
 		out.append({"id": "triage:triage", "title": "", "text": "Let the triage stand: defenders first.", "action": "Let it stand", "enabled": true})
 		out.append({"id": "triage:gave", "title": "", "text": "Give her your place: she's treated now, and the Sanctuary's gift for this mission goes to her.", "action": "Give your place", "enabled": true})
 		out.append({"id": "triage:paid", "title": "", "text": "Pay the lodging house's healer to see to her the ordinary way. %d gold." % HEALER_PRICE, "action": "Pay · %dg" % HEALER_PRICE, "enabled": gold >= HEALER_PRICE})
-	out.append({"id": "sanctuary", "title": "The Sanctuary",
-		"text": ("The temple stands whole, its doors open. An attendant in pale linen takes your hands: rest here and everything heals, old injuries too. They ask nothing in return." if ch == 1
-			else "Wounded defenders go in first now, on stretchers, past the queue. The attendant still finds you a bed: \"You fight for us.\" Everything heals, old injuries too."),
-		"action": "Be treated", "enabled": true})
+	if past["revealed"]:  # H06: the first informed choice (2026-12-03)
+		out.append({"id": "sanctuary", "title": "The Sanctuary",
+			"text": "Amplified renewal: everything heals, old injuries too. You know where it comes from now. " + drawn_text(camp),
+			"action": "Renew", "enabled": true})
+		out.append({"id": "sanctuary_small", "title": "",
+			"text": "The Keepers' small flow: half your health back, wounds and sickness end. Old injuries stay. Nobody else pays for it.",
+			"action": "Small flow", "enabled": true})
+	else:
+		out.append({"id": "sanctuary", "title": "The Sanctuary",
+			"text": ("The temple stands whole, its doors open. An attendant in pale linen takes your hands: rest here and everything heals, old injuries too. They ask nothing in return." if ch == 1
+				else "Wounded defenders go in first now, on stretchers, past the queue. The attendant still finds you a bed: \"You fight for us.\" Everything heals, old injuries too."),
+			"action": "Be treated", "enabled": true})
 	if past["gift"]:
-		out.append({"id": "", "title": "", "text": "The attendant has something more to give: one of you can be made stronger, for good. (+%d maximum health)" % gift_size(camp), "action": "", "enabled": false})
+		out.append({"id": "", "title": "", "text": ("The attendant has something more to give: one of you can be made stronger, for good. (+%d maximum health)" % gift_size(camp))
+			+ ((" " + drawn_text(camp)) if past["revealed"] else ""), "action": "", "enabled": false})
 		for i in party.members.size():
 			var hero: Companion = party.members[i]
 			if hero.is_with_party() and hero.is_alive():
@@ -359,9 +446,9 @@ static func sites(camp, party) -> Array[Dictionary]:
 		"text": ("The outer ward is lost; the watch holds a barricade across the next street. They still need hands to clear what crawls up from below. Pay in supplies and thanks. (Repeatable; it doesn't move the story.)" if ward_lost
 			else "The watch is short of hands. Walk the ward's cellars with them and clear out whatever crawled up from below. They pay in supplies and thanks. (Repeatable; it doesn't move the story.)"),
 		"action": "Go on patrol", "enabled": true})
-	if ch >= 3:
-		out.append({"id": "", "title": "The Sanctuary's side door",
-			"text": "Locked, and watched. Orderlies lead people in through it; you never see them come out. (The story goes on from here in a later update.)",
+	if ch >= 3 and Quests.stage(camp, REAR) == Quests.Stage.RESOLVED:
+		out.append({"id": "", "title": "What comes next",
+			"text": "Treatment sites across the city have started failing together, and the Keepers are asking questions. (The story goes on from here in a later update.)",
 			"action": "", "enabled": false})
 	out.append({"id": "home", "title": "The archway",
 		"text": "Back through the archway to the ruined temple, and your own time. The city will be here, just as you left it.",
@@ -388,6 +475,8 @@ static func _mission_rows(camp, out: Array[Dictionary]) -> void:
 				out.append({"id": "", "title": "The lower ward",
 					"text": "The lower ward went without; people there won't meet your eye." if Quests.has_flag(camp, ERRAND, "failed") else "The lower ward has its medicine. Across the square, the healer raises a hand to you.",
 					"action": "", "enabled": false})
+	if ch >= 3:
+		_rear_rows(camp, out)
 	if ch < 2:
 		return
 	# H03: the outer ward's cut-off defenders.
@@ -427,6 +516,32 @@ static func _mission_rows(camp, out: Array[Dictionary]) -> void:
 			out.append({"id": "", "title": "The Public Infirmary", "text": text, "action": "", "enabled": false})
 
 
+## H05's rows: Livia asks after Decimus; the rear wing; how it ended.
+static func _rear_rows(camp, out: Array[Dictionary]) -> void:
+	var one_try := " One attempt: climb back up before it's done and it's over."
+	var shown_way := Quests.has_flag(camp, CLINIC, "connected") or Quests.has_flag(camp, CLINIC, "funded")
+	match Quests.stage(camp, REAR):
+		Quests.Stage.UNKNOWN, Quests.Stage.OFFERED:
+			out.append({"id": REAR, "title": "Livia at the last stall",
+				"text": "Decimus went in through the Sanctuary's side door three days ago, to give, and hasn't come out. \"Find him. Just tell me he's well.\""
+					+ (" The clinic's healer says her missing patients went the same way, and shows you where the service channel runs in beside her pipe." if shown_way else "") + one_try,
+				"action": "Find Decimus", "enabled": true})
+		Quests.Stage.ACTIVE:
+			out.append({"id": REAR, "title": "Behind the Sanctuary",
+				"text": "The rear service wing under the temple: find Decimus." + one_try,
+				"action": "Go down", "enabled": true})
+		Quests.Stage.RESOLVED:
+			var court: String = state(camp)["court"]
+			var text := "Decimus is still on the rolls. Livia keeps the stall, and watches the side door."
+			if court == "exposed":
+				text = "The ledger's pages are pasted up on the fountain. Decimus is still on the rolls; Livia keeps the stall."
+			elif court == "hostile":
+				text = "%s is free, and the Court's orderlies watch you across the square. Decimus is still on the rolls." % coerced(camp)
+			elif court in ["bargained", "promised"]:
+				text = "%s is free; the Court has your %s. Decimus is still on the rolls." % [coerced(camp), "gold" if court == "bargained" else "word"]
+			out.append({"id": "", "title": "The side door", "text": text, "action": "", "enabled": false})
+
+
 ## Taking up a story mission, or going down for it. Returns {"said", "area"}:
 ## "area" set when the party goes down.
 static func take_mission(camp, quest: String) -> Dictionary:
@@ -439,12 +554,13 @@ static func take_mission(camp, quest: String) -> Dictionary:
 			return {"said": "", "area": MISSIONS[quest]["area"]}
 		Quests.Stage.RESOLVED:
 			return {"said": "", "area": ""}
-	if quest != ERRAND and chapter(camp) < 2:
+	if quest != ERRAND and chapter(camp) < (3 if quest == REAR else 2):
 		return {"said": "", "area": ""}
 	Quests.set_stage(camp, quest, Quests.Stage.ACTIVE)
 	var said: String = {
 		ERRAND: "The healer presses the crate into your arms: bandages, tinctures, bitter-moss. \"The stair down is by the fountain. Mind the cisterns.\" (New quest: Medicine for the Lower Ward.)",
 		DEFENCE: "The sergeant marks the cellar on a scrap of slate. \"Tertia and Brennus. Both hurt. They'll slow you down, and anything down there will go for them first.\" (New quest: Beyond the Barricade.)",
 		CLINIC: "The healer puts the fitting in your hands: heavy bronze, older than the clinic. \"The junction's under the infirmary. Open it, and the warm water comes to us too.\" (New quest: The Clinic's Water.)",
+		REAR: "Livia gives you the key to the coal hatch behind the stall, which comes out beside the Sanctuary's service stair. \"He'll say he's fine. Look at him anyway.\" (New quest: Behind the Sanctuary.)",
 	}[quest]
 	return {"said": said, "area": ""}

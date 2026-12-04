@@ -132,8 +132,9 @@ Templates > Download and Install; already installed on the owner's PC).
   Matching body-top.png also approved 2026-12-03; Claude conversion/model review next.
   Source-only, existing models/rules untouched. docs/rat-remake-source.md.
 
-- **Donor reveal (proposal, 2026-12-03):** `docs/past-city-donor-reveal.md` designs
-  H05–H06 (the rear wing, the ledger, the first informed Sanctuary choice). Not built.
+- **Donor reveal (built 2026-12-03):** `docs/past-city-donor-reveal.md`: H05 the rear
+  wing (`past_rear_wing`, the ledger, Decimus, the coerced donor) and H06 (small flow vs
+  amplified renewal). Check `tools/past_city_check.gd`. H07 onward not built.
 
 - **Story endings outline (2026-12-03):** `docs/story-endings-outline.md`. Endings come
   from mission outcomes, relic use and a few decisive acts; candidates include the

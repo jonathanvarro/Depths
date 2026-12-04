@@ -1684,6 +1684,8 @@ func _run_event(cell: Vector2i, at_overlook := false) -> void:
 	if event == null:
 		_show_message(DungeonMap.content_name(_map.content_at(cell)))
 		return
+	if _area == "past_rear_wing":
+		event = _past_event_text(event)  # H05 names the donor and counts the renewals (2026-12-03)
 	if event == Refuge.EVENT and not at_overlook:
 		_open_overlook(cell)
 		return
@@ -6578,7 +6580,26 @@ func _past_arrival(id: String, arrival: Arrival, previous: String) -> void:
 		note = (note + "
 
 " if note != "" else "") + card
+	var talk: String = PastCity.reveal_talk(_camp_state)  # H06: the attendant's piece, once
+	if talk != "":
+		note = (note + "
+
+" if note != "" else "") + talk
 	_open_past_map.call_deferred(note)
+
+
+## H05's events with their names and numbers filled in (PastCity.fill_in). A
+## copy: the event's choices and outcomes keep their flags.
+func _past_event_text(event: RoomEvent) -> RoomEvent:
+	if not (event.clue + str(event.choices.map(func(c): return c.label))).contains("{") and not event.choices.any(func(c): return c.outcomes.any(func(o): return o.text.contains("{"))):
+		return event
+	var copy: RoomEvent = event.duplicate(true)
+	copy.clue = PastCity.fill_in(_camp_state, copy.clue)
+	for choice: EventChoice in copy.choices:
+		choice.label = PastCity.fill_in(_camp_state, choice.label)
+		for outcome: EventOutcome in choice.outcomes:
+			outcome.text = PastCity.fill_in(_camp_state, outcome.text)
+	return copy
 
 
 ## After a room event in the past: H03's defenders, once found, follow the
@@ -6614,13 +6635,18 @@ func _past_site(id: String) -> void:
 				said = "In the doorway a young mother waits with a baby who has stopped crying, which is worse. The attendant takes him from her arms without a word and carries him inside; in a little while he is brought back pink and furious, and she laughs out loud.
 
 " + said
+		"sanctuary_small":  # H06: the Keepers' small flow (2026-12-03)
+			if not past["revealed"]:
+				return
+			PastCity.renew_limited(_party_state)
+			said = "The attendant takes you to a side room where the water runs from an older, plainer basin. It's slow, and it only goes so far: you're on your feet, no more. Nobody else is lying on a cot for it."
 		"lodging":
 			if supplies.gold < PastCity.LODGING_PRICE:
 				return
 			supplies.gold -= PastCity.LODGING_PRICE
 			PastCity.lodge(_party_state)
 			said = "A night behind a locked door, a hot meal, the city quiet outside. Rested, though old injuries ache as they did."
-		PastCity.ERRAND, PastCity.DEFENCE, PastCity.CLINIC:  # story missions (2026-12-03)
+		PastCity.ERRAND, PastCity.DEFENCE, PastCity.CLINIC, PastCity.REAR:  # story missions (2026-12-03)
 			var taken: Dictionary = PastCity.take_mission(_camp_state, id)
 			if taken["area"] != "":
 				_past_map.finish()
