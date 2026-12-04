@@ -15,6 +15,7 @@ sources, superseded comparisons and material needing review have separate views.
 - [Goblin stash repaint and Buried City structural sources (#343)](concepts/stash-city-v1/inspector.html)
 - [Ruined/buried City siblings and retained cleaner comparisons](concepts/city-ruined-v2/inspector.html)
 - [Surveyors’ climb and Hob/Wenna builder concepts](concepts/surveyors-builders-v1/inspector.html)
+- [Painted surfaces Batch 1: Mines, Jail, Fortress and Execution ceiling](concepts/painted-batch1-v1/inspector.html)
 - [City roof and waterworks valve/culvert source paintings](concepts/regional-architecture-v1/inspector.html)
 - [Climbing spike, Bottled Echo, Gravewax and Execution blood materials](concepts/supplies-blood-v1/inspector.html)
 

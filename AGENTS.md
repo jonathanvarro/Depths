@@ -226,6 +226,15 @@ Templates > Download and Install; already installed on the owner's PC).
   Builders need rigged production if walking/following, not frozen-pose sculpts.
   Appearances/proportions are proposals. No live rules, models, portraits,
   placement or saves changed. Claude coordinates later conversion after review.
+- #350 Batch 1 adds 12 unchanged painted square albedos/candidate materials in
+  `art/textures/painted-batch1-v1`: Mines 3, Jail 4, Fortress 4, Execution ceiling 1.
+  512px mipmapped imports; opaque linear-mipmapped repeating StandardMaterial3D.
+  No theme/UV bindings changed. Prompts/hashes/trials/seam diagnostics:
+  `art/source/painted-batch1-v1/generation.json`; gallery:
+  `art/concepts/painted-batch1-v1/inspector.html`; handoff:
+  `docs/painted-surfaces-batch1.md`. Claude repairs derived seams and jointly
+  matches variant edges, then binds full-face walls and runs the live audit.
+  Sources are not seamless-certified; retain all older textures and masters.
 
 - **Approved story, 2026-12-02:** `docs/approved-relic-story.md` is the current
   narrative handoff (#305/#122); it supersedes conflicting earlier portal/relic

@@ -1,0 +1,9 @@
+[gd_resource type="StandardMaterial3D" load_steps=2 format=3]
+[ext_resource type="Texture2D" path="res://art/textures/painted-batch1-v1/fortress/fortress-floor.png" id="albedo"]
+[resource]
+resource_name = "Painted Batch 1 - fortress-floor"
+texture_filter = 3
+texture_repeat = true
+albedo_texture = ExtResource("albedo")
+roughness = 0.96
+metallic_specular = 0.13
