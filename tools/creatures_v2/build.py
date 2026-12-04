@@ -552,7 +552,7 @@ if SURFACE and spec.get('part_limbs', True):
         for v in pb2.verts:                    # each copy keeps only the bones of its own side
             fs = [cls[f] for f in v.link_faces if f in cls]
             if not fs: continue
-            own = max(set(fs), key=fs.count)
+            own = max(sorted(set(fs)), key=fs.count)       # sorted: ties break the same way every run
             wv = {gname[g]: w_ for g, w_ in v[dl].items() if gname[g] in segs}
             if v not in seam and (not wv or not far(own, max(wv, key=wv.get))): continue
             keep_ = {g: w_ for g, w_ in v[dl].items() if gname[g] in segs and hops[own].get(gname[g], 99) <= 1}
