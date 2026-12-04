@@ -1,5 +1,65 @@
 [
   {
+    "id": "court.vampires.blood-starved-noble",
+    "name": "Blood-starved Noble",
+    "category": "enemies",
+    "regions": [
+      "Buried City",
+      "Court Undercroft"
+    ],
+    "status": "concept",
+    "format": "Original transparent character painting",
+    "source": "art/source/court-vampires-v3/blood-starved-noble.png",
+    "thumbnail": "art/source/court-vampires-v3/blood-starved-noble.png",
+    "thumbnail_role": "Concept proposal, not a model",
+    "manifest": "art/source/court-vampires-v3/generation.json",
+    "review": "art/concepts/court-vampires-v3/inspector.html",
+    "approval": "Owner approved selected concept on 2026-12-02 (Thrall/Noble v3; Warden v4); turnarounds/models require separate review. Past attire undecided.",
+    "action": "review",
+    "priority": 20,
+    "notes": "Selected approved concept in #352 A1 trio. Earlier versions retained unchanged. Black high-collared attire sample retained locally under build/art-references/court-attire; reference only, past attire undecided."
+  },
+  {
+    "id": "court.vampires.court-thrall",
+    "name": "Court Thrall",
+    "category": "enemies",
+    "regions": [
+      "Buried City",
+      "Court Undercroft"
+    ],
+    "status": "concept",
+    "format": "Original transparent character painting",
+    "source": "art/source/court-vampires-v3/court-thrall.png",
+    "thumbnail": "art/source/court-vampires-v3/court-thrall.png",
+    "thumbnail_role": "Concept proposal, not a model",
+    "manifest": "art/source/court-vampires-v3/generation.json",
+    "review": "art/concepts/court-vampires-v3/inspector.html",
+    "approval": "Owner approved selected concept on 2026-12-02 (Thrall/Noble v3; Warden v4); turnarounds/models require separate review. Past attire undecided.",
+    "action": "review",
+    "priority": 20,
+    "notes": "Selected approved concept in #352 A1 trio. Earlier versions retained unchanged. Black high-collared attire sample retained locally under build/art-references/court-attire; reference only, past attire undecided."
+  },
+  {
+    "id": "court.vampires.pale-warden",
+    "name": "The Pale Warden",
+    "category": "enemies",
+    "regions": [
+      "Buried City",
+      "Court Undercroft"
+    ],
+    "status": "concept",
+    "format": "Original transparent character painting",
+    "source": "art/source/court-warden-v4/pale-warden.png",
+    "thumbnail": "art/source/court-warden-v4/pale-warden.png",
+    "thumbnail_role": "Concept proposal, not a model",
+    "manifest": "art/source/court-warden-v4/generation.json",
+    "review": "art/concepts/court-warden-v4/inspector.html",
+    "approval": "Owner approved selected concept on 2026-12-02 (Thrall/Noble v3; Warden v4); turnarounds/models require separate review. Past attire undecided.",
+    "action": "review",
+    "priority": 20,
+    "notes": "Selected approved concept in #352 A1 trio. Earlier versions retained unchanged. Black high-collared attire sample retained locally under build/art-references/court-attire; reference only, past attire undecided."
+  },
+  {
     "id": "jail.execution.sharp-v2.05-false-king",
     "name": "False King · source",
     "category": "enemies",

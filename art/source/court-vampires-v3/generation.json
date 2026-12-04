@@ -1,0 +1,95 @@
+{
+  "tool": "built-in image_gen",
+  "issue": 352,
+  "status": "Owner approved selected concepts on 2026-12-02; turnarounds/models remain separate review; past attire unresolved",
+  "assets": [
+    {
+      "id": "court-thrall",
+      "name": "Court Thrall",
+      "role": "Obscured face revision",
+      "anchors": "Hollow eye pits; eroded nose; desiccated mouth slit",
+      "prompt": "Edit IMAGE 1, our existing Court Thrall concept. Precisely preserve the approved whole body, clothing scraps, bronze fittings, body proportions, asymmetry, pose, hands, feet, palette, painting style and three-quarter framing. Change ONLY head/facial anatomy and the immediate transition into neck. Image 2 is a mood reference ONLY for obscured humanity, not a costume or exact face to copy. No crown, spikes, hood, robe, headgear or mask. Make the actual face unrecognisably human after centuries of WRONG renewal: brows/eyelids and nose bridge have collapsed or grown together into deeply creased dark parchment tissue, eyes read as deep empty black recesses with no visible human iris/sclera or expressive eyebrows. Nose is a flattened vestige; cheek contours erased by stretched fibrous skin. A narrow desiccated head, hollow irregular eye pits and a low ragged vertical mouth slit, barely parted enough to suggest biting, with a few inset teeth rather than a recognisable lip line. No readable personal expression. The loss of humanity must be anatomical and readable, not merely darker lighting or a fabric face covering. Do not change the rest of the design or add accessories. Exactly one entire uncropped adult character, one three-quarter view, transparent alpha background with clear margins, no scenery, shadow, plinth, haze, glow, text, scale figures, detached head study or additional views. Preserve original alpha and near-opaque body treatment. Original gritty painted fantasy horror, no exposed organs or spray of blood.",
+      "reference_paths": [
+        "E:/GitHub/Depths/build/court-vampire-concepts-checkout/art/source/court-vampires-v2/court-thrall.png",
+        "C:/Users/jonat/AppData/Local/Temp/codex-clipboard-fc14d05b-b96a-4ed3-b352-9970ba209440.png"
+      ],
+      "generated_path": "C:\\Users\\jonat\\.codex\\generated_images\\01a14858-bf41-7241-a1a3-335ffc204971\\exec-02c57834-8d42-4727-8cbf-eba4aa929bc7.png",
+      "source": "art/source/court-vampires-v3/court-thrall.png",
+      "prior_source": "art/source/court-vampires-v2/court-thrall.png",
+      "prior_generated_path": "E:/GitHub/Depths/build/court-vampire-concepts-checkout/art/source/court-vampires-v2/court-thrall.png",
+      "approval": "Owner approved this concept on 2026-12-02 as part of selected trio: Thrall/Noble v3, Warden v4. No turnaround/model/gameplay approval implied.",
+      "reference_sha256": [
+        {
+          "path": "E:/GitHub/Depths/build/court-vampire-concepts-checkout/art/source/court-vampires-v2/court-thrall.png",
+          "sha256": "f6a3bd88c02e452a4ac986786b9971554f8629e528839ae27a1b9110eb902ddd",
+          "role": "approved v2 design"
+        },
+        {
+          "path": "C:/Users/jonat/AppData/Local/Temp/codex-clipboard-fc14d05b-b96a-4ed3-b352-9970ba209440.png",
+          "sha256": "241951a21514452dff8dd92c2bac1e9c380ee0b2f8b23eaafd53727ce5e88863",
+          "role": "owner facial mood reference, not redistributed"
+        }
+      ],
+      "sha256": "db559e29acd24baf15ed1319939750be1a67574f96403aba9197a7e9487da318",
+      "prior_sha256": "f6a3bd88c02e452a4ac986786b9971554f8629e528839ae27a1b9110eb902ddd",
+      "size": [
+        1024,
+        1536
+      ],
+      "alpha_range": [
+        0,
+        254
+      ],
+      "body_bounds_alpha_gt128": [
+        226,
+        28,
+        751,
+        1518
+      ]
+    },
+    {
+      "id": "blood-starved-noble",
+      "name": "Blood-starved Noble",
+      "role": "Obscured face revision",
+      "anchors": "Regrown folds erase facial features; irregular dark mouth cavity",
+      "prompt": "Edit IMAGE 1, our existing Blood-starved Noble concept. Precisely preserve the approved whole body, clothing scraps, bronze fittings, body proportions, asymmetry, pose, hands, feet, palette, painting style and three-quarter framing. Change ONLY head/facial anatomy and the immediate transition into neck. Image 2 is a mood reference ONLY for obscured humanity, not a costume or exact face to copy. No crown, spikes, hood, robe, headgear or mask. Make the actual face unrecognisably human after centuries of WRONG renewal: brows/eyelids and nose bridge have collapsed or grown together into deeply creased dark parchment tissue, eyes read as deep empty black recesses with no visible human iris/sclera or expressive eyebrows. Nose is a flattened vestige; cheek contours erased by stretched fibrous skin. Regrown folds from the already approved neck creep over cheek and upper face, erasing eyes and nose into uneven shadowed cavities. Keep the Noble's hungry open mouth but make it a dark irregular tooth-lined cavity with no human lips or theatrical screaming expression. Upper head remains narrow and vaguely humanoid; no new limbs or enormous skull. The loss of humanity must be anatomical and readable, not merely darker lighting or a fabric face covering. Do not change the rest of the design or add accessories. Exactly one entire uncropped adult character, one three-quarter view, transparent alpha background with clear margins, no scenery, shadow, plinth, haze, glow, text, scale figures, detached head study or additional views. Preserve original alpha and near-opaque body treatment. Original gritty painted fantasy horror, no exposed organs or spray of blood.",
+      "reference_paths": [
+        "E:/GitHub/Depths/build/court-vampire-concepts-checkout/art/source/court-vampires-v2/blood-starved-noble.png",
+        "C:/Users/jonat/AppData/Local/Temp/codex-clipboard-fc14d05b-b96a-4ed3-b352-9970ba209440.png"
+      ],
+      "generated_path": "C:\\Users\\jonat\\.codex\\generated_images\\01a14858-bf41-7241-a1a3-335ffc204971\\exec-5dbec2f4-44cb-4239-b33a-b947d3759ebc.png",
+      "source": "art/source/court-vampires-v3/blood-starved-noble.png",
+      "prior_source": "art/source/court-vampires-v2/blood-starved-noble.png",
+      "prior_generated_path": "E:/GitHub/Depths/build/court-vampire-concepts-checkout/art/source/court-vampires-v2/blood-starved-noble.png",
+      "approval": "Owner approved this concept on 2026-12-02 as part of selected trio: Thrall/Noble v3, Warden v4. No turnaround/model/gameplay approval implied.",
+      "reference_sha256": [
+        {
+          "path": "E:/GitHub/Depths/build/court-vampire-concepts-checkout/art/source/court-vampires-v2/blood-starved-noble.png",
+          "sha256": "d1d608261a123660d9f511c55b8c2f8b712d08645c444f39bee913823a1aae44",
+          "role": "approved v2 design"
+        },
+        {
+          "path": "C:/Users/jonat/AppData/Local/Temp/codex-clipboard-fc14d05b-b96a-4ed3-b352-9970ba209440.png",
+          "sha256": "241951a21514452dff8dd92c2bac1e9c380ee0b2f8b23eaafd53727ce5e88863",
+          "role": "owner facial mood reference, not redistributed"
+        }
+      ],
+      "sha256": "d5b65316c9e0ce297b557cca1f020c0dc1c9cda4b4c25d930196fb9446b860f6",
+      "prior_sha256": "d1d608261a123660d9f511c55b8c2f8b712d08645c444f39bee913823a1aae44",
+      "size": [
+        1024,
+        1536
+      ],
+      "alpha_range": [
+        0,
+        254
+      ],
+      "body_bounds_alpha_gt128": [
+        160,
+        12,
+        840,
+        1516
+      ]
+    }
+  ]
+}

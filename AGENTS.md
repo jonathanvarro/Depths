@@ -246,6 +246,43 @@ Templates > Download and Install; already installed on the owner's PC).
   Reservoir tide-line height, then integrates. See `docs/painted-surfaces-batch2.md`.
   62 source, 98 headless, 128 native/30 captures, 13 browser and 10 catalogue
   checks pass. Physical iPhone and owner art review remain.
+- #352 selected trio approved by owner: Thrall/Noble v3 and Warden v4.
+  Turnarounds/models remain separate review; older holds are historical.
+  Past-era attire undecided. Owner black high-collared sample retained unchanged
+  locally in `build/art-references/court-attire` with provenance, not redistributed.
+
+
+- #352 Warden new direction commissioned: withered, sunken hunger and lost
+  compassion with a recognisable human face; worn Court officer dress and clasp
+  gesture. New proposal `art/source/court-warden-v4`, review
+  `art/concepts/court-warden-v4/inspector.html`; exact prompt/hashes retained.
+  This supersedes the design-work hold for this commission, not owner concept or
+  model approval. Earlier Wardens retained. Read `docs/court-warden-withered.md`.
+  Thrall/Noble unchanged; no live changes.
+
+- #352 latest Thrall/Noble face review: `art/concepts/court-vampires-v3/inspector.html`.
+  Two anatomical facial obscuring edits; v2 body/clothing concepts stay approved,
+  v3 faces await review. Warden remains held; owner wants his more human-like
+  face to distinguish him. No Warden revision generated. V1/v2 PNGs unchanged.
+  Prompts/hashes in `art/source/court-vampires-v3`; read
+  `docs/court-vampires-obscured-faces.md`. No model/live changes.
+
+- #352 A1 revised review is `art/concepts/court-vampires-v2/inspector.html`:
+  centuries of decay and imperfect regeneration, rotted clothing, surviving rank
+  markers. Owner found v1 too perfect; v1 PNGs remain byte-identical comparisons.
+  Exact prompts/reference/output hashes in `art/source/court-vampires-v2`.
+  500–800 years is a supported working range, not a fixed date. Owner approved Thrall and Noble v2 concepts; hold further Warden design pending
+  owner direction. Turnaround/model approval remains pending. Read `docs/court-vampires-imperfect-renewal.md`.
+  No live bindings/rules changed. Phone-size native Mobile previews pass.
+
+- #352 A1 concept trio: original whole three-quarter Court Thrall,
+  Blood-starved Noble and Pale Warden paintings in `art/source/court-vampires-v1`.
+  Review `art/concepts/court-vampires-v1/inspector.html`; exact prompts, hashes,
+  retained initials and lineage included. Owner concept approval is pending;
+  turnarounds/models/sounds and live assignment are not supplied or approved.
+  Transparent cutouts composited cleanly in browser/native Mobile phone-size
+  review; source body alpha peaks at 254, not a runtime material/mask contract.
+  Read `docs/court-vampire-concepts.md` before reconstruction. No game changes.
 
 - **Approved story, 2026-12-02:** `docs/approved-relic-story.md` is the current
   narrative handoff (#305/#122); it supersedes conflicting earlier portal/relic

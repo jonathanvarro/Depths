@@ -363,6 +363,31 @@ Format:
 - Checks: `tools/execution_fight_check.gd` 44 pass (native captures in `build/local-execution-fight-v1`); push_and_items, map_fights, area_network, safeguards, rows, fortress, hollows_creatures, city_temple, named_elites, early_floor_view, quest_sites, jail_key and the Halls' live check pass. Private Execution save rebuilt.
 - Next: owner plays it again. Remaining playtest notes: 3D ceiling dressings, torch flame, rubble texture, goblin animations, torture chambers along the approach.
 - Watch out: the pad is now four columns. Old journal entries under "The Headsman" stay as they were. AGENTS.md has a line for it under "Shoves and spikes".
+## 2026-12-02 – Owner (selected Court trio approval, #352 A1)
+- Approved Thrall/Noble v3 and Warden v4 as workable concepts. No turnaround/model approval implied. Past attire undecided; black high-collared sample saved unchanged locally in `build/art-references/court-attire` with hash/provenance, not public production art.
+
+## 2026-12-02 – ChatGPT (withered Warden concept, #352 A1)
+- Did: new human-like Warden proposal: sunken hungry face, sparse grey hair, wasted coherent anatomy, worn/repaired Court dress, corroded armour and a hand at the surviving clasp. Earlier Wardens retained unchanged. Exact built-in prompt/reference/output hashes and gallery supplied.
+- Review: owner commissioned this new direction, not approved the resulting painting. Former duties/dormancy/dialogue remain proposals. Thrall/Noble unchanged, no live models/rules/saves.
+- Checks: source/hash verification, 10 gallery checks and 5 native Mobile checks / four phone-size dark-light captures pass; clean stderr/private desktop. Owner art and physical iPhone review remain. `docs/court-warden-withered.md`.
+
+## 2026-12-02 – ChatGPT (Thrall/Noble obscured faces, #352 A1)
+- Did: two new full-body three-quarter edits with hollow eye recesses and facial structure erased by wrong renewal, keeping v2 body/clothing direction. Earlier PNGs retained unchanged; exact prompts/reference/output hashes and comparison gallery supplied.
+- Review: v2 body/clothing approval remains; v3 face approval pending. Warden stays held, with a more human-like face as the owner's intended distinction. No Warden revision or live change.
+- Checks: source/hash verification, 10 gallery and 6 native Mobile checks / four phone-size dark-light captures pass, clean stderr/private desktop. See `docs/court-vampires-obscured-faces.md`.
+
+## 2026-12-02 – Owner (Court concept review, #352 A1)
+- Approved the v2 Thrall and Noble concepts. Warden direction needs further thought; hold further Warden revisions. No turnaround/model/gameplay approval implied. Source PNGs unchanged.
+
+## 2026-12-02 – ChatGPT (Court imperfect renewal revision, #352 A1)
+- Did: repainted the three present-day Court survivors with asymmetric failed renewal and centuries of deterioration. Thrall: wasted crooked frame, split collar; Noble: excessive regrowth and finery scraps; Warden: missing corroded armour and poorly restored flesh. V1 paintings remain byte-identical. Transparent single-character three-quarter v2 sources/prompts/hashes and comparison gallery supplied.
+- Checks: 28 source/hash verification, 10 browser and 7 native Mobile checks / four dark-light phone-size captures pass; private desktop, clean stderr. Owner art and physical iPhone review remain.
+- Next: owner feedback before turnarounds/model approval. 500–800 years is a supported working range, not a precise canonical date. Read `docs/court-vampires-imperfect-renewal.md`. No gameplay or live bindings changed.
+
+## 2026-12-02 – ChatGPT (Court vampire concept trio, #352 A1)
+- Did: original transparent full-body three-quarter Court Thrall, Blood-starved Noble and Pale Warden paintings, with retained initials, exact prompts/hashes and review gallery. Shared bronze/linen/oxblood Court culture; hunched servant, starving courtier and upright officer silhouettes. No live bindings.
+- Checks: 22 first-intake source checks, 10 Edge gallery checks, 7 native Mobile checks / 4 dark-light phone-size captures. Native private desktop stayed off foreground, stderr clean. Source alpha composited correctly; do not treat near-opaque generated bodies as production material or reconstruction mask certification.
+- Next: owner concept review, then approved turnarounds and metric scale before models/animations/audio. Read `docs/court-vampire-concepts.md`. No approval inferred from generation prompt wording.
 
 ## 2026-12-02 – Claude (Execution Halls playtest: soft mist, veiled blood)
 - Did: owner played the private Execution save and loved the look and music. Fixed their two quick points: the exploration mist (`art/effects/exploration-mist-v1/mist.gdshader`) now reads the depth texture and fades over its last 0.45 m before walls, steps, props and floor, so its sheets no longer cut hard light lines (every area); floor blood decals draw under the mist again (`render_priority = -1`). `tools/execution_blood/live_check.gd` 143 checks pass with native captures.
