@@ -352,6 +352,63 @@ Format:
 - Checks: `tools/goblin_props_3d/check.gd` 40 pass with native captures (`build/local-goblin-props-v1/captures`); dressing, models_3d, fortress, jail_key, area_network, named_elites pass.
 - Next: owner looks; remaining playtest notes: torch flame, rubble texture, goblin animations, torture chambers. Other flat scenery still live: City wall reliefs/niches/inscriptions, Galleries channels/lamps, Reservoir water edges.
 - Watch out: the art library registry (`tools/art_library/registry.json`) doesn't list the new set yet.
+## 2026-12-02 – ChatGPT (artisan working-clothes revision)
+- V6 implements white hip panel, removes shoulder drape to free both arms, and adds compact anatomical right-side blue collar. Blue skin, face and tools retained. Exact PNG/edit prompt/reference hash in art/source/living-city-characters-v6; matching review gallery. Copy/alpha/core framing verified. Owner review pending; older sources retained, no live/model changes.
+
+## 2026-12-02 – ChatGPT (artisan white-base revision)
+- Owner favours the Court white-base/blue overlayer and hip-panel structure. V5 adapts it to artisan with simpler fittings, blue skin and working accessories preserved. Source/prompt/two reference hashes in art/source/living-city-characters-v5; matching gallery. Exact copy/alpha/core framing verified; owner review pending. Earlier sources retained, no runtime/model changes.
+
+## 2026-12-02 – ChatGPT (living-era Court representative first concept)
+- Did: exploratory human male envoy in richer sapphire/ivory silk and botanical gold, anatomical right-shoulder mantle. Original PNG/prompt/reference hash and matching gallery in living-court-representative-v1. Copy/alpha/core framing verified. No named role, Warden identity, uniform, runtime or model change.
+- Next: owner samples and review before refinement.
+
+## 2026-12-02 – ChatGPT (approved family palette correction)
+- Owner accepted mother/child with white dress and light-blue drape. V2 implements this colour correction, retaining faces, child and pose; anatomical left shoulder. Exact original PNG/edit prompt/reference hash retained, copy/alpha/core framing verified, v1 preserved. Current gallery art/concepts/living-city-family-v2/inspector.html. No runtime/model/story-rule changes.
+
+## 2026-12-02 – ChatGPT (living-city mother and child)
+- Did: original connected mother/child concept for ordinary post-treatment interaction. Softer silk palette, restrained ornament, anatomical left-shoulder drape. Source PNG/prompt/hash in art/source/living-city-family-v1; matching offline gallery. Copy/alpha/core framing and reference hash verified; no model/native gameplay test claimed.
+- Next: owner appearance review; future portrait/model/contact work coordinated with Claude. No names, live bindings, treatment rules or story outcomes changed.
+
+## 2026-12-02 – ChatGPT (corrected pair and shoulder convention)
+- Did: v4 completes approved Attendant necklace removal and revises artisan with blue skin, refined mature elven features and a little more ivory while keeping blue dominant. Worker fitting key replaces modern adjustable wrench. Owner convention recorded: women anatomical left shoulder, men right. Exact PNG/edit prompts/reference hashes retained; copy/alpha/core framing verified.
+- Next: artisan appearance review. Earlier art retained, no runtime/model/rig change. Current gallery art/concepts/living-city-characters-v4/inspector.html.
+
+## 2026-12-02 – owner / ChatGPT (Attendant approval and artisan correction)
+- Owner approved the Attendant design with necklace removed; original v3 PNG retained unchanged and still needs that derived edit. Artisan should have blue-toned skin and conventionally attractive elven features; v2 grey-brown appearance misses the direction. Palette reversal was intentional for role distinction; shoulder-side change carries no established cultural meaning.
+
+## 2026-12-02 – ChatGPT (Attendant leafwork revision)
+- Did: v3 removes head/face jewellery, retains blue silk and adds gold belt, climbing arm ornament, light leaf collar and selective botanical embroidery per owner sample. Immutable source/edit prompt/reference hashes in art/source/living-city-characters-v3; matching concept gallery. Owner sample retained locally unchanged. Exact copy/alpha/core framing checked.
+- Next: owner review. Earlier versions and worker retained; no runtime or model change.
+
+## 2026-12-02 – ChatGPT (silk and adornment character drafts)
+- Did: two revised full-figure concepts after owner requested elegance, silk, fragility and longevity wealth, excluding laurels/Roman motifs. Human Attendant with mask/circular head ornament; dark-elf artisan with eye pigment and smaller circle. Immutable PNGs/prompts/hashes: art/source/living-city-characters-v2; gallery in matching art/concepts folder. Original copy/alpha/core framing verified, v1 retained.
+- Next: owner concept review; modern-looking worker adjustment tool needs redesign before production. Thin jewellery/cloth remain model work. No live assignments or rules changed.
+
+## 2026-12-02 – ChatGPT (living-city character concepts)
+- Did: human Sanctuary Attendant and dark-elf maintenance worker per owner pairing, in proposed ivory/blue civic clothing with everyday wear. Full-body source PNGs, exact prompts/hashes and edit inputs retained; offline gallery has dark/light/checker backgrounds. docs/living-city-character-concepts.md.
+- Checks: 12 source/hash/alpha/framing, 9 gallery and 6 native Mobile source checks/4 phone-size captures pass; private desktop, never foreground, clean stderr. Physical iPhone remains.
+- Next: owner appearance/costume review, then coordinated portrait/model production with Claude. No names, live assignments, rules or approved-portrait replacements.
+
+## 2026-12-02 – owner / ChatGPT (overview approval)
+- Owner accepted the living-city overview painting and associated its atmosphere with Ureh from Diablo: The Kingdom of Shadow. Recorded as an atmosphere reference, not imported lore or geography. Painting approval is recorded in manifest, gallery and catalogue; live alignment remains separate.
+
+## 2026-12-02 – ChatGPT (living-city overview painting)
+- Did: one original bird's-eye neighbourhood painting using selected C, with seven proposed destinations and a clean image/optional review overlay. Exact source/prompt/hashes retained in art/source/living-city-overview-v1; handoff docs/living-city-overview-art.md.
+- Checks: original PNG/hash verified, 7 gallery checks and 3 native Mobile image checks/2 phone-size captures pass; private desktop stayed off foreground with clean stderr. Physical iPhone/live interaction review remains.
+- Next: owner composition review, then reconcile ruined geography, phone framing and actual interaction anchors with Claude. No live binding or rules changed; older paintings retained.
+
+## 2026-12-02 – owner / ChatGPT (living-city selection)
+- Owner selected C, The occupied civic heart, as the living-city architectural direction. Approval recorded in manifest, gallery, catalogue and story notes; A, B and earlier view retained unchanged. Past attire, measured layout and Keeper relationship remain open. No live replacement.
+
+## 2026-12-02 – ChatGPT (living-city architectural alternatives, #352/#355)
+- Did: three original scenic alternatives with dark-elf foundations and later human alterations; retained earlier Roman view unchanged. Sources/prompts/hashes: `art/source/living-city-elf-v2`; review `art/concepts/living-city-elf-v2/inspector.html`. Recorded the owner's cultural clarification in approved story notes.
+- Checks: 16 source/hash, 7 gallery and 9 native source checks/6 phone-size captures pass. Native private desktop stayed off foreground, stderr empty. No live changes.
+- Next: owner selects or combines directions. Past attire, precise geography and dark-elf/Keeper relationship remain open. `docs/living-city-elf-views.md`.
+
+## 2026-12-02 – ChatGPT (Undercroft → finds → districts → archway/view, #352)
+- Did: all 31 source paintings in owner-requested order, exact built-in prompts/unchanged PNG hashes and offline gallery. Twelve 512px surface import/material candidates; seven trap-state sources, six dressing props, three finds, closed/open arch and separate inviting living-city view. All eight supplied restoration references saved locally unchanged with provenance.
+- Checks: 160 source/hash verification, 72 headless material, 96 native material/24 captures, 93 native source/62 phone-size captures and 17 gallery checks pass. Private desktops stayed off foreground, native stderr clean; owner and physical iPhone review remain.
+- Next: Claude joint state construction, measured mounts/aperture, canonical emblem, sharper sprung blades, derived seam repair and live integration. Sources do not certify production geometry or tiling. Past attire/geography remain proposals. No gameplay/models/live bindings changed. `docs/court-city-source-art.md`.
 
 ## 2026-12-02 – Claude (Executioner follow-up: shove by walking, cleaving, no wall rule)
 - Did: owner's notes on the fight. No Shove button: walking into a foe on the map (any movement key) is the shove and the party's action (before, it only bumped). His wind-ups no longer avoid walls: positioning is the player's job. His sweep hits any of his own goblins standing on a marked tile.

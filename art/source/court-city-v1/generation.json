@@ -1,0 +1,804 @@
+{
+  "tool": "built-in image_gen",
+  "issue": 352,
+  "status": "31 source proposals; owner review, cleanup, conversion and live integration pending",
+  "reference_archive": "E:/GitHub/Depths/build/art-references/imperfect-restoration/index.html",
+  "assets": [
+    {
+      "id": "undercroft-wall",
+      "area": "undercroft",
+      "kind": "surface",
+      "detail": "Dark charcoal marble and fitted basalt block wall with broad eroded patches of faded deep red plaster. Worn sparse bronze seam strips integrated flush within masonry, old restrained maroon traces near joints. No arches or separate fixtures.",
+      "prompt": "Original high quality painted albedo for Depths, grounded ancient dark fantasy. ONE SQUARE 1:1 flat front-on surface filling entire canvas, seamless repeating opposite edges both horizontally and vertically. No perspective, scene, standalone objects, people, text, symbols that convey readable language, border, vignette, baked directional light or glow. Even diffuse illumination; fine painted natural materials, broad restrained contrast readable under warm torchlight. Source canvas MUST be square. Wall maps to a 2m wide face, 2.4m height supplied later by UV stretch; floor/ceiling map to 2m square. No normal map or alpha. Dark charcoal marble and fitted basalt block wall with broad eroded patches of faded deep red plaster. Worn sparse bronze seam strips integrated flush within masonry, old restrained maroon traces near joints. No arches or separate fixtures.",
+      "generated_path": "C:\\Users\\jonat\\.codex\\generated_images\\01a14858-bf41-7241-a1a3-335ffc204971\\exec-24708449-60d4-448e-ac40-0e322868341f.png",
+      "source": "art/textures/court-city-v1/undercroft/undercroft-wall.png",
+      "approval": "Source proposal; owner review pending",
+      "sha256": "f9369a54857ddd738c64f81efca0dc3da936a41dfcad2e880cc1f790668e55e7",
+      "size": [
+        1254,
+        1254
+      ],
+      "raw_edge_mae": {
+        "left_right": 9.015417331206805,
+        "top_bottom": 9.136629452418926
+      },
+      "seam_status": "not certified; Claude repairs derived siblings and repeat-tests",
+      "mapping_metres": [
+        2,
+        2.4
+      ]
+    },
+    {
+      "id": "undercroft-floor",
+      "area": "undercroft",
+      "kind": "surface",
+      "detail": "Dark fitted stone flagstones with shallow narrow carved drainage grooves along slab edges, restrained dried dark maroon stains within grooves, worn corners and silt; the Court's old medical/archive undercroft. No open pit or projecting blades.",
+      "prompt": "Original high quality painted albedo for Depths, grounded ancient dark fantasy. ONE SQUARE 1:1 flat front-on surface filling entire canvas, seamless repeating opposite edges both horizontally and vertically. No perspective, scene, standalone objects, people, text, symbols that convey readable language, border, vignette, baked directional light or glow. Even diffuse illumination; fine painted natural materials, broad restrained contrast readable under warm torchlight. Source canvas MUST be square. Wall maps to a 2m wide face, 2.4m height supplied later by UV stretch; floor/ceiling map to 2m square. No normal map or alpha. Dark fitted stone flagstones with shallow narrow carved drainage grooves along slab edges, restrained dried dark maroon stains within grooves, worn corners and silt; the Court's old medical/archive undercroft. No open pit or projecting blades.",
+      "generated_path": "C:\\Users\\jonat\\.codex\\generated_images\\01a14858-bf41-7241-a1a3-335ffc204971\\exec-9b6df684-7758-4689-805a-b5d1d88fe524.png",
+      "source": "art/textures/court-city-v1/undercroft/undercroft-floor.png",
+      "approval": "Source proposal; owner review pending",
+      "sha256": "39656ca563ea1cf6add7dfd1d9e250dfc2ac83c68419c15b9dd59fb1fc4f562a",
+      "size": [
+        1254,
+        1254
+      ],
+      "raw_edge_mae": {
+        "left_right": 7.391812865497076,
+        "top_bottom": 6.353535353535354
+      },
+      "seam_status": "not certified; Claude repairs derived siblings and repeat-tests",
+      "mapping_metres": [
+        2,
+        2
+      ]
+    },
+    {
+      "id": "undercroft-ceiling",
+      "area": "undercroft",
+      "kind": "surface",
+      "detail": "Flat underside of dark ancient fitted stone masonry, faded red plaster remnants, dry mineral mottling and subtle bronze-coloured mortar accents. A ceiling texture, not a rendered vaulted room.",
+      "prompt": "Original high quality painted albedo for Depths, grounded ancient dark fantasy. ONE SQUARE 1:1 flat front-on surface filling entire canvas, seamless repeating opposite edges both horizontally and vertically. No perspective, scene, standalone objects, people, text, symbols that convey readable language, border, vignette, baked directional light or glow. Even diffuse illumination; fine painted natural materials, broad restrained contrast readable under warm torchlight. Source canvas MUST be square. Wall maps to a 2m wide face, 2.4m height supplied later by UV stretch; floor/ceiling map to 2m square. No normal map or alpha. Flat underside of dark ancient fitted stone masonry, faded red plaster remnants, dry mineral mottling and subtle bronze-coloured mortar accents. A ceiling texture, not a rendered vaulted room.",
+      "generated_path": "C:\\Users\\jonat\\.codex\\generated_images\\01a14858-bf41-7241-a1a3-335ffc204971\\exec-38d50b2f-d6b7-47c8-acb8-1bfa9482c577.png",
+      "source": "art/textures/court-city-v1/undercroft/undercroft-ceiling.png",
+      "approval": "Source proposal; owner review pending",
+      "sha256": "b6ff4f2dd6d6fff8564d9db8dbd333b65e5a2985c116966018de6cbc467c09fe",
+      "size": [
+        1254,
+        1254
+      ],
+      "raw_edge_mae": {
+        "left_right": 7.18341307814992,
+        "top_bottom": 6.373205741626794
+      },
+      "seam_status": "not certified; Claude repairs derived siblings and repeat-tests",
+      "mapping_metres": [
+        2,
+        2
+      ]
+    },
+    {
+      "id": "razor-wire-ready",
+      "area": "traps",
+      "kind": "prop",
+      "detail": "One complete shin-height passage wire assembly, a taut thin dark iron razor wire spanning between TWO low fixed metal anchor shoes belonging to the same single trap assembly, one broad removable pin seated in the near shoe; ancient Court engineering, small solid barbs spaced sparingly, iron with a few bronze fittings. Only a narrow low cross-passage assembly, no floor panel, doorway or wall scenery. Show both anchor shoes and entire wire uncropped. Ready state.",
+      "base": null,
+      "state_group": "razor-wire",
+      "prompt": "Original painted source concept for later image-to-3D in Depths, grounded ancient fantasy. Exactly ONE whole uncropped object centred with generous transparent margins, ONE clear three-quarter view showing solid construction. Genuine transparent alpha background, no scenery, ground plane, cast shadow, display plinth, scale figures, characters, text, labels, dimensions, insets, detached parts or multiple views. Clear even light explaining mass, muted worn painted materials, legible broad shapes. No flame, glow, smoke, mist or water. Keep cords, straps, torn cloth and thin pieces simple and solid. The present-day ancient City has endured centuries: limestone/dark fitted Keeper stone, faded red plaster, tarnished bronze, weathered dark wood, oxide, old dried maroon staining where appropriate. Not Victorian, modern industrial, cartoon or polished new fantasy. No generic skull decoration. One complete shin-height passage wire assembly, a taut thin dark iron razor wire spanning between TWO low fixed metal anchor shoes belonging to the same single trap assembly, one broad removable pin seated in the near shoe; ancient Court engineering, small solid barbs spaced sparingly, iron with a few bronze fittings. Only a narrow low cross-passage assembly, no floor panel, doorway or wall scenery. Show both anchor shoes and entire wire uncropped. Ready state.",
+      "generated_path": "C:\\Users\\jonat\\.codex\\generated_images\\01a14858-bf41-7241-a1a3-335ffc204971\\exec-2378156b-4a5e-4040-9724-b6c3cd417927.png",
+      "source": "art/source/court-city-v1/traps/razor-wire-ready.png",
+      "approval": "Source proposal; owner review pending",
+      "sha256": "2d240f5578add270736dd8770c635586db4e937421b7695a390378758b93384e",
+      "size": [
+        2172,
+        724
+      ],
+      "alpha_range": [
+        0,
+        255
+      ],
+      "body_bounds_alpha_gt128": [
+        22,
+        127,
+        2162,
+        689
+      ]
+    },
+    {
+      "id": "bleeding-floor-ready",
+      "area": "traps",
+      "kind": "prop",
+      "detail": "One square slotted dark stone flagstone mechanism, shallow solid stone slab with edge gutters and five long parallel slots, blades fully retracted below the slots. Narrow tarnished bronze frame integrated into the slab, dark old blood in gutter, no gore. Slightly raised 3/4 overhead angle shows complete square footprint and slab thickness. Ready state.",
+      "base": null,
+      "state_group": "bleeding-floor",
+      "prompt": "Original painted source concept for later image-to-3D in Depths, grounded ancient fantasy. Exactly ONE whole uncropped object centred with generous transparent margins, ONE clear three-quarter view showing solid construction. Genuine transparent alpha background, no scenery, ground plane, cast shadow, display plinth, scale figures, characters, text, labels, dimensions, insets, detached parts or multiple views. Clear even light explaining mass, muted worn painted materials, legible broad shapes. No flame, glow, smoke, mist or water. Keep cords, straps, torn cloth and thin pieces simple and solid. The present-day ancient City has endured centuries: limestone/dark fitted Keeper stone, faded red plaster, tarnished bronze, weathered dark wood, oxide, old dried maroon staining where appropriate. Not Victorian, modern industrial, cartoon or polished new fantasy. No generic skull decoration. One square slotted dark stone flagstone mechanism, shallow solid stone slab with edge gutters and five long parallel slots, blades fully retracted below the slots. Narrow tarnished bronze frame integrated into the slab, dark old blood in gutter, no gore. Slightly raised 3/4 overhead angle shows complete square footprint and slab thickness. Ready state.",
+      "generated_path": "C:\\Users\\jonat\\.codex\\generated_images\\01a14858-bf41-7241-a1a3-335ffc204971\\exec-874993f0-d3bf-4daf-9166-e65df6210034.png",
+      "source": "art/source/court-city-v1/traps/bleeding-floor-ready.png",
+      "approval": "Source proposal; owner review pending",
+      "sha256": "49c27ffe0d5812d8165dccebdabfec1342df02a94eb99f7af2dae50504e8602d",
+      "size": [
+        1536,
+        1024
+      ],
+      "alpha_range": [
+        0,
+        254
+      ],
+      "body_bounds_alpha_gt128": [
+        38,
+        9,
+        1487,
+        1014
+      ]
+    },
+    {
+      "id": "spike-panel-iron",
+      "area": "traps",
+      "kind": "prop",
+      "detail": "One shallow wall-mounted forged iron spike panel: rectangular solid backing plate with many sharp long tapered but SHORT-projection wedge spikes, all aimed out from the face. Broad corner rivets and socket brackets integrated, heavily oxidised worn iron. Entire assembly must be shallow: proposed maximum 0.35m forward projection, no spike length longer than one third panel width. Clear 3/4 face and depth, no attached wall, no freestanding legs.",
+      "base": null,
+      "state_group": "spike-panel",
+      "prompt": "Original painted source concept for later image-to-3D in Depths, grounded ancient fantasy. Exactly ONE whole uncropped object centred with generous transparent margins, ONE clear three-quarter view showing solid construction. Genuine transparent alpha background, no scenery, ground plane, cast shadow, display plinth, scale figures, characters, text, labels, dimensions, insets, detached parts or multiple views. Clear even light explaining mass, muted worn painted materials, legible broad shapes. No flame, glow, smoke, mist or water. Keep cords, straps, torn cloth and thin pieces simple and solid. The present-day ancient City has endured centuries: limestone/dark fitted Keeper stone, faded red plaster, tarnished bronze, weathered dark wood, oxide, old dried maroon staining where appropriate. Not Victorian, modern industrial, cartoon or polished new fantasy. No generic skull decoration. One shallow wall-mounted forged iron spike panel: rectangular solid backing plate with many sharp long tapered but SHORT-projection wedge spikes, all aimed out from the face. Broad corner rivets and socket brackets integrated, heavily oxidised worn iron. Entire assembly must be shallow: proposed maximum 0.35m forward projection, no spike length longer than one third panel width. Clear 3/4 face and depth, no attached wall, no freestanding legs.",
+      "generated_path": "C:\\Users\\jonat\\.codex\\generated_images\\01a14858-bf41-7241-a1a3-335ffc204971\\exec-593cec9f-1a5d-427f-a892-1e996ccf6670.png",
+      "source": "art/source/court-city-v1/traps/spike-panel-iron.png",
+      "approval": "Source proposal; owner review pending",
+      "sha256": "b565d539721674a34aae5c8a1e6eee276dc601dccebdbed34ef68c824737c08e",
+      "size": [
+        1536,
+        1024
+      ],
+      "alpha_range": [
+        0,
+        254
+      ],
+      "body_bounds_alpha_gt128": [
+        239,
+        13,
+        1297,
+        1012
+      ]
+    },
+    {
+      "id": "razor-wire-slack",
+      "area": "traps",
+      "kind": "prop",
+      "detail": "Edit base source to SLACK state. Same exact low paired-anchor single wire assembly, camera, material, envelope and registration. Release the near pin but keep it attached in a simple retaining socket, one wire end disconnected and sagging onto the low assembly, visibly disarmed. Do not add or remove structural hardware. No detached loose pin.",
+      "base": "razor-wire-ready",
+      "state_group": "razor-wire",
+      "prompt": "Original painted source concept for later image-to-3D in Depths, grounded ancient fantasy. Exactly ONE whole uncropped object centred with generous transparent margins, ONE clear three-quarter view showing solid construction. Genuine transparent alpha background, no scenery, ground plane, cast shadow, display plinth, scale figures, characters, text, labels, dimensions, insets, detached parts or multiple views. Clear even light explaining mass, muted worn painted materials, legible broad shapes. No flame, glow, smoke, mist or water. Keep cords, straps, torn cloth and thin pieces simple and solid. The present-day ancient City has endured centuries: limestone/dark fitted Keeper stone, faded red plaster, tarnished bronze, weathered dark wood, oxide, old dried maroon staining where appropriate. Not Victorian, modern industrial, cartoon or polished new fantasy. No generic skull decoration. Edit base source to SLACK state. Same exact low paired-anchor single wire assembly, camera, material, envelope and registration. Release the near pin but keep it attached in a simple retaining socket, one wire end disconnected and sagging onto the low assembly, visibly disarmed. Do not add or remove structural hardware. No detached loose pin. The supplied image is the exact base to edit. Preserve every unaffected part.",
+      "reference_paths": [
+        "C:\\Users\\jonat\\.codex\\generated_images\\01a14858-bf41-7241-a1a3-335ffc204971\\exec-2378156b-4a5e-4040-9724-b6c3cd417927.png"
+      ],
+      "generated_path": "C:\\Users\\jonat\\.codex\\generated_images\\01a14858-bf41-7241-a1a3-335ffc204971\\exec-7c1754ff-d89d-4264-a22d-84bffc25518c.png",
+      "source": "art/source/court-city-v1/traps/razor-wire-slack.png",
+      "approval": "Source state proposal; same model must supply all states; owner review pending",
+      "sha256": "fd4be50ba086f9c91891e40500b509d1d0f0c25cb660aab811f3ca1841df3b32",
+      "size": [
+        2172,
+        724
+      ],
+      "alpha_range": [
+        0,
+        255
+      ],
+      "body_bounds_alpha_gt128": [
+        10,
+        124,
+        2171,
+        691
+      ],
+      "base_source": "art/source/court-city-v1/traps/razor-wire-ready.png",
+      "base_sha256": "2d240f5578add270736dd8770c635586db4e937421b7695a390378758b93384e"
+    },
+    {
+      "id": "bleeding-floor-jammed",
+      "area": "traps",
+      "kind": "prop",
+      "detail": "Edit base source to JAMMED state. Same stone slab, slots, gutters, camera, dimensions and bronze frame. A few coarse solid stone wedges are packed into slots preventing blade rise, integrated within the one mechanism, no loose scattered objects. Blades remain down.",
+      "base": "bleeding-floor-ready",
+      "state_group": "bleeding-floor",
+      "prompt": "Original painted source concept for later image-to-3D in Depths, grounded ancient fantasy. Exactly ONE whole uncropped object centred with generous transparent margins, ONE clear three-quarter view showing solid construction. Genuine transparent alpha background, no scenery, ground plane, cast shadow, display plinth, scale figures, characters, text, labels, dimensions, insets, detached parts or multiple views. Clear even light explaining mass, muted worn painted materials, legible broad shapes. No flame, glow, smoke, mist or water. Keep cords, straps, torn cloth and thin pieces simple and solid. The present-day ancient City has endured centuries: limestone/dark fitted Keeper stone, faded red plaster, tarnished bronze, weathered dark wood, oxide, old dried maroon staining where appropriate. Not Victorian, modern industrial, cartoon or polished new fantasy. No generic skull decoration. Edit base source to JAMMED state. Same stone slab, slots, gutters, camera, dimensions and bronze frame. A few coarse solid stone wedges are packed into slots preventing blade rise, integrated within the one mechanism, no loose scattered objects. Blades remain down. The supplied image is the exact base to edit. Preserve every unaffected part.",
+      "reference_paths": [
+        "C:\\Users\\jonat\\.codex\\generated_images\\01a14858-bf41-7241-a1a3-335ffc204971\\exec-874993f0-d3bf-4daf-9166-e65df6210034.png"
+      ],
+      "generated_path": "C:\\Users\\jonat\\.codex\\generated_images\\01a14858-bf41-7241-a1a3-335ffc204971\\exec-7efacab1-4743-49ce-8050-9bb42accce28.png",
+      "source": "art/source/court-city-v1/traps/bleeding-floor-jammed.png",
+      "approval": "Source state proposal; same model must supply all states; owner review pending",
+      "sha256": "254eb7f8ba5a84398585757af0869081d416b6faea0cbb4efaa573b3e88d52e1",
+      "size": [
+        1536,
+        1024
+      ],
+      "alpha_range": [
+        0,
+        254
+      ],
+      "body_bounds_alpha_gt128": [
+        37,
+        8,
+        1487,
+        1014
+      ],
+      "base_source": "art/source/court-city-v1/traps/bleeding-floor-ready.png",
+      "base_sha256": "49c27ffe0d5812d8165dccebdabfec1342df02a94eb99f7af2dae50504e8602d"
+    },
+    {
+      "id": "bleeding-floor-sprung",
+      "area": "traps",
+      "kind": "prop",
+      "detail": "Edit base source to SPRUNG state. Exactly same stone slab, five slots, gutters, camera, dimensions and bronze frame. Five narrow worn iron blade ridges protrude from their slots at modest height; blades belong to the slab, no spikes elsewhere. No rubble wedges.",
+      "base": "bleeding-floor-ready",
+      "state_group": "bleeding-floor",
+      "prompt": "Original painted source concept for later image-to-3D in Depths, grounded ancient fantasy. Exactly ONE whole uncropped object centred with generous transparent margins, ONE clear three-quarter view showing solid construction. Genuine transparent alpha background, no scenery, ground plane, cast shadow, display plinth, scale figures, characters, text, labels, dimensions, insets, detached parts or multiple views. Clear even light explaining mass, muted worn painted materials, legible broad shapes. No flame, glow, smoke, mist or water. Keep cords, straps, torn cloth and thin pieces simple and solid. The present-day ancient City has endured centuries: limestone/dark fitted Keeper stone, faded red plaster, tarnished bronze, weathered dark wood, oxide, old dried maroon staining where appropriate. Not Victorian, modern industrial, cartoon or polished new fantasy. No generic skull decoration. Edit base source to SPRUNG state. Exactly same stone slab, five slots, gutters, camera, dimensions and bronze frame. Five narrow worn iron blade ridges protrude from their slots at modest height; blades belong to the slab, no spikes elsewhere. No rubble wedges. The supplied image is the exact base to edit. Preserve every unaffected part.",
+      "reference_paths": [
+        "C:\\Users\\jonat\\.codex\\generated_images\\01a14858-bf41-7241-a1a3-335ffc204971\\exec-874993f0-d3bf-4daf-9166-e65df6210034.png"
+      ],
+      "generated_path": "C:\\Users\\jonat\\.codex\\generated_images\\01a14858-bf41-7241-a1a3-335ffc204971\\exec-cbe5cc8d-de9a-4cfb-b760-9de13fcd8e62.png",
+      "source": "art/source/court-city-v1/traps/bleeding-floor-sprung.png",
+      "approval": "Source state proposal; same model must supply all states; owner review pending",
+      "sha256": "64b755c2b886f51272f303b520d332d87cd5a4011f35e2eed8b56e7e34057327",
+      "size": [
+        1536,
+        1024
+      ],
+      "alpha_range": [
+        0,
+        254
+      ],
+      "body_bounds_alpha_gt128": [
+        38,
+        8,
+        1487,
+        1015
+      ],
+      "base_source": "art/source/court-city-v1/traps/bleeding-floor-ready.png",
+      "base_sha256": "49c27ffe0d5812d8165dccebdabfec1342df02a94eb99f7af2dae50504e8602d"
+    },
+    {
+      "id": "spike-panel-bronze",
+      "area": "traps",
+      "kind": "prop",
+      "detail": "Edit the base iron panel into the Court Undercroft BRONZE variant. Keep same geometry, spike lengths, rivets, brackets, camera and outline. Tarnished aged dark bronze with verdigris in recesses and worn edges. No gold, no new ornament.",
+      "base": "spike-panel-iron",
+      "state_group": "spike-panel",
+      "prompt": "Original painted source concept for later image-to-3D in Depths, grounded ancient fantasy. Exactly ONE whole uncropped object centred with generous transparent margins, ONE clear three-quarter view showing solid construction. Genuine transparent alpha background, no scenery, ground plane, cast shadow, display plinth, scale figures, characters, text, labels, dimensions, insets, detached parts or multiple views. Clear even light explaining mass, muted worn painted materials, legible broad shapes. No flame, glow, smoke, mist or water. Keep cords, straps, torn cloth and thin pieces simple and solid. The present-day ancient City has endured centuries: limestone/dark fitted Keeper stone, faded red plaster, tarnished bronze, weathered dark wood, oxide, old dried maroon staining where appropriate. Not Victorian, modern industrial, cartoon or polished new fantasy. No generic skull decoration. Edit the base iron panel into the Court Undercroft BRONZE variant. Keep same geometry, spike lengths, rivets, brackets, camera and outline. Tarnished aged dark bronze with verdigris in recesses and worn edges. No gold, no new ornament. The supplied image is the exact base to edit. Preserve every unaffected part.",
+      "reference_paths": [
+        "C:\\Users\\jonat\\.codex\\generated_images\\01a14858-bf41-7241-a1a3-335ffc204971\\exec-593cec9f-1a5d-427f-a892-1e996ccf6670.png"
+      ],
+      "generated_path": "C:\\Users\\jonat\\.codex\\generated_images\\01a14858-bf41-7241-a1a3-335ffc204971\\exec-12c72d8a-4250-4921-8517-907efbd98527.png",
+      "source": "art/source/court-city-v1/traps/spike-panel-bronze.png",
+      "approval": "Source state proposal; same model must supply all states; owner review pending",
+      "sha256": "6e420691dd9c9c392bd1fa07c4f9695872305bf638f89791adf0dd8329be7daf",
+      "size": [
+        1536,
+        1024
+      ],
+      "alpha_range": [
+        0,
+        254
+      ],
+      "body_bounds_alpha_gt128": [
+        238,
+        13,
+        1297,
+        1012
+      ],
+      "base_source": "art/source/court-city-v1/traps/spike-panel-iron.png",
+      "base_sha256": "b565d539721674a34aae5c8a1e6eee276dc601dccebdbed34ef68c824737c08e"
+    },
+    {
+      "id": "feeding-chair",
+      "area": "dressing",
+      "kind": "prop",
+      "detail": "One empty heavy ancient feeding chair, dark decayed wood with bronze frame fittings, high straight back and broad arms, simple broken leather wrist/ankle restraint straps attached solidly to chair, a small shallow drain groove carved into seat edge. Worn red seat lining largely gone. No person, bones, blood spray or surrounding props. Supports and legs clearly visible.",
+      "prompt": "Original painted source concept for later image-to-3D in Depths, grounded ancient fantasy. Exactly ONE whole uncropped object centred with generous transparent margins, ONE clear three-quarter view showing solid construction. Genuine transparent alpha background, no scenery, ground plane, cast shadow, display plinth, scale figures, characters, text, labels, dimensions, insets, detached parts or multiple views. Clear even light explaining mass, muted worn painted materials, legible broad shapes. No flame, glow, smoke, mist or water. Keep cords, straps, torn cloth and thin pieces simple and solid. The present-day ancient City has endured centuries: limestone/dark fitted Keeper stone, faded red plaster, tarnished bronze, weathered dark wood, oxide, old dried maroon staining where appropriate. Not Victorian, modern industrial, cartoon or polished new fantasy. No generic skull decoration. One empty heavy ancient feeding chair, dark decayed wood with bronze frame fittings, high straight back and broad arms, simple broken leather wrist/ankle restraint straps attached solidly to chair, a small shallow drain groove carved into seat edge. Worn red seat lining largely gone. No person, bones, blood spray or surrounding props. Supports and legs clearly visible.",
+      "generated_path": "C:\\Users\\jonat\\.codex\\generated_images\\01a14858-bf41-7241-a1a3-335ffc204971\\exec-c8e4ea74-9081-44ca-9b4c-218f24be2960.png",
+      "source": "art/source/court-city-v1/dressing/feeding-chair.png",
+      "approval": "Source proposal; owner review pending",
+      "sha256": "ba5f14f84c02e7b640de39de1c5708b81859452c026bb06a3775ac06882cebfa",
+      "size": [
+        1143,
+        1376
+      ],
+      "alpha_range": [
+        0,
+        255
+      ],
+      "body_bounds_alpha_gt128": [
+        134,
+        3,
+        1083,
+        1375
+      ]
+    },
+    {
+      "id": "donor-cot",
+      "area": "dressing",
+      "kind": "prop",
+      "detail": "One empty low narrow donor cot, ancient bronze-framed bed with wooden slats and a thin ruined linen pad, plain headrest and four short legs. Sparse coarse cloth remnants, dark oxidised frame and a single simple broad attached restraint belt lying across bed. Empty, no figure or medical equipment.",
+      "prompt": "Original painted source concept for later image-to-3D in Depths, grounded ancient fantasy. Exactly ONE whole uncropped object centred with generous transparent margins, ONE clear three-quarter view showing solid construction. Genuine transparent alpha background, no scenery, ground plane, cast shadow, display plinth, scale figures, characters, text, labels, dimensions, insets, detached parts or multiple views. Clear even light explaining mass, muted worn painted materials, legible broad shapes. No flame, glow, smoke, mist or water. Keep cords, straps, torn cloth and thin pieces simple and solid. The present-day ancient City has endured centuries: limestone/dark fitted Keeper stone, faded red plaster, tarnished bronze, weathered dark wood, oxide, old dried maroon staining where appropriate. Not Victorian, modern industrial, cartoon or polished new fantasy. No generic skull decoration. One empty low narrow donor cot, ancient bronze-framed bed with wooden slats and a thin ruined linen pad, plain headrest and four short legs. Sparse coarse cloth remnants, dark oxidised frame and a single simple broad attached restraint belt lying across bed. Empty, no figure or medical equipment.",
+      "generated_path": "C:\\Users\\jonat\\.codex\\generated_images\\01a14858-bf41-7241-a1a3-335ffc204971\\exec-ab377a81-1e94-463b-ad34-743335739269.png",
+      "source": "art/source/court-city-v1/dressing/donor-cot.png",
+      "approval": "Source proposal; owner review pending",
+      "sha256": "a6d268bc65f6becfade93df9295b85e9ebebce1577a8e2287373cd3a38491cfe",
+      "size": [
+        1536,
+        1024
+      ],
+      "alpha_range": [
+        0,
+        254
+      ],
+      "body_bounds_alpha_gt128": [
+        24,
+        20,
+        1512,
+        1003
+      ]
+    },
+    {
+      "id": "bronze-basin",
+      "area": "dressing",
+      "kind": "prop",
+      "detail": "One empty broad shallow ancient bronze medical basin fixed on its own short three-legged stand. Heavy rolled rim and shallow drainage spout integrated into basin, verdigris and old dried dark maroon residue in a few seams, no liquid or separate utensils. Clearly one solid basin-with-stand.",
+      "prompt": "Original painted source concept for later image-to-3D in Depths, grounded ancient fantasy. Exactly ONE whole uncropped object centred with generous transparent margins, ONE clear three-quarter view showing solid construction. Genuine transparent alpha background, no scenery, ground plane, cast shadow, display plinth, scale figures, characters, text, labels, dimensions, insets, detached parts or multiple views. Clear even light explaining mass, muted worn painted materials, legible broad shapes. No flame, glow, smoke, mist or water. Keep cords, straps, torn cloth and thin pieces simple and solid. The present-day ancient City has endured centuries: limestone/dark fitted Keeper stone, faded red plaster, tarnished bronze, weathered dark wood, oxide, old dried maroon staining where appropriate. Not Victorian, modern industrial, cartoon or polished new fantasy. No generic skull decoration. One empty broad shallow ancient bronze medical basin fixed on its own short three-legged stand. Heavy rolled rim and shallow drainage spout integrated into basin, verdigris and old dried dark maroon residue in a few seams, no liquid or separate utensils. Clearly one solid basin-with-stand.",
+      "generated_path": "C:\\Users\\jonat\\.codex\\generated_images\\01a14858-bf41-7241-a1a3-335ffc204971\\exec-8c044f36-a7c5-496b-b483-890df077012f.png",
+      "source": "art/source/court-city-v1/dressing/bronze-basin.png",
+      "approval": "Source proposal; owner review pending",
+      "sha256": "0e30efac4c5a64c567736ca30910d7f3c2cbdd9430519db36830914ca3f8389b",
+      "size": [
+        1536,
+        1024
+      ],
+      "alpha_range": [
+        0,
+        254
+      ],
+      "body_bounds_alpha_gt128": [
+        139,
+        65,
+        1357,
+        996
+      ]
+    },
+    {
+      "id": "collapsed-banquet-table",
+      "area": "dressing",
+      "kind": "prop",
+      "detail": "One collapsed ancient Court banquet table as a single connected wreck: thick dark wooden oval top split but held by bronze bands, one pair of broken legs folded beneath, low slanted mass with all pieces still attached. Faded red paint, corroded fittings. No dishes, food, chairs or separate rubble.",
+      "prompt": "Original painted source concept for later image-to-3D in Depths, grounded ancient fantasy. Exactly ONE whole uncropped object centred with generous transparent margins, ONE clear three-quarter view showing solid construction. Genuine transparent alpha background, no scenery, ground plane, cast shadow, display plinth, scale figures, characters, text, labels, dimensions, insets, detached parts or multiple views. Clear even light explaining mass, muted worn painted materials, legible broad shapes. No flame, glow, smoke, mist or water. Keep cords, straps, torn cloth and thin pieces simple and solid. The present-day ancient City has endured centuries: limestone/dark fitted Keeper stone, faded red plaster, tarnished bronze, weathered dark wood, oxide, old dried maroon staining where appropriate. Not Victorian, modern industrial, cartoon or polished new fantasy. No generic skull decoration. One collapsed ancient Court banquet table as a single connected wreck: thick dark wooden oval top split but held by bronze bands, one pair of broken legs folded beneath, low slanted mass with all pieces still attached. Faded red paint, corroded fittings. No dishes, food, chairs or separate rubble.",
+      "generated_path": "C:\\Users\\jonat\\.codex\\generated_images\\01a14858-bf41-7241-a1a3-335ffc204971\\exec-331c6116-a557-40f0-820c-f15b5adcda91.png",
+      "source": "art/source/court-city-v1/dressing/collapsed-banquet-table.png",
+      "approval": "Source proposal; owner review pending",
+      "sha256": "5b44d76fff55a5f962d97b79ba73bfeec91e0d10ab9adc6544f4c6e5a1ec8359",
+      "size": [
+        1774,
+        887
+      ],
+      "alpha_range": [
+        0,
+        255
+      ],
+      "body_bounds_alpha_gt128": [
+        40,
+        97,
+        1729,
+        824
+      ]
+    },
+    {
+      "id": "preservation-niche",
+      "area": "dressing",
+      "kind": "prop",
+      "detail": "One freestanding modular ancient preservation niche: a narrow upright dark stone sarcophagus cabinet with shallow arched cap and an integral CLOSED opaque bronze front grille/cover showing just a restrained human-shaped relief beneath, no actual person or corpse. Deep dust, worn red plaster traces, low plinth part of object. Empty backdrop, no built surrounding wall. Designed as an architectural furniture prop, not an entire room.",
+      "prompt": "Original painted source concept for later image-to-3D in Depths, grounded ancient fantasy. Exactly ONE whole uncropped object centred with generous transparent margins, ONE clear three-quarter view showing solid construction. Genuine transparent alpha background, no scenery, ground plane, cast shadow, display plinth, scale figures, characters, text, labels, dimensions, insets, detached parts or multiple views. Clear even light explaining mass, muted worn painted materials, legible broad shapes. No flame, glow, smoke, mist or water. Keep cords, straps, torn cloth and thin pieces simple and solid. The present-day ancient City has endured centuries: limestone/dark fitted Keeper stone, faded red plaster, tarnished bronze, weathered dark wood, oxide, old dried maroon staining where appropriate. Not Victorian, modern industrial, cartoon or polished new fantasy. No generic skull decoration. One freestanding modular ancient preservation niche: a narrow upright dark stone sarcophagus cabinet with shallow arched cap and an integral CLOSED opaque bronze front grille/cover showing just a restrained human-shaped relief beneath, no actual person or corpse. Deep dust, worn red plaster traces, low plinth part of object. Empty backdrop, no built surrounding wall. Designed as an architectural furniture prop, not an entire room.",
+      "generated_path": "C:\\Users\\jonat\\.codex\\generated_images\\01a14858-bf41-7241-a1a3-335ffc204971\\exec-2606f0a5-6334-4dca-ada0-a3597a467dd0.png",
+      "source": "art/source/court-city-v1/dressing/preservation-niche.png",
+      "approval": "Source proposal; owner review pending",
+      "sha256": "9909dfc3935b7571a16dd000d319bc5455aef909f35f3a5fd3cbf3458d16bce8",
+      "size": [
+        1024,
+        1536
+      ],
+      "alpha_range": [
+        0,
+        254
+      ],
+      "body_bounds_alpha_gt128": [
+        112,
+        10,
+        894,
+        1529
+      ]
+    },
+    {
+      "id": "court-storage-urn",
+      "area": "dressing",
+      "kind": "prop",
+      "detail": "One large lidded ancient bronze storage urn, rounded heavy body, two short solid handles, broad stable base and seated domed lid; simple incised band, verdigris, dents, dark dried residue near lid seam. Old medical supply storage furnishing, no skulls, symbols, surrounding items or separate lid.",
+      "prompt": "Original painted source concept for later image-to-3D in Depths, grounded ancient fantasy. Exactly ONE whole uncropped object centred with generous transparent margins, ONE clear three-quarter view showing solid construction. Genuine transparent alpha background, no scenery, ground plane, cast shadow, display plinth, scale figures, characters, text, labels, dimensions, insets, detached parts or multiple views. Clear even light explaining mass, muted worn painted materials, legible broad shapes. No flame, glow, smoke, mist or water. Keep cords, straps, torn cloth and thin pieces simple and solid. The present-day ancient City has endured centuries: limestone/dark fitted Keeper stone, faded red plaster, tarnished bronze, weathered dark wood, oxide, old dried maroon staining where appropriate. Not Victorian, modern industrial, cartoon or polished new fantasy. No generic skull decoration. One large lidded ancient bronze storage urn, rounded heavy body, two short solid handles, broad stable base and seated domed lid; simple incised band, verdigris, dents, dark dried residue near lid seam. Old medical supply storage furnishing, no skulls, symbols, surrounding items or separate lid.",
+      "generated_path": "C:\\Users\\jonat\\.codex\\generated_images\\01a14858-bf41-7241-a1a3-335ffc204971\\exec-c76b5988-5450-40a0-9cc6-81fa6832183f.png",
+      "source": "art/source/court-city-v1/dressing/court-storage-urn.png",
+      "approval": "Source proposal; owner review pending",
+      "sha256": "5defe6735e26790d35ba23c5aa9e6c9802d68704b37cc2f5249488d93f39f885",
+      "size": [
+        1312,
+        1199
+      ],
+      "alpha_range": [
+        0,
+        255
+      ],
+      "body_bounds_alpha_gt128": [
+        85,
+        6,
+        1229,
+        1194
+      ]
+    },
+    {
+      "id": "preservation-ledgers",
+      "area": "finds",
+      "kind": "prop",
+      "detail": "One bronze-bound ancient archive case, closed low rectangular dark-wood records chest with a few thick ledger spines fitted into an exposed shallow side compartment belonging to the case. Broad sealed lid with a simple inset emblem: a vertical bar with three short horizontal notches. No legible writing, parchment scatter or detached books. Tarnished bronze, worn red lacquer remnants. The preservation-records quest find.",
+      "prompt": "Original painted source concept for later image-to-3D in Depths, grounded ancient fantasy. Exactly ONE whole uncropped object centred with generous transparent margins, ONE clear three-quarter view showing solid construction. Genuine transparent alpha background, no scenery, ground plane, cast shadow, display plinth, scale figures, characters, text, labels, dimensions, insets, detached parts or multiple views. Clear even light explaining mass, muted worn painted materials, legible broad shapes. No flame, glow, smoke, mist or water. Keep cords, straps, torn cloth and thin pieces simple and solid. The present-day ancient City has endured centuries: limestone/dark fitted Keeper stone, faded red plaster, tarnished bronze, weathered dark wood, oxide, old dried maroon staining where appropriate. Not Victorian, modern industrial, cartoon or polished new fantasy. No generic skull decoration. One bronze-bound ancient archive case, closed low rectangular dark-wood records chest with a few thick ledger spines fitted into an exposed shallow side compartment belonging to the case. Broad sealed lid with a simple inset emblem: a vertical bar with three short horizontal notches. No legible writing, parchment scatter or detached books. Tarnished bronze, worn red lacquer remnants. The preservation-records quest find.",
+      "generated_path": "C:\\Users\\jonat\\.codex\\generated_images\\01a14858-bf41-7241-a1a3-335ffc204971\\exec-4f46dc98-6128-48ed-8ea7-04813d7b7854.png",
+      "source": "art/source/court-city-v1/finds/preservation-ledgers.png",
+      "approval": "Source proposal; owner review pending",
+      "sha256": "73a062ef461bfaef4c29acc6b1bdfce0ef5b171447d640f8454bc8130ea51bf0",
+      "size": [
+        1774,
+        887
+      ],
+      "alpha_range": [
+        0,
+        255
+      ],
+      "body_bounds_alpha_gt128": [
+        87,
+        11,
+        1691,
+        877
+      ]
+    },
+    {
+      "id": "boundary-controls",
+      "area": "finds",
+      "kind": "prop",
+      "detail": "One old Keeper boundary control pedestal made of very dark precisely fitted stone: squat faceted upright body with one solid round recessed turning disk and a single broad radial notch that a hand could turn. Same simple nonlinguistic emblem: vertical bar with three short horizontal notches incised near base. Restrained older geometry, worn edges, no glowing runes, wiring, pipe networks or modern machine parts. Single solid mechanism.",
+      "prompt": "Original painted source concept for later image-to-3D in Depths, grounded ancient fantasy. Exactly ONE whole uncropped object centred with generous transparent margins, ONE clear three-quarter view showing solid construction. Genuine transparent alpha background, no scenery, ground plane, cast shadow, display plinth, scale figures, characters, text, labels, dimensions, insets, detached parts or multiple views. Clear even light explaining mass, muted worn painted materials, legible broad shapes. No flame, glow, smoke, mist or water. Keep cords, straps, torn cloth and thin pieces simple and solid. The present-day ancient City has endured centuries: limestone/dark fitted Keeper stone, faded red plaster, tarnished bronze, weathered dark wood, oxide, old dried maroon staining where appropriate. Not Victorian, modern industrial, cartoon or polished new fantasy. No generic skull decoration. One old Keeper boundary control pedestal made of very dark precisely fitted stone: squat faceted upright body with one solid round recessed turning disk and a single broad radial notch that a hand could turn. Same simple nonlinguistic emblem: vertical bar with three short horizontal notches incised near base. Restrained older geometry, worn edges, no glowing runes, wiring, pipe networks or modern machine parts. Single solid mechanism.",
+      "generated_path": "C:\\Users\\jonat\\.codex\\generated_images\\01a14858-bf41-7241-a1a3-335ffc204971\\exec-a61bc045-465a-450c-9f93-46458f33c598.png",
+      "source": "art/source/court-city-v1/finds/boundary-controls.png",
+      "approval": "Source proposal; owner review pending",
+      "sha256": "a6f8995324893fa8dadde73351955ee1a4708d670be7713a9b11dc691940b05b",
+      "size": [
+        1312,
+        1199
+      ],
+      "alpha_range": [
+        0,
+        255
+      ],
+      "body_bounds_alpha_gt128": [
+        106,
+        7,
+        1189,
+        1192
+      ]
+    },
+    {
+      "id": "routing-records",
+      "area": "finds",
+      "kind": "prop",
+      "detail": "One ancient Public Infirmary ward register cabinet: small upright pale limestone and bronze frame with six broad shallow wooden drawers, small worn label plaques indicated by simple illegible marks, one drawer slightly ajar but still in its slides. Same simple vertical-bar-and-three-notches emblem on a bronze side fitting. Dust and faded red paint, legible storage function, no loose papers or separate objects.",
+      "prompt": "Original painted source concept for later image-to-3D in Depths, grounded ancient fantasy. Exactly ONE whole uncropped object centred with generous transparent margins, ONE clear three-quarter view showing solid construction. Genuine transparent alpha background, no scenery, ground plane, cast shadow, display plinth, scale figures, characters, text, labels, dimensions, insets, detached parts or multiple views. Clear even light explaining mass, muted worn painted materials, legible broad shapes. No flame, glow, smoke, mist or water. Keep cords, straps, torn cloth and thin pieces simple and solid. The present-day ancient City has endured centuries: limestone/dark fitted Keeper stone, faded red plaster, tarnished bronze, weathered dark wood, oxide, old dried maroon staining where appropriate. Not Victorian, modern industrial, cartoon or polished new fantasy. No generic skull decoration. One ancient Public Infirmary ward register cabinet: small upright pale limestone and bronze frame with six broad shallow wooden drawers, small worn label plaques indicated by simple illegible marks, one drawer slightly ajar but still in its slides. Same simple vertical-bar-and-three-notches emblem on a bronze side fitting. Dust and faded red paint, legible storage function, no loose papers or separate objects.",
+      "generated_path": "C:\\Users\\jonat\\.codex\\generated_images\\01a14858-bf41-7241-a1a3-335ffc204971\\exec-b109b753-871b-4829-ac10-63a1e251cc9c.png",
+      "source": "art/source/court-city-v1/finds/routing-records.png",
+      "approval": "Source proposal; owner review pending",
+      "sha256": "25204c7649f80f6cca89bf8e65dd6d38c750aa77b6c6bd904078b19202846351",
+      "size": [
+        1312,
+        1199
+      ],
+      "alpha_range": [
+        0,
+        255
+      ],
+      "body_bounds_alpha_gt128": [
+        192,
+        10,
+        1128,
+        1196
+      ]
+    },
+    {
+      "id": "keepers-wall",
+      "area": "keepers",
+      "kind": "surface",
+      "detail": "Older very dark charcoal fitted stone, large precise massive joints, restrained geometric incised recesses and weathered mineral edges. No ornament, readable symbols, red plaster or metal cladding. Flat wall only.",
+      "prompt": "Original high quality painted albedo for Depths, grounded ancient dark fantasy. ONE SQUARE 1:1 flat front-on surface filling entire canvas, seamless repeating opposite edges both horizontally and vertically. No perspective, scene, standalone objects, people, text, symbols that convey readable language, border, vignette, baked directional light or glow. Even diffuse illumination; fine painted natural materials, broad restrained contrast readable under warm torchlight. Source canvas MUST be square. Wall maps to a 2m wide face, 2.4m height supplied later by UV stretch; floor/ceiling map to 2m square. No normal map or alpha. Older very dark charcoal fitted stone, large precise massive joints, restrained geometric incised recesses and weathered mineral edges. No ornament, readable symbols, red plaster or metal cladding. Flat wall only.",
+      "generated_path": "C:\\Users\\jonat\\.codex\\generated_images\\01a14858-bf41-7241-a1a3-335ffc204971\\exec-d3d11770-ba48-41db-b11f-7901c37beaae.png",
+      "source": "art/textures/court-city-v1/keepers/keepers-wall.png",
+      "approval": "Source proposal; owner review pending",
+      "sha256": "3fdff5b6e51851968b3b08fb5bcdee3459f9485896e557f4400a98e4f82bb9f2",
+      "size": [
+        1254,
+        1254
+      ],
+      "raw_edge_mae": {
+        "left_right": 7.841573631047315,
+        "top_bottom": 27.981392876129718
+      },
+      "seam_status": "not certified; Claude repairs derived siblings and repeat-tests",
+      "mapping_metres": [
+        2,
+        2.4
+      ]
+    },
+    {
+      "id": "keepers-floor",
+      "area": "keepers",
+      "kind": "surface",
+      "detail": "Older dark charcoal stone paving, tightly fitted large slabs with restrained geometrical seams and worn edges. Slight dust, subdued mineral mottling, very little decoration. No holes or objects.",
+      "prompt": "Original high quality painted albedo for Depths, grounded ancient dark fantasy. ONE SQUARE 1:1 flat front-on surface filling entire canvas, seamless repeating opposite edges both horizontally and vertically. No perspective, scene, standalone objects, people, text, symbols that convey readable language, border, vignette, baked directional light or glow. Even diffuse illumination; fine painted natural materials, broad restrained contrast readable under warm torchlight. Source canvas MUST be square. Wall maps to a 2m wide face, 2.4m height supplied later by UV stretch; floor/ceiling map to 2m square. No normal map or alpha. Older dark charcoal stone paving, tightly fitted large slabs with restrained geometrical seams and worn edges. Slight dust, subdued mineral mottling, very little decoration. No holes or objects.",
+      "generated_path": "C:\\Users\\jonat\\.codex\\generated_images\\01a14858-bf41-7241-a1a3-335ffc204971\\exec-35da9e2f-b4b8-4908-adbf-ae48ed859ea0.png",
+      "source": "art/textures/court-city-v1/keepers/keepers-floor.png",
+      "approval": "Source proposal; owner review pending",
+      "sha256": "a6ebf428cfa84cd0ac4e669b68332cfd01e3caa2590e600a3a366a9b0ec293ed",
+      "size": [
+        1254,
+        1254
+      ],
+      "raw_edge_mae": {
+        "left_right": 4.985114300903774,
+        "top_bottom": 16.85619351408825
+      },
+      "seam_status": "not certified; Claude repairs derived siblings and repeat-tests",
+      "mapping_metres": [
+        2,
+        2
+      ]
+    },
+    {
+      "id": "keepers-ceiling",
+      "area": "keepers",
+      "kind": "surface",
+      "detail": "Older dark charcoal stone overhead slabs, tight massive joints, understated recessed geometric strips and cool mineral wear. No actual ceiling beams projecting, no perspective.",
+      "prompt": "Original high quality painted albedo for Depths, grounded ancient dark fantasy. ONE SQUARE 1:1 flat front-on surface filling entire canvas, seamless repeating opposite edges both horizontally and vertically. No perspective, scene, standalone objects, people, text, symbols that convey readable language, border, vignette, baked directional light or glow. Even diffuse illumination; fine painted natural materials, broad restrained contrast readable under warm torchlight. Source canvas MUST be square. Wall maps to a 2m wide face, 2.4m height supplied later by UV stretch; floor/ceiling map to 2m square. No normal map or alpha. Older dark charcoal stone overhead slabs, tight massive joints, understated recessed geometric strips and cool mineral wear. No actual ceiling beams projecting, no perspective.",
+      "generated_path": "C:\\Users\\jonat\\.codex\\generated_images\\01a14858-bf41-7241-a1a3-335ffc204971\\exec-70f2829f-70ed-4272-89d5-5352041f97da.png",
+      "source": "art/textures/court-city-v1/keepers/keepers-ceiling.png",
+      "approval": "Source proposal; owner review pending",
+      "sha256": "f1605f017e31768ac2eb0ac8e085c010e2d34d43bd3b797f3c48929fbb12ce6f",
+      "size": [
+        1254,
+        1254
+      ],
+      "raw_edge_mae": {
+        "left_right": 5.647793726741095,
+        "top_bottom": 11.340244550770867
+      },
+      "seam_status": "not certified; Claude repairs derived siblings and repeat-tests",
+      "mapping_metres": [
+        2,
+        2
+      ]
+    },
+    {
+      "id": "infirmary-wall",
+      "area": "infirmary",
+      "kind": "surface",
+      "detail": "Warm pale grey-buff limestone ashlar with broad faded terracotta red plaster patches, chalky erosion and water mineral scars, dusty centuries-old civic infirmary. Muted warm stone, no fixtures, doors or objects.",
+      "prompt": "Original high quality painted albedo for Depths, grounded ancient dark fantasy. ONE SQUARE 1:1 flat front-on surface filling entire canvas, seamless repeating opposite edges both horizontally and vertically. No perspective, scene, standalone objects, people, text, symbols that convey readable language, border, vignette, baked directional light or glow. Even diffuse illumination; fine painted natural materials, broad restrained contrast readable under warm torchlight. Source canvas MUST be square. Wall maps to a 2m wide face, 2.4m height supplied later by UV stretch; floor/ceiling map to 2m square. No normal map or alpha. Warm pale grey-buff limestone ashlar with broad faded terracotta red plaster patches, chalky erosion and water mineral scars, dusty centuries-old civic infirmary. Muted warm stone, no fixtures, doors or objects.",
+      "generated_path": "C:\\Users\\jonat\\.codex\\generated_images\\01a14858-bf41-7241-a1a3-335ffc204971\\exec-d2b17f10-5fcc-4914-ac7f-b37d0f37492e.png",
+      "source": "art/textures/court-city-v1/infirmary/infirmary-wall.png",
+      "approval": "Source proposal; owner review pending",
+      "sha256": "da12df54c3fcc15b4ae54816f6471369b2f4676cf773c7baf9629e819f48df09",
+      "size": [
+        1254,
+        1254
+      ],
+      "raw_edge_mae": {
+        "left_right": 9.637161084529506,
+        "top_bottom": 13.78575225943647
+      },
+      "seam_status": "not certified; Claude repairs derived siblings and repeat-tests",
+      "mapping_metres": [
+        2,
+        2.4
+      ]
+    },
+    {
+      "id": "infirmary-floor",
+      "area": "infirmary",
+      "kind": "surface",
+      "detail": "Warm pale limestone paving with small faded terracotta inset tile bands, worn from public use, dusty chipped slab edges, dry shallow channels between broad paving sections. No standing water or rubble objects.",
+      "prompt": "Original high quality painted albedo for Depths, grounded ancient dark fantasy. ONE SQUARE 1:1 flat front-on surface filling entire canvas, seamless repeating opposite edges both horizontally and vertically. No perspective, scene, standalone objects, people, text, symbols that convey readable language, border, vignette, baked directional light or glow. Even diffuse illumination; fine painted natural materials, broad restrained contrast readable under warm torchlight. Source canvas MUST be square. Wall maps to a 2m wide face, 2.4m height supplied later by UV stretch; floor/ceiling map to 2m square. No normal map or alpha. Warm pale limestone paving with small faded terracotta inset tile bands, worn from public use, dusty chipped slab edges, dry shallow channels between broad paving sections. No standing water or rubble objects.",
+      "generated_path": "C:\\Users\\jonat\\.codex\\generated_images\\01a14858-bf41-7241-a1a3-335ffc204971\\exec-13f5f7a4-4b9a-4c0b-9de6-48586ace474e.png",
+      "source": "art/textures/court-city-v1/infirmary/infirmary-floor.png",
+      "approval": "Source proposal; owner review pending",
+      "sha256": "7ade3c4d2c33457b2b6880f771657a9d831fa8096709aa45c82bc71ee47a30b0",
+      "size": [
+        1254,
+        1254
+      ],
+      "raw_edge_mae": {
+        "left_right": 9.505316321105795,
+        "top_bottom": 27.607921318447634
+      },
+      "seam_status": "not certified; Claude repairs derived siblings and repeat-tests",
+      "mapping_metres": [
+        2,
+        2
+      ]
+    },
+    {
+      "id": "infirmary-ceiling",
+      "area": "infirmary",
+      "kind": "surface",
+      "detail": "Pale limestone overhead masonry with worn terracotta plaster remnants and chalky mineral staining, warm civic ancient architecture. Restrained repeating structure, no scene.",
+      "prompt": "Original high quality painted albedo for Depths, grounded ancient dark fantasy. ONE SQUARE 1:1 flat front-on surface filling entire canvas, seamless repeating opposite edges both horizontally and vertically. No perspective, scene, standalone objects, people, text, symbols that convey readable language, border, vignette, baked directional light or glow. Even diffuse illumination; fine painted natural materials, broad restrained contrast readable under warm torchlight. Source canvas MUST be square. Wall maps to a 2m wide face, 2.4m height supplied later by UV stretch; floor/ceiling map to 2m square. No normal map or alpha. Pale limestone overhead masonry with worn terracotta plaster remnants and chalky mineral staining, warm civic ancient architecture. Restrained repeating structure, no scene.",
+      "generated_path": "C:\\Users\\jonat\\.codex\\generated_images\\01a14858-bf41-7241-a1a3-335ffc204971\\exec-6b459042-d4ee-4260-91c2-4db797fc131b.png",
+      "source": "art/textures/court-city-v1/infirmary/infirmary-ceiling.png",
+      "approval": "Source proposal; owner review pending",
+      "sha256": "4bc0b443ecddab220e8c902a3666f445e278c829c9d1aab839bcc57e241f0745",
+      "size": [
+        1254,
+        1254
+      ],
+      "raw_edge_mae": {
+        "left_right": 11.587985114300904,
+        "top_bottom": 15.144338118022329
+      },
+      "seam_status": "not certified; Claude repairs derived siblings and repeat-tests",
+      "mapping_metres": [
+        2,
+        2
+      ]
+    },
+    {
+      "id": "temple-wall",
+      "area": "temple",
+      "kind": "surface",
+      "detail": "Richest ancient district wall: pale limestone and faded red plaster in restrained broad inset rectangular panels, thin flush tarnished bronze bands and subtle olive-grey mineral ageing. Ruined civic sanctuary not a golden palace. No doorway, arches or readable religious symbols.",
+      "prompt": "Original high quality painted albedo for Depths, grounded ancient dark fantasy. ONE SQUARE 1:1 flat front-on surface filling entire canvas, seamless repeating opposite edges both horizontally and vertically. No perspective, scene, standalone objects, people, text, symbols that convey readable language, border, vignette, baked directional light or glow. Even diffuse illumination; fine painted natural materials, broad restrained contrast readable under warm torchlight. Source canvas MUST be square. Wall maps to a 2m wide face, 2.4m height supplied later by UV stretch; floor/ceiling map to 2m square. No normal map or alpha. Richest ancient district wall: pale limestone and faded red plaster in restrained broad inset rectangular panels, thin flush tarnished bronze bands and subtle olive-grey mineral ageing. Ruined civic sanctuary not a golden palace. No doorway, arches or readable religious symbols.",
+      "generated_path": "C:\\Users\\jonat\\.codex\\generated_images\\01a14858-bf41-7241-a1a3-335ffc204971\\exec-59584800-9c02-4ff8-a84f-dc75e9223af2.png",
+      "source": "art/textures/court-city-v1/temple/temple-wall.png",
+      "approval": "Source proposal; owner review pending",
+      "sha256": "9e38f669983df196cecaaf6f07d538436aadfe35488a34998da3cbb1d1b8411c",
+      "size": [
+        1254,
+        1254
+      ],
+      "raw_edge_mae": {
+        "left_right": 12.171717171717171,
+        "top_bottom": 16.392610313662946
+      },
+      "seam_status": "not certified; Claude repairs derived siblings and repeat-tests",
+      "mapping_metres": [
+        2,
+        2.4
+      ]
+    },
+    {
+      "id": "temple-floor",
+      "area": "temple",
+      "kind": "surface",
+      "detail": "Ancient worn mosaic pavement of ivory limestone, muted terracotta, charcoal and olive tesserae arranged in broad repeating geometric interlocking bands, missing tiny tesserae filled with dust, no central medallion or unique emblem. Restrained bronze-colour accents, readable at 512px.",
+      "prompt": "Original high quality painted albedo for Depths, grounded ancient dark fantasy. ONE SQUARE 1:1 flat front-on surface filling entire canvas, seamless repeating opposite edges both horizontally and vertically. No perspective, scene, standalone objects, people, text, symbols that convey readable language, border, vignette, baked directional light or glow. Even diffuse illumination; fine painted natural materials, broad restrained contrast readable under warm torchlight. Source canvas MUST be square. Wall maps to a 2m wide face, 2.4m height supplied later by UV stretch; floor/ceiling map to 2m square. No normal map or alpha. Ancient worn mosaic pavement of ivory limestone, muted terracotta, charcoal and olive tesserae arranged in broad repeating geometric interlocking bands, missing tiny tesserae filled with dust, no central medallion or unique emblem. Restrained bronze-colour accents, readable at 512px.",
+      "generated_path": "C:\\Users\\jonat\\.codex\\generated_images\\01a14858-bf41-7241-a1a3-335ffc204971\\exec-df59585e-bde5-4329-bf43-57589d31bba0.png",
+      "source": "art/textures/court-city-v1/temple/temple-floor.png",
+      "approval": "Source proposal; owner review pending",
+      "sha256": "ee8624138f82a1e6c9256f43be152e4d508c26cd4e3ce3837951cc1303756379",
+      "size": [
+        1254,
+        1254
+      ],
+      "raw_edge_mae": {
+        "left_right": 26.637161084529506,
+        "top_bottom": 25.662413609782032
+      },
+      "seam_status": "not certified; Claude repairs derived siblings and repeat-tests",
+      "mapping_metres": [
+        2,
+        2
+      ]
+    },
+    {
+      "id": "temple-ceiling",
+      "area": "temple",
+      "kind": "surface",
+      "detail": "Pale limestone overhead panels with eroded faded red plaster and thin flat dark bronze border strips, richest restrained civic temple but centuries old. Fine cracks, no scene, central medallion or projecting beams.",
+      "prompt": "Original high quality painted albedo for Depths, grounded ancient dark fantasy. ONE SQUARE 1:1 flat front-on surface filling entire canvas, seamless repeating opposite edges both horizontally and vertically. No perspective, scene, standalone objects, people, text, symbols that convey readable language, border, vignette, baked directional light or glow. Even diffuse illumination; fine painted natural materials, broad restrained contrast readable under warm torchlight. Source canvas MUST be square. Wall maps to a 2m wide face, 2.4m height supplied later by UV stretch; floor/ceiling map to 2m square. No normal map or alpha. Pale limestone overhead panels with eroded faded red plaster and thin flat dark bronze border strips, richest restrained civic temple but centuries old. Fine cracks, no scene, central medallion or projecting beams.",
+      "generated_path": "C:\\Users\\jonat\\.codex\\generated_images\\01a14858-bf41-7241-a1a3-335ffc204971\\exec-0775d5aa-a982-4eaa-8468-28969c66eb17.png",
+      "source": "art/textures/court-city-v1/temple/temple-ceiling.png",
+      "approval": "Source proposal; owner review pending",
+      "sha256": "3482da17d56e461b2f20692d2092caf340ebab4f886f0778f0478073495fd082",
+      "size": [
+        1254,
+        1254
+      ],
+      "raw_edge_mae": {
+        "left_right": 12.33705475810739,
+        "top_bottom": 13.796650717703349
+      },
+      "seam_status": "not certified; Claude repairs derived siblings and repeat-tests",
+      "mapping_metres": [
+        2,
+        2
+      ]
+    },
+    {
+      "id": "sealed-archway-closed",
+      "area": "archway",
+      "kind": "prop",
+      "detail": "One complete ancient Keeper stone archway assembly, CLOSED by a solid split stone seal fitted within its opening. Dark fitted stone frame with a low shallow arched top, broad stable feet integrated, no surrounding wall or stairs. Three small recessed bronze markers carry the same simple vertical bar and three short horizontal notches used in the quest finds. Proposed total outer envelope under 2m wide and 2.4m high, inner human passage visibly usable once opened. Worn pale civic limestone additions at outer feet over older dark stone; no glow or portal painting. Whole assembly uncropped.",
+      "base": null,
+      "state_group": "sealed-archway",
+      "prompt": "Original painted source concept for later image-to-3D in Depths, grounded ancient fantasy. Exactly ONE whole uncropped object centred with generous transparent margins, ONE clear three-quarter view showing solid construction. Genuine transparent alpha background, no scenery, ground plane, cast shadow, display plinth, scale figures, characters, text, labels, dimensions, insets, detached parts or multiple views. Clear even light explaining mass, muted worn painted materials, legible broad shapes. No flame, glow, smoke, mist or water. Keep cords, straps, torn cloth and thin pieces simple and solid. The present-day ancient City has endured centuries: limestone/dark fitted Keeper stone, faded red plaster, tarnished bronze, weathered dark wood, oxide, old dried maroon staining where appropriate. Not Victorian, modern industrial, cartoon or polished new fantasy. No generic skull decoration. One complete ancient Keeper stone archway assembly, CLOSED by a solid split stone seal fitted within its opening. Dark fitted stone frame with a low shallow arched top, broad stable feet integrated, no surrounding wall or stairs. Three small recessed bronze markers carry the same simple vertical bar and three short horizontal notches used in the quest finds. Proposed total outer envelope under 2m wide and 2.4m high, inner human passage visibly usable once opened. Worn pale civic limestone additions at outer feet over older dark stone; no glow or portal painting. Whole assembly uncropped.",
+      "generated_path": "C:\\Users\\jonat\\.codex\\generated_images\\01a14858-bf41-7241-a1a3-335ffc204971\\exec-afa8b70d-ad67-47a1-ba32-10a999b8eea7.png",
+      "source": "art/source/court-city-v1/archway/sealed-archway-closed.png",
+      "approval": "Source proposal; owner review pending",
+      "sha256": "6eb8144630cc5871673ebac44b2a8e8a9096c6b8d75c93f624b6444e8d13eb71",
+      "size": [
+        1145,
+        1374
+      ],
+      "alpha_range": [
+        0,
+        255
+      ],
+      "body_bounds_alpha_gt128": [
+        18,
+        18,
+        1127,
+        1353
+      ]
+    },
+    {
+      "id": "sealed-archway-open",
+      "area": "archway",
+      "kind": "prop",
+      "detail": "Edit the CLOSED archway source to OPEN state. Keep EXACT same dark frame, feet, three bronze markers and camera. Two central seal leaves are retracted into the side frame so the central passage is truly EMPTY TRANSPARENT ALPHA. No landscape, glow, mist, water or coloured portal sheet in the opening. Same total outer envelope and floor origin. No detached fallen seal piece.",
+      "base": "sealed-archway-closed",
+      "state_group": "sealed-archway",
+      "prompt": "Original painted source concept for later image-to-3D in Depths, grounded ancient fantasy. Exactly ONE whole uncropped object centred with generous transparent margins, ONE clear three-quarter view showing solid construction. Genuine transparent alpha background, no scenery, ground plane, cast shadow, display plinth, scale figures, characters, text, labels, dimensions, insets, detached parts or multiple views. Clear even light explaining mass, muted worn painted materials, legible broad shapes. No flame, glow, smoke, mist or water. Keep cords, straps, torn cloth and thin pieces simple and solid. The present-day ancient City has endured centuries: limestone/dark fitted Keeper stone, faded red plaster, tarnished bronze, weathered dark wood, oxide, old dried maroon staining where appropriate. Not Victorian, modern industrial, cartoon or polished new fantasy. No generic skull decoration. Edit the CLOSED archway source to OPEN state. Keep EXACT same dark frame, feet, three bronze markers and camera. Two central seal leaves are retracted into the side frame so the central passage is truly EMPTY TRANSPARENT ALPHA. No landscape, glow, mist, water or coloured portal sheet in the opening. Same total outer envelope and floor origin. No detached fallen seal piece. Supplied image is the exact closed master to edit. Preserve every unaffected frame surface.",
+      "reference_paths": [
+        "C:\\Users\\jonat\\.codex\\generated_images\\01a14858-bf41-7241-a1a3-335ffc204971\\exec-afa8b70d-ad67-47a1-ba32-10a999b8eea7.png"
+      ],
+      "generated_path": "C:\\Users\\jonat\\.codex\\generated_images\\01a14858-bf41-7241-a1a3-335ffc204971\\exec-9353c93c-73ae-4e42-af37-31fde820dd01.png",
+      "source": "art/source/court-city-v1/archway/sealed-archway-open.png",
+      "approval": "Source state proposal; one shared model required; owner review pending",
+      "sha256": "55032ef97377d44ed5cd10c5a335a5edf613cd7f370ac1191758d275c84bb6ff",
+      "size": [
+        1145,
+        1374
+      ],
+      "alpha_range": [
+        0,
+        255
+      ],
+      "body_bounds_alpha_gt128": [
+        17,
+        16,
+        1132,
+        1353
+      ],
+      "base_source": "art/source/court-city-v1/archway/sealed-archway-closed.png",
+      "base_sha256": "6eb8144630cc5871673ebac44b2a8e8a9096c6b8d75c93f624b6444e8d13eb71"
+    },
+    {
+      "id": "living-city-view",
+      "area": "portal-view",
+      "kind": "scene",
+      "detail": "Paint the view THROUGH an opened portal into the same ancient City's plaza while it is alive, BEFORE burial. Eye-level calm inviting architectural view, landscape 4:3 composition with a centrally clear approach toward a broad low pale-limestone public sanctuary doorway with faded red plaster and bronze fixtures. A round shallow running civic fountain occupies left midground, shaded colonnade to right, older dark fitted Keeper boundary stone low in right foreground, distant warm limestone terraces. A few small ordinary residents in simple antiquity-influenced linen tunics and shawls going about their lives, never scale-reference silhouettes or foreground portrait figures; past attire is only a broad proposal, no final costume declaration. Warm natural daylight and lit sheltered lamps, welcoming believable ordinary city, no ominous red sky or corruption. Water visible in fountain; no fantasy glow. No foreground arch, frame, UI, labels or writing; this is the separate full background painting to show inside the model. Keep key architecture in central safe portion so it survives masking within a tall portal. NOT a bird's-eye map, not an underground cave. These positions are proposed staging, not established game geography.",
+      "prompt": "Original painted environment illustration for Depths, grounded antiquity-influenced fantasy. Paint the view THROUGH an opened portal into the same ancient City's plaza while it is alive, BEFORE burial. Eye-level calm inviting architectural view, landscape 4:3 composition with a centrally clear approach toward a broad low pale-limestone public sanctuary doorway with faded red plaster and bronze fixtures. A round shallow running civic fountain occupies left midground, shaded colonnade to right, older dark fitted Keeper boundary stone low in right foreground, distant warm limestone terraces. A few small ordinary residents in simple antiquity-influenced linen tunics and shawls going about their lives, never scale-reference silhouettes or foreground portrait figures; past attire is only a broad proposal, no final costume declaration. Warm natural daylight and lit sheltered lamps, welcoming believable ordinary city, no ominous red sky or corruption. Water visible in fountain; no fantasy glow. No foreground arch, frame, UI, labels or writing; this is the separate full background painting to show inside the model. Keep key architecture in central safe portion so it survives masking within a tall portal. NOT a bird's-eye map, not an underground cave. These positions are proposed staging, not established game geography.",
+      "generated_path": "C:\\Users\\jonat\\.codex\\generated_images\\01a14858-bf41-7241-a1a3-335ffc204971\\exec-ecfeec3e-6dcb-40c3-ac19-8326be28fdab.png",
+      "source": "art/source/court-city-v1/portal-view/living-city-view.png",
+      "approval": "Source proposal; owner review pending",
+      "sha256": "c70c5efbb55661cdf822feb1c65a592afc45778565c8e910dfa408d191132699",
+      "size": [
+        1448,
+        1086
+      ]
+    }
+  ]
+}

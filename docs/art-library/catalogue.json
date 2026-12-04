@@ -709,6 +709,595 @@
       "delivery": "https://github.com/jonathanvarro/Depths/pull/327"
     },
     {
+      "id": "court.city.sources.bleeding-floor-jammed",
+      "name": "bleeding-floor-jammed",
+      "category": "props",
+      "regions": [
+        "traps"
+      ],
+      "status": "source",
+      "format": "Original painted source / prop",
+      "source": "art/source/court-city-v1/traps/bleeding-floor-jammed.png",
+      "thumbnail": "art/source/court-city-v1/traps/bleeding-floor-jammed.png",
+      "thumbnail_role": "Source proposal, not a model",
+      "manifest": "art/source/court-city-v1/generation.json",
+      "review": "art/concepts/court-city-v1/inspector.html",
+      "approval": "Source state proposal; same model must supply all states; owner review pending",
+      "action": "review",
+      "priority": 30,
+      "notes": "#352 A2–A5. No live binding. Claude cleans/converts; shared state master, measured dimensions, canonical mark and seam repair required. docs/court-city-source-art.md."
+    },
+    {
+      "id": "court.city.sources.bleeding-floor-ready",
+      "name": "bleeding-floor-ready",
+      "category": "props",
+      "regions": [
+        "traps"
+      ],
+      "status": "source",
+      "format": "Original painted source / prop",
+      "source": "art/source/court-city-v1/traps/bleeding-floor-ready.png",
+      "thumbnail": "art/source/court-city-v1/traps/bleeding-floor-ready.png",
+      "thumbnail_role": "Source proposal, not a model",
+      "manifest": "art/source/court-city-v1/generation.json",
+      "review": "art/concepts/court-city-v1/inspector.html",
+      "approval": "Source proposal; owner review pending",
+      "action": "review",
+      "priority": 30,
+      "notes": "#352 A2–A5. No live binding. Claude cleans/converts; shared state master, measured dimensions, canonical mark and seam repair required. docs/court-city-source-art.md."
+    },
+    {
+      "id": "court.city.sources.bleeding-floor-sprung",
+      "name": "bleeding-floor-sprung",
+      "category": "props",
+      "regions": [
+        "traps"
+      ],
+      "status": "source",
+      "format": "Original painted source / prop",
+      "source": "art/source/court-city-v1/traps/bleeding-floor-sprung.png",
+      "thumbnail": "art/source/court-city-v1/traps/bleeding-floor-sprung.png",
+      "thumbnail_role": "Source proposal, not a model",
+      "manifest": "art/source/court-city-v1/generation.json",
+      "review": "art/concepts/court-city-v1/inspector.html",
+      "approval": "Source state proposal; same model must supply all states; owner review pending",
+      "action": "review",
+      "priority": 30,
+      "notes": "#352 A2–A5. No live binding. Claude cleans/converts; shared state master, measured dimensions, canonical mark and seam repair required. docs/court-city-source-art.md."
+    },
+    {
+      "id": "court.city.sources.boundary-controls",
+      "name": "boundary-controls",
+      "category": "props",
+      "regions": [
+        "finds"
+      ],
+      "status": "source",
+      "format": "Original painted source / prop",
+      "source": "art/source/court-city-v1/finds/boundary-controls.png",
+      "thumbnail": "art/source/court-city-v1/finds/boundary-controls.png",
+      "thumbnail_role": "Source proposal, not a model",
+      "manifest": "art/source/court-city-v1/generation.json",
+      "review": "art/concepts/court-city-v1/inspector.html",
+      "approval": "Source proposal; owner review pending",
+      "action": "review",
+      "priority": 30,
+      "notes": "#352 A2–A5. No live binding. Claude cleans/converts; shared state master, measured dimensions, canonical mark and seam repair required. docs/court-city-source-art.md."
+    },
+    {
+      "id": "court.city.sources.bronze-basin",
+      "name": "bronze-basin",
+      "category": "props",
+      "regions": [
+        "dressing"
+      ],
+      "status": "source",
+      "format": "Original painted source / prop",
+      "source": "art/source/court-city-v1/dressing/bronze-basin.png",
+      "thumbnail": "art/source/court-city-v1/dressing/bronze-basin.png",
+      "thumbnail_role": "Source proposal, not a model",
+      "manifest": "art/source/court-city-v1/generation.json",
+      "review": "art/concepts/court-city-v1/inspector.html",
+      "approval": "Source proposal; owner review pending",
+      "action": "review",
+      "priority": 30,
+      "notes": "#352 A2–A5. No live binding. Claude cleans/converts; shared state master, measured dimensions, canonical mark and seam repair required. docs/court-city-source-art.md."
+    },
+    {
+      "id": "court.city.sources.collapsed-banquet-table",
+      "name": "collapsed-banquet-table",
+      "category": "props",
+      "regions": [
+        "dressing"
+      ],
+      "status": "source",
+      "format": "Original painted source / prop",
+      "source": "art/source/court-city-v1/dressing/collapsed-banquet-table.png",
+      "thumbnail": "art/source/court-city-v1/dressing/collapsed-banquet-table.png",
+      "thumbnail_role": "Source proposal, not a model",
+      "manifest": "art/source/court-city-v1/generation.json",
+      "review": "art/concepts/court-city-v1/inspector.html",
+      "approval": "Source proposal; owner review pending",
+      "action": "review",
+      "priority": 30,
+      "notes": "#352 A2–A5. No live binding. Claude cleans/converts; shared state master, measured dimensions, canonical mark and seam repair required. docs/court-city-source-art.md."
+    },
+    {
+      "id": "court.city.sources.court-storage-urn",
+      "name": "court-storage-urn",
+      "category": "props",
+      "regions": [
+        "dressing"
+      ],
+      "status": "source",
+      "format": "Original painted source / prop",
+      "source": "art/source/court-city-v1/dressing/court-storage-urn.png",
+      "thumbnail": "art/source/court-city-v1/dressing/court-storage-urn.png",
+      "thumbnail_role": "Source proposal, not a model",
+      "manifest": "art/source/court-city-v1/generation.json",
+      "review": "art/concepts/court-city-v1/inspector.html",
+      "approval": "Source proposal; owner review pending",
+      "action": "review",
+      "priority": 30,
+      "notes": "#352 A2–A5. No live binding. Claude cleans/converts; shared state master, measured dimensions, canonical mark and seam repair required. docs/court-city-source-art.md."
+    },
+    {
+      "id": "court.city.sources.donor-cot",
+      "name": "donor-cot",
+      "category": "props",
+      "regions": [
+        "dressing"
+      ],
+      "status": "source",
+      "format": "Original painted source / prop",
+      "source": "art/source/court-city-v1/dressing/donor-cot.png",
+      "thumbnail": "art/source/court-city-v1/dressing/donor-cot.png",
+      "thumbnail_role": "Source proposal, not a model",
+      "manifest": "art/source/court-city-v1/generation.json",
+      "review": "art/concepts/court-city-v1/inspector.html",
+      "approval": "Source proposal; owner review pending",
+      "action": "review",
+      "priority": 30,
+      "notes": "#352 A2–A5. No live binding. Claude cleans/converts; shared state master, measured dimensions, canonical mark and seam repair required. docs/court-city-source-art.md."
+    },
+    {
+      "id": "court.city.sources.feeding-chair",
+      "name": "feeding-chair",
+      "category": "props",
+      "regions": [
+        "dressing"
+      ],
+      "status": "source",
+      "format": "Original painted source / prop",
+      "source": "art/source/court-city-v1/dressing/feeding-chair.png",
+      "thumbnail": "art/source/court-city-v1/dressing/feeding-chair.png",
+      "thumbnail_role": "Source proposal, not a model",
+      "manifest": "art/source/court-city-v1/generation.json",
+      "review": "art/concepts/court-city-v1/inspector.html",
+      "approval": "Source proposal; owner review pending",
+      "action": "review",
+      "priority": 30,
+      "notes": "#352 A2–A5. No live binding. Claude cleans/converts; shared state master, measured dimensions, canonical mark and seam repair required. docs/court-city-source-art.md."
+    },
+    {
+      "id": "court.city.sources.infirmary-ceiling",
+      "name": "infirmary-ceiling",
+      "category": "textures",
+      "regions": [
+        "infirmary"
+      ],
+      "status": "source",
+      "format": "Original painted source / surface",
+      "source": "art/textures/court-city-v1/infirmary/infirmary-ceiling.png",
+      "thumbnail": "art/textures/court-city-v1/infirmary/infirmary-ceiling.png",
+      "thumbnail_role": "Source proposal, not a model",
+      "manifest": "art/source/court-city-v1/generation.json",
+      "review": "art/concepts/court-city-v1/inspector.html",
+      "approval": "Source proposal; owner review pending",
+      "action": "keep_2d",
+      "priority": 30,
+      "notes": "#352 A2–A5. No live binding. Claude cleans/converts; shared state master, measured dimensions, canonical mark and seam repair required. docs/court-city-source-art.md."
+    },
+    {
+      "id": "court.city.sources.infirmary-floor",
+      "name": "infirmary-floor",
+      "category": "textures",
+      "regions": [
+        "infirmary"
+      ],
+      "status": "source",
+      "format": "Original painted source / surface",
+      "source": "art/textures/court-city-v1/infirmary/infirmary-floor.png",
+      "thumbnail": "art/textures/court-city-v1/infirmary/infirmary-floor.png",
+      "thumbnail_role": "Source proposal, not a model",
+      "manifest": "art/source/court-city-v1/generation.json",
+      "review": "art/concepts/court-city-v1/inspector.html",
+      "approval": "Source proposal; owner review pending",
+      "action": "keep_2d",
+      "priority": 30,
+      "notes": "#352 A2–A5. No live binding. Claude cleans/converts; shared state master, measured dimensions, canonical mark and seam repair required. docs/court-city-source-art.md."
+    },
+    {
+      "id": "court.city.sources.infirmary-wall",
+      "name": "infirmary-wall",
+      "category": "textures",
+      "regions": [
+        "infirmary"
+      ],
+      "status": "source",
+      "format": "Original painted source / surface",
+      "source": "art/textures/court-city-v1/infirmary/infirmary-wall.png",
+      "thumbnail": "art/textures/court-city-v1/infirmary/infirmary-wall.png",
+      "thumbnail_role": "Source proposal, not a model",
+      "manifest": "art/source/court-city-v1/generation.json",
+      "review": "art/concepts/court-city-v1/inspector.html",
+      "approval": "Source proposal; owner review pending",
+      "action": "keep_2d",
+      "priority": 30,
+      "notes": "#352 A2–A5. No live binding. Claude cleans/converts; shared state master, measured dimensions, canonical mark and seam repair required. docs/court-city-source-art.md."
+    },
+    {
+      "id": "court.city.sources.keepers-ceiling",
+      "name": "keepers-ceiling",
+      "category": "textures",
+      "regions": [
+        "keepers"
+      ],
+      "status": "source",
+      "format": "Original painted source / surface",
+      "source": "art/textures/court-city-v1/keepers/keepers-ceiling.png",
+      "thumbnail": "art/textures/court-city-v1/keepers/keepers-ceiling.png",
+      "thumbnail_role": "Source proposal, not a model",
+      "manifest": "art/source/court-city-v1/generation.json",
+      "review": "art/concepts/court-city-v1/inspector.html",
+      "approval": "Source proposal; owner review pending",
+      "action": "keep_2d",
+      "priority": 30,
+      "notes": "#352 A2–A5. No live binding. Claude cleans/converts; shared state master, measured dimensions, canonical mark and seam repair required. docs/court-city-source-art.md."
+    },
+    {
+      "id": "court.city.sources.keepers-floor",
+      "name": "keepers-floor",
+      "category": "textures",
+      "regions": [
+        "keepers"
+      ],
+      "status": "source",
+      "format": "Original painted source / surface",
+      "source": "art/textures/court-city-v1/keepers/keepers-floor.png",
+      "thumbnail": "art/textures/court-city-v1/keepers/keepers-floor.png",
+      "thumbnail_role": "Source proposal, not a model",
+      "manifest": "art/source/court-city-v1/generation.json",
+      "review": "art/concepts/court-city-v1/inspector.html",
+      "approval": "Source proposal; owner review pending",
+      "action": "keep_2d",
+      "priority": 30,
+      "notes": "#352 A2–A5. No live binding. Claude cleans/converts; shared state master, measured dimensions, canonical mark and seam repair required. docs/court-city-source-art.md."
+    },
+    {
+      "id": "court.city.sources.keepers-wall",
+      "name": "keepers-wall",
+      "category": "textures",
+      "regions": [
+        "keepers"
+      ],
+      "status": "source",
+      "format": "Original painted source / surface",
+      "source": "art/textures/court-city-v1/keepers/keepers-wall.png",
+      "thumbnail": "art/textures/court-city-v1/keepers/keepers-wall.png",
+      "thumbnail_role": "Source proposal, not a model",
+      "manifest": "art/source/court-city-v1/generation.json",
+      "review": "art/concepts/court-city-v1/inspector.html",
+      "approval": "Source proposal; owner review pending",
+      "action": "keep_2d",
+      "priority": 30,
+      "notes": "#352 A2–A5. No live binding. Claude cleans/converts; shared state master, measured dimensions, canonical mark and seam repair required. docs/court-city-source-art.md."
+    },
+    {
+      "id": "court.city.sources.living-city-view",
+      "name": "living-city-view",
+      "category": "props",
+      "regions": [
+        "portal-view"
+      ],
+      "status": "source",
+      "format": "Original painted source / scene",
+      "source": "art/source/court-city-v1/portal-view/living-city-view.png",
+      "thumbnail": "art/source/court-city-v1/portal-view/living-city-view.png",
+      "thumbnail_role": "Source proposal, not a model",
+      "manifest": "art/source/court-city-v1/generation.json",
+      "review": "art/concepts/court-city-v1/inspector.html",
+      "approval": "Source proposal; owner review pending",
+      "action": "keep_2d",
+      "priority": 30,
+      "notes": "#352 A2–A5. No live binding. Claude cleans/converts; shared state master, measured dimensions, canonical mark and seam repair required. docs/court-city-source-art.md."
+    },
+    {
+      "id": "court.city.sources.preservation-ledgers",
+      "name": "preservation-ledgers",
+      "category": "props",
+      "regions": [
+        "finds"
+      ],
+      "status": "source",
+      "format": "Original painted source / prop",
+      "source": "art/source/court-city-v1/finds/preservation-ledgers.png",
+      "thumbnail": "art/source/court-city-v1/finds/preservation-ledgers.png",
+      "thumbnail_role": "Source proposal, not a model",
+      "manifest": "art/source/court-city-v1/generation.json",
+      "review": "art/concepts/court-city-v1/inspector.html",
+      "approval": "Source proposal; owner review pending",
+      "action": "review",
+      "priority": 30,
+      "notes": "#352 A2–A5. No live binding. Claude cleans/converts; shared state master, measured dimensions, canonical mark and seam repair required. docs/court-city-source-art.md."
+    },
+    {
+      "id": "court.city.sources.preservation-niche",
+      "name": "preservation-niche",
+      "category": "props",
+      "regions": [
+        "dressing"
+      ],
+      "status": "source",
+      "format": "Original painted source / prop",
+      "source": "art/source/court-city-v1/dressing/preservation-niche.png",
+      "thumbnail": "art/source/court-city-v1/dressing/preservation-niche.png",
+      "thumbnail_role": "Source proposal, not a model",
+      "manifest": "art/source/court-city-v1/generation.json",
+      "review": "art/concepts/court-city-v1/inspector.html",
+      "approval": "Source proposal; owner review pending",
+      "action": "review",
+      "priority": 30,
+      "notes": "#352 A2–A5. No live binding. Claude cleans/converts; shared state master, measured dimensions, canonical mark and seam repair required. docs/court-city-source-art.md."
+    },
+    {
+      "id": "court.city.sources.razor-wire-ready",
+      "name": "razor-wire-ready",
+      "category": "props",
+      "regions": [
+        "traps"
+      ],
+      "status": "source",
+      "format": "Original painted source / prop",
+      "source": "art/source/court-city-v1/traps/razor-wire-ready.png",
+      "thumbnail": "art/source/court-city-v1/traps/razor-wire-ready.png",
+      "thumbnail_role": "Source proposal, not a model",
+      "manifest": "art/source/court-city-v1/generation.json",
+      "review": "art/concepts/court-city-v1/inspector.html",
+      "approval": "Source proposal; owner review pending",
+      "action": "review",
+      "priority": 30,
+      "notes": "#352 A2–A5. No live binding. Claude cleans/converts; shared state master, measured dimensions, canonical mark and seam repair required. docs/court-city-source-art.md."
+    },
+    {
+      "id": "court.city.sources.razor-wire-slack",
+      "name": "razor-wire-slack",
+      "category": "props",
+      "regions": [
+        "traps"
+      ],
+      "status": "source",
+      "format": "Original painted source / prop",
+      "source": "art/source/court-city-v1/traps/razor-wire-slack.png",
+      "thumbnail": "art/source/court-city-v1/traps/razor-wire-slack.png",
+      "thumbnail_role": "Source proposal, not a model",
+      "manifest": "art/source/court-city-v1/generation.json",
+      "review": "art/concepts/court-city-v1/inspector.html",
+      "approval": "Source state proposal; same model must supply all states; owner review pending",
+      "action": "review",
+      "priority": 30,
+      "notes": "#352 A2–A5. No live binding. Claude cleans/converts; shared state master, measured dimensions, canonical mark and seam repair required. docs/court-city-source-art.md."
+    },
+    {
+      "id": "court.city.sources.routing-records",
+      "name": "routing-records",
+      "category": "props",
+      "regions": [
+        "finds"
+      ],
+      "status": "source",
+      "format": "Original painted source / prop",
+      "source": "art/source/court-city-v1/finds/routing-records.png",
+      "thumbnail": "art/source/court-city-v1/finds/routing-records.png",
+      "thumbnail_role": "Source proposal, not a model",
+      "manifest": "art/source/court-city-v1/generation.json",
+      "review": "art/concepts/court-city-v1/inspector.html",
+      "approval": "Source proposal; owner review pending",
+      "action": "review",
+      "priority": 30,
+      "notes": "#352 A2–A5. No live binding. Claude cleans/converts; shared state master, measured dimensions, canonical mark and seam repair required. docs/court-city-source-art.md."
+    },
+    {
+      "id": "court.city.sources.sealed-archway-closed",
+      "name": "sealed-archway-closed",
+      "category": "props",
+      "regions": [
+        "archway"
+      ],
+      "status": "source",
+      "format": "Original painted source / prop",
+      "source": "art/source/court-city-v1/archway/sealed-archway-closed.png",
+      "thumbnail": "art/source/court-city-v1/archway/sealed-archway-closed.png",
+      "thumbnail_role": "Source proposal, not a model",
+      "manifest": "art/source/court-city-v1/generation.json",
+      "review": "art/concepts/court-city-v1/inspector.html",
+      "approval": "Source proposal; owner review pending",
+      "action": "review",
+      "priority": 30,
+      "notes": "#352 A2–A5. No live binding. Claude cleans/converts; shared state master, measured dimensions, canonical mark and seam repair required. docs/court-city-source-art.md."
+    },
+    {
+      "id": "court.city.sources.sealed-archway-open",
+      "name": "sealed-archway-open",
+      "category": "props",
+      "regions": [
+        "archway"
+      ],
+      "status": "source",
+      "format": "Original painted source / prop",
+      "source": "art/source/court-city-v1/archway/sealed-archway-open.png",
+      "thumbnail": "art/source/court-city-v1/archway/sealed-archway-open.png",
+      "thumbnail_role": "Source proposal, not a model",
+      "manifest": "art/source/court-city-v1/generation.json",
+      "review": "art/concepts/court-city-v1/inspector.html",
+      "approval": "Source state proposal; one shared model required; owner review pending",
+      "action": "review",
+      "priority": 30,
+      "notes": "#352 A2–A5. No live binding. Claude cleans/converts; shared state master, measured dimensions, canonical mark and seam repair required. docs/court-city-source-art.md."
+    },
+    {
+      "id": "court.city.sources.spike-panel-bronze",
+      "name": "spike-panel-bronze",
+      "category": "props",
+      "regions": [
+        "traps"
+      ],
+      "status": "source",
+      "format": "Original painted source / prop",
+      "source": "art/source/court-city-v1/traps/spike-panel-bronze.png",
+      "thumbnail": "art/source/court-city-v1/traps/spike-panel-bronze.png",
+      "thumbnail_role": "Source proposal, not a model",
+      "manifest": "art/source/court-city-v1/generation.json",
+      "review": "art/concepts/court-city-v1/inspector.html",
+      "approval": "Source state proposal; same model must supply all states; owner review pending",
+      "action": "review",
+      "priority": 30,
+      "notes": "#352 A2–A5. No live binding. Claude cleans/converts; shared state master, measured dimensions, canonical mark and seam repair required. docs/court-city-source-art.md."
+    },
+    {
+      "id": "court.city.sources.spike-panel-iron",
+      "name": "spike-panel-iron",
+      "category": "props",
+      "regions": [
+        "traps"
+      ],
+      "status": "source",
+      "format": "Original painted source / prop",
+      "source": "art/source/court-city-v1/traps/spike-panel-iron.png",
+      "thumbnail": "art/source/court-city-v1/traps/spike-panel-iron.png",
+      "thumbnail_role": "Source proposal, not a model",
+      "manifest": "art/source/court-city-v1/generation.json",
+      "review": "art/concepts/court-city-v1/inspector.html",
+      "approval": "Source proposal; owner review pending",
+      "action": "review",
+      "priority": 30,
+      "notes": "#352 A2–A5. No live binding. Claude cleans/converts; shared state master, measured dimensions, canonical mark and seam repair required. docs/court-city-source-art.md."
+    },
+    {
+      "id": "court.city.sources.temple-ceiling",
+      "name": "temple-ceiling",
+      "category": "textures",
+      "regions": [
+        "temple"
+      ],
+      "status": "source",
+      "format": "Original painted source / surface",
+      "source": "art/textures/court-city-v1/temple/temple-ceiling.png",
+      "thumbnail": "art/textures/court-city-v1/temple/temple-ceiling.png",
+      "thumbnail_role": "Source proposal, not a model",
+      "manifest": "art/source/court-city-v1/generation.json",
+      "review": "art/concepts/court-city-v1/inspector.html",
+      "approval": "Source proposal; owner review pending",
+      "action": "keep_2d",
+      "priority": 30,
+      "notes": "#352 A2–A5. No live binding. Claude cleans/converts; shared state master, measured dimensions, canonical mark and seam repair required. docs/court-city-source-art.md."
+    },
+    {
+      "id": "court.city.sources.temple-floor",
+      "name": "temple-floor",
+      "category": "textures",
+      "regions": [
+        "temple"
+      ],
+      "status": "source",
+      "format": "Original painted source / surface",
+      "source": "art/textures/court-city-v1/temple/temple-floor.png",
+      "thumbnail": "art/textures/court-city-v1/temple/temple-floor.png",
+      "thumbnail_role": "Source proposal, not a model",
+      "manifest": "art/source/court-city-v1/generation.json",
+      "review": "art/concepts/court-city-v1/inspector.html",
+      "approval": "Source proposal; owner review pending",
+      "action": "keep_2d",
+      "priority": 30,
+      "notes": "#352 A2–A5. No live binding. Claude cleans/converts; shared state master, measured dimensions, canonical mark and seam repair required. docs/court-city-source-art.md."
+    },
+    {
+      "id": "court.city.sources.temple-wall",
+      "name": "temple-wall",
+      "category": "textures",
+      "regions": [
+        "temple"
+      ],
+      "status": "source",
+      "format": "Original painted source / surface",
+      "source": "art/textures/court-city-v1/temple/temple-wall.png",
+      "thumbnail": "art/textures/court-city-v1/temple/temple-wall.png",
+      "thumbnail_role": "Source proposal, not a model",
+      "manifest": "art/source/court-city-v1/generation.json",
+      "review": "art/concepts/court-city-v1/inspector.html",
+      "approval": "Source proposal; owner review pending",
+      "action": "keep_2d",
+      "priority": 30,
+      "notes": "#352 A2–A5. No live binding. Claude cleans/converts; shared state master, measured dimensions, canonical mark and seam repair required. docs/court-city-source-art.md."
+    },
+    {
+      "id": "court.city.sources.undercroft-ceiling",
+      "name": "undercroft-ceiling",
+      "category": "textures",
+      "regions": [
+        "undercroft"
+      ],
+      "status": "source",
+      "format": "Original painted source / surface",
+      "source": "art/textures/court-city-v1/undercroft/undercroft-ceiling.png",
+      "thumbnail": "art/textures/court-city-v1/undercroft/undercroft-ceiling.png",
+      "thumbnail_role": "Source proposal, not a model",
+      "manifest": "art/source/court-city-v1/generation.json",
+      "review": "art/concepts/court-city-v1/inspector.html",
+      "approval": "Source proposal; owner review pending",
+      "action": "keep_2d",
+      "priority": 30,
+      "notes": "#352 A2–A5. No live binding. Claude cleans/converts; shared state master, measured dimensions, canonical mark and seam repair required. docs/court-city-source-art.md."
+    },
+    {
+      "id": "court.city.sources.undercroft-floor",
+      "name": "undercroft-floor",
+      "category": "textures",
+      "regions": [
+        "undercroft"
+      ],
+      "status": "source",
+      "format": "Original painted source / surface",
+      "source": "art/textures/court-city-v1/undercroft/undercroft-floor.png",
+      "thumbnail": "art/textures/court-city-v1/undercroft/undercroft-floor.png",
+      "thumbnail_role": "Source proposal, not a model",
+      "manifest": "art/source/court-city-v1/generation.json",
+      "review": "art/concepts/court-city-v1/inspector.html",
+      "approval": "Source proposal; owner review pending",
+      "action": "keep_2d",
+      "priority": 30,
+      "notes": "#352 A2–A5. No live binding. Claude cleans/converts; shared state master, measured dimensions, canonical mark and seam repair required. docs/court-city-source-art.md."
+    },
+    {
+      "id": "court.city.sources.undercroft-wall",
+      "name": "undercroft-wall",
+      "category": "textures",
+      "regions": [
+        "undercroft"
+      ],
+      "status": "source",
+      "format": "Original painted source / surface",
+      "source": "art/textures/court-city-v1/undercroft/undercroft-wall.png",
+      "thumbnail": "art/textures/court-city-v1/undercroft/undercroft-wall.png",
+      "thumbnail_role": "Source proposal, not a model",
+      "manifest": "art/source/court-city-v1/generation.json",
+      "review": "art/concepts/court-city-v1/inspector.html",
+      "approval": "Source proposal; owner review pending",
+      "action": "keep_2d",
+      "priority": 30,
+      "notes": "#352 A2–A5. No live binding. Claude cleans/converts; shared state master, measured dimensions, canonical mark and seam repair required. docs/court-city-source-art.md."
+    },
+    {
       "id": "prop.city-fallen-masonry",
       "name": "City fallen masonry",
       "category": "props",
@@ -17373,6 +17962,24 @@
       "retention": "Keep source, state variants and build inputs; alias does not authorize deletion."
     },
     {
+      "id": "city.living.elf-v2.01-rootwoven-court",
+      "name": "A · Rootwoven court",
+      "category": "props",
+      "format": "Environment concept painting",
+      "status": "concept",
+      "action": "keep_2d",
+      "regions": [
+        "Buried City",
+        "Past City"
+      ],
+      "source": "art/source/living-city-elf-v2/01-rootwoven-court.png",
+      "thumbnail": "art/source/living-city-elf-v2/01-rootwoven-court.png",
+      "manifest": "art/source/living-city-elf-v2/generation.json",
+      "review": "art/concepts/living-city-elf-v2/inspector.html",
+      "approval": "Retained alternative; owner selected C, 2026-12-02",
+      "notes": "Old elven stonework fitted around living trees; human occupation visible as infill. Earlier Roman view retained. Past attire, precise geography and Keeper relationship remain open. docs/living-city-elf-views.md."
+    },
+    {
       "id": "effects/ambient-v1",
       "name": "Ambient",
       "category": "effects",
@@ -17591,6 +18198,24 @@
       "retention": "Keep until curated reconciliation."
     },
     {
+      "id": "city.living.elf-v2.02-water-terraces",
+      "name": "B · Water terraces",
+      "category": "props",
+      "format": "Environment concept painting",
+      "status": "concept",
+      "action": "keep_2d",
+      "regions": [
+        "Buried City",
+        "Past City"
+      ],
+      "source": "art/source/living-city-elf-v2/02-water-terraces.png",
+      "thumbnail": "art/source/living-city-elf-v2/02-water-terraces.png",
+      "manifest": "art/source/living-city-elf-v2/generation.json",
+      "review": "art/concepts/living-city-elf-v2/inspector.html",
+      "approval": "Retained alternative; owner selected C, 2026-12-02",
+      "notes": "An older city shaped by water and contour; human straight routes cut across it. Earlier Roman view retained. Past attire, precise geography and Keeper relationship remain open. docs/living-city-elf-views.md."
+    },
+    {
       "id": "concepts/backlog96-v1",
       "name": "Backlog96",
       "category": "concepts",
@@ -17804,6 +18429,24 @@
       ],
       "approval": "See selected concepts and provenance in the linked kit.",
       "retention": "Keep until curated reconciliation."
+    },
+    {
+      "id": "city.living.elf-v2.03-appropriated-sanctuary",
+      "name": "C · The occupied civic heart",
+      "category": "props",
+      "format": "Environment concept painting",
+      "status": "concept",
+      "action": "keep_2d",
+      "regions": [
+        "Buried City",
+        "Past City"
+      ],
+      "source": "art/source/living-city-elf-v2/03-appropriated-sanctuary.png",
+      "thumbnail": "art/source/living-city-elf-v2/03-appropriated-sanctuary.png",
+      "manifest": "art/source/living-city-elf-v2/generation.json",
+      "review": "art/concepts/living-city-elf-v2/inspector.html",
+      "approval": "Owner selected architectural concept, 2026-12-02",
+      "notes": "Strongest visible colonisation: human authority inserted into a surviving elven sanctuary square. Earlier Roman view retained. Past attire, precise geography and Keeper relationship remain open. docs/living-city-elf-views.md."
     },
     {
       "id": "source/calming-herbs-v1",
@@ -18553,6 +19196,23 @@
       "retention": "Keep until curated reconciliation."
     },
     {
+      "id": "city.character.02-civic-maintenance-worker",
+      "name": "Civic maintenance worker · Dark elf",
+      "category": "characters",
+      "format": "Character concept painting",
+      "status": "concept",
+      "action": "keep_2d",
+      "regions": [
+        "Past City"
+      ],
+      "source": "art/source/living-city-characters-v1/02-civic-maintenance-worker.png",
+      "thumbnail": "art/source/living-city-characters-v1/02-civic-maintenance-worker.png",
+      "manifest": "art/source/living-city-characters-v1/generation.json",
+      "review": "art/concepts/living-city-characters-v1/inspector.html",
+      "approval": "Proposed character appearance and costume; owner review pending",
+      "notes": "Human Attendant / dark-elf worker pairing specified by owner. Ivory/blue costume proposal. docs/living-city-character-concepts.md."
+    },
+    {
       "id": "ui/coin-v1",
       "name": "Coin",
       "category": "ui",
@@ -18696,6 +19356,84 @@
         "scripts/quest_log.gd",
         "scripts/settings_screen.gd"
       ],
+      "approval": "See selected concepts and provenance in the linked kit.",
+      "retention": "Keep until curated reconciliation."
+    },
+    {
+      "id": "concepts/court-city-v1",
+      "name": "Court city",
+      "category": "concepts",
+      "regions": [
+        "Shared / review"
+      ],
+      "status": "review",
+      "format": "Library",
+      "scene": null,
+      "models": [],
+      "aliases": [],
+      "thumbnail": null,
+      "thumbnail_role": "Library sample",
+      "source": null,
+      "review": "art/concepts/court-city-v1/inspector.html",
+      "manifest": null,
+      "files": 2,
+      "bytes": 58543,
+      "action": "none",
+      "priority": 100,
+      "notes": "Browse the existing kit; a reference scan does not establish approval or obsolescence.",
+      "evidence": [],
+      "approval": "See selected concepts and provenance in the linked kit.",
+      "retention": "Keep until curated reconciliation."
+    },
+    {
+      "id": "source/court-city-v1",
+      "name": "Court city",
+      "category": "source",
+      "regions": [
+        "Shared / review"
+      ],
+      "status": "source",
+      "format": "Library",
+      "scene": null,
+      "models": [],
+      "aliases": [],
+      "thumbnail": "art/source/court-city-v1/archway/sealed-archway-closed.png",
+      "thumbnail_role": "Library sample",
+      "source": "art/source/court-city-v1",
+      "review": null,
+      "manifest": "art/source/court-city-v1/generation.json",
+      "files": 22,
+      "bytes": 43262631,
+      "action": "none",
+      "priority": 100,
+      "notes": "Retained production inputs.",
+      "evidence": [],
+      "approval": "See selected concepts and provenance in the linked kit.",
+      "retention": "Keep until curated reconciliation."
+    },
+    {
+      "id": "textures/court-city-v1",
+      "name": "Court city",
+      "category": "textures",
+      "regions": [
+        "Shared / review"
+      ],
+      "status": "review",
+      "format": "Library",
+      "scene": null,
+      "models": [],
+      "aliases": [],
+      "thumbnail": "art/textures/court-city-v1/infirmary/infirmary-ceiling.png",
+      "thumbnail_role": "Library sample",
+      "source": null,
+      "review": null,
+      "manifest": null,
+      "files": 36,
+      "bytes": 38087602,
+      "action": "none",
+      "priority": 100,
+      "notes": "Browse the existing kit; a reference scan does not establish approval or obsolescence.",
+      "evidence": [],
       "approval": "See selected concepts and provenance in the linked kit.",
       "retention": "Keep until curated reconciliation."
     },
@@ -19162,6 +19900,74 @@
       "evidence": [],
       "approval": "See selected concepts and provenance in the linked kit.",
       "retention": "Keep until curated reconciliation."
+    },
+    {
+      "id": "city.character.corrected-v4.02-dark-elf-artisan",
+      "name": "Dark-elf artisan · blue skin and ivory accents",
+      "category": "characters",
+      "format": "Character concept painting",
+      "status": "concept",
+      "action": "keep_2d",
+      "regions": [
+        "Past City"
+      ],
+      "source": "art/source/living-city-characters-v4/02-dark-elf-artisan.png",
+      "thumbnail": "art/source/living-city-characters-v4/02-dark-elf-artisan.png",
+      "manifest": "art/source/living-city-characters-v4/generation.json",
+      "review": "art/concepts/living-city-characters-v4/inspector.html",
+      "approval": "Requested artisan appearance/palette revision; owner final review pending",
+      "notes": "Anatomical drape convention: women left, men right. Earlier paintings retained. Source-only."
+    },
+    {
+      "id": "city.character.work-v6.artisan",
+      "name": "Dark-elf artisan · free-arm working clothes",
+      "category": "characters",
+      "format": "Character concept painting",
+      "status": "concept",
+      "action": "keep_2d",
+      "regions": [
+        "Past City"
+      ],
+      "source": "art/source/living-city-characters-v6/02-dark-elf-artisan.png",
+      "thumbnail": "art/source/living-city-characters-v6/02-dark-elf-artisan.png",
+      "manifest": "art/source/living-city-characters-v6/generation.json",
+      "review": "art/concepts/living-city-characters-v6/inspector.html",
+      "approval": "Owner-requested working-clothes revision; final source review pending. White hip panel, no shoulder drape, anatomical right-side blue collar.",
+      "notes": "Current artisan proposal: white hip panel, no shoulder drape, blue collar on anatomical right. Earlier sources retained; no live/model changes."
+    },
+    {
+      "id": "city.character.white-base-v5.artisan",
+      "name": "Dark-elf artisan · white base revision",
+      "category": "characters",
+      "format": "Character concept painting",
+      "status": "concept",
+      "action": "keep_2d",
+      "regions": [
+        "Past City"
+      ],
+      "source": "art/source/living-city-characters-v5/02-dark-elf-artisan.png",
+      "thumbnail": "art/source/living-city-characters-v5/02-dark-elf-artisan.png",
+      "manifest": "art/source/living-city-characters-v5/generation.json",
+      "review": "art/concepts/living-city-characters-v5/inspector.html",
+      "approval": "Owner favours Court's white-base clothing structure and suggested applying it to artisan; derived artisan v5 awaits review. Court source remains a working appearance proposal, not a named identity.",
+      "notes": "Court-inspired simple white base, blue overlayer and hip panel. Earlier sources retained. No live/model changes."
+    },
+    {
+      "id": "city.character.silk-v2.02-dark-elf-civic-artisan",
+      "name": "Dark-elf civic artisan · silk revision",
+      "category": "characters",
+      "format": "Character concept painting",
+      "status": "concept",
+      "action": "keep_2d",
+      "regions": [
+        "Past City"
+      ],
+      "source": "art/source/living-city-characters-v2/02-dark-elf-civic-artisan.png",
+      "thumbnail": "art/source/living-city-characters-v2/02-dark-elf-civic-artisan.png",
+      "manifest": "art/source/living-city-characters-v2/generation.json",
+      "review": "art/concepts/living-city-characters-v2/inspector.html",
+      "approval": "Appearance and costume proposal; not model or live binding approval",
+      "notes": "Elegance, silk and longevity; no laurels. Earlier v1 retained. Eye-mask versus eye-pigment proposals; no live changes. Owner correction (2026-12-02): blue-toned skin and conventionally attractive elven features; current grey-brown appearance needs revision. Blue/ivory role reversal was intentional; shoulder side has no established cultural meaning."
     },
     {
       "id": "illustrations/descent-v1",
@@ -21040,6 +21846,57 @@
       "retention": "Keep until curated reconciliation."
     },
     {
+      "id": "city.character.leaf-v3.attendant",
+      "name": "Human Attendant · leaf embellishment revision",
+      "category": "characters",
+      "format": "Character concept painting",
+      "status": "concept",
+      "action": "keep_2d",
+      "regions": [
+        "Past City"
+      ],
+      "source": "art/source/living-city-characters-v3/01-human-sanctuary-attendant.png",
+      "thumbnail": "art/source/living-city-characters-v3/01-human-sanctuary-attendant.png",
+      "manifest": "art/source/living-city-characters-v3/generation.json",
+      "review": "art/concepts/living-city-characters-v3/inspector.html",
+      "approval": "Owner approved Attendant design, 2026-12-02, with necklace removed. Existing PNG retained unchanged; necklace removal still needs a derived revision.",
+      "notes": "Owner prefers uncovered face/head, retained blue silk and botanical belt/arm/neck embellishments. V2 retained; worker unchanged. Source-only."
+    },
+    {
+      "id": "city.character.corrected-v4.01-human-attendant",
+      "name": "Human Attendant · necklace removed",
+      "category": "characters",
+      "format": "Character concept painting",
+      "status": "concept",
+      "action": "keep_2d",
+      "regions": [
+        "Past City"
+      ],
+      "source": "art/source/living-city-characters-v4/01-human-attendant.png",
+      "thumbnail": "art/source/living-city-characters-v4/01-human-attendant.png",
+      "manifest": "art/source/living-city-characters-v4/generation.json",
+      "review": "art/concepts/living-city-characters-v4/inspector.html",
+      "approval": "Derived completion of owner-approved Attendant design: necklace removed; not model approval",
+      "notes": "Anatomical drape convention: women left, men right. Earlier paintings retained. Source-only."
+    },
+    {
+      "id": "city.character.silk-v2.01-human-sanctuary-attendant",
+      "name": "Human Sanctuary Attendant · silk revision",
+      "category": "characters",
+      "format": "Character concept painting",
+      "status": "concept",
+      "action": "keep_2d",
+      "regions": [
+        "Past City"
+      ],
+      "source": "art/source/living-city-characters-v2/01-human-sanctuary-attendant.png",
+      "thumbnail": "art/source/living-city-characters-v2/01-human-sanctuary-attendant.png",
+      "manifest": "art/source/living-city-characters-v2/generation.json",
+      "review": "art/concepts/living-city-characters-v2/inspector.html",
+      "approval": "Appearance and costume proposal; not model or live binding approval",
+      "notes": "Elegance, silk and longevity; no laurels. Earlier v1 retained. Eye-mask versus eye-pigment proposals; no live changes."
+    },
+    {
       "id": "concepts/interface",
       "name": "Interface",
       "category": "concepts",
@@ -21560,6 +22417,647 @@
       "evidence": [],
       "approval": "See selected concepts and provenance in the linked kit.",
       "retention": "Keep until curated reconciliation."
+    },
+    {
+      "id": "concepts/living-city-characters-v1",
+      "name": "Living city characters",
+      "category": "concepts",
+      "regions": [
+        "Shared / review"
+      ],
+      "status": "review",
+      "format": "Library",
+      "scene": null,
+      "models": [],
+      "aliases": [],
+      "thumbnail": null,
+      "thumbnail_role": "Library sample",
+      "source": null,
+      "review": "art/concepts/living-city-characters-v1/inspector.html",
+      "manifest": null,
+      "files": 2,
+      "bytes": 11900,
+      "action": "none",
+      "priority": 100,
+      "notes": "Browse the existing kit; a reference scan does not establish approval or obsolescence.",
+      "evidence": [],
+      "approval": "See selected concepts and provenance in the linked kit.",
+      "retention": "Keep until curated reconciliation."
+    },
+    {
+      "id": "concepts/living-city-characters-v2",
+      "name": "Living city characters",
+      "category": "concepts",
+      "regions": [
+        "Shared / review"
+      ],
+      "status": "review",
+      "format": "Library",
+      "scene": null,
+      "models": [],
+      "aliases": [],
+      "thumbnail": null,
+      "thumbnail_role": "Library sample",
+      "source": null,
+      "review": "art/concepts/living-city-characters-v2/inspector.html",
+      "manifest": null,
+      "files": 2,
+      "bytes": 8940,
+      "action": "none",
+      "priority": 100,
+      "notes": "Browse the existing kit; a reference scan does not establish approval or obsolescence.",
+      "evidence": [],
+      "approval": "See selected concepts and provenance in the linked kit.",
+      "retention": "Keep until curated reconciliation."
+    },
+    {
+      "id": "concepts/living-city-characters-v3",
+      "name": "Living city characters",
+      "category": "concepts",
+      "regions": [
+        "Shared / review"
+      ],
+      "status": "review",
+      "format": "Library",
+      "scene": null,
+      "models": [],
+      "aliases": [],
+      "thumbnail": null,
+      "thumbnail_role": "Library sample",
+      "source": null,
+      "review": "art/concepts/living-city-characters-v3/inspector.html",
+      "manifest": null,
+      "files": 2,
+      "bytes": 4020,
+      "action": "none",
+      "priority": 100,
+      "notes": "Browse the existing kit; a reference scan does not establish approval or obsolescence.",
+      "evidence": [],
+      "approval": "See selected concepts and provenance in the linked kit.",
+      "retention": "Keep until curated reconciliation."
+    },
+    {
+      "id": "concepts/living-city-characters-v4",
+      "name": "Living city characters",
+      "category": "concepts",
+      "regions": [
+        "Shared / review"
+      ],
+      "status": "review",
+      "format": "Library",
+      "scene": null,
+      "models": [],
+      "aliases": [],
+      "thumbnail": null,
+      "thumbnail_role": "Library sample",
+      "source": null,
+      "review": "art/concepts/living-city-characters-v4/inspector.html",
+      "manifest": null,
+      "files": 2,
+      "bytes": 4245,
+      "action": "none",
+      "priority": 100,
+      "notes": "Browse the existing kit; a reference scan does not establish approval or obsolescence.",
+      "evidence": [],
+      "approval": "See selected concepts and provenance in the linked kit.",
+      "retention": "Keep until curated reconciliation."
+    },
+    {
+      "id": "concepts/living-city-characters-v5",
+      "name": "Living city characters",
+      "category": "concepts",
+      "regions": [
+        "Shared / review"
+      ],
+      "status": "review",
+      "format": "Library",
+      "scene": null,
+      "models": [],
+      "aliases": [],
+      "thumbnail": null,
+      "thumbnail_role": "Library sample",
+      "source": null,
+      "review": "art/concepts/living-city-characters-v5/inspector.html",
+      "manifest": null,
+      "files": 2,
+      "bytes": 3540,
+      "action": "none",
+      "priority": 100,
+      "notes": "Browse the existing kit; a reference scan does not establish approval or obsolescence.",
+      "evidence": [],
+      "approval": "See selected concepts and provenance in the linked kit.",
+      "retention": "Keep until curated reconciliation."
+    },
+    {
+      "id": "concepts/living-city-characters-v6",
+      "name": "Living city characters",
+      "category": "concepts",
+      "regions": [
+        "Shared / review"
+      ],
+      "status": "review",
+      "format": "Library",
+      "scene": null,
+      "models": [],
+      "aliases": [],
+      "thumbnail": null,
+      "thumbnail_role": "Library sample",
+      "source": null,
+      "review": "art/concepts/living-city-characters-v6/inspector.html",
+      "manifest": null,
+      "files": 2,
+      "bytes": 3345,
+      "action": "none",
+      "priority": 100,
+      "notes": "Browse the existing kit; a reference scan does not establish approval or obsolescence.",
+      "evidence": [],
+      "approval": "See selected concepts and provenance in the linked kit.",
+      "retention": "Keep until curated reconciliation."
+    },
+    {
+      "id": "source/living-city-characters-v1",
+      "name": "Living city characters",
+      "category": "source",
+      "regions": [
+        "Shared / review"
+      ],
+      "status": "source",
+      "format": "Library",
+      "scene": null,
+      "models": [],
+      "aliases": [],
+      "thumbnail": "art/source/living-city-characters-v1/01-sanctuary-attendant.png",
+      "thumbnail_role": "Library sample",
+      "source": "art/source/living-city-characters-v1",
+      "review": null,
+      "manifest": "art/source/living-city-characters-v1/generation.json",
+      "files": 6,
+      "bytes": 7734015,
+      "action": "none",
+      "priority": 100,
+      "notes": "Retained production inputs.",
+      "evidence": [],
+      "approval": "See selected concepts and provenance in the linked kit.",
+      "retention": "Keep until curated reconciliation."
+    },
+    {
+      "id": "source/living-city-characters-v2",
+      "name": "Living city characters",
+      "category": "source",
+      "regions": [
+        "Shared / review"
+      ],
+      "status": "source",
+      "format": "Library",
+      "scene": null,
+      "models": [],
+      "aliases": [],
+      "thumbnail": "art/source/living-city-characters-v2/01-human-sanctuary-attendant.png",
+      "thumbnail_role": "Library sample",
+      "source": "art/source/living-city-characters-v2",
+      "review": null,
+      "manifest": "art/source/living-city-characters-v2/generation.json",
+      "files": 4,
+      "bytes": 3756718,
+      "action": "none",
+      "priority": 100,
+      "notes": "Retained production inputs.",
+      "evidence": [],
+      "approval": "See selected concepts and provenance in the linked kit.",
+      "retention": "Keep until curated reconciliation."
+    },
+    {
+      "id": "source/living-city-characters-v3",
+      "name": "Living city characters",
+      "category": "source",
+      "regions": [
+        "Shared / review"
+      ],
+      "status": "source",
+      "format": "Library",
+      "scene": null,
+      "models": [],
+      "aliases": [],
+      "thumbnail": "art/source/living-city-characters-v3/01-human-sanctuary-attendant.png",
+      "thumbnail_role": "Library sample",
+      "source": "art/source/living-city-characters-v3",
+      "review": null,
+      "manifest": "art/source/living-city-characters-v3/generation.json",
+      "files": 3,
+      "bytes": 1955405,
+      "action": "none",
+      "priority": 100,
+      "notes": "Retained production inputs.",
+      "evidence": [],
+      "approval": "See selected concepts and provenance in the linked kit.",
+      "retention": "Keep until curated reconciliation."
+    },
+    {
+      "id": "source/living-city-characters-v4",
+      "name": "Living city characters",
+      "category": "source",
+      "regions": [
+        "Shared / review"
+      ],
+      "status": "source",
+      "format": "Library",
+      "scene": null,
+      "models": [],
+      "aliases": [],
+      "thumbnail": "art/source/living-city-characters-v4/01-human-attendant.png",
+      "thumbnail_role": "Library sample",
+      "source": "art/source/living-city-characters-v4",
+      "review": null,
+      "manifest": "art/source/living-city-characters-v4/generation.json",
+      "files": 4,
+      "bytes": 3731864,
+      "action": "none",
+      "priority": 100,
+      "notes": "Retained production inputs.",
+      "evidence": [],
+      "approval": "See selected concepts and provenance in the linked kit.",
+      "retention": "Keep until curated reconciliation."
+    },
+    {
+      "id": "source/living-city-characters-v5",
+      "name": "Living city characters",
+      "category": "source",
+      "regions": [
+        "Shared / review"
+      ],
+      "status": "source",
+      "format": "Library",
+      "scene": null,
+      "models": [],
+      "aliases": [],
+      "thumbnail": "art/source/living-city-characters-v5/02-dark-elf-artisan.png",
+      "thumbnail_role": "Library sample",
+      "source": "art/source/living-city-characters-v5",
+      "review": null,
+      "manifest": "art/source/living-city-characters-v5/generation.json",
+      "files": 3,
+      "bytes": 1849191,
+      "action": "none",
+      "priority": 100,
+      "notes": "Retained production inputs.",
+      "evidence": [],
+      "approval": "See selected concepts and provenance in the linked kit.",
+      "retention": "Keep until curated reconciliation."
+    },
+    {
+      "id": "source/living-city-characters-v6",
+      "name": "Living city characters",
+      "category": "source",
+      "regions": [
+        "Shared / review"
+      ],
+      "status": "source",
+      "format": "Library",
+      "scene": null,
+      "models": [],
+      "aliases": [],
+      "thumbnail": "art/source/living-city-characters-v6/02-dark-elf-artisan.png",
+      "thumbnail_role": "Library sample",
+      "source": "art/source/living-city-characters-v6",
+      "review": null,
+      "manifest": "art/source/living-city-characters-v6/generation.json",
+      "files": 3,
+      "bytes": 1737609,
+      "action": "none",
+      "priority": 100,
+      "notes": "Retained production inputs.",
+      "evidence": [],
+      "approval": "See selected concepts and provenance in the linked kit.",
+      "retention": "Keep until curated reconciliation."
+    },
+    {
+      "id": "concepts/living-city-elf-v2",
+      "name": "Living city elf",
+      "category": "concepts",
+      "regions": [
+        "Shared / review"
+      ],
+      "status": "review",
+      "format": "Library",
+      "scene": null,
+      "models": [],
+      "aliases": [],
+      "thumbnail": null,
+      "thumbnail_role": "Library sample",
+      "source": null,
+      "review": "art/concepts/living-city-elf-v2/inspector.html",
+      "manifest": null,
+      "files": 2,
+      "bytes": 11466,
+      "action": "none",
+      "priority": 100,
+      "notes": "Browse the existing kit; a reference scan does not establish approval or obsolescence.",
+      "evidence": [],
+      "approval": "See selected concepts and provenance in the linked kit.",
+      "retention": "Keep until curated reconciliation."
+    },
+    {
+      "id": "source/living-city-elf-v2",
+      "name": "Living city elf",
+      "category": "source",
+      "regions": [
+        "Shared / review"
+      ],
+      "status": "source",
+      "format": "Library",
+      "scene": null,
+      "models": [],
+      "aliases": [],
+      "thumbnail": "art/source/living-city-elf-v2/01-rootwoven-court.png",
+      "thumbnail_role": "Library sample",
+      "source": "art/source/living-city-elf-v2",
+      "review": null,
+      "manifest": "art/source/living-city-elf-v2/generation.json",
+      "files": 5,
+      "bytes": 11182682,
+      "action": "none",
+      "priority": 100,
+      "notes": "Retained production inputs.",
+      "evidence": [],
+      "approval": "See selected concepts and provenance in the linked kit.",
+      "retention": "Keep until curated reconciliation."
+    },
+    {
+      "id": "concepts/living-city-family-v1",
+      "name": "Living city family",
+      "category": "concepts",
+      "regions": [
+        "Shared / review"
+      ],
+      "status": "review",
+      "format": "Library",
+      "scene": null,
+      "models": [],
+      "aliases": [],
+      "thumbnail": null,
+      "thumbnail_role": "Library sample",
+      "source": null,
+      "review": "art/concepts/living-city-family-v1/inspector.html",
+      "manifest": null,
+      "files": 2,
+      "bytes": 4475,
+      "action": "none",
+      "priority": 100,
+      "notes": "Browse the existing kit; a reference scan does not establish approval or obsolescence.",
+      "evidence": [],
+      "approval": "See selected concepts and provenance in the linked kit.",
+      "retention": "Keep until curated reconciliation."
+    },
+    {
+      "id": "concepts/living-city-family-v2",
+      "name": "Living city family",
+      "category": "concepts",
+      "regions": [
+        "Shared / review"
+      ],
+      "status": "review",
+      "format": "Library",
+      "scene": null,
+      "models": [],
+      "aliases": [],
+      "thumbnail": null,
+      "thumbnail_role": "Library sample",
+      "source": null,
+      "review": "art/concepts/living-city-family-v2/inspector.html",
+      "manifest": null,
+      "files": 2,
+      "bytes": 2159,
+      "action": "none",
+      "priority": 100,
+      "notes": "Browse the existing kit; a reference scan does not establish approval or obsolescence.",
+      "evidence": [],
+      "approval": "See selected concepts and provenance in the linked kit.",
+      "retention": "Keep until curated reconciliation."
+    },
+    {
+      "id": "source/living-city-family-v1",
+      "name": "Living city family",
+      "category": "source",
+      "regions": [
+        "Shared / review"
+      ],
+      "status": "source",
+      "format": "Library",
+      "scene": null,
+      "models": [],
+      "aliases": [],
+      "thumbnail": "art/source/living-city-family-v1/mother-and-child.png",
+      "thumbnail_role": "Library sample",
+      "source": "art/source/living-city-family-v1",
+      "review": null,
+      "manifest": "art/source/living-city-family-v1/generation.json",
+      "files": 3,
+      "bytes": 1915439,
+      "action": "none",
+      "priority": 100,
+      "notes": "Retained production inputs.",
+      "evidence": [],
+      "approval": "See selected concepts and provenance in the linked kit.",
+      "retention": "Keep until curated reconciliation."
+    },
+    {
+      "id": "source/living-city-family-v2",
+      "name": "Living city family",
+      "category": "source",
+      "regions": [
+        "Shared / review"
+      ],
+      "status": "source",
+      "format": "Library",
+      "scene": null,
+      "models": [],
+      "aliases": [],
+      "thumbnail": "art/source/living-city-family-v2/mother-and-child.png",
+      "thumbnail_role": "Library sample",
+      "source": "art/source/living-city-family-v2",
+      "review": null,
+      "manifest": "art/source/living-city-family-v2/generation.json",
+      "files": 3,
+      "bytes": 1849246,
+      "action": "none",
+      "priority": 100,
+      "notes": "Retained production inputs.",
+      "evidence": [],
+      "approval": "See selected concepts and provenance in the linked kit.",
+      "retention": "Keep until curated reconciliation."
+    },
+    {
+      "id": "concepts/living-city-overview-v1",
+      "name": "Living city overview",
+      "category": "concepts",
+      "regions": [
+        "Shared / review"
+      ],
+      "status": "review",
+      "format": "Library",
+      "scene": null,
+      "models": [],
+      "aliases": [],
+      "thumbnail": null,
+      "thumbnail_role": "Library sample",
+      "source": null,
+      "review": "art/concepts/living-city-overview-v1/inspector.html",
+      "manifest": null,
+      "files": 2,
+      "bytes": 6336,
+      "action": "none",
+      "priority": 100,
+      "notes": "Browse the existing kit; a reference scan does not establish approval or obsolescence.",
+      "evidence": [],
+      "approval": "See selected concepts and provenance in the linked kit.",
+      "retention": "Keep until curated reconciliation."
+    },
+    {
+      "id": "source/living-city-overview-v1",
+      "name": "Living city overview",
+      "category": "source",
+      "regions": [
+        "Shared / review"
+      ],
+      "status": "source",
+      "format": "Library",
+      "scene": null,
+      "models": [],
+      "aliases": [],
+      "thumbnail": "art/source/living-city-overview-v1/living-city-overview.png",
+      "thumbnail_role": "Library sample",
+      "source": "art/source/living-city-overview-v1",
+      "review": null,
+      "manifest": "art/source/living-city-overview-v1/generation.json",
+      "files": 3,
+      "bytes": 4188862,
+      "action": "none",
+      "priority": 100,
+      "notes": "Retained production inputs.",
+      "evidence": [],
+      "approval": "See selected concepts and provenance in the linked kit.",
+      "retention": "Keep until curated reconciliation."
+    },
+    {
+      "id": "city.living.overview-v1",
+      "name": "Living city · chapter-one overview proposal",
+      "category": "props",
+      "format": "Environment concept painting",
+      "status": "concept",
+      "action": "keep_2d",
+      "regions": [
+        "Past City",
+        "Buried City"
+      ],
+      "source": "art/source/living-city-overview-v1/living-city-overview.png",
+      "thumbnail": "art/source/living-city-overview-v1/living-city-overview.png",
+      "manifest": "art/source/living-city-overview-v1/generation.json",
+      "review": "art/concepts/living-city-overview-v1/inspector.html",
+      "approval": "Owner accepted overview painting, 2026-12-02; live map alignment and interaction implementation remain separate",
+      "notes": "Seven proposed sites; no runtime assignment or measured geography. docs/living-city-overview-art.md."
+    },
+    {
+      "id": "concepts/living-court-representative-v1",
+      "name": "Living court representative",
+      "category": "concepts",
+      "regions": [
+        "Shared / review"
+      ],
+      "status": "review",
+      "format": "Library",
+      "scene": null,
+      "models": [],
+      "aliases": [],
+      "thumbnail": null,
+      "thumbnail_role": "Library sample",
+      "source": null,
+      "review": "art/concepts/living-court-representative-v1/inspector.html",
+      "manifest": null,
+      "files": 2,
+      "bytes": 4614,
+      "action": "none",
+      "priority": 100,
+      "notes": "Browse the existing kit; a reference scan does not establish approval or obsolescence.",
+      "evidence": [],
+      "approval": "See selected concepts and provenance in the linked kit.",
+      "retention": "Keep until curated reconciliation."
+    },
+    {
+      "id": "source/living-court-representative-v1",
+      "name": "Living court representative",
+      "category": "source",
+      "regions": [
+        "Shared / review"
+      ],
+      "status": "source",
+      "format": "Library",
+      "scene": null,
+      "models": [],
+      "aliases": [],
+      "thumbnail": "art/source/living-court-representative-v1/court-representative.png",
+      "thumbnail_role": "Library sample",
+      "source": "art/source/living-court-representative-v1",
+      "review": null,
+      "manifest": "art/source/living-court-representative-v1/generation.json",
+      "files": 3,
+      "bytes": 2026586,
+      "action": "none",
+      "priority": 100,
+      "notes": "Retained production inputs.",
+      "evidence": [],
+      "approval": "See selected concepts and provenance in the linked kit.",
+      "retention": "Keep until curated reconciliation."
+    },
+    {
+      "id": "city.character.family-v1",
+      "name": "Living-city mother and child",
+      "category": "characters",
+      "format": "Character concept painting",
+      "status": "concept",
+      "action": "keep_2d",
+      "regions": [
+        "Past City"
+      ],
+      "source": "art/source/living-city-family-v1/mother-and-child.png",
+      "thumbnail": "art/source/living-city-family-v1/mother-and-child.png",
+      "manifest": "art/source/living-city-family-v1/generation.json",
+      "review": "art/concepts/living-city-family-v1/inspector.html",
+      "approval": "New concept awaiting owner review; human mother/baby appearance proposed, no names or runtime assignment",
+      "notes": "Post-treatment ordinary family interaction; mother holding child is one connected requested grouping, not a scale figure or extra study. No live portrait, model, medical rules or story outcome changes."
+    },
+    {
+      "id": "city.character.family-v2",
+      "name": "Living-city mother and child · approved palette",
+      "category": "characters",
+      "format": "Character concept painting",
+      "status": "concept",
+      "action": "keep_2d",
+      "regions": [
+        "Past City"
+      ],
+      "source": "art/source/living-city-family-v2/mother-and-child.png",
+      "thumbnail": "art/source/living-city-family-v2/mother-and-child.png",
+      "manifest": "art/source/living-city-family-v2/generation.json",
+      "review": "art/concepts/living-city-family-v2/inspector.html",
+      "approval": "Owner accepted design with white dress and light-blue drape; v2 implements that palette correction. No model/runtime approval.",
+      "notes": "White dress/light-blue anatomical left shoulder; prior v1 retained. No live assignment or model approval."
+    },
+    {
+      "id": "city.character.living-court-representative-v1",
+      "name": "Living-era Court representative · first concept",
+      "category": "characters",
+      "format": "Character concept painting",
+      "status": "concept",
+      "action": "keep_2d",
+      "regions": [
+        "Past City"
+      ],
+      "source": "art/source/living-court-representative-v1/court-representative.png",
+      "thumbnail": "art/source/living-court-representative-v1/court-representative.png",
+      "manifest": "art/source/living-court-representative-v1/generation.json",
+      "review": "art/concepts/living-court-representative-v1/inspector.html",
+      "approval": "First exploratory concept awaiting owner samples/review. Human male envoy is an appearance proposal, not a named ruler, Warden, final Court uniform or model approval.",
+      "notes": "First proposal before owner supplies samples. No runtime/story/portrait/model changes."
     },
     {
       "id": "portraits/main-heroes-v1",
@@ -24067,6 +25565,23 @@
       "retention": "Keep until curated reconciliation."
     },
     {
+      "id": "city.character.01-sanctuary-attendant",
+      "name": "Sanctuary Attendant · Human",
+      "category": "characters",
+      "format": "Character concept painting",
+      "status": "concept",
+      "action": "keep_2d",
+      "regions": [
+        "Past City"
+      ],
+      "source": "art/source/living-city-characters-v1/01-sanctuary-attendant.png",
+      "thumbnail": "art/source/living-city-characters-v1/01-sanctuary-attendant.png",
+      "manifest": "art/source/living-city-characters-v1/generation.json",
+      "review": "art/concepts/living-city-characters-v1/inspector.html",
+      "approval": "Proposed character appearance and costume; owner review pending",
+      "notes": "Human Attendant / dark-elf worker pairing specified by owner. Ivory/blue costume proposal. docs/living-city-character-concepts.md."
+    },
+    {
       "id": "concepts/shepherd-gate-v1",
       "name": "Shepherd gate",
       "category": "concepts",
@@ -25472,20 +26987,20 @@
     }
   ],
   "summary": {
-    "tracked_art_files": 9209,
-    "tracked_art_bytes": 1816798771,
+    "tracked_art_files": 9331,
+    "tracked_art_bytes": 1940200204,
     "world_scene_files": 556,
     "scene_objects_after_aliases": 485,
     "status_counts": {
       "archive": 1,
-      "concept": 19,
+      "concept": 35,
       "current_2d": 27,
       "current_3d": 271,
       "current_art": 72,
-      "review": 325,
-      "source": 134
+      "review": 338,
+      "source": 177
     },
-    "conversion_queue": 36,
+    "conversion_queue": 54,
     "tracked_3d_exports": 388
   },
   "deliveries": [

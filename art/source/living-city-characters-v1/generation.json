@@ -1,0 +1,67 @@
+{
+  "tool": "built-in image_gen",
+  "issue": 352,
+  "approval": "Owner specified human Attendant and dark-elf worker; final appearance/clothing concepts await review",
+  "assets": [
+    {
+      "id": "01-sanctuary-attendant",
+      "name": "Sanctuary Attendant",
+      "role": "Competent, busy, kind sanctuary staff; believes in the city’s healing service.",
+      "species": "Human",
+      "source": "art/source/living-city-characters-v1/01-sanctuary-attendant.png",
+      "generated_path": "C:/Users/jonat/.codex/generated_images/01a14858-bf41-7241-a1a3-335ffc204971/exec-662504a7-bdc0-44c6-8b34-5a382297c66d.png",
+      "prompt": "Use case: precise-object-edit. Target: attached character concept.\nThe owner clarified that this Sanctuary Attendant is HUMAN. Change ONLY the subtly pointed elf ears to normal rounded HUMAN ears. Keep her warm olive-brown complexion, same recognisable mature woman's face, dark bound hair, friendly competent expression and ordinary HUMAN anatomy. Preserve exactly the ivory asymmetric wrap coat with branching seams, broad blue shoulder panel and bronze clasp, blue lower layer/trousers, belt pouch, shoes, relaxed empty hands, same neutral pose, three-quarter view, full-body silhouette and clothing texture. No fantasy pointed ears.\nAlso reframe slightly smaller so head and boots each have at least 5 percent clear canvas margin. One whole character in one view only, no second subject or inset. Preserve fine painterly style, clothing palette and all coherent hands/anatomy. TRUE transparent alpha background, remove any backdrop/halo/vignette rather than painting a background colour. No floor, shadow, scenery, labels or text.",
+      "reference": "art/source/living-city-characters-v1/iterations/01-sanctuary-attendant-initial.png",
+      "reference_generated_path": "C:/Users/jonat/.codex/generated_images/01a14858-bf41-7241-a1a3-335ffc204971/exec-cb93ad40-7665-41e0-a759-65405a018a86.png",
+      "initial_prompt": "Use case: stylized-concept.\nAsset type: original living-city character clothing concept for Depths, also suitable as a future single-character reconstruction reference. This is an appearance proposal, not a named character or final costume.\nWorld: a sunlit long-established dark-elf city subsequently colonised by humans, centuries BEFORE its burial. Civilian life is desirable and ordinary. Use graceful practical asymmetry and restrained branching seam/bronze motifs echoing the selected ribbed-stone city. Do not make literal Roman dress, togas, classical soldier kit, evil drow armour or modern uniforms.\nPrimary palette: chalky ivory/off-white and clear dyed blues, bright enough to contrast with the later buried city's dirt, blood and darkness. Natural woven linen and wool with tactile painterly detail; the white is matte and softly shaded, blue cloth has faded high points and credible seams. A restrained small bronze fitting. Everyday use, repaired hems and light work dust; no pristine costume-catalogue finish or heavy present-day rot. Simple coherent layers, no huge dangling tassels, thin loose chains or busy jewellery.\nComposition: EXACTLY ONE full adult character, whole and uncropped in one clear THREE-QUARTER view, centered with generous genuine transparent margins on ALL sides. Neutral relaxed standing pose, both feet visible and firmly registered at one level, arms sufficiently clear of torso for anatomy, hands naturally relaxed. One view only, no portrait inset. Readable face at full resolution and strong silhouette, believable adult anatomy. Head, both hands and shoes entirely in frame.\nStyle: grounded fine painterly dark-fantasy game concept, muted material realism with the intentionally brighter civic white/blue cloth, soft even studio illumination showing actual forms. This is a living person, healthy and alert, not an undead enemy.\nBackground: TRUE alpha transparency, no room/scenery/architecture, floor, cast shadow, halo, vignette or gradient, text/labels, scale figures, detached items, colour swatches, magic, glowing eyes, flames or mist. No weapon or armour. Keep small accessories solid and attached, no fiddly dangling parts.\nCharacter and clothing: An adult dark-elf woman, mature about 40 in human visual terms, muted warm ash-brown skin, subtly pointed ears, dark hair neatly bound at the back, expressive calm dark eyes and a composed welcoming expression. Professional capable presence, not glamorous pin-up or a sinister priestess. Dominantly matte IVORY practical calf-length wrap coat over an ivory tunic and straight cobalt-blue lower layer/trousers, a broad clear azure shoulder panel fixed close across one shoulder with one small bronze clasp. Elegant shallow curving seam lines suggest local elven craft, no embroidered magical rune or new faction badge. Forearms accessible through sleeves folded tidily back, modest neckline, sturdy low leather shoes, one small closed treatment pouch fixed flat to belt. Hands empty, a relaxed open palm as if welcoming a visitor without a theatrical gesture. Blue accents sufficiently broad to read at phone size, ivory cloth naturally used but well maintained. No modern medical symbols, instruments or surgical costume. Attire is an exploratory past-era proposal.",
+      "iteration_status": "Initial species pairing superseded by owner clarification; retained for edit provenance",
+      "approval": "Proposed character appearance and costume; owner review pending",
+      "sha256": "f66445a76e6ebe6d2693880d5589015b7c0f782b3e2584fd1b04b6340b29f48b",
+      "reference_sha256": "952f4da437f94365128b8cf4cb765e24db07ced1be74398a5bc9007c06e40b0b",
+      "size": [
+        1024,
+        1536
+      ],
+      "alpha_range": [
+        0,
+        254
+      ],
+      "alpha_bbox_128": [
+        243,
+        59,
+        786,
+        1503
+      ]
+    },
+    {
+      "id": "02-civic-maintenance-worker",
+      "name": "Civic maintenance worker",
+      "role": "Ordinary skilled waterworks worker; approachable civic pride and a practical errand contact.",
+      "species": "Dark elf",
+      "source": "art/source/living-city-characters-v1/02-civic-maintenance-worker.png",
+      "generated_path": "C:/Users/jonat/.codex/generated_images/01a14858-bf41-7241-a1a3-335ffc204971/exec-2a15660d-40de-4806-a6e4-88b693f8fd5f.png",
+      "prompt": "Use case: precise-object-edit. Target: attached character concept.\nThe owner clarified that this maintenance worker is a DARK ELF. Change ONLY his species appearance: clearly visible but restrained pointed elf ears, a cool muted ash/slate-brown complexion with subtle grey undertones rather than human warm tan, a slightly more angular mature adult elven face. Preserve his friendly attentive skilled-worker expression, age impression, short salt-and-pepper hair and beard, sturdy ordinary build and practical posture. Keep EXACT blue woven work coat, ivory shirt and trousers, repairs and light lime dust, bronze buckle, leather pouch and short solid belt spanner, boots, empty hands, pose, three-quarter view and full-body framing. No glowing eyes, sinister expression, evil ornament or armour. A living ordinary adult dark-elf civilian.\nAlso reframe slightly smaller so head and boots each have at least 5 percent clear canvas margin. One whole character in one view only, no second subject or inset. Preserve fine painterly style, clothing palette and all coherent hands/anatomy. TRUE transparent alpha background, remove any backdrop/halo/vignette rather than painting a background colour. No floor, shadow, scenery, labels or text.",
+      "reference": "art/source/living-city-characters-v1/iterations/02-civic-maintenance-worker-initial.png",
+      "reference_generated_path": "C:/Users/jonat/.codex/generated_images/01a14858-bf41-7241-a1a3-335ffc204971/exec-8b3b600d-cb7e-45a5-86ec-68ba98b5081a.png",
+      "initial_prompt": "Use case: stylized-concept.\nAsset type: original living-city character clothing concept for Depths, also suitable as a future single-character reconstruction reference. This is an appearance proposal, not a named character or final costume.\nWorld: a sunlit long-established dark-elf city subsequently colonised by humans, centuries BEFORE its burial. Civilian life is desirable and ordinary. Use graceful practical asymmetry and restrained branching seam/bronze motifs echoing the selected ribbed-stone city. Do not make literal Roman dress, togas, classical soldier kit, evil drow armour or modern uniforms.\nPrimary palette: chalky ivory/off-white and clear dyed blues, bright enough to contrast with the later buried city's dirt, blood and darkness. Natural woven linen and wool with tactile painterly detail; the white is matte and softly shaded, blue cloth has faded high points and credible seams. A restrained small bronze fitting. Everyday use, repaired hems and light work dust; no pristine costume-catalogue finish or heavy present-day rot. Simple coherent layers, no huge dangling tassels, thin loose chains or busy jewellery.\nComposition: EXACTLY ONE full adult character, whole and uncropped in one clear THREE-QUARTER view, centered with generous genuine transparent margins on ALL sides. Neutral relaxed standing pose, both feet visible and firmly registered at one level, arms sufficiently clear of torso for anatomy, hands naturally relaxed. One view only, no portrait inset. Readable face at full resolution and strong silhouette, believable adult anatomy. Head, both hands and shoes entirely in frame.\nStyle: grounded fine painterly dark-fantasy game concept, muted material realism with the intentionally brighter civic white/blue cloth, soft even studio illumination showing actual forms. This is a living person, healthy and alert, not an undead enemy.\nBackground: TRUE alpha transparency, no room/scenery/architecture, floor, cast shadow, halo, vignette or gradient, text/labels, scale figures, detached items, colour swatches, magic, glowing eyes, flames or mist. No weapon or armour. Keep small accessories solid and attached, no fiddly dangling parts.\nCharacter and clothing: An adult HUMAN man about 45, warm olive-brown skin, short dark wavy hair with a little grey, neat short beard and an attentive friendly, slightly tired expression. Sturdy ordinary labourer's build and strong working hands; not a heroic warrior or comic dwarf. CLEAR BLUE knee-length woven work coat with sleeves rolled to elbows, simple offset front fastening and two broad practical patch pockets, over a chalk-white/ivory shirt and ivory loose trousers. A simple muted brown leather belt and sturdy leather ankle boots. Blue dye faded at folds, light lime dust around knees and cuffs, one visible neat cloth repair. One chunky closed leather tool pouch and a single short blunt spanner secured flat in a belt loop; keep hands empty and all attached tools within silhouette, no sword, weapon, huge equipment bundle or loose rope. Small restrained bronze buckle, no official insignia. Pose attentive, as if ready to explain a water channel problem, not actively repairing machinery. Ordinary civilian clothing, simple solid cloth edges; no modern overalls, hard hat, denim, hi-vis or steampunk gadgets.",
+      "iteration_status": "Initial species pairing superseded by owner clarification; retained for edit provenance",
+      "approval": "Proposed character appearance and costume; owner review pending",
+      "sha256": "790632f66ee7618f6454ac7145f6c24b04fbb02bc165f49b30ba4afd72a9ceb5",
+      "reference_sha256": "42f365ec8513ce99efafcf89311f0ee78ed64cf68bd9757bcde232f4aedb3a65",
+      "size": [
+        1024,
+        1536
+      ],
+      "alpha_range": [
+        0,
+        254
+      ],
+      "alpha_bbox_128": [
+        235,
+        65,
+        792,
+        1499
+      ]
+    }
+  ]
+}

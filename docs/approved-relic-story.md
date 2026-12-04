@@ -103,11 +103,18 @@ god awake. Their grievance against restricted access is legitimate.
 
 ## City identity — accepted working direction, 2026-12-02
 
-The owner accepted a slightly Roman-influenced fantasy city and associated character
-culture: **a city of warm stone, bronze and public renewal, built around something
-older it never fully understood.** Blend the City of Renewal with older Keeper
-foundations; reserve greater imperial richness for the Court. This is a working
-visual/cultural direction, not approval of individual paintings, models or NPCs.
+The owner clarified that the underlying city belonged to long-standing **dark-elf
+inhabitants who were subsequently colonised by humans**. Move the structures away
+from the initial Roman-column emphasis while retaining warm stone, bronze, public
+renewal, fountains, sunshine, flowers and integration with nature. Explore older
+elven craftsmanship with later human occupation/adaptation visible in the fabric.
+The owner selected living-city concept C, **The occupied civic heart**: ribbed
+elven sanctuary stonework with a later squared human entrance, red lintel, balcony
+and buttress. This sets the architectural direction; a measured production kit
+and exact layout still need development. Keep older Keeper foundations as an unresolved layer;
+this does not identify the dark elves with the Keepers or the deepest builders.
+Reserve greater imperial richness for the Court. This cultural direction does not
+approve individual paintings, models or NPCs; past-era attire remains undecided.
 
 - Civic architecture makes the relic's benefits ordinary: treatment baths, fountains,
   courtyards, shaded walks and neighbourhood healing houses. Pale limestone, faded
@@ -128,6 +135,11 @@ visual/cultural direction, not approval of individual paintings, models or NPCs.
 - Character clothing suggests antiquity within fantasy: layered tunics, asymmetric
   mantles, shawls, belts, practical boots and bronze clasps. Soldier armour and Court
   dress can differentiate function and privilege; these are not literal Roman uniforms.
+- Owner costume convention (2026-12-02): women's shoulder drapes sit on the
+  wearer's left shoulder; men's on the wearer's right. Use anatomical sides,
+  independent of the camera. The selected clothing direction explores silk,
+  elegant botanical embellishment and whites/blues, without laurel wreaths or
+  definitively Roman ornament. Individual new artisan artwork still needs review.
 - Let repeated landmarks connect living and buried versions. The historical city was
   buried at the fixed fall; do not silently make its ordinary civic life underground
   before that event. Precise original geography and lighting still need scene design.

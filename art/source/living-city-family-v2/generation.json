@@ -1,0 +1,26 @@
+{
+  "tool": "built-in image_gen",
+  "id": "mother-and-child",
+  "name": "Living-city mother and child · approved palette",
+  "source": "art/source/living-city-family-v2/mother-and-child.png",
+  "generated_path": "C:/Users/jonat/.codex/generated_images/01a14858-bf41-7241-a1a3-335ffc204971/exec-7614f783-703e-497d-9b01-a85f9f00612d.png",
+  "reference": "art/source/living-city-family-v1/mother-and-child.png",
+  "prompt": "Use case: precise-object-edit. Edit the attached original Depths mother-and-child concept. Change ONLY the mother's clothing colours: her main pale blue dress, including its chest/waist folds, skirt and waist tie, becomes pearl/ivory WHITE silk. The long ivory shoulder drape attached at HER ANATOMICAL LEFT SHOULDER (viewer right) becomes soft LIGHT CORNFLOWER BLUE silk. Preserve all garment shapes, fine silk lustre, embroidery positions and gold botanical clasp. Preserve EXACT mother's face, skin, hair, expression, anatomy, pose, sandals and support hands; preserve EXACT child face, hair, reaching hand, pale blue baby clothing and ivory blanket. Baby blanket stays ivory white; do not recolour it blue. Same affectionate quiet interaction, whole uncropped mother holding child in one three-quarter view. No new ornaments, necklace, headpiece, symbols, figures or other changes. Preserve TRUE ALPHA TRANSPARENCY, no background, floor, shadow, halo, vignette, text or inset. Keep the whole group and feet in frame with clear margins. This is a faithful colour-only revision, not a redesign.",
+  "approval": "Owner accepted design with white dress and light-blue drape; v2 implements that palette correction. No model/runtime approval.",
+  "sha256": "6bc6b5978348411ab8fce06ea3aaee415ecce0fe8c438d1d21925d5fdffbe03c",
+  "reference_sha256": "06d0413d7e5d995ed65188765ce05ec62efce73a389e2b4363fb33b1d767680d",
+  "size": [
+    1024,
+    1536
+  ],
+  "alpha_range": [
+    0,
+    254
+  ],
+  "alpha_bbox_128": [
+    229,
+    23,
+    801,
+    1524
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "tool": "built-in image_gen",
+  "id": "01-human-sanctuary-attendant",
+  "name": "Human Attendant · leaf embellishment revision",
+  "source": "art/source/living-city-characters-v3/01-human-sanctuary-attendant.png",
+  "generated_path": "C:/Users/jonat/.codex/generated_images/01a14858-bf41-7241-a1a3-335ffc204971/exec-7d001f82-6dd7-4afc-9ecf-c32b0524bcb3.png",
+  "edit_target": "art/source/living-city-characters-v2/01-human-sanctuary-attendant.png",
+  "style_reference": "C:/Users/jonat/AppData/Local/Temp/codex-clipboard-a7fe56ec-25a4-412d-aeb5-66c13a6f3e88.png",
+  "prompt": "Use case: precise-object-edit. Create a revised original Depths human Sanctuary Attendant concept.\nImage 1 is the EDIT TARGET: preserve her recognisable mature human face, warm olive-brown skin, normal human ears, dark hair, calm welcoming expression, healthy anatomy, full-figure three-quarter standing pose, empty relaxed hands and flat fine sandals. Preserve especially the lovely clear cornflower-blue SILK shoulder fall and pearl-ivory silk palette, delicate luminous fabric and graceful draping.\nImage 2 is a GARMENT EMBELLISHMENT reference ONLY: take the idea of fine gold leaf/vine embroidery organised across a draped dress, a beautiful waist fastening and delicate arm jewellery. Do NOT copy the reference person's face, age, body, hair wreath, Roman symbols, venue, photographers or pose.\nRequested changes: REMOVE ALL face jewellery and ALL head/hair jewellery, including the eye half-mask and large radial ring. Face fully uncovered; dark hair arranged simply with no crown or laurel. Replace the web-like shoulder fitting with an elegant small gold sculpted botanical clasp securing the blue silk. Add an exquisite moderately narrow gold openwork belt with a smooth oval central fastening and asymmetrical branching leaves extending over the waist. Embroider a restrained original gold botanical pattern into selected ivory folds and along the blue shoulder fall, inspired by the reference's craftsmanship, not covering the dress uniformly. Add one delicate climbing gold vine/leaf cuff along the exposed forearm toward the upper arm, with a few broader sculptural leaves that read at distance. A fine asymmetric leaf collar curves softly around one side of the neck/clavicle; neck ornament stays light, not heavy royal regalia. Make this an elegant cohesive ensemble: belt is the main focal point, with quieter neck/arm accents and generous plain silk between embellished regions. Leaves may be long and gently curved; NOT a repeated laurel wreath, Greek-key border or classical insignia. No mask, eyeglass-like ornament, head halo or headdress.\nKeep quiet richness and refinement from a civilisation with health and longevity, welcoming sanctuary staff rather than a bride or queen. No modern workwear, denim, boots, leather utility belt or pouch.\nExactly ONE whole uncropped adult woman in ONE three-quarter view, full head, both hands and feet inside clear transparent margins. Leave at least 5 percent margin above hair and below sandals. GENUINE TRANSPARENT ALPHA background; preserve source transparency. No background/architecture/scenery, ground plane, cast shadow, halo, vignette, text, inset, scale figures or other characters. Keep the original high quality painterly material realism. This is one revised costume proposal, no extra views.",
+  "approval": "Owner approved Attendant design, 2026-12-02, with necklace removed. Existing PNG retained unchanged; necklace removal still needs a derived revision.",
+  "sha256": "dc0179dc02fd3f59981c166a611275e7f8837d1e1605e2b03bc2c5de2cd3ad2a",
+  "size": [
+    1024,
+    1536
+  ],
+  "alpha_range": [
+    0,
+    254
+  ],
+  "alpha_bbox_128": [
+    219,
+    17,
+    807,
+    1530
+  ],
+  "edit_target_sha256": "fa4582c6ced1de955ded3598e9c989c96a9935a46d2dfb7f7d17a56844eb336c",
+  "style_reference_sha256": "3a0803ba9351689c21eba008c3522af2ce9c04e8f9f20ab61142b9d1aca8038f",
+  "retained_style_reference": "E:\\GitHub\\Depths\\build\\art-references\\living-city-attire\\attendant-embellishment-reference.png"
+}

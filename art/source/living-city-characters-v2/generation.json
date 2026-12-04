@@ -1,0 +1,52 @@
+{
+  "tool": "built-in image_gen",
+  "status": "Two revised silk/adornment concepts; owner review pending; v1 retained",
+  "assets": [
+    {
+      "id": "01-human-sanctuary-attendant",
+      "name": "Human Sanctuary Attendant",
+      "source": "art/source/living-city-characters-v2/01-human-sanctuary-attendant.png",
+      "generated_path": "C:/Users/jonat/.codex/generated_images/01a14858-bf41-7241-a1a3-335ffc204971/exec-f4ac2e5c-d098-4689-a877-0001b781ef8e.png",
+      "prompt": "Use case: stylized-concept. Original full-figure character concept for Depths, a living prosperous fantasy civilisation with centuries of health, longevity and accumulated craftsmanship. Desired feeling: ELEGANCE, DELICACY, SILK, cultivated wealth and a familiar yet alien cultural identity. Older dark-elf civilisation with later human inhabitants; people share refined civic fashion. Bright ivory and clear luminous blues, restrained fine gold. This is a major costume redesign away from rustic workers, coarse linen coats, denim trousers and work boots.\nOne WHOLE adult character, uncropped, one clear THREE-QUARTER view on genuine transparent alpha background. Head, ornaments, hands and footwear fully inside generous margins, at least five percent at top and bottom. Neutral standing pose with arms clear enough to read garment. High quality painterly fantasy illustration, believable anatomy and tactile lustrous silk with graceful long folds, fine craftsmanship, soft even illumination. Healthy living adult, composed personality. Delicacy comes from materials and ornament, not illness or skeletal anatomy.\nDistinctive cultural vocabulary: asymmetric draped silk held by a sculptural shoulder fitting, open circular jewellery with a few slender tapered radial rays, subtle branching metalwork resembling the ribbed elven city. Avoid leaf-shaped wreaths, laurel leaves, Greek-key borders, Roman insignia, eagles, classical armour, toga-costume stereotypes, corseted modern ballgowns, steampunk, modern fashion accessories. Draped garments are welcome, but give them an original silhouette. No all-over glitter or tiny busy chains. Keep one or two legible ornament focal points.\nA clean single character source, NOT a scene: no background, architecture, floor, ground shadow, vignette, colour swatches, text, labels, scale figures, secondary figures or extra views. No glowing eyes or magical effects. No weathered adventuring kit, armour, weapons, heavy boots, jeans, wool workcoat or medieval peasant look. Full-colour garment, not white mannequin. Clothing designs are proposals, not production rig/mesh assets.\nCharacter: A mature HUMAN WOMAN about 40, warm olive-brown skin, expressive brown eyes, dark hair gathered in an elegant uncomplicated low knot, normal rounded human ears, calm intelligent welcoming expression. Flowing opaque pearl-IVORY SILK dress built from overlapping curved drapes, calf-to-ankle length, with one long clear cornflower/azure BLUE silk shoulder fall. Bare forearms and softly folded neckline, chest covered, a fine sculptural gold clasp secures blue silk at one shoulder; no belt pouch. An open light gold circular hair ornament behind the side of her head, with six narrow tapered rays and an airy centre, clearly jewellery rather than a royal crown or spiked weapon. A delicate fine-gold openwork EYE HALF-MASK runs across nose bridge and just below the eyes, following asymmetrical branching curves; eyes, brows and mouth remain expressive, no face concealment. Half-mask is filigree jewellery, not opaque armour or carnival costume. Keep the mask readable and restrained, not hundreds of chains. One slim wrist ornament. Fine flat sandals with sculpted gold fastenings, comfortable poised posture. Sophisticated sanctuary professional; no modern medical symbol. Her exquisite clothing should feel maintained and lived in, without obvious grime or patches.",
+      "approval": "Appearance and costume proposal; not model or live binding approval",
+      "sha256": "fa4582c6ced1de955ded3598e9c989c96a9935a46d2dfb7f7d17a56844eb336c",
+      "size": [
+        1024,
+        1536
+      ],
+      "alpha_range": [
+        0,
+        254
+      ],
+      "alpha_bbox_128": [
+        219,
+        8,
+        803,
+        1529
+      ]
+    },
+    {
+      "id": "02-dark-elf-civic-artisan",
+      "name": "Dark-elf civic artisan",
+      "source": "art/source/living-city-characters-v2/02-dark-elf-civic-artisan.png",
+      "generated_path": "C:/Users/jonat/.codex/generated_images/01a14858-bf41-7241-a1a3-335ffc204971/exec-af995933-7214-4290-a1f8-902a2f8248db.png",
+      "prompt": "Use case: stylized-concept. Original full-figure character concept for Depths, a living prosperous fantasy civilisation with centuries of health, longevity and accumulated craftsmanship. Desired feeling: ELEGANCE, DELICACY, SILK, cultivated wealth and a familiar yet alien cultural identity. Older dark-elf civilisation with later human inhabitants; people share refined civic fashion. Bright ivory and clear luminous blues, restrained fine gold. This is a major costume redesign away from rustic workers, coarse linen coats, denim trousers and work boots.\nOne WHOLE adult character, uncropped, one clear THREE-QUARTER view on genuine transparent alpha background. Head, ornaments, hands and footwear fully inside generous margins, at least five percent at top and bottom. Neutral standing pose with arms clear enough to read garment. High quality painterly fantasy illustration, believable anatomy and tactile lustrous silk with graceful long folds, fine craftsmanship, soft even illumination. Healthy living adult, composed personality. Delicacy comes from materials and ornament, not illness or skeletal anatomy.\nDistinctive cultural vocabulary: asymmetric draped silk held by a sculptural shoulder fitting, open circular jewellery with a few slender tapered radial rays, subtle branching metalwork resembling the ribbed elven city. Avoid leaf-shaped wreaths, laurel leaves, Greek-key borders, Roman insignia, eagles, classical armour, toga-costume stereotypes, corseted modern ballgowns, steampunk, modern fashion accessories. Draped garments are welcome, but give them an original silhouette. No all-over glitter or tiny busy chains. Keep one or two legible ornament focal points.\nA clean single character source, NOT a scene: no background, architecture, floor, ground shadow, vignette, colour swatches, text, labels, scale figures, secondary figures or extra views. No glowing eyes or magical effects. No weathered adventuring kit, armour, weapons, heavy boots, jeans, wool workcoat or medieval peasant look. Full-colour garment, not white mannequin. Clothing designs are proposals, not production rig/mesh assets.\nCharacter: An adult DARK-ELF MAN with a mature face about 45 in human terms, muted ash/slate-brown skin, distinctly pointed ears, dark swept-back hair with a few silver strands, short carefully groomed beard, warm attentive expression and healthy lean build. A skilled civic waterworks artisan in a prosperous society. His clothes must express elegance too: a saturated clear sapphire/cerulean BLUE SILK asymmetric knee-length wrapped garment with soft sculpted pleats across the chest and hip; an IVORY SILK shoulder panel folds neatly back and is fixed by a small branching gold clasp, forearms free for work. Below, airy ivory silk calf-length wrapped culottes with a fluid skirt-like silhouette, absolutely no denim trousers, jean pockets, lapels, buttons or work coat. Supple low soft shoes or fine flat sandals, not work boots. One small solid tool case attached close at the hip, a broad simple bronze adjustment key held relaxed at his side; tools are modest enough not to dominate elegance. Distinctive thin deep-blue eye pigment: two restrained curved strokes extending outward from each eye toward temples, no sinister black eye sockets. A small open circular gold hair/ear ornament with three short radial points near one ear, modest version of the civilisation's circular jewellery. One simple wrist cuff. No mask, so eye makeup offers a second facial-adornment direction. Well maintained clothing with subtle use, no rags, visible patchwork or dirty knees. Read as highly skilled and cultivated, not a Court king or warrior.",
+      "approval": "Appearance and costume proposal; not model or live binding approval",
+      "sha256": "b88e556657fe96f013dbdc1850f4dee94f52fd211c3de58ec331f7222fa03a7f",
+      "size": [
+        1024,
+        1536
+      ],
+      "alpha_range": [
+        0,
+        254
+      ],
+      "alpha_bbox_128": [
+        176,
+        11,
+        737,
+        1526
+      ]
+    }
+  ]
+}

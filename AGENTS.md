@@ -283,6 +283,91 @@ Templates > Download and Install; already installed on the owner's PC).
   Transparent cutouts composited cleanly in browser/native Mobile phone-size
   review; source body alpha peaks at 254, not a runtime material/mask contract.
   Read `docs/court-vampire-concepts.md` before reconstruction. No game changes.
+- Current artisan proposal v6 follows owner workwear feedback: white hip panel,
+  no shoulder drape, arms free, blue collar on anatomical right (viewer left).
+  art/source/living-city-characters-v6 and matching concept gallery. Blue skin
+  and tools retained; older sources kept, no live/model changes. Review pending.
+
+- Artisan v5 explores owner-favoured Court clothing structure: white inner silk,
+  blue anatomical right-shoulder mantle/hip panel, simpler gold and work tools.
+  Blue skin retained. art/source/living-city-characters-v5 with matching review
+  gallery; new derivative awaits review. Earlier sources kept, no live changes.
+  docs/living-city-character-concepts.md.
+
+- Living-era Court representative first concept: art/source/living-court-representative-v1
+  and matching concept gallery. Exploratory human male envoy, right-shoulder
+  mantle, richer silk/botanical gold; owner will supply samples next. Not Warden,
+  named ruler or final uniform. No runtime/model/story changes. Exact PNG/prompt/
+  reference hash retained. docs/living-city-character-concepts.md.
+
+- Mother/child current source is art/source/living-city-family-v2: implements
+  owner-approved white dress/light-blue anatomical left-shoulder drape. Matching
+  concept gallery; v1 retained. No runtime/model approval. Exact edit prompt,
+  PNG/reference hashes retained. docs/living-city-character-concepts.md.
+
+- Living-city family source proposal: mother holding responsive child after
+  sanctuary treatment, soft blue silk/ivory left shoulder and modest botanical
+  ornament. art/source/living-city-family-v1; matching concept gallery. Exact
+  PNG/prompt/reference hashes retained, no runtime/model/story-rule changes.
+  Human family appearance awaits review. docs/living-city-character-concepts.md.
+
+- Living-city character v4 completes approved Attendant necklace removal and
+  revises artisan to blue skin/refined elven features with slightly more ivory.
+  Owner convention: women drape on anatomical LEFT shoulder, men RIGHT; never
+  confuse with screen sides or mirror art. Current sources/review:
+  art/source/living-city-characters-v4 and matching art/concepts folder. Artisan
+  review pending, older art kept. docs/living-city-character-concepts.md.
+
+- Human Attendant v3: owner requested uncovered face/head, retained blue silk
+  and botanical belt/arm/neck embellishments closer to supplied dress sample.
+  New source proposal art/source/living-city-characters-v3; review matching
+  art/concepts folder. Awaiting owner review; v1/v2 and worker unchanged.
+  Original PNG/prompts/reference hashes retained; supplied reference archived
+  locally, not publicly redistributed. docs/living-city-character-concepts.md.
+
+- Living-city character v2 explores owner-requested silk/elegance/fragility and
+  longevity wealth, with drapes but no laurels/definitively Roman motifs. Two
+  source-only proposals in art/source/living-city-characters-v2; review
+  art/concepts/living-city-characters-v2/inspector.html. Human Attendant uses eye
+  filigree/radial ornament, dark-elf worker eye pigment/smaller circle. V1 kept;
+  no live changes. Simplify the generated modern-looking adjustment tool before
+  production. docs/living-city-character-concepts.md. Owner review pending.
+
+- Living-city character follow-up: two original full-figure ivory/blue concepts
+  in art/source/living-city-characters-v1; review
+  art/concepts/living-city-characters-v1/inspector.html. Owner specified human
+  Attendant and dark-elf maintenance worker. Appearance/clothing await review;
+  early reversed-pairing renders are retained only as edit inputs. No names,
+  portrait/model/live assignments changed. Read docs/living-city-character-concepts.md.
+
+- Living-city overview follow-up: original opaque 1672 × 941 painting in
+  art/source/living-city-overview-v1, exact prompt/hashes in generation.json;
+  review art/concepts/living-city-overview-v1/inspector.html. Extends selected C
+  into a seven-site bird's-eye neighbourhood; optional markers are review-only.
+  Owner accepted painting on 2026-12-02; reconcile ruined geography and actual
+  safe-area/hitbox framing before live binding. No runtime changes. Read
+  docs/living-city-overview-art.md.
+
+- Living-city follow-up to #352/#355: three unchanged scenic alternatives in
+  art/source/living-city-elf-v2; comparison art/concepts/living-city-elf-v2/inspector.html.
+  Owner clarified long-standing dark-elf inhabitants subsequently colonised by
+  humans; reduce Roman emphasis, retain sunshine/stone/water/flowers/nature.
+  Owner selected C, The occupied civic heart, on 2026-12-02; A/B remain alternatives.
+  Past attire and dark-elf/Keeper relationship
+  remain open. Earlier view retained; no live replacement. Read
+  docs/living-city-elf-views.md.
+
+
+- #352 A2–A5 source delivery: `art/concepts/court-city-v1/inspector.html` reviews
+  31 paintings: 12 surface masters/material candidates, seven trap-state views,
+  six dressing props, three finds, closed/open archway and separate living-city
+  view. Exact built-in prompts/hashes in `art/source/court-city-v1`; surfaces in
+  `art/textures/court-city-v1` import at 512px with opaque mipmapped materials.
+  No live bindings/models. Claude repairs derived seams, reuses shared state
+  masters, measures panel 0.35m wall projection/apertures and standardises the
+  finds/arch marks. Owner review remains. Read `docs/court-city-source-art.md`.
+  Eight owner restoration references retained unchanged locally in
+  `build/art-references/imperfect-restoration` with index/hash ledger; not public art.
 
 - **Approved story, 2026-12-02:** `docs/approved-relic-story.md` is the current
   narrative handoff (#305/#122); it supersedes conflicting earlier portal/relic
