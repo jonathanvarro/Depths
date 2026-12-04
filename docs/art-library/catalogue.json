@@ -1734,6 +1734,72 @@
       "notes": "#334 source; converted 2026-12-01 to art/dressing/regional-variety-v1/jail-wooden-headrest.tscn (1200 triangles, floor mount). Placement: scripts/static_dressing_variety.gd regional pools."
     },
     {
+      "id": "painted.batch2.city-ceiling",
+      "name": "city-ceiling",
+      "category": "textures",
+      "regions": [
+        "city"
+      ],
+      "status": "source",
+      "format": "Painted albedo / StandardMaterial3D candidate",
+      "scene": null,
+      "models": [],
+      "aliases": [],
+      "source": "art/textures/painted-batch2-v1/city/city-ceiling.png",
+      "thumbnail": "art/textures/painted-batch2-v1/city/city-ceiling.png",
+      "thumbnail_role": "Unmodified paint, seams not certified",
+      "manifest": "art/source/painted-batch2-v1/generation.json",
+      "review": "art/concepts/painted-batch2-v1/inspector.html",
+      "approval": "Batch commissioned; individual art and live integration review remain.",
+      "action": "keep_2d",
+      "priority": 40,
+      "notes": "#350 Batch 2. 512px mipmapped import. Claude jointly repairs seams/base-variant borders and assigns full-face UVs; no live binding. See docs/painted-surfaces-batch2.md."
+    },
+    {
+      "id": "painted.batch2.city-floor",
+      "name": "city-floor",
+      "category": "textures",
+      "regions": [
+        "city"
+      ],
+      "status": "source",
+      "format": "Painted albedo / StandardMaterial3D candidate",
+      "scene": null,
+      "models": [],
+      "aliases": [],
+      "source": "art/textures/painted-batch2-v1/city/city-floor.png",
+      "thumbnail": "art/textures/painted-batch2-v1/city/city-floor.png",
+      "thumbnail_role": "Unmodified paint, seams not certified",
+      "manifest": "art/source/painted-batch2-v1/generation.json",
+      "review": "art/concepts/painted-batch2-v1/inspector.html",
+      "approval": "Batch commissioned; individual art and live integration review remain.",
+      "action": "keep_2d",
+      "priority": 40,
+      "notes": "#350 Batch 2. 512px mipmapped import. Claude jointly repairs seams/base-variant borders and assigns full-face UVs; no live binding. See docs/painted-surfaces-batch2.md."
+    },
+    {
+      "id": "painted.batch2.city-wall",
+      "name": "city-wall",
+      "category": "textures",
+      "regions": [
+        "city"
+      ],
+      "status": "source",
+      "format": "Painted albedo / StandardMaterial3D candidate",
+      "scene": null,
+      "models": [],
+      "aliases": [],
+      "source": "art/textures/painted-batch2-v1/city/city-wall.png",
+      "thumbnail": "art/textures/painted-batch2-v1/city/city-wall.png",
+      "thumbnail_role": "Unmodified paint, seams not certified",
+      "manifest": "art/source/painted-batch2-v1/generation.json",
+      "review": "art/concepts/painted-batch2-v1/inspector.html",
+      "approval": "Batch commissioned; individual art and live integration review remain.",
+      "action": "keep_2d",
+      "priority": 40,
+      "notes": "#350 Batch 2. 512px mipmapped import. Claude jointly repairs seams/base-variant borders and assigns full-face UVs; no live binding. See docs/painted-surfaces-batch2.md."
+    },
+    {
       "id": "painted.batch1.execution-ceiling",
       "name": "execution-ceiling",
       "category": "textures",
@@ -1842,6 +1908,160 @@
       "action": "keep_2d",
       "priority": 40,
       "notes": "#350 Batch 1. 512px mipmapped import. Claude jointly repairs seams/base-variant borders and assigns full-face UVs; no live binding. See docs/painted-surfaces-batch1.md."
+    },
+    {
+      "id": "painted.batch2.galleries-ceiling",
+      "name": "galleries-ceiling",
+      "category": "textures",
+      "regions": [
+        "galleries"
+      ],
+      "status": "source",
+      "format": "Painted albedo / StandardMaterial3D candidate",
+      "scene": null,
+      "models": [],
+      "aliases": [],
+      "source": "art/textures/painted-batch2-v1/galleries/galleries-ceiling.png",
+      "thumbnail": "art/textures/painted-batch2-v1/galleries/galleries-ceiling.png",
+      "thumbnail_role": "Unmodified paint, seams not certified",
+      "manifest": "art/source/painted-batch2-v1/generation.json",
+      "review": "art/concepts/painted-batch2-v1/inspector.html",
+      "approval": "Batch commissioned; individual art and live integration review remain.",
+      "action": "keep_2d",
+      "priority": 40,
+      "notes": "#350 Batch 2. 512px mipmapped import. Claude jointly repairs seams/base-variant borders and assigns full-face UVs; no live binding. See docs/painted-surfaces-batch2.md."
+    },
+    {
+      "id": "painted.batch2.galleries-channelled",
+      "name": "galleries-channelled",
+      "category": "textures",
+      "regions": [
+        "galleries"
+      ],
+      "status": "source",
+      "format": "Painted albedo / StandardMaterial3D candidate",
+      "scene": null,
+      "models": [],
+      "aliases": [],
+      "source": "art/textures/painted-batch2-v1/galleries/galleries-channelled.png",
+      "thumbnail": "art/textures/painted-batch2-v1/galleries/galleries-channelled.png",
+      "thumbnail_role": "Unmodified paint, seams not certified",
+      "manifest": "art/source/painted-batch2-v1/generation.json",
+      "review": "art/concepts/painted-batch2-v1/inspector.html",
+      "approval": "Batch commissioned; individual art and live integration review remain.",
+      "action": "keep_2d",
+      "priority": 40,
+      "notes": "#350 Batch 2. 512px mipmapped import. Claude jointly repairs seams/base-variant borders and assigns full-face UVs; no live binding. See docs/painted-surfaces-batch2.md."
+    },
+    {
+      "id": "painted.batch2.galleries-floor",
+      "name": "galleries-floor",
+      "category": "textures",
+      "regions": [
+        "galleries"
+      ],
+      "status": "source",
+      "format": "Painted albedo / StandardMaterial3D candidate",
+      "scene": null,
+      "models": [],
+      "aliases": [],
+      "source": "art/textures/painted-batch2-v1/galleries/galleries-floor.png",
+      "thumbnail": "art/textures/painted-batch2-v1/galleries/galleries-floor.png",
+      "thumbnail_role": "Unmodified paint, seams not certified",
+      "manifest": "art/source/painted-batch2-v1/generation.json",
+      "review": "art/concepts/painted-batch2-v1/inspector.html",
+      "approval": "Batch commissioned; individual art and live integration review remain.",
+      "action": "keep_2d",
+      "priority": 40,
+      "notes": "#350 Batch 2. 512px mipmapped import. Claude jointly repairs seams/base-variant borders and assigns full-face UVs; no live binding. See docs/painted-surfaces-batch2.md."
+    },
+    {
+      "id": "painted.batch2.galleries-wall",
+      "name": "galleries-wall",
+      "category": "textures",
+      "regions": [
+        "galleries"
+      ],
+      "status": "source",
+      "format": "Painted albedo / StandardMaterial3D candidate",
+      "scene": null,
+      "models": [],
+      "aliases": [],
+      "source": "art/textures/painted-batch2-v1/galleries/galleries-wall.png",
+      "thumbnail": "art/textures/painted-batch2-v1/galleries/galleries-wall.png",
+      "thumbnail_role": "Unmodified paint, seams not certified",
+      "manifest": "art/source/painted-batch2-v1/generation.json",
+      "review": "art/concepts/painted-batch2-v1/inspector.html",
+      "approval": "Batch commissioned; individual art and live integration review remain.",
+      "action": "keep_2d",
+      "priority": 40,
+      "notes": "#350 Batch 2. 512px mipmapped import. Claude jointly repairs seams/base-variant borders and assigns full-face UVs; no live binding. See docs/painted-surfaces-batch2.md."
+    },
+    {
+      "id": "painted.batch2.hollows-ceiling",
+      "name": "hollows-ceiling",
+      "category": "textures",
+      "regions": [
+        "hollows"
+      ],
+      "status": "source",
+      "format": "Painted albedo / StandardMaterial3D candidate",
+      "scene": null,
+      "models": [],
+      "aliases": [],
+      "source": "art/textures/painted-batch2-v1/hollows/hollows-ceiling.png",
+      "thumbnail": "art/textures/painted-batch2-v1/hollows/hollows-ceiling.png",
+      "thumbnail_role": "Unmodified paint, seams not certified",
+      "manifest": "art/source/painted-batch2-v1/generation.json",
+      "review": "art/concepts/painted-batch2-v1/inspector.html",
+      "approval": "Batch commissioned; individual art and live integration review remain.",
+      "action": "keep_2d",
+      "priority": 40,
+      "notes": "#350 Batch 2. 512px mipmapped import. Claude jointly repairs seams/base-variant borders and assigns full-face UVs; no live binding. See docs/painted-surfaces-batch2.md."
+    },
+    {
+      "id": "painted.batch2.hollows-floor",
+      "name": "hollows-floor",
+      "category": "textures",
+      "regions": [
+        "hollows"
+      ],
+      "status": "source",
+      "format": "Painted albedo / StandardMaterial3D candidate",
+      "scene": null,
+      "models": [],
+      "aliases": [],
+      "source": "art/textures/painted-batch2-v1/hollows/hollows-floor.png",
+      "thumbnail": "art/textures/painted-batch2-v1/hollows/hollows-floor.png",
+      "thumbnail_role": "Unmodified paint, seams not certified",
+      "manifest": "art/source/painted-batch2-v1/generation.json",
+      "review": "art/concepts/painted-batch2-v1/inspector.html",
+      "approval": "Batch commissioned; individual art and live integration review remain.",
+      "action": "keep_2d",
+      "priority": 40,
+      "notes": "#350 Batch 2. 512px mipmapped import. Claude jointly repairs seams/base-variant borders and assigns full-face UVs; no live binding. See docs/painted-surfaces-batch2.md."
+    },
+    {
+      "id": "painted.batch2.hollows-wall",
+      "name": "hollows-wall",
+      "category": "textures",
+      "regions": [
+        "hollows"
+      ],
+      "status": "source",
+      "format": "Painted albedo / StandardMaterial3D candidate",
+      "scene": null,
+      "models": [],
+      "aliases": [],
+      "source": "art/textures/painted-batch2-v1/hollows/hollows-wall.png",
+      "thumbnail": "art/textures/painted-batch2-v1/hollows/hollows-wall.png",
+      "thumbnail_role": "Unmodified paint, seams not certified",
+      "manifest": "art/source/painted-batch2-v1/generation.json",
+      "review": "art/concepts/painted-batch2-v1/inspector.html",
+      "approval": "Batch commissioned; individual art and live integration review remain.",
+      "action": "keep_2d",
+      "priority": 40,
+      "notes": "#350 Batch 2. 512px mipmapped import. Claude jointly repairs seams/base-variant borders and assigns full-face UVs; no live binding. See docs/painted-surfaces-batch2.md."
     },
     {
       "id": "painted.batch1.jail-ceiling",
@@ -1996,6 +2216,116 @@
       "action": "keep_2d",
       "priority": 40,
       "notes": "#350 Batch 1. 512px mipmapped import. Claude jointly repairs seams/base-variant borders and assigns full-face UVs; no live binding. See docs/painted-surfaces-batch1.md."
+    },
+    {
+      "id": "painted.batch2.reservoir-ceiling",
+      "name": "reservoir-ceiling",
+      "category": "textures",
+      "regions": [
+        "reservoir"
+      ],
+      "status": "source",
+      "format": "Painted albedo / StandardMaterial3D candidate",
+      "scene": null,
+      "models": [],
+      "aliases": [],
+      "source": "art/textures/painted-batch2-v1/reservoir/reservoir-ceiling.png",
+      "thumbnail": "art/textures/painted-batch2-v1/reservoir/reservoir-ceiling.png",
+      "thumbnail_role": "Unmodified paint, seams not certified",
+      "manifest": "art/source/painted-batch2-v1/generation.json",
+      "review": "art/concepts/painted-batch2-v1/inspector.html",
+      "approval": "Batch commissioned; individual art and live integration review remain.",
+      "action": "keep_2d",
+      "priority": 40,
+      "notes": "#350 Batch 2. 512px mipmapped import. Claude jointly repairs seams/base-variant borders and assigns full-face UVs; no live binding. See docs/painted-surfaces-batch2.md."
+    },
+    {
+      "id": "painted.batch2.reservoir-floor",
+      "name": "reservoir-floor",
+      "category": "textures",
+      "regions": [
+        "reservoir"
+      ],
+      "status": "source",
+      "format": "Painted albedo / StandardMaterial3D candidate",
+      "scene": null,
+      "models": [],
+      "aliases": [],
+      "source": "art/textures/painted-batch2-v1/reservoir/reservoir-floor.png",
+      "thumbnail": "art/textures/painted-batch2-v1/reservoir/reservoir-floor.png",
+      "thumbnail_role": "Unmodified paint, seams not certified",
+      "manifest": "art/source/painted-batch2-v1/generation.json",
+      "review": "art/concepts/painted-batch2-v1/inspector.html",
+      "approval": "Batch commissioned; individual art and live integration review remain.",
+      "action": "keep_2d",
+      "priority": 40,
+      "notes": "#350 Batch 2. 512px mipmapped import. Claude jointly repairs seams/base-variant borders and assigns full-face UVs; no live binding. See docs/painted-surfaces-batch2.md."
+    },
+    {
+      "id": "painted.batch2.reservoir-wall",
+      "name": "reservoir-wall",
+      "category": "textures",
+      "regions": [
+        "reservoir"
+      ],
+      "status": "source",
+      "format": "Painted albedo / StandardMaterial3D candidate",
+      "scene": null,
+      "models": [],
+      "aliases": [],
+      "source": "art/textures/painted-batch2-v1/reservoir/reservoir-wall.png",
+      "thumbnail": "art/textures/painted-batch2-v1/reservoir/reservoir-wall.png",
+      "thumbnail_role": "Unmodified paint, seams not certified",
+      "manifest": "art/source/painted-batch2-v1/generation.json",
+      "review": "art/concepts/painted-batch2-v1/inspector.html",
+      "approval": "Batch commissioned; individual art and live integration review remain.",
+      "action": "keep_2d",
+      "priority": 40,
+      "notes": "#350 Batch 2. 512px mipmapped import. Claude jointly repairs seams/base-variant borders and assigns full-face UVs; no live binding. See docs/painted-surfaces-batch2.md."
+    },
+    {
+      "id": "painted.batch2.water-deep",
+      "name": "water-deep",
+      "category": "textures",
+      "regions": [
+        "water"
+      ],
+      "status": "source",
+      "format": "Painted albedo / static and existing-water-shader candidates",
+      "scene": null,
+      "models": [],
+      "aliases": [],
+      "source": "art/textures/painted-batch2-v1/water/water-deep.png",
+      "thumbnail": "art/textures/painted-batch2-v1/water/water-deep.png",
+      "thumbnail_role": "Unmodified paint, seams not certified",
+      "manifest": "art/source/painted-batch2-v1/generation.json",
+      "review": "art/concepts/painted-batch2-v1/inspector.html",
+      "approval": "Batch commissioned; individual art and live integration review remain.",
+      "action": "keep_2d",
+      "priority": 40,
+      "notes": "#350 Batch 2. 512px mipmapped import. Claude jointly repairs seams/base-variant borders and assigns full-face UVs; no live binding. See docs/painted-surfaces-batch2.md."
+    },
+    {
+      "id": "painted.batch2.water-shallow",
+      "name": "water-shallow",
+      "category": "textures",
+      "regions": [
+        "water"
+      ],
+      "status": "source",
+      "format": "Painted albedo / static and existing-water-shader candidates",
+      "scene": null,
+      "models": [],
+      "aliases": [],
+      "source": "art/textures/painted-batch2-v1/water/water-shallow.png",
+      "thumbnail": "art/textures/painted-batch2-v1/water/water-shallow.png",
+      "thumbnail_role": "Unmodified paint, seams not certified",
+      "manifest": "art/source/painted-batch2-v1/generation.json",
+      "review": "art/concepts/painted-batch2-v1/inspector.html",
+      "approval": "Batch commissioned; individual art and live integration review remain.",
+      "action": "keep_2d",
+      "priority": 40,
+      "notes": "#350 Batch 2. 512px mipmapped import. Claude jointly repairs seams/base-variant borders and assigns full-face UVs; no live binding. See docs/painted-surfaces-batch2.md."
     },
     {
       "id": "jail.execution.sharp-v2.11-blood-gutter",
@@ -21824,6 +22154,84 @@
       "retention": "Keep until curated reconciliation."
     },
     {
+      "id": "concepts/painted-batch2-v1",
+      "name": "Painted batch2",
+      "category": "concepts",
+      "regions": [
+        "Shared / review"
+      ],
+      "status": "review",
+      "format": "Library",
+      "scene": null,
+      "models": [],
+      "aliases": [],
+      "thumbnail": null,
+      "thumbnail_role": "Library sample",
+      "source": null,
+      "review": "art/concepts/painted-batch2-v1/inspector.html",
+      "manifest": null,
+      "files": 2,
+      "bytes": 23514,
+      "action": "none",
+      "priority": 100,
+      "notes": "Browse the existing kit; a reference scan does not establish approval or obsolescence.",
+      "evidence": [],
+      "approval": "See selected concepts and provenance in the linked kit.",
+      "retention": "Keep until curated reconciliation."
+    },
+    {
+      "id": "source/painted-batch2-v1",
+      "name": "Painted batch2",
+      "category": "source",
+      "regions": [
+        "Shared / review"
+      ],
+      "status": "source",
+      "format": "Library",
+      "scene": null,
+      "models": [],
+      "aliases": [],
+      "thumbnail": null,
+      "thumbnail_role": "Library sample",
+      "source": "art/source/painted-batch2-v1",
+      "review": null,
+      "manifest": "art/source/painted-batch2-v1/generation.json",
+      "files": 3,
+      "bytes": 26613,
+      "action": "none",
+      "priority": 100,
+      "notes": "Retained production inputs.",
+      "evidence": [],
+      "approval": "See selected concepts and provenance in the linked kit.",
+      "retention": "Keep until curated reconciliation."
+    },
+    {
+      "id": "textures/painted-batch2-v1",
+      "name": "Painted batch2",
+      "category": "textures",
+      "regions": [
+        "Shared / review"
+      ],
+      "status": "review",
+      "format": "Library",
+      "scene": null,
+      "models": [],
+      "aliases": [],
+      "thumbnail": "art/textures/painted-batch2-v1/city/city-ceiling.png",
+      "thumbnail_role": "Library sample",
+      "source": null,
+      "review": null,
+      "manifest": null,
+      "files": 47,
+      "bytes": 40691441,
+      "action": "none",
+      "priority": 100,
+      "notes": "Browse the existing kit; a reference scan does not establish approval or obsolescence.",
+      "evidence": [],
+      "approval": "See selected concepts and provenance in the linked kit.",
+      "retention": "Keep until curated reconciliation."
+    },
+    {
       "id": "materials/painted-grain-v1",
       "name": "Painted grain",
       "category": "materials",
@@ -24796,8 +25204,8 @@
     }
   ],
   "summary": {
-    "tracked_art_files": 9125,
-    "tracked_art_bytes": 1753994781,
+    "tracked_art_files": 9177,
+    "tracked_art_bytes": 1794736349,
     "world_scene_files": 556,
     "scene_objects_after_aliases": 485,
     "status_counts": {
@@ -24806,8 +25214,8 @@
       "current_2d": 27,
       "current_3d": 271,
       "current_art": 72,
-      "review": 319,
-      "source": 114
+      "review": 321,
+      "source": 130
     },
     "conversion_queue": 33,
     "tracked_3d_exports": 388

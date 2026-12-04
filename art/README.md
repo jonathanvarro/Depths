@@ -18,6 +18,7 @@ sources, superseded comparisons and material needing review have separate views.
 - [Painted surfaces Batch 1: Mines, Jail, Fortress and Execution ceiling](concepts/painted-batch1-v1/inspector.html)
 - [City roof and waterworks valve/culvert source paintings](concepts/regional-architecture-v1/inspector.html)
 - [Climbing spike, Bottled Echo, Gravewax and Execution blood materials](concepts/supplies-blood-v1/inspector.html)
+- [Painted Batch 2: Hollows, Galleries, Reservoir, City and water](concepts/painted-batch2-v1/inspector.html)
 
 Existing game paths remain authoritative. An old version number does not mean
 the asset is unused: sprite fallbacks, state variants, masters and build inputs
