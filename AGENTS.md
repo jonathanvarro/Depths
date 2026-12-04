@@ -216,6 +216,16 @@ Templates > Download and Install; already installed on the owner's PC).
   designs H03–H06 (First losses, the donor reveal, the lasting Sanctuary gift).
   Built: `scripts/past_city.gd` (gift, one-attempt missions, chapters), areas
   `past_breach`/`past_clinic`; check `tools/past_city_check.gd`. H05–H06 not built.
+- #348 adds four original source paintings in `art/source/surveyors-builders-v1`:
+  Surveyors’ climb before/after securing a rope, Hob and Wenna builder concepts.
+  Whole transparent three-quarter subjects; built-in prompts/immutable hashes
+  and secured-state edit lineage retained. Gallery:
+  `art/concepts/surveyors-builders-v1/inspector.html`; handoff:
+  `docs/surveyors-climb-and-builders.md`. Owner source review remains. Author
+  one climb foundation plus rope; paintings are not registered state meshes.
+  Builders need rigged production if walking/following, not frozen-pose sculpts.
+  Appearances/proportions are proposals. No live rules, models, portraits,
+  placement or saves changed. Claude coordinates later conversion after review.
 
 - **Approved story, 2026-12-02:** `docs/approved-relic-story.md` is the current
   narrative handoff (#305/#122); it supersedes conflicting earlier portal/relic

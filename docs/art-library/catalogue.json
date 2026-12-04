@@ -23652,6 +23652,58 @@
       "retention": "Keep until curated reconciliation."
     },
     {
+      "id": "concepts/surveyors-builders-v1",
+      "name": "Surveyors builders",
+      "category": "concepts",
+      "regions": [
+        "Shared / review"
+      ],
+      "status": "review",
+      "format": "Library",
+      "scene": null,
+      "models": [],
+      "aliases": [],
+      "thumbnail": null,
+      "thumbnail_role": "Library sample",
+      "source": null,
+      "review": "art/concepts/surveyors-builders-v1/inspector.html",
+      "manifest": null,
+      "files": 2,
+      "bytes": 10519,
+      "action": "none",
+      "priority": 100,
+      "notes": "Browse the existing kit; a reference scan does not establish approval or obsolescence.",
+      "evidence": [],
+      "approval": "See selected concepts and provenance in the linked kit.",
+      "retention": "Keep until curated reconciliation."
+    },
+    {
+      "id": "source/surveyors-builders-v1",
+      "name": "Surveyors builders",
+      "category": "source",
+      "regions": [
+        "Shared / review"
+      ],
+      "status": "source",
+      "format": "Library",
+      "scene": null,
+      "models": [],
+      "aliases": [],
+      "thumbnail": "art/source/surveyors-builders-v1/hob.png",
+      "thumbnail_role": "Library sample",
+      "source": "art/source/surveyors-builders-v1",
+      "review": null,
+      "manifest": "art/source/surveyors-builders-v1/generation.json",
+      "files": 7,
+      "bytes": 8217329,
+      "action": "none",
+      "priority": 100,
+      "notes": "Retained production inputs.",
+      "evidence": [],
+      "approval": "See selected concepts and provenance in the linked kit.",
+      "retention": "Keep until curated reconciliation."
+    },
+    {
       "id": "title/title-v1",
       "name": "Title",
       "category": "title",
@@ -24402,8 +24454,8 @@
     }
   ],
   "summary": {
-    "tracked_art_files": 9073,
-    "tracked_art_bytes": 1710530680,
+    "tracked_art_files": 9082,
+    "tracked_art_bytes": 1718758528,
     "world_scene_files": 556,
     "scene_objects_after_aliases": 485,
     "status_counts": {
@@ -24412,8 +24464,8 @@
       "current_2d": 27,
       "current_3d": 271,
       "current_art": 72,
-      "review": 316,
-      "source": 100
+      "review": 317,
+      "source": 101
     },
     "conversion_queue": 33,
     "tracked_3d_exports": 388
