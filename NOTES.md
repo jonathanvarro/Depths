@@ -17,6 +17,15 @@ Format:
 
 ---
 
+## 2026-12-03 – Claude (parking: past city state and ChatGPT art list, #305/#352)
+- Parking note (owner is out of usage). Past city state:
+  - Built: crossing, chapter 1 (errand), chapter 2 (H03, H04), chapter 3's H05–H06 (donor reveal). Gifts, one-attempt missions, rule B. Check: `tools/past_city_check.gd`.
+  - Designed, not built: H07 `docs/past-city-the-limit.md`, waiting on five owner decisions (pulse text-only, Keeper name/ancestry, the three choices, harsh abandon, the "connections" count).
+  - Endings outline: `docs/story-endings-outline.md`.
+- Open names: Father [name] (the game says "the clinic's people") and the Keeper.
+- ChatGPT art list: `docs/past-city-art-laundry-list.md` (people P1–P7, props R1–R6, map states M2–M3), GitHub issue #357.
+- Not playtested by hand: chapters 2–3. A save made on the Square doesn't reopen the city map on load (walk into the archway).
+
 ## 2026-12-03 – Claude (H07 "The limit" designed, #305/#122)
 - Did: the owner asked to "Design H07". `docs/past-city-the-limit.md` (proposal, nothing built):
   - The pulse: connected basins go cold and warm together; gifted heroes feel it (text only, no penalty).

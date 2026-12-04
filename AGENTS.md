@@ -207,6 +207,9 @@ Templates > Download and Install; already installed on the owner's PC).
   wing (`past_rear_wing`, the ledger, Decimus, the coerced donor) and H06 (small flow vs
   amplified renewal). Check `tools/past_city_check.gd`. H07 onward not built.
 
+- **Past city art laundry list (2026-12-03, #357):** `docs/past-city-art-laundry-list.md`,
+  people, props and map states for chapters 1–3, for ChatGPT. Keeper/H07 art waits.
+
 - **H07 "The limit" (proposal, 2026-12-03):** `docs/past-city-the-limit.md`: the pulse,
   the Keepers' instrument and chamber, a second count (connections). Not built.
 
