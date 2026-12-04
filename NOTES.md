@@ -13,6 +13,16 @@ Format:
 
 ---
 
+## 2026-12-03 – Claude (H07 "The limit" designed, #305/#122)
+- Did: the owner asked to "Design H07". `docs/past-city-the-limit.md` (proposal, nothing built):
+  - The pulse: connected basins go cold and warm together; gifted heroes feel it (text only, no penalty).
+  - The Keeper (name open) asks for help. Mission `past_watch`: the boundary instrument (connections, not donors, wake the god) and the Keepers' own renewal chamber.
+  - Choice: cut a connection / move the patients / make the Keepers give up their chamber. Abandoned or beaten: the Keepers cut a site themselves, harshly.
+  - A second count, connections (awakening), kept separate from renewals (donors); faction standings in words. Chapter 4 (siege) starts after it.
+  - Five decisions for the owner at the end. The Keeper's ancestry is left open (the story doc now separates the dark-elf founders from the Keepers).
+- Next: owner's decisions, then build.
+- Watch out: other sessions' uncommitted files were left out.
+
 ## 2026-12-03 – Claude (donor reveal built, H05–H06, #305/#122)
 - Did: built `docs/past-city-donor-reveal.md` with the owner's approval (section "Built" there).
   - H05 "Behind the Sanctuary" (area `past_rear_wing`, package `past_rolls`): Decimus on the rolls, the coerced donor (Brennus if rescued in H03, else Gaius), the ledger counting the party's own renewals, a blood-starved noble. Choices: free (Court hostile), expose (the clinic's people), buy release (100 gold), promise the breach.

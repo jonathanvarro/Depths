@@ -207,6 +207,9 @@ Templates > Download and Install; already installed on the owner's PC).
   wing (`past_rear_wing`, the ledger, Decimus, the coerced donor) and H06 (small flow vs
   amplified renewal). Check `tools/past_city_check.gd`. H07 onward not built.
 
+- **H07 "The limit" (proposal, 2026-12-03):** `docs/past-city-the-limit.md`: the pulse,
+  the Keepers' instrument and chamber, a second count (connections). Not built.
+
 - **Story endings outline (2026-12-03):** `docs/story-endings-outline.md`. Endings come
   from mission outcomes, relic use and a few decisive acts; candidates include the
   owner's last descent to the sleeping god. Story missions in the past are one

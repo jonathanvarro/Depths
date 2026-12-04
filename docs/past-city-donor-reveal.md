@@ -153,6 +153,7 @@ game says "the clinic's people" for now.
   whichever choice the party makes. Later effects of the count and of the Court's
   stance (H08/H09, Decimus's fate) are recorded, not used yet.
 - Check: `tools/past_city_check.gd` (81 passes).
+- Next: [H07, the limit](past-city-the-limit.md) (proposal).
 
 ## Decisions for the owner
 
