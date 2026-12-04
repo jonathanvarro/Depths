@@ -1,5 +1,10 @@
 # Sharper Jail / Execution Halls sources (#339)
 
+Follow-up: [supply icons and periodic blood materials](supplies-and-execution-blood-art.md)
+adds two surface edits and opaque seamless-repeat ShaderMaterials. The original
+masters here remain unchanged; raw PNG edits alone still have edge mismatches.
+Use the supplied materials for repeats. Arena placement remains held.
+
 [Open the sixteen-piece gallery](../art/concepts/jail-execution-sharp-v2/inspector.html).
 The built-in image_gen tool painted six character revisions, five modular props,
 two opaque albedo candidates and three alpha decals. Original PNG bytes, exact

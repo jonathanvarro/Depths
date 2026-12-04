@@ -785,36 +785,6 @@
     "retention": "Keep source, state variants and build inputs; alias does not authorize deletion."
   },
   {
-    "id": "enemies/tutorial-v1/starved-rat/scene",
-    "name": "Starved rat",
-    "category": "enemies",
-    "regions": [
-      "Shared / review"
-    ],
-    "status": "current_2d",
-    "format": "2D",
-    "scene": "art/enemies/tutorial-v1/starved-rat/scene.tscn",
-    "models": [],
-    "aliases": [],
-    "manifest": null,
-    "thumbnail": "art/enemies/tutorial-v1/starved-rat/attack.png",
-    "thumbnail_role": "Painting / texture reference",
-    "source": null,
-    "approval": "Current binding is not a separate concept approval",
-    "action": "review",
-    "priority": 90,
-    "notes": "",
-    "evidence": [
-      "data/enemies/starved_rat.tres"
-    ],
-    "active_paths": [
-      "art/enemies/tutorial-v1/starved-rat/scene.tscn"
-    ],
-    "binding_state": "canonical_referenced",
-    "dynamic_evidence": [],
-    "retention": "Keep source, state variants and build inputs; alias does not authorize deletion."
-  },
-  {
     "id": "props/fortress-v1/trophies",
     "name": "Trophies",
     "category": "props",

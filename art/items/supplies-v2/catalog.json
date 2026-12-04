@@ -1,0 +1,143 @@
+{
+  "items": [
+    {
+      "id": "climbing_spike",
+      "name": "Climbing spike",
+      "kind": "item",
+      "resource": "data/items/climbing_spike.tres",
+      "prompt": "Use case: stylized-concept. Asset type: original painted inventory item source for Depths, a dark grounded dungeon crawler. Exactly ONE whole uncropped object in one three-quarter view, centered with generous transparent margins. Genuine transparent alpha background. Match worn hand-painted fantasy inventory art, crisp material planes and readable silhouette for a 64px icon, deliberate broad colour shapes, muted earthy materials, soft neutral even illumination. No background, scenery, ground, cast shadow, frame, pedestal, person, scale figure, text, watermark, extra object, flame, glow, smoke, particles or magic effects. Keep attached cords simple and solid. Subject: one sturdy forged-iron climbing piton with a thick wedge tapering to a single pointed tip, a flattened battered hammering head with a large closed oval eye. One short thick ochre rope loop is threaded through that eye and bound in a simple compact knot, resting tightly against the piton, no loose length or fringe. Place the iron wedge on a diagonal lower-left tip to upper-right head, make the metal dominant and the eye clearly visible. Worn blue-grey iron, restrained old rust in recesses and bright rubbed hammer marks. Not a miner's pick, spear, blade or nail collection.",
+      "generated_path": "C:/Users/jonat/.codex/generated_images/01a14858-bf41-7241-a1a3-335ffc204971/exec-f804afc1-72ed-4096-9652-7de02503861c.png",
+      "source": "art/source/supplies-blood-v1/climbing_spike.png",
+      "sha256": "4f6e1556636737470032b93edda8157c11f54a94518b0c345066c7be059d5ee5",
+      "image_size": [
+        1536,
+        1024
+      ],
+      "nonvisual_sha256": "320f0b08be9a0caf7f744970b6da7f0e3a61d48bece6b66a2ff7b2dc6f0f3a20",
+      "previous_icon": "res://art/items/field-kit-v1/miners-pick.png",
+      "icon": "res://art/items/supplies-v2/climbing_spike.png",
+      "compact_icon": "res://art/items/supplies-v2/compact64/climbing_spike.png",
+      "transforms": {
+        "128": {
+          "source_bounds": [
+            156,
+            18,
+            1390,
+            1005
+          ],
+          "scale": 0.09076175040518639,
+          "offset": [
+            8,
+            19
+          ]
+        },
+        "64": {
+          "source_bounds": [
+            156,
+            18,
+            1390,
+            1005
+          ],
+          "scale": 0.04538087520259319,
+          "offset": [
+            4,
+            9
+          ]
+        }
+      }
+    },
+    {
+      "id": "bottled_echo",
+      "name": "Bottled Echo",
+      "kind": "item",
+      "resource": "data/items/bottled_echo.tres",
+      "prompt": "Use case: stylized-concept. Asset type: original painted inventory item source for Depths, a dark grounded dungeon crawler. Exactly ONE whole uncropped object in one three-quarter view, centered with generous transparent margins. Genuine transparent alpha background. Match worn hand-painted fantasy inventory art, crisp material planes and readable silhouette for a 64px icon, deliberate broad colour shapes, muted earthy materials, soft neutral even illumination. No background, scenery, ground, cast shadow, frame, pedestal, person, scale figure, text, watermark, extra object, flame, glow, smoke, particles or magic effects. Keep attached cords simple and solid. Subject: one stoppered stoneware throwing flask that holds a roar. Distinctive broad flattened pear-shaped body, short narrow neck with pronounced lip, a heavy dark cork sealed with a dull tarnished brass collar. Chipped smoky teal-grey ceramic glaze over buff clay, large simple irregular unglazed clay crescent at lower right, subtle shallow concentric incised rings around shoulder suggesting vibration without text or symbols. Stout and portable, recognizable at small size. No separate cup, potion fluid, floating sound lines, face, ear motif, luminous cracks or ornate metal filigree. Closed flask, ceramic body opaque.",
+      "generated_path": "C:/Users/jonat/.codex/generated_images/01a14858-bf41-7241-a1a3-335ffc204971/exec-ccf78f08-af79-4efd-b467-701684df82b0.png",
+      "source": "art/source/supplies-blood-v1/bottled_echo.png",
+      "sha256": "6074e42f6b39c722dfffd0155e97e533d1e6d8e241bae904f844dc36f437dd0d",
+      "image_size": [
+        1312,
+        1199
+      ],
+      "nonvisual_sha256": "865e973ec8365cb7e56c475e17f996185b54126b2f0b74374e38b59e292a021a",
+      "previous_icon": "res://art/items/brews-v1/brew-flask.png",
+      "icon": "res://art/items/supplies-v2/bottled_echo.png",
+      "compact_icon": "res://art/items/supplies-v2/compact64/bottled_echo.png",
+      "transforms": {
+        "128": {
+          "source_bounds": [
+            232,
+            29,
+            1064,
+            1178
+          ],
+          "scale": 0.09747606614447346,
+          "offset": [
+            23,
+            8
+          ]
+        },
+        "64": {
+          "source_bounds": [
+            232,
+            29,
+            1064,
+            1178
+          ],
+          "scale": 0.04873803307223673,
+          "offset": [
+            11,
+            4
+          ]
+        }
+      }
+    },
+    {
+      "id": "gravewax",
+      "name": "Gravewax",
+      "kind": "item",
+      "resource": "data/items/gravewax.tres",
+      "prompt": "Use case: stylized-concept. Asset type: original painted inventory item source for Depths, a dark grounded dungeon crawler. Exactly ONE whole uncropped object in one three-quarter view, centered with generous transparent margins. Genuine transparent alpha background. Match worn hand-painted fantasy inventory art, crisp material planes and readable silhouette for a 64px icon, deliberate broad colour shapes, muted earthy materials, soft neutral even illumination. No background, scenery, ground, cast shadow, frame, pedestal, person, scale figure, text, watermark, extra object, flame, glow, smoke, particles or magic effects. Keep attached cords simple and solid. Subject: one thick palm-sized rectangular cake of cold grey gravewax sitting in its own folded dirty buff waxed-paper wrapper, wrapper tightly hugging the lower half as one assembled supply. Upper wax half exposed, blunt irregular pressed ridges and a single scooped thumb-sized bite of wax removed at one corner, a few subtle soot flecks. Pale stone-grey wax contrasts with warmer ochre paper. Broad clear squat silhouette, no candle wick, flame, skull, bone, body, wounds, vial, separate loose pieces or cord. This is wax for sealing a wound, not soap packaging, food or a candle.",
+      "generated_path": "C:/Users/jonat/.codex/generated_images/01a14858-bf41-7241-a1a3-335ffc204971/exec-17e031e6-2910-448d-980a-acaf830abeeb.png",
+      "source": "art/source/supplies-blood-v1/gravewax.png",
+      "sha256": "21ad65d1e3fbb914b2e772d158d7b29d70d0086870a4a0836532b8d1c6bac22e",
+      "image_size": [
+        1536,
+        1024
+      ],
+      "nonvisual_sha256": "7c983dbb21759c30954342735c03d02d522c7c2ee651ef051ec74c14ab4f6122",
+      "previous_icon": "res://art/items/prayers-v1/votive_candle.png",
+      "icon": "res://art/items/supplies-v2/gravewax.png",
+      "compact_icon": "res://art/items/supplies-v2/compact64/gravewax.png",
+      "transforms": {
+        "128": {
+          "source_bounds": [
+            197,
+            66,
+            1315,
+            945
+          ],
+          "scale": 0.1001788908765653,
+          "offset": [
+            8,
+            20
+          ]
+        },
+        "64": {
+          "source_bounds": [
+            197,
+            66,
+            1315,
+            945
+          ],
+          "scale": 0.05008944543828265,
+          "offset": [
+            4,
+            10
+          ]
+        }
+      }
+    }
+  ],
+  "contract": "128 and direct64, 64 colours maximum, hard alpha, 8/4px padding. Nonvisual resources byte-normalized hash retained."
+}

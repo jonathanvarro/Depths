@@ -1,0 +1,102 @@
+{
+  "native": {
+    "captures": [
+      "pack-climbing_spike-1278.png",
+      "loot-climbing_spike-1278.png",
+      "merchant-climbing_spike-1278.png",
+      "pack-bottled_echo-1278.png",
+      "loot-bottled_echo-1278.png",
+      "merchant-bottled_echo-1278.png",
+      "pack-gravewax-1278.png",
+      "loot-gravewax-1278.png",
+      "merchant-gravewax-1278.png",
+      "pack-climbing_spike-844.png",
+      "loot-climbing_spike-844.png",
+      "merchant-climbing_spike-844.png",
+      "pack-bottled_echo-844.png",
+      "loot-bottled_echo-844.png",
+      "merchant-bottled_echo-844.png",
+      "pack-gravewax-844.png",
+      "loot-gravewax-844.png",
+      "merchant-gravewax-844.png",
+      "blood-wall-repeat.png",
+      "blood-floor-repeat.png",
+      "lit-material-corner.png"
+    ],
+    "checks": 71,
+    "failures": [],
+    "physical_iPhone": false,
+    "renderer": "mobile"
+  },
+  "headless": {
+    "captures": [],
+    "checks": 42,
+    "failures": [],
+    "physical_iPhone": false,
+    "renderer": "mobile"
+  },
+  "browser": {
+    "checks": 10,
+    "errors": [],
+    "headless": true,
+    "owner_profile_used": false
+  },
+  "wall_boundary": {
+    "boundary_probes": [
+      {
+        "axis": 1,
+        "epsilon": 1.52587890625e-05,
+        "max_rgb_difference": 0.00392158329486847,
+        "raw_max_rgb_difference": 0.168627452105284
+      },
+      {
+        "axis": 2,
+        "epsilon": 1.52587890625e-05,
+        "max_rgb_difference": 0.00392158329486847,
+        "raw_max_rgb_difference": 0.329411767423153
+      }
+    ],
+    "join_rgb_sum": [
+      0.113682076334953,
+      0.269341915845871
+    ],
+    "ordinary_rgb_sum": [
+      0.103394083678722,
+      0.0923388078808784
+    ]
+  },
+  "floor_boundary": {
+    "boundary_probes": [
+      {
+        "axis": 1,
+        "epsilon": 1.52587890625e-05,
+        "max_rgb_difference": 0.00392157025635242,
+        "raw_max_rgb_difference": 0.133333332836628
+      },
+      {
+        "axis": 2,
+        "epsilon": 1.52587890625e-05,
+        "max_rgb_difference": 0.00392157025635242,
+        "raw_max_rgb_difference": 0.180392157286406
+      }
+    ],
+    "join_rgb_sum": [
+      0.0706890076398849,
+      0.0627233535051346
+    ],
+    "ordinary_rgb_sum": [
+      0.0720420330762863,
+      0.0619745030999184
+    ]
+  },
+  "launcher": {
+    "private_desktop": "DepthsCheck_d9e27bd0a80741ca9d21680ae1f67144",
+    "exit_code": 0,
+    "timed_out": false,
+    "test_was_foreground": false,
+    "foreground_unchanged": true,
+    "elapsed_seconds": 3.015
+  },
+  "new_art_approval": "pending",
+  "physical_iPhone": false
+}

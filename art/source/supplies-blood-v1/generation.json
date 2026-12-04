@@ -1,0 +1,100 @@
+{
+  "method": "built-in image_gen",
+  "date": "2026-12-02",
+  "assets": [
+    {
+      "id": "climbing_spike",
+      "name": "Climbing spike",
+      "kind": "item",
+      "resource": "data/items/climbing_spike.tres",
+      "prompt": "Use case: stylized-concept. Asset type: original painted inventory item source for Depths, a dark grounded dungeon crawler. Exactly ONE whole uncropped object in one three-quarter view, centered with generous transparent margins. Genuine transparent alpha background. Match worn hand-painted fantasy inventory art, crisp material planes and readable silhouette for a 64px icon, deliberate broad colour shapes, muted earthy materials, soft neutral even illumination. No background, scenery, ground, cast shadow, frame, pedestal, person, scale figure, text, watermark, extra object, flame, glow, smoke, particles or magic effects. Keep attached cords simple and solid. Subject: one sturdy forged-iron climbing piton with a thick wedge tapering to a single pointed tip, a flattened battered hammering head with a large closed oval eye. One short thick ochre rope loop is threaded through that eye and bound in a simple compact knot, resting tightly against the piton, no loose length or fringe. Place the iron wedge on a diagonal lower-left tip to upper-right head, make the metal dominant and the eye clearly visible. Worn blue-grey iron, restrained old rust in recesses and bright rubbed hammer marks. Not a miner's pick, spear, blade or nail collection.",
+      "generated_path": "C:/Users/jonat/.codex/generated_images/01a14858-bf41-7241-a1a3-335ffc204971/exec-f804afc1-72ed-4096-9652-7de02503861c.png",
+      "source": "art/source/supplies-blood-v1/climbing_spike.png",
+      "sha256": "4f6e1556636737470032b93edda8157c11f54a94518b0c345066c7be059d5ee5",
+      "image_size": [
+        1536,
+        1024
+      ],
+      "nonvisual_sha256": "320f0b08be9a0caf7f744970b6da7f0e3a61d48bece6b66a2ff7b2dc6f0f3a20",
+      "previous_icon": "res://art/items/field-kit-v1/miners-pick.png"
+    },
+    {
+      "id": "bottled_echo",
+      "name": "Bottled Echo",
+      "kind": "item",
+      "resource": "data/items/bottled_echo.tres",
+      "prompt": "Use case: stylized-concept. Asset type: original painted inventory item source for Depths, a dark grounded dungeon crawler. Exactly ONE whole uncropped object in one three-quarter view, centered with generous transparent margins. Genuine transparent alpha background. Match worn hand-painted fantasy inventory art, crisp material planes and readable silhouette for a 64px icon, deliberate broad colour shapes, muted earthy materials, soft neutral even illumination. No background, scenery, ground, cast shadow, frame, pedestal, person, scale figure, text, watermark, extra object, flame, glow, smoke, particles or magic effects. Keep attached cords simple and solid. Subject: one stoppered stoneware throwing flask that holds a roar. Distinctive broad flattened pear-shaped body, short narrow neck with pronounced lip, a heavy dark cork sealed with a dull tarnished brass collar. Chipped smoky teal-grey ceramic glaze over buff clay, large simple irregular unglazed clay crescent at lower right, subtle shallow concentric incised rings around shoulder suggesting vibration without text or symbols. Stout and portable, recognizable at small size. No separate cup, potion fluid, floating sound lines, face, ear motif, luminous cracks or ornate metal filigree. Closed flask, ceramic body opaque.",
+      "generated_path": "C:/Users/jonat/.codex/generated_images/01a14858-bf41-7241-a1a3-335ffc204971/exec-ccf78f08-af79-4efd-b467-701684df82b0.png",
+      "source": "art/source/supplies-blood-v1/bottled_echo.png",
+      "sha256": "6074e42f6b39c722dfffd0155e97e533d1e6d8e241bae904f844dc36f437dd0d",
+      "image_size": [
+        1312,
+        1199
+      ],
+      "nonvisual_sha256": "865e973ec8365cb7e56c475e17f996185b54126b2f0b74374e38b59e292a021a",
+      "previous_icon": "res://art/items/brews-v1/brew-flask.png"
+    },
+    {
+      "id": "gravewax",
+      "name": "Gravewax",
+      "kind": "item",
+      "resource": "data/items/gravewax.tres",
+      "prompt": "Use case: stylized-concept. Asset type: original painted inventory item source for Depths, a dark grounded dungeon crawler. Exactly ONE whole uncropped object in one three-quarter view, centered with generous transparent margins. Genuine transparent alpha background. Match worn hand-painted fantasy inventory art, crisp material planes and readable silhouette for a 64px icon, deliberate broad colour shapes, muted earthy materials, soft neutral even illumination. No background, scenery, ground, cast shadow, frame, pedestal, person, scale figure, text, watermark, extra object, flame, glow, smoke, particles or magic effects. Keep attached cords simple and solid. Subject: one thick palm-sized rectangular cake of cold grey gravewax sitting in its own folded dirty buff waxed-paper wrapper, wrapper tightly hugging the lower half as one assembled supply. Upper wax half exposed, blunt irregular pressed ridges and a single scooped thumb-sized bite of wax removed at one corner, a few subtle soot flecks. Pale stone-grey wax contrasts with warmer ochre paper. Broad clear squat silhouette, no candle wick, flame, skull, bone, body, wounds, vial, separate loose pieces or cord. This is wax for sealing a wound, not soap packaging, food or a candle.",
+      "generated_path": "C:/Users/jonat/.codex/generated_images/01a14858-bf41-7241-a1a3-335ffc204971/exec-17e031e6-2910-448d-980a-acaf830abeeb.png",
+      "source": "art/source/supplies-blood-v1/gravewax.png",
+      "sha256": "21ad65d1e3fbb914b2e772d158d7b29d70d0086870a4a0836532b8d1c6bac22e",
+      "image_size": [
+        1536,
+        1024
+      ],
+      "nonvisual_sha256": "7c983dbb21759c30954342735c03d02d522c7c2ee651ef051ec74c14ab4f6122",
+      "previous_icon": "res://art/items/prayers-v1/votive_candle.png"
+    },
+    {
+      "id": "blood-wall",
+      "name": "Blood-stained masonry wall",
+      "kind": "surface",
+      "reference": "art/source/jail-execution-sharp-v2/12-stained-masonry.png",
+      "prompt": "Use case: precise-object-edit. Rework this approved blood-heavy Execution Halls ALBEDO wall texture specifically for clean seamless repetition. Preserve its cold charcoal-grey coarse prison stone, chipped blocks, layered substantial dark burgundy and oxidised brown blood, long downward drips and severe gritty hand-painted look. Recompose the masonry into four horizontal courses of large uneven rectangular stones; arrange opposing edges so stone courses, vertical joints and staining match EXACTLY left-to-right and top-to-bottom. Treat it as one PERIODIC texture; stones and stains crossing any edge must continue naturally at the opposite edge. No border, seam, vignette, central feature or repeated obvious motif. Mortar widths and block heights consistent at boundaries. Orthographic straight-on square fully opaque full-bleed texture, evenly illuminated pigment only. No perspective, room scene, relief cast shadows, shine, gore objects, people, text or labels. Blood must remain plentiful and visible, not merely a few tiny splatters. Do not reduce the blood intensity of the reference.",
+      "generated_path": "C:/Users/jonat/.codex/generated_images/01a14858-bf41-7241-a1a3-335ffc204971/exec-ecd5cc48-583c-4dbd-99ef-cdb4eff8e8e2.png",
+      "source": "art/source/supplies-blood-v1/blood-wall.png",
+      "sha256": "8b11d2d2dc3d72975eb4a9ec6f5fcbe76ba2471b352a92ad90bb46244b60478d",
+      "reference_sha256": "2cc2f45a475a455948405f3ece9089b490beedcd28e7b432be12a56442092bbd",
+      "image_size": [
+        1254,
+        1254
+      ],
+      "raw_edge_mae_512": {
+        "left_right": 10.978515625,
+        "top_bottom": 16.854166666666668
+      }
+    },
+    {
+      "id": "blood-floor",
+      "name": "Blood-stained flagstone floor",
+      "kind": "surface",
+      "reference": "art/source/jail-execution-sharp-v2/13-stained-flagstones.png",
+      "prompt": "Use case: precise-object-edit. Rework this approved blood-heavy Execution Halls ALBEDO flagstone texture specifically for clean seamless repetition. Preserve cold worn grey broad flagstones, extensive dark oxblood soaked patches, deep burgundy and brown dragged/scuffed smears, gritty painted pores and chips. Correct the boundary topology so every stone outline, mortar joint and stain crossing an outer edge continues at precisely the opposite edge in position, shape and colour. One PERIODIC tile, square, fully opaque edge to edge. Large irregular interlocking broad slabs, narrow joints, no regular checker pattern; avoid unique centered pool or stripes that make repeats obvious. Top-down flat orthographic surface, neutral even light, pigment only. No scene, perspective, raised tile slab, bevel border, vignette, liquid reflections, directional cast shadows, body parts, objects, text, symbols or labels. Retain substantial blood coverage; do not clean the floor.",
+      "generated_path": "C:/Users/jonat/.codex/generated_images/01a14858-bf41-7241-a1a3-335ffc204971/exec-91e67486-03d3-4349-a822-0414676b8adf.png",
+      "source": "art/source/supplies-blood-v1/blood-floor.png",
+      "sha256": "a381522fa0af4fe7a2c43d1c44d621c7d7ff99bfaf2cace077b1fae6adac841c",
+      "reference_sha256": "fd0358044fe3aabd678cb7d693ea623c5eddfdba379d1a5999adb5177f2f1080",
+      "image_size": [
+        1254,
+        1254
+      ],
+      "raw_edge_mae_512": {
+        "left_right": 8.580078125,
+        "top_bottom": 10.714192708333334
+      }
+    }
+  ],
+  "native_review_exports": {
+    "art/concepts/supplies-blood-v1/blood-floor-repeat.png": "fbb60bdb64535ae16fa46298ebbbd4995f09ef9505a5c99438a480fe64204f6e",
+    "art/concepts/supplies-blood-v1/blood-wall-repeat.png": "8776d4b7b130d6e293ff49f330472237203da36aa9be5a6848ef7001fe104e14",
+    "art/concepts/supplies-blood-v1/lit-material-corner.png": "25b4269fe14c9c03c9a74ae06e44e526442e6dc10cd9f8e08ab5feae9d75b54a",
+    "art/concepts/supplies-blood-v1/loot-gravewax-844.png": "21269d4e6c34b931c5ebb303381e39525c740bae08bd9a892875c716c7123ccb",
+    "art/concepts/supplies-blood-v1/merchant-bottled_echo-844.png": "a382182404489ee2a39a1904b1bc2c8c6df5d0ef5f637a789bfb813e3e7c8aa0",
+    "art/concepts/supplies-blood-v1/pack-climbing_spike-844.png": "5fff2338a2f84928490d8c14a413e64327a42f8ddc1674f3010e6cffadc460f3"
+  }
+}

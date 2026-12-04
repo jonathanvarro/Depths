@@ -684,6 +684,50 @@
       "action": "none",
       "notes": "Converted to 3D (Claude, 2026-12-02): local TripoSG shape, painting-sampled vertex colour. Wall-foot culvert mouth in Galleries rooms only (1 m deep would crowd a corridor). Looks only: no passage, dig or blockage rule. docs/buried-city-props-3d.md",
       "approval": "Source painting approved; 3D model awaits owner review (2026-12-02)"
+    },
+    {
+      "id": "execution.material.blood-wall",
+      "name": "Execution blood wall material",
+      "category": "textures",
+      "regions": [
+        "Execution Halls"
+      ],
+      "status": "review",
+      "format": "Opaque periodic ShaderMaterial",
+      "scene": null,
+      "models": [],
+      "aliases": [],
+      "source": "art/source/supplies-blood-v1/blood-wall.png",
+      "thumbnail": "art/textures/execution-blood-v1/blood-wall.png",
+      "thumbnail_role": "Raw paint reference; use periodic material for seamless repetition",
+      "review": "art/concepts/supplies-blood-v1/inspector.html",
+      "manifest": "art/source/supplies-blood-v1/generation.json",
+      "approval": "Owner requested blood surface seam work; new paint/material review remains.",
+      "action": "keep_2d",
+      "priority": 45,
+      "notes": "Material: art/textures/execution-blood-v1/blood-wall.tres. Four filtered samples, shared periodic include, opaque. Raw PNG alone is not seamless. Native Mobile checked; physical iPhone remains. Unbound while arena composition is held. Original #339 masters retained. See docs/supplies-and-execution-blood-art.md."
+    },
+    {
+      "id": "execution.material.blood-floor",
+      "name": "Execution blood floor material",
+      "category": "textures",
+      "regions": [
+        "Execution Halls"
+      ],
+      "status": "review",
+      "format": "Opaque periodic ShaderMaterial",
+      "scene": null,
+      "models": [],
+      "aliases": [],
+      "source": "art/source/supplies-blood-v1/blood-floor.png",
+      "thumbnail": "art/textures/execution-blood-v1/blood-floor.png",
+      "thumbnail_role": "Raw paint reference; use periodic material for seamless repetition",
+      "review": "art/concepts/supplies-blood-v1/inspector.html",
+      "manifest": "art/source/supplies-blood-v1/generation.json",
+      "approval": "Owner requested blood surface seam work; new paint/material review remains.",
+      "action": "keep_2d",
+      "priority": 45,
+      "notes": "Material: art/textures/execution-blood-v1/blood-floor.tres. Four filtered samples, shared periodic include, opaque. Raw PNG alone is not seamless. Native Mobile checked; physical iPhone remains. Unbound while arena composition is held. Original #339 masters retained. See docs/supplies-and-execution-blood-art.md."
     }
   ],
   "concepts": [

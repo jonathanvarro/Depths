@@ -671,6 +671,7 @@
       "priority": 31,
       "notes": "Converted to 3D (Claude, 2026-12-02): local TripoSG shape, painting-sampled vertex colour. Heap filling the 2 m passage (1.14 m tall). Live as the Buried City theme's blocked_scene (\"Fallen stone\"); cleared blockages still show nothing. docs/buried-city-props-3d.md",
       "evidence": [
+        "data/events/quest_past_defenders.tres",
         "themes/buried-city.tres"
       ],
       "active_paths": [
@@ -1411,6 +1412,7 @@
       "notes": "Converted to 3D (Claude, 2026-12-02): local TripoSG shape, painting-sampled vertex colour. Wall-foot piece in Galleries rooms (galleries.gd ROOM_WALL_PIECES). Looks only; the sluice and flow gate remain the working machinery. docs/buried-city-props-3d.md",
       "evidence": [
         "data/events/quest_keepers_controls.tres",
+        "data/events/quest_past_junction.tres",
         "scripts/galleries.gd"
       ],
       "active_paths": [
@@ -6375,15 +6377,13 @@
       "regions": [
         "Goblin Fortress"
       ],
-      "status": "current_3d",
+      "status": "review",
       "format": "3D",
       "scene": "art/enemies/fortress-goblins-3d-v1/fortress-archer.tscn",
       "models": [
         "art/enemies/fortress-goblins-3d-v1/fortress-archer.glb"
       ],
-      "aliases": [
-        "art/enemies/campaign-v1/archer/scene.tscn"
-      ],
+      "aliases": [],
       "manifest": "art/enemies/fortress-goblins-3d-v1/catalog.json",
       "thumbnail": null,
       "thumbnail_role": "",
@@ -6391,20 +6391,12 @@
       "approval": "Current binding is not a separate concept approval",
       "action": "none",
       "priority": 90,
-      "notes": "Already has a model binding. The retained sprite is required when enemy_models is off; it is not a missing conversion or obsolete artwork.",
-      "evidence": [
-        "data/enemies/goblin_archer.tres"
-      ],
-      "active_paths": [
-        "art/enemies/campaign-v1/archer/scene.tscn",
-        "art/enemies/fortress-goblins-3d-v1/fortress-archer.tscn"
-      ],
-      "binding_state": "canonical_referenced",
+      "notes": "No resolved production path in this static scan. Dynamic references and library/test use require review.",
+      "evidence": [],
+      "active_paths": [],
+      "binding_state": "unresolved",
       "dynamic_evidence": [],
-      "retention": "Keep source, state variants and build inputs; alias does not authorize deletion.",
-      "fallback_models": [
-        "art/enemies/fortress-goblins-3d-v1/fortress-archer.tscn"
-      ]
+      "retention": "Keep source, state variants and build inputs; alias does not authorize deletion."
     },
     {
       "id": "features/stone-stairs-v1/fortress-down",
@@ -6471,15 +6463,13 @@
       "regions": [
         "Goblin Fortress"
       ],
-      "status": "current_3d",
+      "status": "review",
       "format": "3D",
       "scene": "art/enemies/fortress-goblins-3d-v1/fortress-goblin.tscn",
       "models": [
         "art/enemies/fortress-goblins-3d-v1/fortress-goblin.glb"
       ],
-      "aliases": [
-        "art/enemies/cave-simple-v1/goblin/scene.tscn"
-      ],
+      "aliases": [],
       "manifest": "art/enemies/fortress-goblins-3d-v1/catalog.json",
       "thumbnail": null,
       "thumbnail_role": "",
@@ -6487,20 +6477,12 @@
       "approval": "Current binding is not a separate concept approval",
       "action": "none",
       "priority": 90,
-      "notes": "Already has a model binding. The retained sprite is required when enemy_models is off; it is not a missing conversion or obsolete artwork.",
-      "evidence": [
-        "data/enemies/goblin.tres"
-      ],
-      "active_paths": [
-        "art/enemies/cave-simple-v1/goblin/scene.tscn",
-        "art/enemies/fortress-goblins-3d-v1/fortress-goblin.tscn"
-      ],
-      "binding_state": "canonical_referenced",
+      "notes": "No resolved production path in this static scan. Dynamic references and library/test use require review.",
+      "evidence": [],
+      "active_paths": [],
+      "binding_state": "unresolved",
       "dynamic_evidence": [],
-      "retention": "Keep source, state variants and build inputs; alias does not authorize deletion.",
-      "fallback_models": [
-        "art/enemies/fortress-goblins-3d-v1/fortress-goblin.tscn"
-      ]
+      "retention": "Keep source, state variants and build inputs; alias does not authorize deletion."
     },
     {
       "id": "enemies/fortress-goblins-3d-v1/fortress-guard",
@@ -6509,15 +6491,13 @@
       "regions": [
         "Goblin Fortress"
       ],
-      "status": "current_3d",
+      "status": "review",
       "format": "3D",
       "scene": "art/enemies/fortress-goblins-3d-v1/fortress-guard.tscn",
       "models": [
         "art/enemies/fortress-goblins-3d-v1/fortress-guard.glb"
       ],
-      "aliases": [
-        "art/enemies/campaign-v1/guard/scene.tscn"
-      ],
+      "aliases": [],
       "manifest": "art/enemies/fortress-goblins-3d-v1/catalog.json",
       "thumbnail": null,
       "thumbnail_role": "",
@@ -6525,20 +6505,12 @@
       "approval": "Current binding is not a separate concept approval",
       "action": "none",
       "priority": 90,
-      "notes": "Already has a model binding. The retained sprite is required when enemy_models is off; it is not a missing conversion or obsolete artwork.",
-      "evidence": [
-        "data/enemies/goblin_guard.tres"
-      ],
-      "active_paths": [
-        "art/enemies/campaign-v1/guard/scene.tscn",
-        "art/enemies/fortress-goblins-3d-v1/fortress-guard.tscn"
-      ],
-      "binding_state": "canonical_referenced",
+      "notes": "No resolved production path in this static scan. Dynamic references and library/test use require review.",
+      "evidence": [],
+      "active_paths": [],
+      "binding_state": "unresolved",
       "dynamic_evidence": [],
-      "retention": "Keep source, state variants and build inputs; alias does not authorize deletion.",
-      "fallback_models": [
-        "art/enemies/fortress-goblins-3d-v1/fortress-guard.tscn"
-      ]
+      "retention": "Keep source, state variants and build inputs; alias does not authorize deletion."
     },
     {
       "id": "features/stone-stairs-v1/fortress-up",
@@ -7055,6 +7027,44 @@
       "retention": "Keep source, state variants and build inputs; alias does not authorize deletion."
     },
     {
+      "id": "enemies/remake-v1/goblin/goblin",
+      "name": "Goblin",
+      "category": "enemies",
+      "regions": [
+        "Shared / review"
+      ],
+      "status": "current_3d",
+      "format": "3D",
+      "scene": "art/enemies/remake-v1/goblin/goblin.tscn",
+      "models": [
+        "art/enemies/remake-v1/goblin/goblin.glb"
+      ],
+      "aliases": [
+        "art/enemies/cave-simple-v1/goblin/scene.tscn"
+      ],
+      "manifest": "art/enemies/remake-v1/goblin/catalog.json",
+      "thumbnail": null,
+      "thumbnail_role": "",
+      "source": null,
+      "approval": "Current binding is not a separate concept approval",
+      "action": "none",
+      "priority": 90,
+      "notes": "Already has a model binding. The retained sprite is required when enemy_models is off; it is not a missing conversion or obsolete artwork.",
+      "evidence": [
+        "data/enemies/goblin.tres"
+      ],
+      "active_paths": [
+        "art/enemies/cave-simple-v1/goblin/scene.tscn",
+        "art/enemies/remake-v1/goblin/goblin.tscn"
+      ],
+      "binding_state": "canonical_referenced",
+      "dynamic_evidence": [],
+      "retention": "Keep source, state variants and build inputs; alias does not authorize deletion.",
+      "fallback_models": [
+        "art/enemies/remake-v1/goblin/goblin.tscn"
+      ]
+    },
+    {
       "id": "enemies/combat-roster-3d-v1/goblin-archer",
       "name": "Goblin archer",
       "category": "enemies",
@@ -7081,6 +7091,44 @@
       "binding_state": "unresolved",
       "dynamic_evidence": [],
       "retention": "Keep source, state variants and build inputs; alias does not authorize deletion."
+    },
+    {
+      "id": "enemies/remake-v1/goblin-archer/goblin-archer",
+      "name": "Goblin archer",
+      "category": "enemies",
+      "regions": [
+        "Shared / review"
+      ],
+      "status": "current_3d",
+      "format": "3D",
+      "scene": "art/enemies/remake-v1/goblin-archer/goblin-archer.tscn",
+      "models": [
+        "art/enemies/remake-v1/goblin-archer/goblin-archer.glb"
+      ],
+      "aliases": [
+        "art/enemies/campaign-v1/archer/scene.tscn"
+      ],
+      "manifest": "art/enemies/remake-v1/goblin-archer/catalog.json",
+      "thumbnail": null,
+      "thumbnail_role": "",
+      "source": null,
+      "approval": "Current binding is not a separate concept approval",
+      "action": "none",
+      "priority": 90,
+      "notes": "Already has a model binding. The retained sprite is required when enemy_models is off; it is not a missing conversion or obsolete artwork.",
+      "evidence": [
+        "data/enemies/goblin_archer.tres"
+      ],
+      "active_paths": [
+        "art/enemies/campaign-v1/archer/scene.tscn",
+        "art/enemies/remake-v1/goblin-archer/goblin-archer.tscn"
+      ],
+      "binding_state": "canonical_referenced",
+      "dynamic_evidence": [],
+      "retention": "Keep source, state variants and build inputs; alias does not authorize deletion.",
+      "fallback_models": [
+        "art/enemies/remake-v1/goblin-archer/goblin-archer.tscn"
+      ]
     },
     {
       "id": "dressing/cave-v2/goblin-banner",
@@ -7288,16 +7336,44 @@
       "regions": [
         "Shared / review"
       ],
-      "status": "current_3d",
+      "status": "review",
       "format": "3D",
       "scene": "art/enemies/combat-roster-3d-v1/goblin-drummer.tscn",
       "models": [
         "art/enemies/combat-roster-3d-v1/goblin-drummer.glb"
       ],
+      "aliases": [],
+      "manifest": "art/enemies/combat-roster-3d-v1/catalog.json",
+      "thumbnail": null,
+      "thumbnail_role": "",
+      "source": null,
+      "approval": "Current binding is not a separate concept approval",
+      "action": "none",
+      "priority": 90,
+      "notes": "No resolved production path in this static scan. Dynamic references and library/test use require review.",
+      "evidence": [],
+      "active_paths": [],
+      "binding_state": "unresolved",
+      "dynamic_evidence": [],
+      "retention": "Keep source, state variants and build inputs; alias does not authorize deletion."
+    },
+    {
+      "id": "enemies/remake-v1/goblin-drummer/goblin-drummer",
+      "name": "Goblin drummer",
+      "category": "enemies",
+      "regions": [
+        "Shared / review"
+      ],
+      "status": "current_3d",
+      "format": "3D",
+      "scene": "art/enemies/remake-v1/goblin-drummer/goblin-drummer.tscn",
+      "models": [
+        "art/enemies/remake-v1/goblin-drummer/goblin-drummer.glb"
+      ],
       "aliases": [
         "art/enemies/campaign-v1/drummer/scene.tscn"
       ],
-      "manifest": "art/enemies/combat-roster-3d-v1/catalog.json",
+      "manifest": "art/enemies/remake-v1/goblin-drummer/catalog.json",
       "thumbnail": null,
       "thumbnail_role": "",
       "source": null,
@@ -7310,13 +7386,13 @@
       ],
       "active_paths": [
         "art/enemies/campaign-v1/drummer/scene.tscn",
-        "art/enemies/combat-roster-3d-v1/goblin-drummer.tscn"
+        "art/enemies/remake-v1/goblin-drummer/goblin-drummer.tscn"
       ],
       "binding_state": "canonical_referenced",
       "dynamic_evidence": [],
       "retention": "Keep source, state variants and build inputs; alias does not authorize deletion.",
       "fallback_models": [
-        "art/enemies/combat-roster-3d-v1/goblin-drummer.tscn"
+        "art/enemies/remake-v1/goblin-drummer/goblin-drummer.tscn"
       ]
     },
     {
@@ -7346,6 +7422,44 @@
       "binding_state": "unresolved",
       "dynamic_evidence": [],
       "retention": "Keep source, state variants and build inputs; alias does not authorize deletion."
+    },
+    {
+      "id": "enemies/remake-v1/goblin-guard/goblin-guard",
+      "name": "Goblin guard",
+      "category": "enemies",
+      "regions": [
+        "Shared / review"
+      ],
+      "status": "current_3d",
+      "format": "3D",
+      "scene": "art/enemies/remake-v1/goblin-guard/goblin-guard.tscn",
+      "models": [
+        "art/enemies/remake-v1/goblin-guard/goblin-guard.glb"
+      ],
+      "aliases": [
+        "art/enemies/campaign-v1/guard/scene.tscn"
+      ],
+      "manifest": "art/enemies/remake-v1/goblin-guard/catalog.json",
+      "thumbnail": null,
+      "thumbnail_role": "",
+      "source": null,
+      "approval": "Current binding is not a separate concept approval",
+      "action": "none",
+      "priority": 90,
+      "notes": "Already has a model binding. The retained sprite is required when enemy_models is off; it is not a missing conversion or obsolete artwork.",
+      "evidence": [
+        "data/enemies/goblin_guard.tres"
+      ],
+      "active_paths": [
+        "art/enemies/campaign-v1/guard/scene.tscn",
+        "art/enemies/remake-v1/goblin-guard/goblin-guard.tscn"
+      ],
+      "binding_state": "canonical_referenced",
+      "dynamic_evidence": [],
+      "retention": "Keep source, state variants and build inputs; alias does not authorize deletion.",
+      "fallback_models": [
+        "art/enemies/remake-v1/goblin-guard/goblin-guard.tscn"
+      ]
     },
     {
       "id": "dressing/cave-v2/goblin-hide",
@@ -7808,14 +7922,13 @@
       "regions": [
         "Shared / review"
       ],
-      "status": "current_3d",
+      "status": "review",
       "format": "3D",
       "scene": "art/enemies/creatures-predatory-v3/great-rat.tscn",
       "models": [
         "art/enemies/creatures-predatory-v3/great-rat.glb"
       ],
       "aliases": [
-        "art/enemies/campaign-v1/great-rat/scene.tscn",
         "art/enemies/creatures-predatory-v3/whisker.tscn"
       ],
       "manifest": "art/enemies/creatures-predatory-v3/catalog.json",
@@ -7825,23 +7938,12 @@
       "approval": "Current binding is not a separate concept approval",
       "action": "none",
       "priority": 90,
-      "notes": "Already has a model binding. The retained sprite is required when enemy_models is off; it is not a missing conversion or obsolete artwork.",
-      "evidence": [
-        "art/enemies/creatures-predatory-v3/whisker.tscn",
-        "data/enemies/great_rat.tres",
-        "scripts/elites.gd"
-      ],
-      "active_paths": [
-        "art/enemies/campaign-v1/great-rat/scene.tscn",
-        "art/enemies/creatures-predatory-v3/great-rat.tscn",
-        "art/enemies/creatures-predatory-v3/whisker.tscn"
-      ],
-      "binding_state": "canonical_referenced",
+      "notes": "No resolved production path in this static scan. Dynamic references and library/test use require review.",
+      "evidence": [],
+      "active_paths": [],
+      "binding_state": "unresolved",
       "dynamic_evidence": [],
-      "retention": "Keep source, state variants and build inputs; alias does not authorize deletion.",
-      "fallback_models": [
-        "art/enemies/creatures-predatory-v3/great-rat.tscn"
-      ]
+      "retention": "Keep source, state variants and build inputs; alias does not authorize deletion."
     },
     {
       "id": "enemies/creatures-refined-v2/great-rat",
@@ -7872,6 +7974,44 @@
       "binding_state": "unresolved",
       "dynamic_evidence": [],
       "retention": "Keep source, state variants and build inputs; alias does not authorize deletion."
+    },
+    {
+      "id": "enemies/remake-v1/great-rat/great-rat",
+      "name": "Great rat",
+      "category": "enemies",
+      "regions": [
+        "Shared / review"
+      ],
+      "status": "current_3d",
+      "format": "3D",
+      "scene": "art/enemies/remake-v1/great-rat/great-rat.tscn",
+      "models": [
+        "art/enemies/remake-v1/great-rat/great-rat.glb"
+      ],
+      "aliases": [
+        "art/enemies/campaign-v1/great-rat/scene.tscn"
+      ],
+      "manifest": "art/enemies/remake-v1/great-rat/catalog.json",
+      "thumbnail": null,
+      "thumbnail_role": "",
+      "source": null,
+      "approval": "Current binding is not a separate concept approval",
+      "action": "none",
+      "priority": 90,
+      "notes": "Already has a model binding. The retained sprite is required when enemy_models is off; it is not a missing conversion or obsolete artwork.",
+      "evidence": [
+        "data/enemies/great_rat.tres"
+      ],
+      "active_paths": [
+        "art/enemies/campaign-v1/great-rat/scene.tscn",
+        "art/enemies/remake-v1/great-rat/great-rat.tscn"
+      ],
+      "binding_state": "canonical_referenced",
+      "dynamic_evidence": [],
+      "retention": "Keep source, state variants and build inputs; alias does not authorize deletion.",
+      "fallback_models": [
+        "art/enemies/remake-v1/great-rat/great-rat.tscn"
+      ]
     },
     {
       "id": "enemies/named-leaders-v1/gristle",
@@ -11086,6 +11226,38 @@
       "retention": "Keep source, state variants and build inputs; alias does not authorize deletion."
     },
     {
+      "id": "enemies/remake-v1/old-whisker/old-whisker",
+      "name": "Old whisker",
+      "category": "enemies",
+      "regions": [
+        "Shared / review"
+      ],
+      "status": "current_3d",
+      "format": "3D",
+      "scene": "art/enemies/remake-v1/old-whisker/old-whisker.tscn",
+      "models": [
+        "art/enemies/remake-v1/old-whisker/old-whisker.glb"
+      ],
+      "aliases": [],
+      "manifest": "art/enemies/remake-v1/old-whisker/catalog.json",
+      "thumbnail": null,
+      "thumbnail_role": "",
+      "source": null,
+      "approval": "Current binding is not a separate concept approval",
+      "action": "none",
+      "priority": 90,
+      "notes": "",
+      "evidence": [
+        "scripts/elites.gd"
+      ],
+      "active_paths": [
+        "art/enemies/remake-v1/old-whisker/old-whisker.tscn"
+      ],
+      "binding_state": "canonical_referenced",
+      "dynamic_evidence": [],
+      "retention": "Keep source, state variants and build inputs; alias does not authorize deletion."
+    },
+    {
       "id": "dressing/mine-refined-v2/old-workings",
       "name": "Old workings",
       "category": "dressing",
@@ -11859,8 +12031,8 @@
       "dynamic_evidence": [],
       "retention": "Keep source, state variants and build inputs; alias does not authorize deletion.",
       "fallback_models": [
-        "art/enemies/creatures-predatory-v3/rat.tscn",
-        "art/enemies/damp-creatures-v1/pale-newt.tscn"
+        "art/enemies/damp-creatures-v1/pale-newt.tscn",
+        "art/enemies/remake-v1/rat/rat.tscn"
       ]
     },
     {
@@ -11896,7 +12068,7 @@
       "regions": [
         "Shared / review"
       ],
-      "status": "current_3d",
+      "status": "review",
       "format": "3D",
       "scene": "art/enemies/creatures-predatory-v3/rat.tscn",
       "models": [
@@ -11910,15 +12082,10 @@
       "approval": "Current binding is not a separate concept approval",
       "action": "none",
       "priority": 90,
-      "notes": "",
-      "evidence": [
-        "data/enemies/rat.tres",
-        "scripts/mine_life.gd"
-      ],
-      "active_paths": [
-        "art/enemies/creatures-predatory-v3/rat.tscn"
-      ],
-      "binding_state": "canonical_referenced",
+      "notes": "No resolved production path in this static scan. Dynamic references and library/test use require review.",
+      "evidence": [],
+      "active_paths": [],
+      "binding_state": "unresolved",
       "dynamic_evidence": [],
       "retention": "Keep source, state variants and build inputs; alias does not authorize deletion."
     },
@@ -11947,6 +12114,39 @@
       "evidence": [],
       "active_paths": [],
       "binding_state": "unresolved",
+      "dynamic_evidence": [],
+      "retention": "Keep source, state variants and build inputs; alias does not authorize deletion."
+    },
+    {
+      "id": "enemies/remake-v1/rat/rat",
+      "name": "Rat",
+      "category": "enemies",
+      "regions": [
+        "Shared / review"
+      ],
+      "status": "current_3d",
+      "format": "3D",
+      "scene": "art/enemies/remake-v1/rat/rat.tscn",
+      "models": [
+        "art/enemies/remake-v1/rat/rat.glb"
+      ],
+      "aliases": [],
+      "manifest": "art/enemies/remake-v1/rat/catalog.json",
+      "thumbnail": null,
+      "thumbnail_role": "",
+      "source": null,
+      "approval": "Current binding is not a separate concept approval",
+      "action": "none",
+      "priority": 90,
+      "notes": "",
+      "evidence": [
+        "data/enemies/rat.tres",
+        "scripts/mine_life.gd"
+      ],
+      "active_paths": [
+        "art/enemies/remake-v1/rat/rat.tscn"
+      ],
+      "binding_state": "canonical_referenced",
       "dynamic_evidence": [],
       "retention": "Keep source, state variants and build inputs; alias does not authorize deletion."
     },
@@ -13113,6 +13313,7 @@
       "priority": 90,
       "notes": "",
       "evidence": [
+        "data/events/quest_past_donor.tres",
         "scripts/jail_dressing.gd"
       ],
       "active_paths": [
@@ -14381,34 +14582,42 @@
       "retention": "Keep source, state variants and build inputs; alias does not authorize deletion."
     },
     {
-      "id": "enemies/tutorial-v1/starved-rat/scene",
+      "id": "enemies/remake-v1/starved-rat/starved-rat",
       "name": "Starved rat",
       "category": "enemies",
       "regions": [
         "Shared / review"
       ],
-      "status": "current_2d",
-      "format": "2D",
-      "scene": "art/enemies/tutorial-v1/starved-rat/scene.tscn",
-      "models": [],
-      "aliases": [],
-      "manifest": null,
-      "thumbnail": "art/enemies/tutorial-v1/starved-rat/attack.png",
-      "thumbnail_role": "Painting / texture reference",
+      "status": "current_3d",
+      "format": "3D",
+      "scene": "art/enemies/remake-v1/starved-rat/starved-rat.tscn",
+      "models": [
+        "art/enemies/remake-v1/starved-rat/starved-rat.glb"
+      ],
+      "aliases": [
+        "art/enemies/tutorial-v1/starved-rat/scene.tscn"
+      ],
+      "manifest": "art/enemies/remake-v1/starved-rat/catalog.json",
+      "thumbnail": null,
+      "thumbnail_role": "",
       "source": null,
       "approval": "Current binding is not a separate concept approval",
-      "action": "review",
+      "action": "none",
       "priority": 90,
-      "notes": "",
+      "notes": "Already has a model binding. The retained sprite is required when enemy_models is off; it is not a missing conversion or obsolete artwork.",
       "evidence": [
         "data/enemies/starved_rat.tres"
       ],
       "active_paths": [
+        "art/enemies/remake-v1/starved-rat/starved-rat.tscn",
         "art/enemies/tutorial-v1/starved-rat/scene.tscn"
       ],
       "binding_state": "canonical_referenced",
       "dynamic_evidence": [],
-      "retention": "Keep source, state variants and build inputs; alias does not authorize deletion."
+      "retention": "Keep source, state variants and build inputs; alias does not authorize deletion.",
+      "fallback_models": [
+        "art/enemies/remake-v1/starved-rat/starved-rat.tscn"
+      ]
     },
     {
       "id": "camp/overlook-v1/sites/stash",
@@ -14731,6 +14940,7 @@
       "priority": 90,
       "notes": "",
       "evidence": [
+        "data/events/quest_past_rolls.tres",
         "scripts/jail_dressing.gd"
       ],
       "active_paths": [
@@ -16004,6 +16214,7 @@
       "priority": 90,
       "notes": "",
       "evidence": [
+        "data/events/quest_past_ledger.tres",
         "data/events/quest_undercroft_ledgers.tres",
         "scripts/puzzle_props.gd"
       ],
@@ -16930,7 +17141,6 @@
       "evidence": [
         "art/items/brews-v1/catalog.json",
         "art/items/brews-v1/compose.gd",
-        "data/items/bottled_echo.tres",
         "data/items/brew_caustic.tres",
         "data/items/brew_frenzy.tres",
         "data/items/brew_restorative.tres",
@@ -17832,6 +18042,32 @@
         "scripts/quest_log.gd",
         "scripts/settings_screen.gd"
       ],
+      "approval": "See selected concepts and provenance in the linked kit.",
+      "retention": "Keep until curated reconciliation."
+    },
+    {
+      "id": "source/creature-remake-v1",
+      "name": "Creature remake",
+      "category": "source",
+      "regions": [
+        "Shared / review"
+      ],
+      "status": "source",
+      "format": "Library",
+      "scene": null,
+      "models": [],
+      "aliases": [],
+      "thumbnail": "art/source/creature-remake-v1/gate-captain/body-back.png",
+      "thumbnail_role": "Library sample",
+      "source": "art/source/creature-remake-v1",
+      "review": null,
+      "manifest": "art/source/creature-remake-v1/gate-captain/generation.json",
+      "files": 87,
+      "bytes": 110553313,
+      "action": "none",
+      "priority": 100,
+      "notes": "Retained production inputs.",
+      "evidence": [],
       "approval": "See selected concepts and provenance in the linked kit.",
       "retention": "Keep until curated reconciliation."
     },
@@ -18896,13 +19132,13 @@
       "scene": null,
       "models": [],
       "aliases": [],
-      "thumbnail": "art/textures/execution-blood-v1/decal-drag.png",
+      "thumbnail": "art/textures/execution-blood-v1/blood-floor.png",
       "thumbnail_role": "Library sample",
       "source": null,
       "review": null,
       "manifest": null,
-      "files": 18,
-      "bytes": 6134971,
+      "files": 31,
+      "bytes": 7195609,
       "action": "none",
       "priority": 100,
       "notes": "Browse the existing kit; a reference scan does not establish approval or obsolescence.",
@@ -18912,6 +19148,58 @@
         "art/textures/execution-blood-v1/vault-ceiling.tres",
         "themes/execution-halls.tres"
       ],
+      "approval": "See selected concepts and provenance in the linked kit.",
+      "retention": "Keep until curated reconciliation."
+    },
+    {
+      "id": "concepts/executioner-back-v1",
+      "name": "Executioner back",
+      "category": "concepts",
+      "regions": [
+        "Shared / review"
+      ],
+      "status": "review",
+      "format": "Library",
+      "scene": null,
+      "models": [],
+      "aliases": [],
+      "thumbnail": null,
+      "thumbnail_role": "Library sample",
+      "source": null,
+      "review": "art/concepts/executioner-back-v1/inspector.html",
+      "manifest": null,
+      "files": 2,
+      "bytes": 5495,
+      "action": "none",
+      "priority": 100,
+      "notes": "Browse the existing kit; a reference scan does not establish approval or obsolescence.",
+      "evidence": [],
+      "approval": "See selected concepts and provenance in the linked kit.",
+      "retention": "Keep until curated reconciliation."
+    },
+    {
+      "id": "source/executioner-back-v1",
+      "name": "Executioner back",
+      "category": "source",
+      "regions": [
+        "Shared / review"
+      ],
+      "status": "source",
+      "format": "Library",
+      "scene": null,
+      "models": [],
+      "aliases": [],
+      "thumbnail": "art/source/executioner-back-v1/executioner-back.png",
+      "thumbnail_role": "Library sample",
+      "source": "art/source/executioner-back-v1",
+      "review": null,
+      "manifest": "art/source/executioner-back-v1/generation.json",
+      "files": 4,
+      "bytes": 2384340,
+      "action": "none",
+      "priority": 100,
+      "notes": "Retained production inputs.",
+      "evidence": [],
       "approval": "See selected concepts and provenance in the linked kit.",
       "retention": "Keep until curated reconciliation."
     },
@@ -19085,7 +19373,6 @@
         "data/gear/wool_cape.tres",
         "data/items/antidote.tres",
         "data/items/calming_herbs.tres",
-        "data/items/climbing_spike.tres",
         "data/items/holy_water.tres",
         "data/items/pick.tres",
         "data/items/spade.tres"
@@ -19527,6 +19814,240 @@
       "retention": "Keep until curated reconciliation."
     },
     {
+      "id": "concepts/gate-captain-remake-v1",
+      "name": "Gate captain remake",
+      "category": "concepts",
+      "regions": [
+        "Shared / review"
+      ],
+      "status": "review",
+      "format": "Library",
+      "scene": null,
+      "models": [],
+      "aliases": [],
+      "thumbnail": null,
+      "thumbnail_role": "Library sample",
+      "source": null,
+      "review": "art/concepts/gate-captain-remake-v1/inspector.html",
+      "manifest": null,
+      "files": 3,
+      "bytes": 9521,
+      "action": "none",
+      "priority": 100,
+      "notes": "Browse the existing kit; a reference scan does not establish approval or obsolescence.",
+      "evidence": [],
+      "approval": "See selected concepts and provenance in the linked kit.",
+      "retention": "Keep until curated reconciliation."
+    },
+    {
+      "id": "concepts/goblin-archer-remake-v1",
+      "name": "Goblin archer remake",
+      "category": "concepts",
+      "regions": [
+        "Shared / review"
+      ],
+      "status": "review",
+      "format": "Library",
+      "scene": null,
+      "models": [],
+      "aliases": [],
+      "thumbnail": null,
+      "thumbnail_role": "Library sample",
+      "source": null,
+      "review": "art/concepts/goblin-archer-remake-v1/inspector.html",
+      "manifest": null,
+      "files": 3,
+      "bytes": 8056,
+      "action": "none",
+      "priority": 100,
+      "notes": "Browse the existing kit; a reference scan does not establish approval or obsolescence.",
+      "evidence": [],
+      "approval": "See selected concepts and provenance in the linked kit.",
+      "retention": "Keep until curated reconciliation."
+    },
+    {
+      "id": "concepts/goblin-brute-remake-v1",
+      "name": "Goblin brute remake",
+      "category": "concepts",
+      "regions": [
+        "Shared / review"
+      ],
+      "status": "review",
+      "format": "Library",
+      "scene": null,
+      "models": [],
+      "aliases": [],
+      "thumbnail": null,
+      "thumbnail_role": "Library sample",
+      "source": null,
+      "review": "art/concepts/goblin-brute-remake-v1/inspector.html",
+      "manifest": null,
+      "files": 3,
+      "bytes": 8436,
+      "action": "none",
+      "priority": 100,
+      "notes": "Browse the existing kit; a reference scan does not establish approval or obsolescence.",
+      "evidence": [],
+      "approval": "See selected concepts and provenance in the linked kit.",
+      "retention": "Keep until curated reconciliation."
+    },
+    {
+      "id": "concepts/goblin-drummer-remake-v1",
+      "name": "Goblin drummer remake",
+      "category": "concepts",
+      "regions": [
+        "Shared / review"
+      ],
+      "status": "review",
+      "format": "Library",
+      "scene": null,
+      "models": [],
+      "aliases": [],
+      "thumbnail": null,
+      "thumbnail_role": "Library sample",
+      "source": null,
+      "review": "art/concepts/goblin-drummer-remake-v1/inspector.html",
+      "manifest": null,
+      "files": 3,
+      "bytes": 8879,
+      "action": "none",
+      "priority": 100,
+      "notes": "Browse the existing kit; a reference scan does not establish approval or obsolescence.",
+      "evidence": [],
+      "approval": "See selected concepts and provenance in the linked kit.",
+      "retention": "Keep until curated reconciliation."
+    },
+    {
+      "id": "concepts/goblin-guard-remake-v1",
+      "name": "Goblin guard remake",
+      "category": "concepts",
+      "regions": [
+        "Shared / review"
+      ],
+      "status": "review",
+      "format": "Library",
+      "scene": null,
+      "models": [],
+      "aliases": [],
+      "thumbnail": null,
+      "thumbnail_role": "Library sample",
+      "source": null,
+      "review": "art/concepts/goblin-guard-remake-v1/inspector.html",
+      "manifest": null,
+      "files": 3,
+      "bytes": 9550,
+      "action": "none",
+      "priority": 100,
+      "notes": "Browse the existing kit; a reference scan does not establish approval or obsolescence.",
+      "evidence": [],
+      "approval": "See selected concepts and provenance in the linked kit.",
+      "retention": "Keep until curated reconciliation."
+    },
+    {
+      "id": "concepts/goblin-king-remake-v1",
+      "name": "Goblin king remake",
+      "category": "concepts",
+      "regions": [
+        "Shared / review"
+      ],
+      "status": "review",
+      "format": "Library",
+      "scene": null,
+      "models": [],
+      "aliases": [],
+      "thumbnail": null,
+      "thumbnail_role": "Library sample",
+      "source": null,
+      "review": "art/concepts/goblin-king-remake-v1/inspector.html",
+      "manifest": null,
+      "files": 3,
+      "bytes": 8564,
+      "action": "none",
+      "priority": 100,
+      "notes": "Browse the existing kit; a reference scan does not establish approval or obsolescence.",
+      "evidence": [],
+      "approval": "See selected concepts and provenance in the linked kit.",
+      "retention": "Keep until curated reconciliation."
+    },
+    {
+      "id": "concepts/goblin-king-remake-v2",
+      "name": "Goblin king remake",
+      "category": "concepts",
+      "regions": [
+        "Shared / review"
+      ],
+      "status": "review",
+      "format": "Library",
+      "scene": null,
+      "models": [],
+      "aliases": [],
+      "thumbnail": null,
+      "thumbnail_role": "Library sample",
+      "source": null,
+      "review": "art/concepts/goblin-king-remake-v2/inspector.html",
+      "manifest": null,
+      "files": 3,
+      "bytes": 8948,
+      "action": "none",
+      "priority": 100,
+      "notes": "Browse the existing kit; a reference scan does not establish approval or obsolescence.",
+      "evidence": [],
+      "approval": "See selected concepts and provenance in the linked kit.",
+      "retention": "Keep until curated reconciliation."
+    },
+    {
+      "id": "concepts/goblin-remake-v1",
+      "name": "Goblin remake",
+      "category": "concepts",
+      "regions": [
+        "Shared / review"
+      ],
+      "status": "review",
+      "format": "Library",
+      "scene": null,
+      "models": [],
+      "aliases": [],
+      "thumbnail": null,
+      "thumbnail_role": "Library sample",
+      "source": null,
+      "review": "art/concepts/goblin-remake-v1/inspector.html",
+      "manifest": null,
+      "files": 3,
+      "bytes": 12929,
+      "action": "none",
+      "priority": 100,
+      "notes": "Browse the existing kit; a reference scan does not establish approval or obsolescence.",
+      "evidence": [],
+      "approval": "See selected concepts and provenance in the linked kit.",
+      "retention": "Keep until curated reconciliation."
+    },
+    {
+      "id": "concepts/goblin-trapper-remake-v1",
+      "name": "Goblin trapper remake",
+      "category": "concepts",
+      "regions": [
+        "Shared / review"
+      ],
+      "status": "review",
+      "format": "Library",
+      "scene": null,
+      "models": [],
+      "aliases": [],
+      "thumbnail": null,
+      "thumbnail_role": "Library sample",
+      "source": null,
+      "review": "art/concepts/goblin-trapper-remake-v1/inspector.html",
+      "manifest": null,
+      "files": 3,
+      "bytes": 9143,
+      "action": "none",
+      "priority": 100,
+      "notes": "Browse the existing kit; a reference scan does not establish approval or obsolescence.",
+      "evidence": [],
+      "approval": "See selected concepts and provenance in the linked kit.",
+      "retention": "Keep until curated reconciliation."
+    },
+    {
       "id": "concepts/gothic-mage-v1",
       "name": "Gothic mage",
       "category": "concepts",
@@ -19574,6 +20095,32 @@
       "action": "none",
       "priority": 100,
       "notes": "Retained production inputs.",
+      "evidence": [],
+      "approval": "See selected concepts and provenance in the linked kit.",
+      "retention": "Keep until curated reconciliation."
+    },
+    {
+      "id": "concepts/great-rat-remake-v1",
+      "name": "Great rat remake",
+      "category": "concepts",
+      "regions": [
+        "Shared / review"
+      ],
+      "status": "review",
+      "format": "Library",
+      "scene": null,
+      "models": [],
+      "aliases": [],
+      "thumbnail": null,
+      "thumbnail_role": "Library sample",
+      "source": null,
+      "review": "art/concepts/great-rat-remake-v1/inspector.html",
+      "manifest": null,
+      "files": 2,
+      "bytes": 7539,
+      "action": "none",
+      "priority": 100,
+      "notes": "Browse the existing kit; a reference scan does not establish approval or obsolescence.",
       "evidence": [],
       "approval": "See selected concepts and provenance in the linked kit.",
       "retention": "Keep until curated reconciliation."
@@ -21396,7 +21943,6 @@
       "priority": 100,
       "notes": "Browse the existing kit; a reference scan does not establish approval or obsolescence.",
       "evidence": [
-        "data/items/gravewax.tres",
         "data/items/tome_bind.tres",
         "data/items/tome_light.tres",
         "data/items/tome_sin_eating.tres",
@@ -21538,6 +22084,58 @@
       "action": "none",
       "priority": 100,
       "notes": "Retained production inputs.",
+      "evidence": [],
+      "approval": "See selected concepts and provenance in the linked kit.",
+      "retention": "Keep until curated reconciliation."
+    },
+    {
+      "id": "concepts/rat-remake-v1",
+      "name": "Rat remake",
+      "category": "concepts",
+      "regions": [
+        "Shared / review"
+      ],
+      "status": "review",
+      "format": "Library",
+      "scene": null,
+      "models": [],
+      "aliases": [],
+      "thumbnail": null,
+      "thumbnail_role": "Library sample",
+      "source": null,
+      "review": "art/concepts/rat-remake-v1/inspector.html",
+      "manifest": null,
+      "files": 2,
+      "bytes": 8463,
+      "action": "none",
+      "priority": 100,
+      "notes": "Browse the existing kit; a reference scan does not establish approval or obsolescence.",
+      "evidence": [],
+      "approval": "See selected concepts and provenance in the linked kit.",
+      "retention": "Keep until curated reconciliation."
+    },
+    {
+      "id": "concepts/rat-remake-final-pairs-v1",
+      "name": "Rat remake final pairs",
+      "category": "concepts",
+      "regions": [
+        "Shared / review"
+      ],
+      "status": "review",
+      "format": "Library",
+      "scene": null,
+      "models": [],
+      "aliases": [],
+      "thumbnail": null,
+      "thumbnail_role": "Library sample",
+      "source": null,
+      "review": "art/concepts/rat-remake-final-pairs-v1/inspector.html",
+      "manifest": null,
+      "files": 3,
+      "bytes": 13508,
+      "action": "none",
+      "priority": 100,
+      "notes": "Browse the existing kit; a reference scan does not establish approval or obsolescence.",
       "evidence": [],
       "approval": "See selected concepts and provenance in the linked kit.",
       "retention": "Keep until curated reconciliation."
@@ -22503,6 +23101,32 @@
       "retention": "Keep until curated reconciliation."
     },
     {
+      "id": "concepts/skarn-remake-v1",
+      "name": "Skarn remake",
+      "category": "concepts",
+      "regions": [
+        "Shared / review"
+      ],
+      "status": "review",
+      "format": "Library",
+      "scene": null,
+      "models": [],
+      "aliases": [],
+      "thumbnail": null,
+      "thumbnail_role": "Library sample",
+      "source": null,
+      "review": "art/concepts/skarn-remake-v1/inspector.html",
+      "manifest": null,
+      "files": 3,
+      "bytes": 8605,
+      "action": "none",
+      "priority": 100,
+      "notes": "Browse the existing kit; a reference scan does not establish approval or obsolescence.",
+      "evidence": [],
+      "approval": "See selected concepts and provenance in the linked kit.",
+      "retention": "Keep until curated reconciliation."
+    },
+    {
       "id": "source/skills-trainer-v1",
       "name": "Skills trainer",
       "category": "source",
@@ -22524,6 +23148,32 @@
       "action": "none",
       "priority": 100,
       "notes": "Retained production inputs.",
+      "evidence": [],
+      "approval": "See selected concepts and provenance in the linked kit.",
+      "retention": "Keep until curated reconciliation."
+    },
+    {
+      "id": "concepts/small-spider-remake-v1",
+      "name": "Small spider remake",
+      "category": "concepts",
+      "regions": [
+        "Shared / review"
+      ],
+      "status": "review",
+      "format": "Library",
+      "scene": null,
+      "models": [],
+      "aliases": [],
+      "thumbnail": null,
+      "thumbnail_role": "Library sample",
+      "source": null,
+      "review": "art/concepts/small-spider-remake-v1/inspector.html",
+      "manifest": null,
+      "files": 3,
+      "bytes": 6881,
+      "action": "none",
+      "priority": 100,
+      "notes": "Browse the existing kit; a reference scan does not establish approval or obsolescence.",
       "evidence": [],
       "approval": "See selected concepts and provenance in the linked kit.",
       "retention": "Keep until curated reconciliation."
@@ -22912,6 +23562,88 @@
       "manifest": "art/source/story-slice-v1/generation.json",
       "files": 14,
       "bytes": 17900989,
+      "action": "none",
+      "priority": 100,
+      "notes": "Retained production inputs.",
+      "evidence": [],
+      "approval": "See selected concepts and provenance in the linked kit.",
+      "retention": "Keep until curated reconciliation."
+    },
+    {
+      "id": "items/supplies-v2",
+      "name": "Supplies",
+      "category": "items",
+      "regions": [
+        "Shared / review"
+      ],
+      "status": "current_art",
+      "format": "Library",
+      "scene": null,
+      "models": [],
+      "aliases": [],
+      "thumbnail": "art/items/supplies-v2/bottled_echo.png",
+      "thumbnail_role": "Library sample",
+      "source": null,
+      "review": null,
+      "manifest": "art/items/supplies-v2/catalog.json",
+      "files": 13,
+      "bytes": 53955,
+      "action": "none",
+      "priority": 100,
+      "notes": "Browse the existing kit; a reference scan does not establish approval or obsolescence.",
+      "evidence": [
+        "data/items/bottled_echo.tres",
+        "data/items/climbing_spike.tres",
+        "data/items/gravewax.tres"
+      ],
+      "approval": "See selected concepts and provenance in the linked kit.",
+      "retention": "Keep until curated reconciliation."
+    },
+    {
+      "id": "concepts/supplies-blood-v1",
+      "name": "Supplies blood",
+      "category": "concepts",
+      "regions": [
+        "Shared / review"
+      ],
+      "status": "review",
+      "format": "Library",
+      "scene": null,
+      "models": [],
+      "aliases": [],
+      "thumbnail": "art/concepts/supplies-blood-v1/blood-floor-repeat.png",
+      "thumbnail_role": "Library sample",
+      "source": null,
+      "review": "art/concepts/supplies-blood-v1/inspector.html",
+      "manifest": null,
+      "files": 9,
+      "bytes": 1575164,
+      "action": "none",
+      "priority": 100,
+      "notes": "Browse the existing kit; a reference scan does not establish approval or obsolescence.",
+      "evidence": [],
+      "approval": "See selected concepts and provenance in the linked kit.",
+      "retention": "Keep until curated reconciliation."
+    },
+    {
+      "id": "source/supplies-blood-v1",
+      "name": "Supplies blood",
+      "category": "source",
+      "regions": [
+        "Shared / review"
+      ],
+      "status": "source",
+      "format": "Library",
+      "scene": null,
+      "models": [],
+      "aliases": [],
+      "thumbnail": "art/source/supplies-blood-v1/blood-floor.png",
+      "thumbnail_role": "Library sample",
+      "source": "art/source/supplies-blood-v1",
+      "review": null,
+      "manifest": "art/source/supplies-blood-v1/generation.json",
+      "files": 8,
+      "bytes": 11522708,
       "action": "none",
       "priority": 100,
       "notes": "Retained production inputs.",
@@ -23670,21 +24402,21 @@
     }
   ],
   "summary": {
-    "tracked_art_files": 8839,
-    "tracked_art_bytes": 1568072915,
-    "world_scene_files": 548,
-    "scene_objects_after_aliases": 478,
+    "tracked_art_files": 9073,
+    "tracked_art_bytes": 1710530680,
+    "world_scene_files": 556,
+    "scene_objects_after_aliases": 485,
     "status_counts": {
       "archive": 1,
       "concept": 16,
-      "current_2d": 28,
-      "current_3d": 269,
-      "current_art": 71,
-      "review": 294,
-      "source": 97
+      "current_2d": 27,
+      "current_3d": 271,
+      "current_art": 72,
+      "review": 316,
+      "source": 100
     },
-    "conversion_queue": 34,
-    "tracked_3d_exports": 380
+    "conversion_queue": 33,
+    "tracked_3d_exports": 388
   },
   "deliveries": [
     {
